@@ -5,3 +5,4 @@
 <img width="168" height="54" alt="aba_progresso" src="https://github.com/user-attachments/assets/53d0f72a-fd90-418d-a87e-5307f1bb99d0" />
 <img width="168" height="54" alt="aba_planejamento" src="https://github.com/user-attachments/assets/13c7701a-620f-4016-8069-8b7cb5c39337" />
 <img width="168" height="54" alt="aba_instalacao" src="https://github.com/user-attachments/assets/f5afff73-2c19-49b7-8653-1a2330244339" />
+E:\01-Projetos\Projeto Korazon - Traducao PT-BR 143 1.6.4 2026-09-27T20-37Z F45D47B6\README.md
