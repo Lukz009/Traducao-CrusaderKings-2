@@ -1,0 +1,6 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_korazon_menu_bg"
+        texturefile = "gfx\\interface\\moldura_novidades.png"
+    }
+}
