@@ -1,0 +1,400 @@
+AWARD_HONORARY_TITLE_INTERACTION_LONG_DESC	Você pode conceder títulos honorários aos seus cortesãos, o que aumenta a opinião deles sobre você. Alguns títulos honorários também trazem pequenas propriedades (uma fonte de renda) e ganho mensal de prestígio.
+AWARD_HONORARY_TITLE_INTERACTION_0	Selecione um título honorário para conceder a §Y[Recipient.GetTitledFirstName]§W.
+AWARD_HONORARY_TITLE_INTERACTION_1	Conceder o título de §Y[ThirdPartyTitle.GetFullName]§W a §Y[Recipient.GetTitledFirstName]§W. Isso aumentará a opinião dele(a) sobre você em $OPINION$.
+AWARD_HONORARY_TITLE_INTERACTION_ACCEPT_SETUP	Título Honorário Concedido
+AWARD_HONORARY_TITLE_INTERACTION_ACCEPT_LOG	§Y[Actor.GetBestName]§W nomeou §Y[Recipient.GetBestName]§W como §Y[ThirdPartyTitle.GetFullName]§W
+SEND_ASSASSIN_INTERACTION_TITLE	Assassinar
+SEND_ASSASSIN_INTERACTION_LONG_DESC	O assassinato é um meio conveniente de se livrar de vez de um personagem problemático. Porém, o risco de ser descoberto deve ser bem pesado contra os possíveis benefícios — a desonra não é esquecida tão cedo...
+SEND_ASSASSIN_INTERACTION_ACCEPT_SETUP	Tentativa de Assassinato
+SEND_ASSASSIN_INTERACTION_ACCEPT_LOG	Há rumores de que §Y[Actor.GetBestName]§W está envolvido(a) numa tentativa de assassinato contra §Y[Recipient.GetBestName]§W
+DECLARE_WAR_INTERACTION_DESC	Declarar guerra a um personagem.
+DECLARE_WAR_INTERACTION_1	Você tem súditos na corte de §Y[Recipient.GetFirstName]§!. [Recipient.GetSubjectPronounCap] pode executá-los!
+DECLARE_WAR_INTERACTION_2	Atacar um aliado nos custaria §R$PRESTIGE$§! de prestígio
+DECLARE_WAR_INTERACTION_ACCEPT_SETUP	Declaração de Guerra
+DECLARE_WAR_INTERACTION_ACCEPT_LOG	§Y[Actor.GetBestName]§! declarou $WAR$ contra §Y[Recipient.GetBestName]§W
+OFFER_PEACE_INTERACTION_TITLE	Oferecer Paz
+OFFER_PEACE_INTERACTION_DESC	Oferecer paz a um personagem
+OFFER_PEACE_INTERACTION_LONG_DESC	Tentar negociar o fim da nossa guerra atual.
+OFFER_PEACE_INTERACTION_ACCEPT_SETUP	Oferta de Paz Aceita
+OFFER_PEACE_INTERACTION_ACCEPT_LOG	§Y[Recipient.GetBestName]§! aceitou a oferta de paz de §Y[Actor.GetBestName]§!.
+OFFER_PEACE_INTERACTION_DECLINE_SETUP	Oferta de Paz Recusada
+OFFER_PEACE_INTERACTION_DECLINE_LOG	§Y[Recipient.GetBestName]§! recusou a oferta de paz de §Y[Actor.GetBestName]§!.
+OFFER_PEACE_INTERACTION_OFFER	[Actor.GetBestName] nos apresentou a seguinte oferta de paz:
+SEND_GIFT_INTERACTION_DESC	Enviar um presente de §Y$COST$§W¤ a §Y[Recipient.GetBestName]§!.\nIsso melhorará nossa relação.
+SEND_GIFT_INTERACTION_0	Enviar um presente de §Y$COST$§W¤ a §Y[Recipient.GetBestName]§!, aumentando a opinião dele(a) sobre você em §G$OPINION$§!.
+SEND_GIFT_INTERACTION_1	Piedade pelo presente à Igreja: §G$PIETY$§!.
+SEND_GIFT_INTERACTION_ACCEPT_SETUP	Presente Aceito
+SEND_GIFT_INTERACTION_ACCEPT_LOG	§Y[Recipient.GetBestName]§W recebeu um presente de §Y[Actor.GetBestName]§W
+SEND_GIFT_INTERACTION_DECLINE_SETUP	Presente Recusado
+SEND_GIFT_INTERACTION_DECLINE_LOG	§Y[Recipient.GetBestName]§W recusou um presente de §Y[Actor.GetBestName]§W
+SEND_GIFT_INTERACTION_OFFER	[Actor.GetBestName] nos ofereceu um presente de §Y$COST$§W!
+SEND_GIFT_INTERACTION_LETTER	Por favor, aceite este humilde presente de §Y$COST$§W.
+OFFER_VASSALIZATION_INTERACTION_DESC	Enviar uma proposta a §Y[Recipient.GetBestName]§!, pedindo que se torne nosso vassalo.
+OFFER_VASSALIZATION_INTERACTION_ACCEPT_SETUP	Vassalagem Aceita
+OFFER_VASSALIZATION_INTERACTION_ACCEPT_LOG	§Y[Recipient.GetBestName]§W aceitou se tornar vassalo de §Y[Actor.GetBestName]§W
+OFFER_VASSALIZATION_INTERACTION_DECLINE_SETUP	Vassalagem Recusada
+OFFER_VASSALIZATION_INTERACTION_DECLINE_LOG	§Y[Recipient.GetBestName]§W se recusou a ser vassalo de §Y[Actor.GetBestName]§W
+OFFER_VASSALIZATION_INTERACTION_OFFER	Recebemos uma proposta para nos tornarmos vassalos de [Actor.GetBestName]
+OFFER_VASSALIZATION_INTERACTION_LETTER	Desejamos estender nossa proteção a você como seu [Actor.GetLordLady] feudal. Tudo o que pedimos em troca é seu juramento de lealdade...
+ASK_FOR_VASSALIZATION_INTERACTION_DESC	Enviar uma proposta a §Y[Recipient.GetBestName]§!, pedindo sua proteção como meu novo Suserano.
+ASK_FOR_VASSALIZATION_INTERACTION_1	Isso irritará muito nosso antigo suserano, §Y$OLD_LIEGE$§W.
+ASK_FOR_VASSALIZATION_INTERACTION_ACCEPT_SETUP	Vassalagem Aceita
+ASK_FOR_VASSALIZATION_INTERACTION_ACCEPT_LOG	§Y[Recipient.GetBestName]§W aceitou se tornar [Recipient.GetLordLady] feudal de §Y[Actor.GetBestName]§W
+ASK_FOR_VASSALIZATION_INTERACTION_DECLINE_SETUP	Vassalagem Recusada
+ASK_FOR_VASSALIZATION_INTERACTION_DECLINE_LOG	§Y[Recipient.GetBestName]§W se recusou a ser [Recipient.GetLordLady] feudal de §Y[Actor.GetBestName]§W
+ASK_FOR_VASSALIZATION_INTERACTION_OFFER	Recebemos um pedido para aceitar [Actor.GetBestName] como nosso vassalo.
+ASK_FOR_VASSALIZATION_INTERACTION_LETTER	Pedimos humildemente que aceite nosso juramento de lealdade como nosso [Recipient.GetLordLady] feudal.
+ARRANGE_BETROTHAL_INTERACTION_DESC	Arranjar um noivado entre dois personagens
+RANSOM_CHARACTER_INTERACTION_TITLE	Pedir Resgate
+RANSOM_CHARACTER_INTERACTION_DESC	Pedir resgate por um prisioneiro
+RANSOM_CHARACTER_INTERACTION_LONG_DESC	Personagens aprisionados de uma corte estrangeira podem ser trocados por quantias consideráveis de dinheiro...
+RANSOM_CHARACTER_INTERACTION_0	Selecione um prisioneiro para pedir resgate.
+RANSOM_CHARACTER_INTERACTION_1	Oferecer a libertação de [ThirdPartyCharacter.GetTitledFirstName] a [Recipient.GetBestName] por §Y$GOLD$§W de ouro.
+RANSOM_CHARACTER_INTERACTION_ACCEPT_SETUP	Oferta de Resgate Aceita
+RANSOM_CHARACTER_INTERACTION_ACCEPT_LOG	§Y[Recipient.GetBestName]§W pagou o resgate de §Y[ThirdPartyCharacter.GetTitledFirstName]§W e o(a) livrou das garras de §Y[Actor.GetBestName]§W
+RANSOM_CHARACTER_INTERACTION_DECLINE_SETUP	Oferta de Resgate Recusada
+RANSOM_CHARACTER_INTERACTION_DECLINE_LOG	§Y[Recipient.GetBestName]§W se recusou a pagar o resgate de §Y[ThirdPartyCharacter.GetTitledFirstName]§W a §Y[Actor.GetBestName]§W
+RANSOM_CHARACTER_INTERACTION_OFFER	[Actor.GetBestName] oferece a libertação de [ThirdPartyCharacter.GetBestName] por $RANSOM$
+RANSOM_CHARACTER_INTERACTION_LETTER	Oferecemos a você a libertação em segurança de [ThirdPartyCharacter.GetBestName] pela modesta quantia de $RANSOM$¤
+EDUCATE_CHARACTER_INTERACTION_DESC	Educar uma criança
+ABANDON_AMBITION_INTERACTION_TITLE	Encerrar Trama
+ABANDON_AMBITION_INTERACTION_DESC	Exigir que um personagem abandone sua trama.
+ABANDON_AMBITION_INTERACTION_LONG_DESC	Podemos exigir que um personagem desista de sua trama. Se nos temer ou respeitar o bastante, talvez obedeça.
+ABANDON_AMBITION_INTERACTION_ACCEPT_SETUP	Fim da Trama Aceito
+ABANDON_AMBITION_INTERACTION_ACCEPT_LOG	§Y[Recipient.GetBestName]§W encerrou sua trama para [Recipient.GetPlot].
+ABANDON_AMBITION_INTERACTION_DECLINE_SETUP	Fim da Trama Recusado
+ABANDON_AMBITION_INTERACTION_DECLINE_LOG	§Y[Recipient.GetBestName]§W se recusou a encerrar sua trama para [Recipient.GetPlot].
+ABANDON_AMBITION_INTERACTION_OFFER	[Actor.GetBestName] exige que encerremos nossa trama para [Recipient.GetPlot].
+ABANDON_AMBITION_INTERACTION_LETTER	Sei da sua trama para [Recipient.GetPlot]. Exijo que ponha fim imediatamente a essa sua pequena conspiração.
+STOP_BACKING_AMBITION_INTERACTION_TITLE	Deixar de Apoiar Trama
+STOP_BACKING_AMBITION_INTERACTION_DESC	Pedir que um personagem deixe de apoiar uma trama
+STOP_BACKING_AMBITION_INTERACTION_LONG_DESC	Podemos pedir diplomaticamente que conspiradores abandonem uma trama conhecida.
+STOP_BACKING_AMBITION_INTERACTION_ACCEPT_SETUP	Abandono da Trama Aceito
+STOP_BACKING_AMBITION_INTERACTION_ACCEPT_LOG	§Y[Recipient.GetBestName]§W abandonou a trama de §Y[ThirdPartyCharacter.GetBestName]§W para [ThirdPartyCharacter.GetPlot].
+STOP_BACKING_AMBITION_INTERACTION_DECLINE_SETUP	Abandono da Trama Recusado
+STOP_BACKING_AMBITION_INTERACTION_DECLINE_LOG	§Y[Recipient.GetBestName]§W se recusou a abandonar a trama de §Y[ThirdPartyCharacter.GetBestName]§W para [ThirdPartyCharacter.GetPlot].
+STOP_BACKING_AMBITION_INTERACTION_OFFER	[Actor.GetBestName] pede que deixemos de apoiar a trama de [ThirdPartyCharacter.GetBestName] para [ThirdPartyCharacter.GetPlot].
+STOP_BACKING_AMBITION_INTERACTION_LETTER	Estou ciente do seu envolvimento na trama de [ThirdPartyCharacter.GetBestName] para [ThirdPartyCharacter.GetPlot], e creio que seria do seu interesse abandonar esse plano insano.
+JOIN_AMBITION_INTERACTION_TITLE	Convidar para Trama
+JOIN_AMBITION_INTERACTION_DESC	Convidar um personagem a se juntar ao meu plano para §Y[Actor.GetPlot]§W.
+JOIN_AMBITION_INTERACTION_LONG_DESC	Personagens que apoiam sua trama atual podem ser convocados para a guerra. Eles também tendem a ajudar você a alcançar seu objetivo e passarão a receber eventos que fazem a trama avançar.
+JOIN_AMBITION_INTERACTION_ACCEPT_SETUP	Convite para Trama Aceito
+JOIN_AMBITION_INTERACTION_ACCEPT_LOG	§Y[Recipient.GetBestName]§W se juntou à trama de §Y[Actor.GetBestName]§W para [Actor.GetPlot].
+JOIN_AMBITION_INTERACTION_DECLINE_SETUP	Convite para Trama Recusado
+JOIN_AMBITION_INTERACTION_DECLINE_LOG	§Y[Recipient.GetBestName]§W se recusou a participar da trama de §Y[Actor.GetBestName]§W para [Actor.GetPlot].
+JOIN_AMBITION_INTERACTION_OFFER	[Actor.GetDynName] quer que participemos de sua Trama
+JOIN_AMBITION_INTERACTION_LETTER	Gostaríamos que você apoiasse nossa trama para [Actor.GetPlot]
+GRANT_LANDED_TITLE_INTERACTION_TITLE	Conceder Título com Terras
+GRANT_LANDED_TITLE_INTERACTION_DESC	Conceder um título com terras ao personagem
+GRANT_LANDED_TITLE_INTERACTION_LONG_DESC	Conceda um de seus títulos com terras a outro personagem. Isso melhorará bastante a opinião dele(a) sobre você.
+GRANT_LANDED_TITLE_INTERACTION_0	Selecione um título para conceder a §Y[Recipient.GetTitledFirstName]§W.
+GRANT_LANDED_TITLE_INTERACTION_2	A capital mudará de §Y$CURRENT$§W para §Y$NEW$§W.
+GRANT_LANDED_TITLE_INTERACTION_3	Vassalos incluídos na concessão:
+GRANT_LANDED_TITLE_INTERACTION_4	[Player.Religion.GetPietyName] pela concessão do templo: §G$PIETY$§!.
+GRANT_LANDED_TITLE_INTERACTION_5	§RConceder o título de $TITLE$ excluirá este personagem da sucessão!§!
+GRANT_LANDED_TITLE_INTERACTION_ACCEPT_SETUP	Título com Terras Concedido
+GRANT_LANDED_TITLE_INTERACTION_ACCEPT_LOG	§Y[Actor.GetBestName]§W concedeu [ThirdPartyTitle.GetFullName] a §Y[Recipient.GetBestName]§W
+GRANT_LANDED_TITLE_INTERACTION_LETTER	Oferecemos a você o título com terras de [ThirdPartyTitle.GetFullName]
+APPOINT_TO_OFFICE_INTERACTION_TITLE	Nomear para cargo
+APPOINT_TO_OFFICE_INTERACTION_DESC	Nomear um personagem para um cargo no seu Conselho
+APPOINT_TO_OFFICE_INTERACTION_ACCEPT_SETUP	Cargo Aceito
+APPOINT_TO_OFFICE_INTERACTION_ACCEPT_LOG	§Y[Actor.GetBestName]§W nomeou §Y[Recipient.GetBestName]§W como [ThirdPartyTitle.GetFullName]
+APPOINT_TO_OFFICE_INTERACTION_DECLINE_SETUP	Cargo Recusado
+APPOINT_TO_OFFICE_INTERACTION_DECLINE_LOG	§Y[Recipient.GetBestName]§W recusou o cargo de [ThirdPartyTitle.GetFullName] de §Y[Actor.PrimaryTitle.GetName]§W
+APPOINT_TO_OFFICE_INTERACTION_OFFER	[Actor.GetBestName] quer nos nomear para o cargo de [ThirdPartyTitle.GetFullName]
+APPOINT_TO_OFFICE_INTERACTION_LETTER	Gostaríamos de nomear você para o cargo de [ThirdPartyTitle.GetFullName]. O que me diz?
+RESIGN_FROM_OFFICE_INTERACTION_TITLE	Renunciar ao Conselho
+RESIGN_FROM_OFFICE_INTERACTION_DESC	Renunciar ao meu cargo no Conselho
+RESIGN_FROM_OFFICE_INTERACTION_LONG_DESC	Você pode decidir deixar seu cargo atual no conselho do seu suserano a qualquer momento.
+RESIGN_FROM_OFFICE_INTERACTION_ACCEPT_SETUP	Renúncia ao Cargo
+RESIGN_FROM_OFFICE_INTERACTION_ACCEPT_LOG	§Y[Actor.GetBestName]§W decidiu deixar o cargo de [Actor.GetJobTitle] de §Y[Recipient.PrimaryTitle.GetName]§W
+RESIGN_FROM_OFFICE_INTERACTION_LETTER	Lamentavelmente, as necessidades do meu próprio domínio me impedem de continuar como [Actor.GetJobTitle] de [Recipient.PrimaryTitle.GetName]. Receio que devo renunciar ao meu cargo no conselho.
+ASK_FOR_INVASION_INTERACTION_ACCEPT_SETUP	Pedido de Invasão Concedido
+ASK_FOR_INVASION_INTERACTION_ACCEPT_LOG	§Y[Recipient.GetBestName]§W aceitou o pedido de §Y[Actor.GetBestName]§W para invadir [ThirdPartyCharacter.PrimaryTitle.GetName].
+ASK_FOR_INVASION_INTERACTION_DECLINE_SETUP	Pedido de Invasão Negado
+ASK_FOR_INVASION_INTERACTION_DECLINE_LOG	§Y[Recipient.GetBestName]§W recusou o pedido de §Y[Actor.GetBestName]§W para invadir [ThirdPartyCharacter.PrimaryTitle.GetFullName].
+ASK_FOR_INVASION_INTERACTION_OFFER	[Actor.GetBestName] pede permissão para invadir [ThirdPartyCharacter.PrimaryTitle.GetFullName].
+ASK_FOR_INVATION_INTERACTION_LETTER	Gostaríamos de sua permissão para invadir as terras do perverso governante de [ThirdPartyCharacter.PrimaryTitle.GetFullName]
+ASK_FOR_DIVORCE_INTERACTION_TITLE	Pedir Divórcio
+ASK_FOR_DIVORCE_INTERACTION_DESC	Pedir a §Y[Actor.RelHead.GetTitledFirstName]§W o divórcio de §Y[Actor.Spouse.GetFirstName]§W. Isso custará [Player.Religion.GetPietyName] e, se concedido, será visto como um insulto pelos parentes do cônjuge.
+ASK_FOR_DIVORCE_INTERACTION_LONG_DESC	O chefe de uma religião pode conceder o divórcio aos governantes de quem goste o bastante. Porém, o simples ato de pedir custará [Player.Religion.GetPietyName].
+ASK_FOR_DIVORCE_INTERACTION_ACCEPT_SETUP	Pedido de Divórcio Concedido
+ASK_FOR_DIVORCE_INTERACTION_ACCEPT_LOG	§Y[Actor.GetBestName]§W se divorciou de §Y[Actor.Spouse.GetBestName]§W
+ASK_FOR_DIVORCE_INTERACTION_DECLINE_SETUP	Pedido de Divórcio Negado
+ASK_FOR_DIVORCE_INTERACTION_DECLINE_LOG	§Y[Actor.GetBestName]§W teve negado o divórcio de §Y[Actor.Spouse.GetBestName]§W
+ASK_FOR_DIVORCE_INTERACTION_OFFER	[Actor.GetBestName] quer se divorciar de [Actor.Spouse.GetBestName]
+ASK_FOR_DIVORCE_INTERACTION_LETTER	Pedimos humildemente sua permissão para nos divorciarmos de [Actor.Spouse.GetBestName]
+DIVORCE_INTERACTION_TITLE	Arranjar Divórcio
+DIVORCE_INTERACTION_DESC	Divorciar-se do cônjuge
+DIVORCE_INTERACTION_LONG_DESC	Personagens de religiões que o aceitam (ou que estão sem chefe religioso no momento) podem simplesmente acertar o divórcio com o cônjuge.
+DIVORCE_INTERACTION_ACCEPT_SETUP	Divórcio Aceito
+DIVORCE_INTERACTION_ACCEPT_LOG	§Y[Actor.GetBestName]§W se divorciou de §Y[Actor.Spouse.GetBestName]§W
+DIVORCE_INTERACTION_DECLINE_SETUP	Divórcio Recusado
+DIVORCE_INTERACTION_DECLINE_LOG	§Y[Actor.Spouse.GetBestName]§W se recusou a se divorciar de §Y[Actor.GetBestName]§W
+DIVORCE_INTERACTION_OFFER	[Actor.GetBestName] quer o divórcio!
+DIVORCE_INTERACTION_LETTER	Nosso casamento é uma farsa. Pelo bem de nós dois, vamos terminá-lo com nossa dignidade intacta.
+ASK_FOR_EXCOMMUNICATION_INTERACTION_TITLE	Pedir Excomunhão
+ASK_FOR_EXCOMMUNICATION_INTERACTION_DESC	Pedir a §Y[Actor.RelHead.GetTitledFirstName]§W que excomungue §Y[ThirdPartyCharacter.GetBestName]§W. Isso custará §R100§W de Piedade e, se concedido, será visto como um insulto pelos parentes do excomungado.
+ASK_FOR_EXCOMMUNICATION_INTERACTION_0	Pedir a §Y[Recipient.GetTitledFirstName]§W que excomungue §Y[ThirdPartyCharacter.GetBestName]§W. Isso custará §R$COST$§W de Piedade e, se concedido, será visto como um insulto pelos parentes do excomungado.
+ASK_FOR_EXCOMMUNICATION_INTERACTION_ACCEPT_SETUP	Pedido de Excomunhão Concedido
+ASK_FOR_EXCOMMUNICATION_INTERACTION_ACCEPT_LOG	§Y[Recipient.GetBestName]§W atendeu ao pedido de §Y[Actor.GetBestName]§W para excomungar §Y[ThirdPartyCharacter.GetBestName]§W
+ASK_FOR_EXCOMMUNICATION_INTERACTION_DECLINE_SETUP	Pedido de Excomunhão Negado
+ASK_FOR_EXCOMMUNICATION_INTERACTION_DECLINE_LOG	§Y[Recipient.GetBestName]§W recusou o pedido de §Y[Actor.GetBestName]§W para excomungar §Y[ThirdPartyCharacter.GetBestName]§W
+ASK_FOR_EXCOMMUNICATION_INTERACTION_OFFER	[Actor.GetBestName] quer que excomunguemos [ThirdPartyCharacter.GetBestName]
+ASK_FOR_EXCOMMUNICATION_INTERACTION_LETTER	Os atos de [ThirdPartyCharacter.GetBestName] não podem mais ser tolerados. Peço humildemente sua excomunhão.
+CALL_ALLY_INTERACTION_LETTER	Solicitamos que você honre sua obrigação e atenda a este chamado às armas contra
+ATTACKING_SOMEONE_ATTACKING_CRUSADE_TARGET	§RDeclarar guerra a alguém em cruzada nos custará mais §Y$PIETY$ de Piedade§W
+ATTACKING_SOMEONE_DEFENDING_AGAINST_OTHER_RELIGIOUS_GROUP	§RDeclarar guerra a alguém que se defende de infiéis nos custa mais §Y$PIETY$ de [Player.Religion.GetPietyName]§W
+ASK_TO_LIFT_EXCOMMUNICATION_INTERACTION_TITLE	Revogar Excomunhão
+ASK_TO_LIFT_EXCOMMUNICATION_INTERACTION_DESC	Pedir a §Y[Actor.RelHead.GetTitledFirstName]§W que revogue a excomunhão de §Y[ThirdPartyCharacter.GetBestName]§W.
+ASK_TO_LIFT_EXCOMMUNICATION_INTERACTION_LONG_DESC	Revogar a excomunhão de um personagem exige que seu chefe religioso goste o bastante de você ou seja seu vassalo.
+ASK_TO_LIFT_EXCOMMUNICATION_INTERACTION_ACCEPT_SETUP	Revogação da Excomunhão Concedida
+ASK_TO_LIFT_EXCOMMUNICATION_INTERACTION_ACCEPT_LOG	§Y[Recipient.GetBestName]§W atendeu ao pedido de §Y[Actor.GetBestName]§W para revogar a excomunhão de §Y[ThirdPartyCharacter.GetBestName]§W
+ASK_TO_LIFT_EXCOMMUNICATION_INTERACTION_DECLINE_SETUP	Revogação da Excomunhão Negada
+ASK_TO_LIFT_EXCOMMUNICATION_INTERACTION_DECLINE_LOG	§Y[Recipient.GetBestName]§W recusou o pedido de §Y[Actor.GetBestName]§W para revogar a excomunhão de §Y[ThirdPartyCharacter.GetBestName]§W
+ASK_TO_LIFT_EXCOMMUNICATION_INTERACTION_OFFER	[Actor.GetBestName] quer que revoguemos a excomunhão de [ThirdPartyCharacter.GetBestName]
+ASK_TO_LIFT_EXCOMMUNICATION_INTERACTION_LETTER	Certamente já é hora de permitir que [ThirdPartyCharacter.GetBestName], em sua virtude, volte a comungar. Respondo por sua fidelidade.
+ASK_TO_RANSOM_CHARACTER_INTERACTION_TITLE	Oferecer Resgate por Prisioneiro
+ASK_TO_RANSOM_CHARACTER_INTERACTION_DESC	Pedir a §Y[Recipient.GetTitledFirstName]§W que aceite nosso resgate e liberte §Y[ThirdPartyCharacter.GetBestName]§W.
+ASK_TO_RANSOM_CHARACTER_INTERACTION_LONG_DESC	Personagens aprisionados no exterior podem ser libertados mediante uma quantia suficiente de ouro.
+ASK_TO_RANSOM_CHARACTER_INTERACTION_0	Oferecer a [Recipient.GetBestName] um resgate de §Y$GOLD$§W para libertar [ThirdPartyCharacter.GetTitledFirstName].
+ASK_TO_RANSOM_CHARACTER_INTERACTION_ACCEPT_SETUP	Pedido de Resgate Aceito
+ASK_TO_RANSOM_CHARACTER_INTERACTION_ACCEPT_LOG	§Y[Recipient.GetBestName]§W aceitou o resgate por §Y[ThirdPartyCharacter.GetBestName]§W
+ASK_TO_RANSOM_CHARACTER_INTERACTION_DECLINE_SETUP	Pedido de Resgate Recusado
+ASK_TO_RANSOM_CHARACTER_INTERACTION_DECLINE_LOG	§Y[Recipient.GetBestName]§W recusou o resgate por §Y[Actor.GetBestName]§W
+ASK_TO_RANSOM_CHARACTER_INTERACTION_OFFER	[Actor.GetBestName] nos oferece $RANSOM$ de ouro pela libertação em segurança de [ThirdPartyCharacter.GetBestName]
+ASK_TO_RANSOM_CHARACTER_INTERACTION_LETTER	[ThirdPartyCharacter.GetBestName] merece a liberdade. Certamente $RANSOM$ de ouro bastarão para convencer você a libertar [ThirdPartyCharacter.GetObjectPronoun]...
+EVOPTA20330	Que apodreça na prisão!
+EVOPTB20330	O que está feito, está feito. Deixem que vá embora.
+EVOPTA938	Eles me feriram!
+EVOPTB938	Eles me mutilaram!
+temple_baron_sunni	Mufti
+city_king_muslim	Wali-Malik
+city_duke_latin	Doge
+city_duke_byzantine	Doge
+city_duke_muslim	Wali-Emir
+city_count_muslim	Wali
+emperor_altaic	Khagan
+emperor_female_altaic	Khatun
+king_altaic	Khan
+king_female_altaic	Khanum
+kingdom_of_altaic	Canato de
+emperor_german	Kaiser
+emperor_female_german	Kaiserin
+duke_greek	Doux
+king_greek	Déspota
+emperor_greek	Basileus
+emperor_russian	Czar
+emperor_female_russian	Czarina
+baron_arabic	Wâli
+barony_of_arabic	Wilayah de
+count_arabic	Xeque
+county_of_arabic	Xecado de
+duke_arabic	Emir
+duke_female_arabic	Emira
+duchy_of_arabic	Emirado de
+king_arabic	Sultão
+king_female_arabic	Sultana
+kingdom_of_arabic	Sultanato de
+baron_turkish	Timariota
+barony_of_turkish	Timar de
+count_turkish	Bei
+county_of_turkish	Beilhique de
+duke_turkish	Beylerbey
+duchy_of_turkish	Beylerbeylik de
+king_turkish	Sultão
+kingdom_of_turkish	Sultanato de
+emperor_turkish	Padixá
+emperor_iranian	Xainxá
+baron_mongol	Taishi
+barony_of_mongol	Taishi de
+count_mongol	Chefe
+county_of_mongol	Chefia de
+duke_mongol	Grão-Chefe
+duke_female_mongol	Grã-Chefe
+duchy_of_mongol	Grã-Chefia de
+duke_norse	Jarl
+count_pagan_group	Chefe
+baron_pagan_group	Hetman
+succ_open_elective	República Eletiva
+succ_open_elective_desc	Todos os vassalos e cortesãos votam e escolhem um sucessor entre si.
+succ_catholic_bishopric	Bispado
+succ_catholic_bishopric_desc	Se o suserano tiver indicado um sucessor, este herda. Caso contrário, o Candidato Papal é escolhido.
+cognatic_succession_desc	Mulheres podem herdar, mas só se não houver homens elegíveis.
+law_female_chancellor	Chanceleres Mulheres
+law_female_chancellor_desc	Mulheres podem ser nomeadas Chanceler.
+law_female_treasurer	Administradoras Mulheres
+law_female_treasurer_desc	Mulheres podem ser nomeadas Administradoras.
+feudal_contract_2_option	Normal
+city_contract_1_option	Normal
+city_contract_3	Levas Máximas das Cidades
+city_tax_1_option	Normal
+temple_contract_1_option	Normal
+investiture_law_0_option	Papal
+crown_city_charters_only	Cartas de Cidade da Coroa
+crown_city_charters_only_desc	Cidades dentro do Reino só podem receber carta (ser vassalas) do Rei.
+REVOKE_EFFECTS	Efeitos da Revogação
+PASS_EFFECTS	Efeitos
+REVOKE_TRIGGER	Condições para Revogar
+PASS_TRIGGER	Condições para Aprovar
+CANNOT_CHANGE_ANOTHER_CROWN_LAW	$RULER$ não pode mudar outra Lei da Coroa em $TITLE$
+CANNOT_CHANGE_LAW_REGENCY	Você não pode mudar leis durante uma regência
+GENDER_LAW	Lei de Preferência de Gênero
+GENDER_LAW_DESC	As Leis de Preferência de Gênero se combinam com as demais leis de sucessão e determinam se as mulheres podem herdar ou não.
+LEDGER_HEADER_PROVINCES	Províncias
+LEDGER_HEADER_RELIGIONS	Religiões
+LEDGER_HEADER_CHARACTERS	Personagens
+LEDGER_HEADER_DYNASTY	Sua Dinastia
+LEDGER_HEADER_IND_STATES	Estados Independentes
+LEDGER_HEADER_WARS	Guerras
+LEDGER_CHARACTER_GOLD	Ouro
+LEDGER_CHARACTER_PRESTIGE	Prestígio
+LEDGER_CHARACTER_PIETY	Piedade
+LEDGER_CHARACTER_SCORE	Pontuação
+LEDGER_CHARACTER_REALMSIZE	Tamanho do Reino
+LEDGER_RELIGION_HEAD	Chefe
+LEDGER_RELIGION_HEAD_AUTH	Autoridade
+LEDGER_RELIGION_SIZE	Tamanho
+LEDGER_SETTLEMENT_LEVY	Leva
+LEDGER_PROVINCE_SETTLEMENTS	Propriedades
+LEDGER_INDSTATE_ARMY	Exército
+LEDGER_WARS_WARSCORE	Placar de Guerra
+LEDGER_WARS_STARTDATE	Data de Início
+LEDGER_WARS_ATTACKER	Atacante
+LEDGER_WARS_DEFENDER	Defensor
+LOG_SETTING_LOG	Exibir no registro.
+MESSAGE_IS_LOG	Este tipo de mensagem atualmente $TRUTH$ exibido no registro.
+MESSAGE_IS_POPUP	Este tipo de mensagem atualmente $TRUTH$ exibido em janela.
+MESSAGE_IS_ONMAP	Este tipo de mensagem atualmente $TRUTH$ exibido no mapa (quando aplicável).
+MESSAGE_SETTING_TRUE	é
+MESSAGE_SETTING_FALSE	não é
+SUCCESSION_SETUP	Herança por Sucessão
+SUCCESSION_LOG	§Y$SUCCESSOR$§! herdou §Y$TITLES$§! de §Y$PREDECESSOR$§!.
+SUCCESSION_ALL_VASSALS	 e outros títulos
+LOSTVASSAL_SETUP	Título de Vassalo Perdido
+LOSTVASSAL_LOG	$TITLE$ não pertence mais a um vassalo de $OLDLIEGE$.
+BUILDING_DONE_SETUP	Construção Concluída
+BUILDING_DONE_LOG	$NAME|Y$ foi construído(a) em $PROV|Y$.
+TRIGMOD_SETUP	Efeito Estratégico Iniciado
+TRIGMOD_LOG	Fomos afetados por $NAME$.
+TRIGMODLOST_SETUP	Efeito Estratégico Expirado
+TRIGMODLOST_LOG	$NAME$ não nos afeta mais.
+DISBAND_SETUP	Unidade Dispensada
+DISBAND_LOG	$UNIT$ foi dispensada.
+ATTACKTHEM_SETUP	Nosso Exército Ataca o Inimigo
+ATTACKUS_SETUP	Nosso Exército é Atacado pelo Inimigo
+SIEGEUS_SETUP	O Inimigo nos Sitia
+SIEGETHEM_SETUP	Estamos Sitiando um Inimigo
+LANDBATTLEOVER_SETUP	Fim de uma Batalha Terrestre
+LANDBATTLEOVER_LOG	$NAME$: nós $RESULT$.
+SIEGEOVER_SETUP	Fim de um Cerco
+SIEGEOVER_LOG	$NAME$: nós $RESULT$.
+CHATMESSAGE_SETUP	Mensagem de Chat Recebida
+UNITARRIVED_SETUP	Unidade Chegou
+UNITARRIVED_LOG	$NAME$ chegou a $PROV$
+MARRIAGE_SETUP	Casamento
+MARRIAGE_LOG	§Y$MAN$§! e §Y$WOMAN$§! se casaram.
+OBJECTIVEACHIEVED_SETUP	Ambição Realizada
+OBJECTIVEACHIEVED_LOG	§Y$CHARNAME$§! realizou a ambição de $OBJECTIVE$.
+OBJECTIVEACHIEVED_LETTER	Consegui realizar minha ambição de $OBJECTIVE$.
+OBJECTIVEACQUIRED_SETUP	Nova Ambição
+OBJECTIVEACQUIRED_LOG	§Y$CHARNAME$§! quer $OBJECTIVE$.
+OBJECTIVEABORTED_SETUP	Ambição Abandonada
+OBJECTIVEABORTED_LOG	§Y$CHARNAME$§! não quer mais $OBJECTIVE$.
+OBJECTIVEABORTED_LETTER	Não consegui $OBJECTIVE$. Isso já não é possível.
+NEWBORN_SETUP	Nasce uma Criança
+NEWBORN_LOG	§Y$CHAR1$§! e §Y$CHAR2$§! tiveram um bebê (§Y$SEX$§!), chamado §Y$CHILD$§!.
+NEWBORN_LETTER	$MOTHER$ deu à luz um bebê ($SEX$). A criança se chamará $CHILD$
+NEWBORN_TO_PLAYER	Você teve um bebê ($SEX$)! $CHAR2$ sugere o nome:
+CHARESCAPE_SETUP	Personagem Foge da Prisão
+CHARESCAPE_LOG	§Y$NAME$§! fugiu para §Y$TARGET$§!.
+CHAR_DEATH_SETUP	Personagem Morreu
+CHAR_EDUCATED_SETUP	Uma Criança Concluiu sua Educação
+APPOINTREGENT_SETUP	Início da Regência
+APPOINTREGENT_LOG	§Y$NAME$§! assumiu a Regência de §Y$MONARCHNAME$§!.
+APPOINTREGENT_LETTER	Assumi a sua Regência.
+DISMISSREGENT_SETUP	Fim da Regência
+DISMISSREGENT_LOG	A Regência de §Y$MONARCHNAME$§! terminou.
+DISMISSREGENT_LETTER	Não estou mais sob a Regência de $REGENT$.
+PLOTSUCCEEDS_SETUP	Trama Bem-Sucedida
+PLOTSUCCEEDS_LOG	§Y$CHARNAME$§! teve sucesso na trama para $OBJECTIVE$.
+PLOTSUCCEEDS_LETTER	Tive sucesso em minha trama para $OBJECTIVE$.
+PLOT_UNCOVERED_LOG	§Y$PLOTTER$§!$PLOTTERJOB$ pretende §Y$PLOTNAME$§!.
+MINOR_PLOT_UNCOVERED_SETUP	Trama Menor Descoberta
+MINOR_PLOT_UNCOVERED_LOG	§Y$PLOTTER$§!$PLOTTERJOB$ pretende §Y$PLOTNAME$§!.
+LAW_APPROVED_SETUP	Vassalo Aprova uma Lei
+LAW_APPROVED_LOG	§Y$VASSAL$§! aprovou a proposta de Lei §Y$LAW$§! em §Y$TITLE$§!.
+LAW_PASSED_SETUP	Minha Lei Sugerida foi Aprovada
+LAW_PASSED_LOG	Os senhores de §Y$TITLE$§! aprovaram a instituição da Lei §Y$LAW$§!.
+CHARACTER_CONTRACTED_DISEASE_SETUP	Personagem Contrai Doença
+CHARACTER_CONTRACTED_DISEASE_LOG	§Y$NAME$§! contraiu §Y$DIS_NAME$§!.
+DISEASE_OUTBREAK_SETUP	Surto de Doença
+DISEASE_OUTBREAK_LOG	Surgiu um surto de §Y$NAME$§! em §Y$PROV_NAME$§!.
+DISEASE_OUTBREAK_LETTER	Ouvi falar de um surto de §Y$NAME$§! em §Y$PROV_NAME$§!.
+TITLE_CREATED_SETUP	Título Criado
+TITLE_CREATED_LOG	§Y$CREATOR$§! criou o título $TITLE$.
+TITLE_USURPED_SETUP	Título Usurpado
+TITLE_USURPED_LOG	§Y$USURPER$§! usurpou o título $TITLE$ de §Y$OLDHOLDER$§!.
+TITLE_GAINED_SETUP	Título Obtido
+TITLE_GAINED_LOG	§Y$NEWHOLDER$§! se tornou $RULER_TITLE$ de $TITLE$.
+TITLE_GAINED_JOB_SETUP	Cargo Obtido
+TITLE_GAINED_JOB_LOG	§Y$NEWHOLDER$§! se tornou $JOB_TITLE$ de §Y$EMPLOYER$§!.
+TITLE_GAINED_JOB_LETTER	Decidimos conceder a você a grande honra de ser $JOB_TITLE$ a nosso serviço.
+TITLE_GAINED_MINOR_SETUP	Título Menor Obtido
+TITLE_GAINED_MINOR_LOG	§Y$NEWHOLDER$§! se tornou $JOB_TITLE$.
+TITLE_GAINED_MINOR_LETTER	Em reconhecimento aos seus serviços, decidimos conceder a você o título de $JOB_TITLE$.\n\nAssinado, $TITLE$
+SIEGEOVER_WIN_SETUP	Vencemos um Cerco
+SIEGEOVER_WIN_LOG	Vencemos o cerco de §Y$SETTLEMENT$§! e tomamos de §Y$DEFENDER$§! o controle da Propriedade.
+SIEGEOVER_LOSS_SETUP	Perdemos um Cerco
+SIEGEOVER_LOSS_LOG	Perdemos o cerco de §Y$SETTLEMENT$§! e o controle da Propriedade passou para §Y$ATTACKER$§!.
+SIEGEOVER_OTHER_SETUP	Um Cerco foi Vencido
+SIEGEOVER_OTHER_LOG	O cerco de §Y$SETTLEMENT$§! foi vencido. §Y$DEFENDER$§! perdeu o controle da Propriedade para §Y$ATTACKER$§!.
+SIEGEOVER_ABANDON_SETUP	Um Cerco foi Abandonado
+SIEGEOVER_ABANDON_LOG	O cerco de §Y$SETTLEMENT$§! foi abandonado. §Y$ATTACKER$§! não sitia mais §Y$DEFENDER$§!.
+LANDBATTLEOVER_WIN_SETUP	Vencemos uma Batalha Terrestre
+LANDBATTLEOVER_WIN_LOG	Vencemos a $BATTLE$ contra §Y$LOOSER$§!.
+LANDBATTLEOVER_LOSS_SETUP	Perdemos uma Batalha Terrestre
+LANDBATTLEOVER_LOSS_LOG	Perdemos a $BATTLE$ contra §Y$WINNER$§!
+LANDBATTLEOVER_OTHER_SETUP	Fim da Batalha Terrestre
+LANDBATTLEOVER_OTHER_LOG	§Y$WINNER$§! venceu a $BATTLE$ contra §Y$LOOSER$§!.
+SETTLEMENT_FINISHED_SETUP	Construção de Propriedade Concluída
+NICKNAME_SETUP	Alcunha Adquirida
+NICKNAME_LOG	§Y$CHARACTERNAME$§! agora é conhecido(a) como $NICKNAME$.
+CLAIM_LOST_SETUP	Reivindicação Perdida
+CLAIM_LOST_LOG	§Y$TOCHARACTER$§! não herdou a reivindicação de §Y$FROMCHARACTER$§! sobre $CLAIM$
+OTHER_RAISE_OUR_TROOPS_SETUP	Suserano Convoca Leva do Condado
+OTHER_RAISE_OUR_TROOPS_LOG	Seu suserano §Y$LIEGENAME$§! convocou suas tropas nas seguintes baronias: $SETTLEMENTNAMES$
+OTHER_RAISE_OUR_TROOPS_LETTER	Nosso esforço de guerra requer a ajuda de suas levas das seguintes baronias: $SETTLEMENTNAMES$
+OTHER_RAISE_OUR_TROOPS_ALL_SETUP	Suserano Convoca Nossas Levas
+OTHER_RAISE_OUR_TROOPS_ALL_LOG	Seu suserano §Y$LIEGENAME$§! convocou todas as suas tropas
+OTHER_RAISE_OUR_TROOPS_ALL_LETTER	Nosso esforço de guerra requer a ajuda de todas as suas levas pessoais.
+OTHER_RAISE_OUR_TROOPS_AND_VASSALS_SETUP	Suserano Convoca Todas as Nossas Levas
+OTHER_RAISE_OUR_TROOPS_AND_VASSALS_LOG	Seu suserano §Y$LIEGENAME$§! convocou todas as suas tropas e as de seus vassalos
+OTHER_RAISE_OUR_TROOPS_AND_VASSALS_LETTER	Nosso esforço de guerra requer a ajuda de todas as suas levas pessoais e de todas as de seus vassalos.
+COUNCILLOR_LOST_SETUP	Conselheiro Perdido
+COUNCILLOR_LOST_LOG	§Y$COUNCILLOR$§! não é mais $JOBTITLE|Y$ de §Y$OLD_LIEGE$§!
+COUNCILLOR_LOST_LETTER	$COUNCILLOR$ não é mais meu $JOBTITLE|Y$
+GUARDIAN_LOST_SETUP	Criança Perdeu o Tutor
+GUARDIAN_LOST_LOG	§Y$GUARDIAN$§! não exerce mais a tutela de §Y$CHILD$§!
+GUARDIAN_LOST_LETTER	$GUARDIAN$ não exerce mais a tutela de $CHILD$ ($CHILD_GENDER$)
+MY_GUARDIAN_LOST_LETTER	$GUARDIAN$ não exerce mais a minha tutela
+NOMINATION_SETUP	Sucessor Indicado
+NOMINATION_LOG	§Y$VOTER$§! agora apoia §Y$NOMINEE$§! como herdeiro de §Y$TITLE$§!.
+PLAYER_SUCCESSOR_CHANGED_SETUP	Seu Herdeiro Mudou
+EXILE_TO_PLAYER_SETUP	Um personagem chegou à sua corte
+EXILE_TO_PLAYER_LOG	§Y$NAME$§! chegou à sua corte
+EXILE_FROM_PLAYER_SETUP	Um personagem deixou sua corte
+RESULT_LOSS	perdemos
+RESULT_WON	vencemos
+REL_HEAD_SUCCESSION_LOG	§Y$OLD_REL_HEAD$§! morreu e foi sucedido(a) por §Y$NEW_REL_HEAD$§!.
+ANTI_POPE_CREATION_LOG	§Y$CREATOR$§! instituiu §Y$BISHOP$§! como Anti-$REL_HEAD_TITLE$ com o nome de §Y$REGNAL_NAME$§!.
+TECH_SPREAD_TO_US_SETUP	Avanço Chega ao Domínio
+TECH_SPREAD_TO_US_LOG	$TECH$ nível §Y$LEVEL$§! chegou a $PROV$ vindo de $FROM$
+TECH_GROWTH_SETUP	Avanço no Domínio
+TECH_GROWTH_LOG	Nosso conhecimento de $TECH$ em $PROV$ subiu para o nível §Y$LEVEL$§!
+ALLIED_WAR_ENDS_SETUP	Termina uma guerra para a qual você foi convocado
+ALLIED_WAR_ENDS_LOG	A §Y$WAR$§! terminou: $OUTCOME$
+ALLIED_WAR_ENDS_OUTCOME_WINNER	§Y$WHO$§! venceu!
+ALLIED_WAR_ENDS_OUTCOME_LOSER	§Y$WHO$§! perdeu!
+ALLIED_WAR_ENDS_OUTCOME_WHITE	Paz Branca!
+ENEMY_CALLS_IN_ALLY_SETUP	Inimigo Convoca Aliado para a Guerra

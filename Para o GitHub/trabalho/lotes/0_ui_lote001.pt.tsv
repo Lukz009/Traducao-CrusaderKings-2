@@ -1,0 +1,400 @@
+SUB_MESSAGES_HEADER	Ofertas e Presentes
+SUB_MESSAGES_OPEN	Abrir
+SUB_MESSAGES_TOOLTIP	§YOfertas e Presentes§!
+SUB_MESSAGES_TOOLTIP_DELAYED	Ofertas e presentes anteriores que você recebeu por ser assinante.
+DISCOUNT_MESSAGE_TITLE	Desconto Exclusivo para Assinantes
+DISCOUNT_HEADER	Mas espere, tem mais...
+DISCOUNT_TEXT	Você sabia que os assinantes de Crusader Kings II ganham desconto em outros jogos do catálogo da Paradox?\n\nPor exemplo: você ganha um desconto exclusivo de 24% em Age of Wonders III!
+GIFT1_MESSAGE_TITLE	Um Mês de Assinatura
+GIFT_SCREEN1_HEADER	Obrigado!
+GIFT_SCREEN1_TEXT	Você está conosco há mais de um mês!\n\nComo agradecimento, preparamos um presente comemorativo: uma coleção de papéis de parede inéditos. Fique à vontade para compartilhá-los com seus amigos!
+GIFT_SCREEN1_OPEN	Obter Acesso
+GIFT2_MESSAGE_TITLE	Dois Meses de Assinatura
+GIFT_SCREEN2_HEADER	Obrigado!
+GIFT_SCREEN2_TEXT	Você está conosco há mais de dois meses!\n\nComo agradecimento, preparamos um presente comemorativo: uma playlist no Spotify com as melhores trilhas sonoras de Crusader Kings II. Fique à vontade para compartilhá-la com seus amigos!
+GIFT_SCREEN2_OPEN	Obter Acesso
+DLC_ATTENTION_SCREEN_HEADER	Você já jogou...
+DLC_ATTENTION_SCREEN_TEXT	Como você deve saber, Crusader Kings II oferece uma grande variedade de DLCs. Você já experimentou todas?\n\nEsta é uma das favoritas dos fãs:\n\n$LEADER_TEXT$
+SUGGESTED_CHARACTER_194004	Sigurd Ring de Svíþjóð, 769 - Forme o Reino da Suécia e ofereça vassalagem a todos os condes e duques nórdicos independentes! Um início fantástico para um império viking.
+SUGGESTED_CHARACTER_70012	Aurelio das Astúrias, 769 - Jogue com os visigodos hispânicos e retome a Hispânia no cenário da Alta Idade Média!
+SUGGESTED_CHARACTER_194074	Bezprzym Wilks da Prússia Antiga, 769 (Holy Fury) - Comece como uma potência bárbara báltica e abra caminho até títulos maiores com saques. Subjugue a Lituânia, jure lealdade a Carlos Magno e converta-se ao catolicismo feudal. A Prússia está ao seu alcance!
+SUGGESTED_CHARACTER_6392	Carlos Magno, 769 - Desfrute de um personagem icônico, descendente de Carlos Martel. Conquiste a Saxônia, a Lombardia e outras terras germânicas até se tornar o Sacro Imperador Romano!
+SUGGESTED_CHARACTER_159123	Krum da Bulgária, 769 - Não recue e ponha fim ao reinado de muitos imperadores bizantinos!
+SUGGESTED_CHARACTER_73679	Abd-al-Rahman I, 769 - Depois de fugir da Síria por causa dos abássidas, Abd-al-Rahman voltou ao leste e se vingou. Deixe sua marca na história da Hispânia e estabeleça o domínio da dinastia dele pelos séculos vindouros.
+SUGGESTED_CHARACTER_6878	Haesteinn, 867 - Jogue como um verdadeiro aventureiro viking e firme-se como um grande governante em terras estrangeiras!
+SUGGESTED_CHARACTER_159529	O Emirado de Creta, Hafsid 867 ou 936 - Uma história de fundo excelente e uma grande fortaleza para futuras conquistas!
+SUGGESTED_CHARACTER_112600	Otto von Nordheim da Baviera, 1066 - Lidere muitas batalhas pelo seu povo! Que seu legado viva por muito tempo.
+SUGGESTED_CHARACTER_205730	Leonor da Aquitânia, 1066 (1138 personalizado) - Jogue como a Condessa de Bordéus e torne-se uma das mulheres mais poderosas da Idade Média!
+SUGGESTED_CHARACTER_7757	Matilde da Toscana, 1066 - Você consegue fazer de Matilde a mãe de uma Itália independente, ou a cultura italiana será aniquilada pelos alemães de uma vez por todas?
+alert_build_province_improvement_instant	§YVocê pode construir melhorias no condado!§!
+alert_troops_in_foreign_territory_instant	§YVocê tem tropas em território estrangeiro.§!
+alert_troops_in_foreign_territory_delayed	Em $LIST$.
+alert_revoltrisk_in_provinces_instant	§YRevoltas Possíveis§!
+alert_revoltrisk_in_provinces_delayed	Os seguintes condados correm risco de revolta:\n$LIST$
+alert_noheir_delayed	Se o seu governante morrer agora, o jogo terminará!
+alert_court_not_filled_instant	§YCargos Vagos no Conselho§!
+alert_court_not_filled_delayed	Os seguintes cargos precisam ser preenchidos:\n$LIST$\n§GClique para ir à Visão da Corte§!
+alert_lose_title_on_succ_instant	§YPerda de Título na Sucessão§!
+alert_lose_title_on_succ_delayed	Os seguintes títulos serão perdidos na sucessão:\n$LIST$
+alert_should_nominate_heir_instant	§YIndicação de Sucessor§!
+alert_should_nominate_heir_delayed	Você deveria indicar sucessores para estes títulos:\n$LIST$
+alert_you_can_create_titles_delayed	Os seguintes títulos podem ser criados:\n$LIST$
+alert_you_can_usurp_titles_instant	§Y$NUM$ Título(s) Podem Ser Usurpados§!
+alert_you_can_usurp_titles_delayed	Os seguintes títulos podem ser usurpados:\n$LIST$
+alert_heir_should_marry_instant	§YHerdeiro Solteiro§!
+alert_heir_should_marry_delayed	$HEIR$ deveria se casar\n§GClique para ir à Visão do Personagem§!
+alert_should_appoint_guardian_instant	§Y$NUM$ Crianças Sem Tutor§!
+alert_should_appoint_guardian_delayed	As seguintes crianças precisam de um tutor:\n$LIST$
+alert_adult_sons_notitle_instant	§YFilhos Sem Terras§!
+alert_adult_sons_notitle_delayed	Os seguintes filhos adultos não possuem terras:\n$LIST$
+alert_betrothed_should_marry_instant	§YNoivos Podem se Casar§!
+alert_betrothed_should_marry_delayed	Os seguintes personagens noivos podem se casar:\n$LIST$
+alert_can_imprison_instant	§YPrisão Justa§!
+alert_titles_may_pass_from_realm_delayed	Há vassalos com linhas de sucessão preocupantes.\nCom a morte deles, seus títulos podem sair do seu Reino:\n$LIST$
+alert_can_call_vassals_to_arms_instant	§YPodemos convocar vassalos do nosso antigo Suserano§!
+alert_can_call_vassals_to_arms_delayed	Os seguintes vassalos podem se juntar à nossa guerra contra nosso antigo Suserano:\n$LIST$
+ALERT_DISMISS	Dispensar por ora
+ALERT_DISMISS_ALWAYS	Desativar
+alert_available_decision_instant	§YNovas Decisões Importantes Disponíveis§!
+alert_available_decision_delayed	As seguintes Decisões importantes estão disponíveis:\n$LIST$
+alert_available_plot_instant	§YNovas Tramas Disponíveis§!
+alert_available_plot_delayed	As seguintes Tramas se tornaram disponíveis:\n$LIST$
+ca_keep_1	Torre de Menagem
+ca_keep_2	Torre de Menagem
+ca_keep_3	Torre de Menagem
+ca_keep_4	Torre de Menagem
+ca_keep_5	Torre de Menagem
+ca_keep_6	Torre de Menagem
+ca_militia_barracks_1	Campo de Treino da Milícia
+ca_militia_barracks_2	Campo de Treino da Milícia
+ca_militia_barracks_3	Campo de Treino da Milícia
+ca_militia_barracks_4	Campo de Treino da Milícia
+ca_training_grounds_1	Campos de Treinamento
+ca_training_grounds_2	Campos de Treinamento
+ca_training_grounds_3	Campos de Treinamento
+ca_warrior_cult	Culto Guerreiro
+ca_culture_saxon_english_1	Campo de Tiro com Arco Longo
+ca_culture_saxon_english_2	Campo de Tiro com Arco Longo
+ca_culture_saxon_english_3	Campo de Tiro com Arco Longo
+ca_culture_saxon_english_4	Campo de Tiro com Arco Longo
+ca_culture_group_baltic_1	Local de Reunião de Guerreiros
+ca_culture_group_baltic_2	Local de Reunião de Guerreiros
+ca_culture_group_baltic_3	Local de Reunião de Guerreiros
+ca_culture_group_baltic_4	Local de Reunião de Guerreiros
+ca_culture_frank_norman_german_1	Liças de Justa
+ca_culture_frank_norman_german_2	Liças de Justa
+ca_culture_frank_norman_german_3	Liças de Justa
+ca_culture_frank_norman_german_4	Liças de Justa
+ca_culture_group_iberian_1	Campo de Treino de Caballeros
+ca_culture_group_iberian_2	Campo de Treino de Caballeros
+ca_culture_group_iberian_3	Campo de Treino de Caballeros
+ca_culture_group_iberian_4	Campo de Treino de Caballeros
+ca_culture_italian_1	Campo de Treino de Piqueiros
+ca_culture_italian_2	Campo de Treino de Piqueiros
+ca_culture_italian_3	Campo de Treino de Piqueiros
+ca_culture_italian_4	Campo de Treino de Piqueiros
+ca_culture_russian_1	Campo de Treino da Druzhina
+ca_culture_russian_2	Campo de Treino da Druzhina
+ca_culture_russian_3	Campo de Treino da Druzhina
+ca_culture_russian_4	Campo de Treino da Druzhina
+city_barracks	Quartel da Milícia
+city_barracks_2	Quartel da Milícia Ampliado
+city_stable	Estábulo da Milícia
+ct_marketplace_1	Mercado da Vila
+ct_marketplace_2	Sede das Guildas
+ct_marketplace_3	Posto de Pedágio
+ct_marketplace_4	Tribunal
+ct_marketplace_5	Casa de Ensaio
+ct_marketplace_6	Feira
+tp_monastery_4	Catedral
+tp_monastery_5	Catedral
+tp_monastery_6	Catedral
+GIVEN_GOLD	$NAME$ recebe $GOLD$¤
+CB_NAME_CLAIM	Reivindicar [Title.GetBaseName]
+WAR_NAME_CLAIM	$ORDER$Conflito $FIRST_ADJ$ de Reivindicação sobre $OTHER_TITLE$
+CB_NAME_SENIORITY_SUCCESSION_LAW	Lei de Sucessão por Senioridade
+WAR_NAME_SENIORITY_SUCCESSION_LAW	$ORDER$Conflito Civil $SECOND_ADJ$ pela Senioridade
+CB_NAME_PRIMOGENITURE_SUCCESSION_LAW	Lei de Sucessão por Primogenitura
+WAR_NAME_PRIOGENITURE_SUCCESSION_LAW	$ORDER$Conflito Civil $SECOND_ADJ$ pela Primogenitura
+CB_NAME_FEUDAL_ELECTIVE_SUCCESSION_LAW	Lei de Sucessão por Monarquia Eletiva
+WAR_NAME_FEUDAL_ELECTIVE_SUCCESSION_LAW	$ORDER$Conflito Civil $SECOND_ADJ$ pela Monarquia Eletiva
+CB_NAME_RELIGIOUS	Guerra Santa por [Title.GetBaseName]
+WAR_NAME_RELIGIOUS	$ORDER$Conflito Sagrado $FIRST_ADJ$ por $OTHER_TITLE$
+CB_NAME_CRUSADE	$HOLY_WAR$ por [Title.GetBaseName]
+CB_NAME_EXCOMMUNICATED_RULER	Governante excomungado
+WAR_NAME_EXCOMMUNICATED_RULER	$ORDER$Conflito de Excomunhão $FIRST_ADJ$-$SECOND_ADJ$
+CB_NAME_INDEPENDENCE	Independência
+WAR_NAME_INDEPENDENCE	$ORDER$Conflito de Independência $FIRST_ADJ$
+CB_NAME_OVERTHROWRULER	Derrubar governante
+WAR_NAME_OVERTHROWRULER	$ORDER$Guerra contra a Tirania de $DEFENDER$
+CB_NAME_SUCCESSION	Contestar Sucessão
+WAR_NAME_SUCCESSION	$ORDER$Conflito Sucessório $SECOND_ADJ$
+ON_CB_ADD_DESC	§YQuando declararmos guerra:§W\n
+ON_CB_SUCCESS_DESC	§YSe vencermos a guerra:§W\n
+ON_CB_FAIL_DESC	§YSe fizermos uma paz branca:§W\n
+ON_CB_REVERSEDEMAND_DESC	§YSe perdermos a guerra:§W\n
+ON_CB_ATTACKERDEATH_DESC	§YSe o líder da aliança atacante morrer:§W\n
+ON_CB_DEFENDERDEATH_DESC	§YSe o líder da aliança defensora morrer:§W\n
+ON_CB_THIRDPARTY_DESC	§YSe $CHARACTER$ morrer:§W\n
+CB_NAME_CLAIM_ALL	Fazer Valer Todas as Reivindicações
+WAR_NAME_CLAIM_LIEGE	$ORDER$Guerra de $ATTACKER$ por $OTHER_TITLE$
+claim_desc	Este Casus Belli pode ser usado por §Y$CLAIMANT$§! para fazer valer a reivindicação sobre §Y$TITLE$§!
+claim_on_liege_desc	Este Casus Belli pode ser usado por §Y$CLAIMANT$§! para fazer valer a reivindicação sobre §Y$TITLE$§!
+other_claim_on_liege_desc	Este Casus Belli pode ser usado por §Y$PRESSER$§! para fazer valer a reivindicação de §Y$CLAIMANT$§! sobre §Y$TITLE$§!
+invasion_desc	§Y$CLAIMANT$§! recebeu o direito de invadir §Y$TITLE$§!. Em caso de sucesso, os títulos de todas as propriedades ocupadas no momento serão tomados.
+excommunicated_ruler_desc	§Y$TARGET$§! sofreu excomunhão, uma causa justa para a guerra como poucas!
+bid_for_independence_desc	§Y$CLAIMANT$§! pode tentar declarar independência de §Y$TARGET$§!
+overthrow_ruler_desc	§Y$TARGET$§! tentou prender §Y$CLAIMANT$§! e fracassou, o que resultou em um conflito armado
+dejure_county_claim_desc	§Y$TITLE$§! é, de jure, vassalo de §Y$CLAIMANT$§!, o que é motivo suficiente para a guerra.
+change_seniority_succession_law_desc	§Y$CLAIMANT$§! pode declarar guerra para mudar a lei de sucessão de §Y$TITLE$§! para senioridade!
+change_primogeniture_succession_law_desc	§Y$CLAIMANT$§! pode declarar guerra para mudar a lei de sucessão de §Y$TITLE$§! para primogenitura!
+change_feudal_elective_succession_law_desc	§Y$CLAIMANT$§! pode declarar guerra para mudar a lei de sucessão de §Y$TITLE$§! para eletiva feudal!
+crusade_desc	§Y$CLAIMANT$§! pode usar este Casus Belli para tomar todos os títulos do infiel §Y$TARGET$§! dentro de §Y$TITLE$§! de jure.
+change_gavelkind_succession_law_desc	§Y$CLAIMANT$§! pode declarar guerra para mudar a lei de sucessão de §Y$TITLE$§! para gavelkind!
+CB_NAME_GAVELKIND_SUCCESSION_LAW	Lei de Sucessão por Gavelkind
+WAR_NAME_GAVELKIND_SUCCESSION_LAW	$ORDER$Conflito Civil $SECOND_ADJ$ pelo Gavelkind
+lower_crown_authority_law_desc	§Y$CLAIMANT$§! pode declarar guerra para reduzir a Autoridade da Coroa em §Y$TITLE$§!
+WAR_NAME_LOWER_CROWN_AUTHORITY_LAW	$ORDER$Conflito Civil $SECOND_ADJ$ para Reduzir a Autoridade da Coroa
+SEARCH_ALL	Buscar Todos
+SEARCH_REALM	Buscar no Reino
+SEARCH_VASSALS	Buscar Vassalos
+CHAR_MARRIED	Casado(a)
+CHAR_UNMARRIED	Solteiro(a)
+FILTER_NO	Não
+FILTER_ANY	Qualquer
+FILTER_RULER	Governante
+FILTER_PRISON	Na Prisão
+FILTER_GENDER	Sexo
+FILTER_MARRIAGE	Casado(a)
+FILTER_ADULT	Adulto
+FILTER_LANDED_DYNASTY	Grande Casa
+no_tactic	Sem Tática
+generic_skirmish_tactic	Tática Genérica de Escaramuça
+harass_tactic	Tática de Fustigação
+volley_tactic	Tática de Saraivada
+swarm_volley_tactic	Tática de Saraivada em Enxame
+swarm_tactic	Tática de Enxame
+shieldwall_tactic	Tática de Parede de Escudos
+fient_tactic	Tática de Finta
+prepare_tactic	Tática de Preparação
+charge_of_opportunity_tactic	Carga Oportuna
+charge_tactic	Tática de Carga
+wait_tactic	Tática de Espera
+advance_tactic	Tática de Avanço
+awesome_advance_tactic	Tática de Avanço Impressionante
+stand_fast_tactic	Tática de Manter Posição
+slow_advance_tactic	Avanço Lento
+barrage_tactic	Tática de Bombardeio
+raid_tactic	Tática de Incursão
+pursue_tactic	Tática de Perseguição
+CHAR_DIPLOMACY	Diplomacia: §Y[GetDiplomacy]§W
+CHAR_MARTIAL	Marcial: §Y[GetMartial]§W
+CHAR_STEWARDSHIP	Administração: §Y[GetStewardship]§W
+CHAR_INTRIGUE	Intriga: §Y[GetIntrigue]§W
+CHAR_LEARNING	Aprendizado: §Y[GetLearning]§W
+alpha_story_load	Uma história de teste
+alpha_story_title	História de Teste
+alpha_story_desc	Aqui estaria a descrição, se fosse uma história de verdade..
+alan	Alano
+komi	Komi
+mongol	Mongol
+pecheneg	Pechenegue
+DIPLOOPENING_RELATIVE	Saudações, $RELATION$,\n
+DIPLOOPENING_OTHER	Ao $ADJ$ $TO$,\n
+DIPLOOPENING_LIEGE	Meu Suserano,\n
+DIPLOWINDOW_ACCEPT	Aceitar
+DIPLOWINDOW_REJECT	Recusar
+GREET_ADJ_BAD_0	Muito Desprezível
+GREET_ADJ_BAD_1	Miserável
+GREET_ADJ_BAD_2	Deplorável
+GREET_ADJ_BAD_3	Lamentável
+GREET_ADJ_GOOD_0	Grande
+GREET_ADJ_GOOD_1	Magnificente
+GREET_ADJ_GOOD_2	Honorável
+GREET_ADJ_GOOD_3	Ilustre
+GREET_ADJ_GOOD_4	Valente
+GREET_ADJ_GOOD_5	Mui Excelente
+DIPLOFLAVOR_INSULT_0	Seus delitos são contados da Irlanda a Catai.
+DIPLOFLAVOR_INSULT_1	Sua baixeza de caráter é tema de peças gregas.
+DIPLOFLAVOR_INSULT_2	Que seus humores apodreçam em seu corpo ainda em vida.
+DIPLOFLAVOR_INSULT_3	Que seus anos sejam curtos e miseráveis.
+DIPLOFLAVOR_INSULT_4	Que a sabedoria sempre lhe escape.
+DIPLOFLAVOR_INSULT_muslim_0	Maldito seja seu sétimo avô.
+DIPLOFLAVOR_INSULT_muslim_1	Que costurem você vivo na barriga de um camelo morto.
+DIPLOFLAVOR_INSULT_muslim_2	Que Alá destrua sua casa.
+DIPLOFLAVOR_INSULT_muslim_3	Cria de um cão sarnento!
+tuberculosis	Tísica
+TUBERCULOSIS_INFO	Tísica é um nome antigo para o terrível flagelo da Tuberculose.
+TYPHOID_FEVER_INFO	A Febre Tifoide, ou Febre Lenta, se alastra por este condado.
+TYPHUS_INFO	O Tifo Epidêmico, ou Febre dos Acampamentos, está desenfreado.
+BUBONIC_PLAGUE_INFO	O Cavaleiro Pálido trouxe a Peste Negra a este condado.
+measles	Sarampo
+MEASLES_INFO	Há uma epidemia de Sarampo neste condado.
+small_pox	Varíola
+SMALL_POX_INFO	A Varíola atingiu este condado, matando quase metade dos infectados.
+TIMELEFT	$MONTHS$ Meses Restantes
+COVERAGE	Este surto atinge atualmente $NUM$ províncias
+CK2DLC001	Dynasty Coat of Arms Pack 1
+CK2DLC001_DESC	Descrição de Dynasty Coat of Arms Pack 1
+CK2DLC002	Mongol Face Pack
+CK2DLC002_DESC	Descrição de Mongol Face Pack
+DYNATREE_EXPAND	Expandir/Recolher filhos
+SENDAASSSINEFFECT	§Y$WHO$§W enviará assassinos atrás de §Y$TARGET$§W.\n
+ADD_SUB_UNIT_EFFECT	Recebe $UNIT$ em $WHERE$.
+CHANGE_CONTROLLER_EFFECT	$WHO$ assume o controle de $WHERE$.
+WAR_EFFECT	Declarar Guerra a $WHO$
+CHANGE_SIEGE	Os defensores do cerco em $WHERE$ sofrerão penalidades $SIZE$.
+SIEGE_MINOR	menores
+SIEGE_AVERAGE	médias
+SIEGE_MAJOR	maiores
+SPAWN_EVENT	O evento '$WHICH$' acontece.\n
+TREASURY_EFFECT	$DIRECTION$ $VALUE$ de ouro.\n
+PRESTIGE_EFFECT	$DIRECTION$ $VALUE$ de Prestígio.\n
+WAREXHAUSTION_EFFECT	$DIRECTION$ $VALUE$ de cansaço de guerra.\n
+MANPOWER_EFFECT	$DIRECTION$ $VALUE$ de Efetivo.
+ARMYTRADITION_EFFECT	$DIRECTION$ $VALUE$ de tradição do exército.\n
+NAVYTRADITION_EFFECT	$DIRECTION$ $VALUE$ de tradição naval.\n
+CAPITAL_CHANGE	$NEW$ se tornará a nova capital.\n
+NEW_CORE_EFFECT	Ganha núcleo em $NEW$.\n
+LOSE_CORE_EFFECT	Perde núcleo em $LOSE$.\n
+GAIN_CB	Ganha casus belli contra $WHO$.\n
+REV_GAIN_CB	$ACTIVE$ ganha um casus belli contra $PASSIVE$.\n
+ADVISOR_DEAD	$TYPE$ $WHO$ morre.\n
+CULTURE_CHANGE	$NEW$ se torna a nova cultura principal.\n
+BECOME_EMPEROR	Você se tornou Imperador.\n
+LOSE_EMPEROR	Abdica como Imperador.\n
+BECOME_ELECTOR	Torna-se Eleitor.\n
+LOSE_ELECTOR	Deixará de ser Eleitor.\n
+ADD_IDEA	Ganha uma ideia de $NEW$.\n
+REM_IDEA	Perde uma ideia de $LOSE$.\n
+GOV_CHANGE	O tipo de governo muda para $GOV$
+GROUP_CHANGE	Grupo tecnológico alterado para $GROUP$.\n
+CHANGE_TAG	Torna-se $NEW$.\n
+CREATE_REVOLT	$SIZE$ regimento(s) se rebela(m) em $WHERE$.\n
+CREATE_PIRATE	Surgirão $SIZE$ navio(s) pirata(s) em $WHERE$.\n
+NATIVE_FEROCITY	Os nativos em $WHERE$ $DIRECTION$ $VALUE$ de ferocidade.
+NATIVE_HOSTILENESS	Os nativos em $WHERE$ $DIRECTION$ $VALUE$ de hostilidade.
+NATIVE_SIZE	Os nativos em $WHERE$ $DIRECTION$ $VALUE$ de tamanho.
+BASE_TAX	$DIRECTION$ $VALUE$ de imposto base em $WHERE$.\n
+CITYSIZE	$DIRECTION$ $VALUE$ de população em $WHERE$.\n
+MISSIONARIES	$DIRECTION$ $VALUE$ missionários.\n
+MERCHANTS	$DIRECTION$ $VALUE$ mercadores.\n
+COLONISTS	$DIRECTION$ $VALUE$ colonos.\n
+SPIES	$DIRECTION$ $VALUE$ espiões.\n
+DIPLOMATS	$DIRECTION$ $VALUE$ diplomatas.\n
+HRE_STATUS	$WHERE$ vai $DIRECTION$ parte do Sacro Império Romano.\n
+BECOME	passar a fazer
+NOLONGER	deixar de fazer
+DISCOVER	Descobre $WHERE$.\n
+COT_CHANGE	$DIRECTION$ centro de comércio em $WHERE$.\n
+ADD_BUILDING	Ganha $NAME$ em $WHERE$.\n
+REM_BUILDING	Perde $NAME$ em $WHERE$.\n
+GOODS_CHANGE	$NAME$ passará a ser produzido em $WHERE$.\n
+SECEDE_PROVINCE	Cede $WHERE$ a $WHO$.\n
+INHERIT	Herda $WHO$.\n
+RELEASE	Liberta $WHO$.\n
+ADDTRAITEFFECT	§Y$WHO$§! ganha a característica '§Y$TRAIT$§!'\n
+REMOVETRAITEFFECT	§Y$WHO$§! perde a característica '§Y$TRAIT$§!'\n
+NEW_GOVERNOR_EFFECT_A	$NEW$ assume o governo de $WHERE$.\n
+NEW_GOVERNOR_EFFECT_B	$WHO$ assume o governo de $WHERE$.\n
+MOVE_CHARACTER	$WHO$ se junta a $WHERE$.\n
+WEALTH_EFFECT	$WHO$ $DIRECTION$ $VALUE$ de fortuna.\n
+LOYALTY_EFFECT	$WHO$ $DIRECTION$ $VALUE$ de lealdade.\n
+POPULARITY_EFFECT	$WHO$ $DIRECTION$ $VALUE$ de popularidade.\n
+CORRUPTION_EFFECT	$WHO$ $DIRECTION$ $VALUE$ de corrupção.\n
+FAM_PRESTIGE_EFFECT	$WHO$ $DIRECTION$ $VALUE$ de prestígio familiar.\n
+BARBARIAN_POWER_EFFECT	$DIRECTION$ $VALUE$ de poder bárbaro em $WHERE$ .\n
+ASSIGN_OFFICE_EFFECT	Nomeia $CHAR$ para $NEW$.\n
+CREATE_COLONY_EFFECT	Colônia com  $SIZE$ de população fundada em $WHERE$.\n
+RANDOM_EFFECT	§Y$CHANCE$%§! de chance de
+RANDOM_LIST_EFFECT	§YUma de $SIZE$ opções acontecerá:§!\n
+UNIT_ALLEGIANCE_EFFECT	$UNIT$ deserta para o lado de $WHO$.\n
+LOSE	Perde
+CIV_VALUE	$DIRECTION$ $VALUE$ de Civilização em $WHERE$.\n
+SPAWN_HORDE	Uma horda bárbara de $SIZE$ unidades surgirá em $WHERE$.\n
+REMOVE_GOVERNOR	$WHO$ deixará de governar $WHERE$.\n
+SET_FAMILY_EFFECT	$CHAR$ passa a ser membro da família $FAMILY$.\n
+REMOVE_TITLE_EFFECT	§Y$CHAR$§! não é mais $TITLE$.\n
+IMPLEMENT_LAW	Implementar
+REVOKE_LAW	Revogar
+CHARBANISHEFFECT	§Y$NAME$§! parte para o exílio em §Y$TARGET$§!\n
+MODIFIER_ADDED	§Y$WHERE$§! recebe '§Y$WHAT$§!' até §Y$DATE$§!, com os seguintes efeitos:\n$EFFECT$\n\n
+MODIFIER_REMOVED	§Y$WHAT$§! será removido de §Y$WHERE$§!\n
+DIPLOMACYEFFECT	$DIRECTION$ $VALUE$ de Diplomacia\n
+INTRIGUEEFFECT	$DIRECTION$ $VALUE$ de Intriga\n
+STEWARDSHIPEFFECT	$DIRECTION$ $VALUE$ de Administração\n
+LEARNINGEFFECT	$DIRECTION$ $VALUE$ de Aprendizado\n
+MARTIALEFFECT	$DIRECTION$ $VALUE$ de Marcial\n
+SET_TITLE_HOLDER_GAIN_EFFECT	§Y$CHAR$§! obtém §Y$TITLE$§!\n
+SET_TITLE_HOLDER_INHERIT_EFFECT	§Y$CHAR$§! herda §Y$TITLE$§!\n
+SET_TITLE_HOLDER_GRANT_EFFECT	§Y$CHAR$§! recebe a concessão de §Y$TITLE$§!\n
+REBEL_DEFECTION_EFFECT	§Y$TITLE$§! passa para o lado de §Y$CHAR$§!\n
+END_WAR_EFFECT	A guerra termina com os seguintes termos de paz:\n
+PHASE_CHANGE_TO	A fase de combate muda para
+CROWN_INVESTITURE	A Coroa pode nomear Bispos\n
+FREE_INVESTITURE	Qualquer suserano pode nomear Bispos\n
+CROWN_CHARTERS_ONLY	Somente a Coroa pode conceder forais às cidades\n
+FREE_CHARTERS	Qualquer suserano pode conceder forais às cidades\n
+KINGS_PEACE_ON	Os vassalos não podem mais lutar entre si.\n
+KINGS_PEACE_OFF	Os vassalos agora podem lutar entre si.\n
+KINGS_FULL_PEACE_ON	Os vassalos não podem mais travar guerras.\n
+KINGS_FULL_PEACE_OFF	Os vassalos agora podem travar guerras.\n
+PROTECTED_INHERITANCE_ON	Os títulos dos vassalos não podem mais sair do Reino por herança\n
+PROTECTED_INHERITANCE_OFF	Os títulos dos vassalos agora podem sair do Reino por herança\n
+APPOINT_GENERALS_ON	Agora você pode nomear comandantes de exército.\n
+APPOINT_GENERALS_OFF	Você não pode mais nomear comandantes de exército.\n
+APPOINT_REGENTS_ON	Agora você pode nomear Regentes.\n
+APPOINT_REGENTS_OFF	Você não pode mais nomear Regentes.\n
+HEREDITARY_JOB_ON	O título de $JOB$ agora é hereditário\n
+HEREDITARY_JOB_OFF	O título de $JOB$ não é mais hereditário\n
+REL_AUTHORITY_EFFECT	$DIRECTION$ $PERC$ de Autoridade Moral\n
+SET_NAME_EFFECT	$OLD_NAME$ passa a se chamar $NEW_NAME$\n
+PLOT_IS_REVEALED	A trama é revelada\n
+BACK_PLOT_EFFECT	$BACKER$ se junta a $PLOTTER$ na trama para $TITLE$\n
+LEAVE_PLOT_EFFECT	$BACKER$ abandona a trama de $PLOTTER$ para $TITLE$\n
+IMPREGNATE_EFFECT	$WHO$ engravida de um filho de $FATHER$\n
+DEFAULT_SENDEVENT_EVENTOPTION_TOOLTIP	O personagem recebe um evento\n
+LOSE_CLAIM_ON	§Y$WHO$§! perde a reivindicação sobre §Y$TITLE$§!\n
+EARNS_NICKNAME	Receberá a alcunha
+CHARRELEASEEFFECT	sai da prisão.\n
+CHARIMPRISONEFFECT	§Y$WHO$§! vai para a prisão de §Y$KEEPER$§!.\n
+MARRIAGEEFFECT	§Y$WHO$§! se casa com §Y$SPOUSE$§!.\n
+DIVORCEEFFECT	§Y$WHO$§! se divorcia de §Y$SPOUSE$§!.\n
+SET_GUARDIAN_EFFECT	$GUARDIAN$ assume a tutela de $WHO$.\n
+BECOME_HERETIC_EFFECT	Adota a heresia §Y$HERESY$§!.\n
+ABANDON_HERESY_EFFECT	Abandona a heresia §Y$HERESY$§!.\n
+INFANT_CREATED	Um bebê chamado §Y$NAME$§! surge na corte de §Y$EMPLOYER$§!.\n
+CHARACTER_CREATED	$TYPE$ surge na corte de §Y$EMPLOYER$§!.\n
+HEALTH_EFFECT	§Y$WHO$§W $DIRECTION$ $VALUE$ de Saúde.\n
+FERTILITY_EFFECT	§Y$WHO$§W $DIRECTION$ $PERC$ de Fertilidade.\n
+CHANGECULTUREEFFECT	§Y$WHERE$§! se torna §Y$NAME$§!.\n
+RELIGION_CHANGE	§Y$WHERE$§! se torna §Y$NAME$§!.\n
+ACTIVATE_TITLE_EFFECT	§Y$TITLE$§! agora existe.\n
+DEACTIVATE_TITLE_EFFECT	§Y$TITLE$§! deixa de existir.\n
+CHARDEATHEFFECT	§Y$NAME$§! morre!\n
+CURE_ILLNESS_EFFECT	Cura-se de todas as doenças!\n
+BETROTHAL_EFFECT	$WHO$ firma noivado com $SPOUSE$.\n
+BREAK_BETROTHAL_EFFECT	$WHO$ rompe o noivado com $SPOUSE$.\n
+CREATEHOLDING_EFFECT	Estabelece $NAME$.\n
+ALL_PROV_LORDS	Todos os Senhores da Província
+ALL_PROV_CHARS	Todos os Personagens da Província
+ALL_COURTIERS	Todos os Cortesãos
+ALL_HOST_COURTIERS	Todos os Cortesãos do Anfitrião
+ALL_REALM_LORDS	Todos os Senhores do Reino
+ALL_REALM_CHARACTERS	Todos os Personagens do Reino
+ALL_VASSALS	Todos os Vassalos
+ALL_DYNASTY_MEMBERS	Todos os Membros da Dinastia
+APPROVE_LAW	Aprovar
+VOTE_ON_LAW	Votar em
+PRESS_CLAIM_ON	$WHO$ faz valer a reivindicação sobre $TITLE$\n
+ALL_INDEPENDENT_RULERS	Todos os Governantes Independentes
+ALL_CURRENT_ENEMIES	Todos os Inimigos de Guerra
+START_WAR_EFFECT	$ATTACKER|Y$ declara guerra a $DEFENDER|Y$\n
+WAR_BECOMES_INVALID	A guerra termina\n
+ALLOW_REVOKATION_ON	Revogação de títulos Permitida\n
+ALLOW_REVOKATION_OFF	Revogação de títulos Proibida\n
+ALLOW_FREE_INFIDEL_REVOKATION_ON	Revogação de títulos de infiéis sem custo\n
+ALLOW_FREE_INFIDEL_REVOKATION_OFF	Revogação de títulos de infiéis não é mais sem custo\n
+ALLOW_FREE_REVOKATION_ON	Revogação de títulos sem custo\n
+ALLOW_FREE_REVOKATION_OFF	Revogação de títulos não é mais sem custo\n
+ENEMY_TROOPS	§YInimigo§!:

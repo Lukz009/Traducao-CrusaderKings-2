@@ -1,0 +1,400 @@
+ENEMY_CALLS_IN_ALLY_LOG	§Y$ENEMY$§! convocou §Y$WHO$§! para a §Y$WAR$§!
+WAR_INVALID_CHARACTER_DIED	\n($CHARACTER$ morreu)
+WAR_INVALID_NO_LONGER_HOLDS_TITLE	\n($CHARACTER$ não controla mais $TITLE$)
+VASSAL_DEFECTION_SETUP	Vassalo Desertor!
+VASSAL_DEFECTION_LOG	O traiçoeiro §Y$VASSAL$§! passou para o lado de §Y$NEW_LIEGE$§!.
+VASSAL_DEFECTION_LETTER	O traiçoeiro $VASSAL$ passou para o lado de $NEW_LIEGE$!
+WE_JOIN_A_WAR	Entramos em uma Guerra
+WE_JOIN_A_WAR_LOG	§Y$FRIEND$§! nos convocou para a §Y$WAR$§!!
+MESSWINDOW_HIDE	Ocultar
+MESSWINDOW_OPENLIST	Abrir lista de mensagens
+MESSWINDOW_DISCARD	Descartar esta mensagem
+MESSWINDOW_DISCARD_DELAY	§GShift-clique para descartar todas as mensagens deste tipo\nCtrl-clique para descartar todas as mensagens§!
+MESSWINDOW_DISCARD_ALL	Descartar todas as mensagens
+MESSWINDOW_ACTION_ZOOMTOPROVINCE	Ir para o condado relacionado
+MESSWINDOW_ACTION_SELECTPROVINCE	Selecionar o condado relacionado
+MESSWINDOW_ACTION_SELECTUNIT	Selecionar a unidade relacionada
+MESSWINDOW_HIGHPRIO	Mensagens de Alta Prioridade
+MESSWINDOW_LOWPRIO	Mensagens de Baixa Prioridade
+MESSPOPUP_SETTINGS	Configurações de Mensagens
+MESSPOPUP_SETTINGS_DELAYED	Abrir a janela de Configurações de Mensagens para mudar como esta mensagem é exibida
+MSG_SETTING_PRIO1	Exibir em uma janela pop-up.
+MSG_SETTING_PRIO2	Exibir na aba de alta prioridade.
+MSG_SETTING_PRIO3	Exibir na aba de baixa prioridade.
+MSG_SETTING_PRIO4	Exibir apenas no registro.
+MSG_SETTING_PRIO5	Desativar esta mensagem.
+MW_LIST_LABEL	Lista de Mensagens
+BUILD_COST	Custo de Construção
+BUILD_TIME	Tempo de Construção
+GLOBAL_REVOLT_RISK	Risco de Revolta Nacional
+NAVAL_MORALE	Moral das Frotas
+MAX_ATTRITION	Atrito Máximo
+WAR_EXHAUSTION	Cansaço de Guerra Mensal
+MAX_WAR_EXHAUSTION	Cansaço de Guerra Máximo
+SHIP_RECRUIT_SPEED	Velocidade de Construção de Navios
+REGIMENT_RECRUIT_SPEED	Velocidade de Recrutamento de Regimentos
+GARRISON_GROWTH	Crescimento da Guarnição
+tropical	Tropical
+out_of_supply	Sem Suprimentos
+blockaded	Bloqueada
+no_adjacent_controlled	Sem Controle Adjacente
+provincial_tax_income	Renda de Impostos Provinciais
+under_siege	Sob Cerco
+looted	Saqueada
+non_culture_cot	CdC Fora do Núcleo
+revolt_risk	Risco de Revolta
+war	Guerra
+peace	Paz
+war_exhaustion	Cansaço de Guerra
+luck	Sorte
+land_maintenance	Manutenção Terrestre
+naval_maintenance	Manutenção Naval
+MODIFIER_TECHNOLOGY_COST	Custo de Tecnologia
+MODIFIER_MOVEMENT_COST	Custo de Movimento
+MODIFIER_TRADE_ROUTES	Rotas Comerciais
+MODIFIER_RESEARCH_POINTS_MODIFIER	Pontos de Pesquisa
+DISCIPLINE	Disciplina
+DEFENSIVE	Defensiva
+TRADE_INCOME_MODIFIER	Renda Comercial
+TRIBUTE_INCOME_MODIFIER	Renda de Tributos
+MONTHLY_CHARACTER_WEALTH	Fortuna Mensal
+REGIMENT_REINFORCEMENT_SPEED	Velocidade de Reforço
+NAVAL_ORGANISATION	Organização Naval
+SIEGE_SPEED	Velocidade de Cerco
+MODIFIER_SIEGE_DEFENCE	Defesa contra Cerco
+DIPLOMATIC_MISSIONS	Sucesso Diplomático
+INTRIGUE_MISSIONS	Sucesso em Intrigas
+MAX_RIVALS	Máx. de Rivais
+MAX_FRIENDS	Máx. de Amigos
+CORRUPTION	Corrupção
+ACTION_COST	Custo da Ação
+MAINTENANCE_COST	Custo de Manutenção
+EXPERIENCE_DECAY	Perda de Experiência
+ALLOW_UNIT_TYPE	Permite $WHICH$.
+START_EXPERIENCE	Experiência Inicial
+same_dynasty	Mesma Dinastia
+castle	Castelo
+city	Cidade
+temple	Templo
+trade_post	Entreposto Comercial
+castle_desc	Castelos são propriedades feudais que vêm com uma Baronia associada. São muito defensáveis e fornecem as levas de melhor qualidade. Porém, a renda de impostos é menor que a de Cidades ou Templos.
+city_desc	Cidades são centros comerciais dominados pela classe burguesa. São ricas e rendem muitos impostos, especialmente se administradas por um personagem burguês, um Prefeito. Porém, as levas das cidades são de qualidade relativamente baixa.
+CITY_TAX_MODIFIER	Imposto das Cidades
+TEMPLE_TAX_MODIFIER	Imposto dos Templos
+TRADE_POST_TAX_MODIFIER	Imposto dos Entrepostos Comerciais
+de_jure_liege	Detém Títulos de Vassalos de jure
+de_jure_liege_hog	Detém Título de Suserano de jure
+TEMPLE_VASSAL_TAX_MODIFIER	Imposto de Vassalo Clerical
+CITY_VASSAL_MIN_LEVY	Leva Mínima de Vassalo Burguês
+CASTLE_VASSAL_MIN_LEVY	Leva Mínima de Vassalo Nobre
+TEMPLE_VASSAL_MIN_LEVY	Leva Mínima de Vassalo Clerical
+CASTLE_VASSAL_MAX_LEVY	Leva Máxima de Vassalo Nobre
+CROWN_CITY_VASSAL_MIN_LEVY	Leva Mínima das Cidades da Coroa
+CROWN_CASTLE_VASSAL_MIN_LEVY	Leva Mínima dos Castelos da Coroa
+CROWN_TEMPLE_VASSAL_MIN_LEVY	Leva Mínima das Igrejas da Coroa
+bad_succ_law_change	Indignação com a Mudança na Lei de Sucessão
+good_succ_law_change	Satisfação com a Mudança na Lei de Sucessão
+succ_law_change	Desgosto com a Mudança na Lei de Sucessão
+claimant_vs_holder	Reivindicante do Título
+opinion_pretender	Pretendente
+opinion_ally	Aliança
+opinion_at_war	Em Guerra
+opinion_mother_child	Mãe
+declared_war	Declarou Guerra
+dow_on_son_in_law	Declarou Guerra ao Genro
+broke_alliance	Desonrou a Aliança
+honored_alliance	Honrou a Aliança
+pressed_my_claim	Fez Valer Minha Reivindicação
+broke_truce	Rompeu uma Trégua
+insulted	Insulto
+sent_gift	Enviou Presente
+opinion_mentor	Mentor
+opinion_nominee	Sucessor Escolhido
+SPOUSE_VIEW_ON_TRAIT	Visão do cônjuge sobre $TRAIT$: $VALUE$
+SEX_APPEAL_OF_TRAIT	Atração por $TRAIT$: $VALUE$
+DYNASTY_VIEW_ON_TRAIT	Membro da dinastia é $TRAIT$: $VALUE$
+OPPOSITE_TRAIT_VIEW	$TRAIT$ vs. $OTHER$: $VALUE$
+SAME_TRAIT_VIEW	Ambos $TRAIT$: $VALUE$
+TWIN_OPINION	Gêmeos: $VALUE$
+legitimized_child	Filho Legitimado
+acknowledged_child	Filho Reconhecido
+denounced_child	Filho Renegado
+legitimized_bastard	Bastardo Legitimado
+acknowledged_bastard	Bastardo Reconhecido
+opinion_unfaithful_private	Infiel
+slut_seductress	Sedutora Devassa
+opinion_cuckolded_private	Traição Conjugal
+opinion_lover	Amante
+opinion_spurned	Rejeição
+opinion_embarrassed	Constrangimento
+opinion_realm_foreign_culture	Estrangeiro
+opinion_realm_related_culture	Estrangeiro
+opinion_infidel	Infiel
+opinion_heretic	Herege
+opinion_investiture	Investidura
+opinion_controlled_antipope	Antipapa Controlado
+opinion_rightful_rel_head	Chefe da Religião
+opinion_potential_cuckold	Suspeita de algo
+opinion_denied_guardianship	Tutela de Criança Negada
+opinion_granted_guardianship	Tutela de Criança Concedida
+opinion_tourney_boost	Campeão do Torneio
+attempted_murder_of_spouse	Tentativa de Assassinato do Cônjuge
+attempted_murder_of_child	Tentativa de Assassinato de Filho
+attempted_murder_of_vassal	Tentativa de Assassinato de Vassalo
+attempted_murder_of_spouse_vassal	Tentativa de Assassinato do Cônjuge
+attempted_murder	Tentativa de Assassinato
+revealed_plot	Trama Revelada
+scheming_bastard	Bastardo Ardiloso
+MODIFIER_RELATION_CASTLE	Relação com vassalos feudais
+MODIFIER_RELATION_TOWN	Relação com vassalos burgueses
+MODIFIER_RELATION_TEMPLE	Relação com vassalos religiosos
+opinion_my_saviour	Meu Salvador
+opinion_fool_courtier	Derramou Bebida em Mim
+MODIFIER_CULTURE_FLEX	Penalidade de opinião por cultura diferente
+MODIFIER_RELIGION_FLEX	Penalidade de opinião por religião diferente
+LOCAL_BUILD_COST_MODIFIER	Modificador Local de Custo de Construção
+harbour_the_homeless	Abrigando os desabrigados
+gluttonous_pos	Aprova a Gula
+gluttonous_neg	Despreza a Gula
+greedy_neg	Despreza a Ganância
+charitable_neg	Despreza a Caridade
+charitable_pos	Aprova a Caridade
+charitable_to_you	Demonstrou Caridade
+slothful_pos	Aprova a Preguiça
+slothful_neg	Despreza a Preguiça
+kind_neg	Despreza a Bondade
+kind_pos	Aprova a Bondade
+patient_pos	Aprova a Paciência
+proud_neg	Despreza o Orgulho
+humble_neg	Despreza a Humildade
+humble_pos	Aprova a Humildade
+deceitful_neg	Despreza a Falsidade
+deceitful_pos	Aprova a Falsidade
+honest_neg	Despreza a Honestidade
+honest_pos	Aprova a Honestidade
+craven_neg	Despreza a Covardia
+craven_pos	Aprova a Covardia
+brave_neg	Inveja a Bravura
+brave_pos	Aprova a Bravura
+shy_neg	Despreza a Timidez
+shy_pos	Aprova a Timidez
+ambitious_neg	Despreza a Ambição
+ambitious_pos	Aprova a Ambição
+content_neg	Despreza o Contentamento
+content_pos	Aprova o Contentamento
+arbitrary_neg	Despreza a Arbitrariedade
+arbitrary_pos	Aprova a Arbitrariedade
+just_pos	Aprova a Justiça
+just_neg	Despreza a Justiça
+cynical_neg	Despreza o Cinismo
+cynical_pos	Aprova o Cinismo
+zealous_neg	Despreza o Fanatismo
+zealous_pos	Aprova o Fanatismo
+trusting_pos	Confiança Mútua
+trusting_neg	Desaprova a Confiança
+paranoid_neg	Despreza a Paranoia
+paranoid_pos	Paranoia
+diligent_pos	Aprova a Diligência
+diligent_neg	Diligência Equivocada
+liege_peaceful_resolution	Mediação do Suserano
+diligent_on_cost	Diligente nos Custos
+diligent_on_time	Diligente nos Prazos
+diligent_liege_size	Suserano Diligente
+diligent_liege_morale	Suserano Diligente
+grace_to_forgive	Perdão
+saved_my_soul	Salvou Minha Alma
+envious_pos	Inveja você
+envious_neg	Despreza a Inveja
+wroth_pos	Aprova a Ira
+wroth_neg	Despreza a Ira
+patient_neg	Despreza a Paciência
+proud_pos	Aprova o Orgulho
+aspiring_poet	Aspirante a Poeta
+aspiring_duelist	Aspirante a Duelista
+aspiring_hunter	Aspirante a Caçador
+aspiring_falconer	Aspirante a Falcoeiro
+sweet_temptation	Doce Tentação
+stay_strong	Mantenha-se Firme
+the_merciful	Clemente
+the_bountiful	Generosidade
+joan_darc	Joana d’Arc
+heretic_joan_darc	Joana d’Arc
+dead_green_man	Homem Verde Morto
+hidden_green_man	Homem Verde Oculto
+no_green_man	Nenhum Homem Verde
+headof_green_man	A Cabeça do Homem Verde
+green_mans_ghost	O Fantasma do Homem Verde
+green_man	Homem Verde
+no_heretic	Nenhuma Heresia
+disrespects_dynasty	Desrespeita a Dinastia
+spouse_encouraged	Meus interesses são incentivados
+spouse_ignores_me	Meus interesses são ignorados
+ignores_local_saints	Ignora os santos locais
+approves_of_my_behaviour	Sente aceitação
+resentful_of_my_behaviour	Ressente-se da imposição
+not_feeling_apreciated	Sente falta de apreço
+campaign_friend	Histórico Comum em Campanhas
+campaign_rival	Mau histórico em campanhas
+saved_on_battlefield	Salvou minha vida em batalha
+saved_him_on_battlefield	Salvei sua vida em batalha
+opinion_unconvinced	Ceticismo
+opinion_insulted	Insulto
+opinion_furious	Fúria
+opinion_idiot	Idiota
+opinion_rekindle_love	Amor Reacendido
+opinion_whipped	Sofreu Açoites
+noble_heart	Coração Nobre
+fear_of_the_stag	Medo do Cervo
+desc_fear_of_the_stag	Alguns chamam você de covarde pela sábia decisão de evitar o cervo incomumente grande. Ainda assim, esses tolos nunca contaram quantos nobres morrem ou se ferem em acidentes de caça todos os anos.
+a_mighty_trophy	Um Troféu Formidável
+desc_a_mighty_trophy	A cabeça do poderoso cervo agora pende orgulhosa acima da sua lareira, e a fama da sua destreza com as armas se espalhou por toda parte.
+opinion_claimed_my_title	Reivindicou Meu Título
+opinion_revoked_my_title	Revogou Meu Título
+opinion_revoked_a_title	Revogou Títulos de Vassalos
+opinion_lying_about_confession	Mentiu na Confissão
+opinion_admire_chaste	Ele é o homem certo para mim
+chaste_learning	Lições de Castidade
+temperate_bad_judgement	Desconfia do seu julgamento
+temperate_good_judgement	Confia no seu julgamento
+defer_to_church_decision	Submete-se à Igreja
+temperate_annoyer	Arruinou Meu Banquete
+slept_in_church	Dormiu na igreja após beber
+forced_drunkard	Teve de beber com você
+drunk_commander	Comandante Bêbado
+opinion_despise_chaste	Despreza a Castidade
+opinion_chaste_advice_refused	Conselho sobre castidade recusado
+opinion_infatuated	Paixão Profunda
+opinion_enjoyed_feast	Apreciou o Banquete
+opinion_money_stolen	Roubou Meu Dinheiro
+opinion_granted_barony	Recebeu uma Baronia
+opinion_granted_county	Recebeu um Condado
+opinion_granted_duchy	Recebeu um Ducado
+opinion_granted_kingdom	Recebeu um Reino
+opinion_granted_empire	Recebeu um Império
+no_annulment	Sem anulação!
+unrighteous_spouse	Cônjuge Ímpio
+opinion_vassal_transfer	Transferência de Vassalo
+opinion_bitter	Ressentimento
+opinion_unhappy	Infelicidade
+warning_received	Aviso Recebido
+opinion_poisonous_woman	Mulher Venenosa
+opinion_promised_title	Título Prometido
+opinion_denied_title	Título Negado
+opinion_broken_title_promise	Promessa de Título Quebrada
+opinion_generous_relative	Parente Generoso
+opinion_fulfilled_marriage_wish	Desejo de Casamento Atendido
+opinion_secret_marriage	Casou-se em Segredo
+opinion_yearly_raised_levies	Levas Convocadas
+MODIFIER_GARRISON_SIZE	Tamanho da Guarnição
+offended_moneylenders	Agiotas Ofendidos
+desc_offended_moneylenders	Ofendeu terrivelmente os agiotas, prejudicando toda a economia.
+negative_money	Falta de Fundos
+desc_negative_money	Nossos cofres estão vazios e não podemos pagar nossas tropas devidamente.
+MODIFIER_CITY_LEVY_SIZE	Tamanho da leva das cidades
+MODIFIER_CASTLE_LEVY_SIZE	Tamanho da leva dos castelos
+MODIFIER_TEMPLE_LEVY_SIZE	Tamanho da leva dos templos
+opinion_mocked	Zombou de mim!
+opinion_good_punishment	Boa Punição!
+opinion_bad_punishment	Má Punição
+opinion_grateful	Gratidão
+opinion_failed_conversion	Conversão Fracassada
+opinion_successful_conversion	Conversão Bem-Sucedida
+opinion_cruel	Cruel
+imprison_lawbreakers	Prender Infratores
+kill_lawbreakers	Executar Infratores
+modifier_witch	Encontrou uma Bruxa!
+punish_cook	Punir o Cozinheiro
+perfect_punishment	Punição Perfeita
+the_strong	Forte
+spy_imprison	Um Espião na sua Prisão
+the_fainthearted	Pusilânime
+the_cynical	Cinismo
+opinion_arrest_attempt	Aprisionamento
+opinion_tyrant	Tirano
+mod_poachers	Caçadores Ilegais
+opinion_spouse_slayer	Matou o Cônjuge
+opinion_dishonorable	Desonra
+opinion_dishonorable_scum	Escória sem Honra
+opinion_murder_attempt	Tentativa de Assassinato
+opinion_killed_close_kin	Assassinou Parente Próximo
+ELECTOR_TITLES_HELD	Títulos de Eleitor Detidos
+opinion_uninvited	Decepção
+opinion_friend	Amizade
+the_pompous	Pomposidade
+the_pitiful	Lamentável
+the_judger	Justiça
+opinion_betrayed_character	Traição
+opinion_pitiful	Lamentável
+opinion_munificent	Munificência
+mod_ashamed	Vergonha
+the_greedy	Ganância
+the_suspicious	Desconfiança
+the_kind	Gentileza
+the_sullen	Rabugice
+the_prude	Pudor
+opinion_delighted	Encantamento
+the_reveller	Folia
+church_unfunny	Igreja sem Humor
+opinion_shocked	Choque!
+mod_confused	Confusão
+the_vicious	Perversidade
+the_impaler	Empalador
+the_gardener	Jardinagem
+the_oubliette	Na Masmorra
+the_dungeon	No Calabouço
+house_arrest	Em Prisão Domiciliar
+the_resigned	Resignação
+DEMAND_RELIGIOUS_CONVERSION_INTERACTION_ON_ACCEPT	Aceitou a Conversão
+DEMAND_RELIGIOUS_CONVERSION_INTERACTION_ON_DECLINE	Recusou a Conversão
+STOP_BACKING_AMBITION_INTERACTION_ON_ACCEPT	Abandonou a Trama
+STOP_BACKING_AMBITION_INTERACTION_ON_DECLINE	Recusou-se a Abandonar a Trama
+OFFER_SUCCESSION_MARRIGE_INTERACTION_ON_ACCEPT	Permitiu um Casamento
+OFFER_MARRIGE_INTERACTION_ON_ACCEPT	Permitiu um Casamento
+opinion_demanded_conversion	Exigiu Conversão
+emperors_stipend	O Estipêndio do Imperador
+kings_stipend	O Estipêndio do Rei
+wine_meat	Vinho e Carne
+modifier_positive	Característica Positiva
+modifier_negative	Característica Negativa
+opinion_ambition_fulfilled	Ambição Realizada
+mod_interrogated	Interrogatório
+interrogation_success	Prisioneiro interrogado com sucesso!
+evil_rumours	Rumores Maldosos
+opinion_non_liege_nominee	Apoia Outro Herdeiro
+opinion_usurped_title	Título Usurpado
+opinion_demesne_too_big	Domínio Grande Demais
+iron_shackles	Grilhões de Ferro
+lighter_shackles	Grilhões Leves
+no_shackles	Sem Grilhões
+MODIFIER_ASSASSINATE_CHANCE	Chance de Assassinato
+overstepped_jurisdiction	Excedeu a Jurisdição
+master_builder	Mestre de Obras
+sabotaged_building	Construção Sabotada
+great_inventor	Grande Inventor
+opinion_female_heir	Herdeira
+opinion_female_ruler	Governante Mulher
+opinion_granted_title_to_woman	Deu título a uma mulher
+secret_mil_invention	Invenção Militar Secreta
+the_idle	Ociosidade
+levy_reinforcements	Reforços de Leva
+unintentional_saboteur	Sabotador Involuntário
+missing_reinforcements	Reforços Perdidos
+opinion_divorced_relative	Divórcio de Parente Próximo
+opinion_divorced	Divórcio
+opinion_disappointed	Decepção
+opinion_tiresome	Cansativo
+the_perturbed	Perturbação
+the_apologetic	Arrependimento
+the_sincere	Sinceridade
+the_regretful	Remorso
+the_cruel	Cruel
+opinion_disgruntled	Descontentamento
+the_bibliophage	Bibliofagia
+the_bookaddict	Vício em Livros
+opinion_relieved	Alívio
+flower_power	O Poder das Flores
+opinion_convinced	Persuasão
+opinion_worried	Preocupação
+the_naturalist	Naturalista
+the_natural_addict	Vício em Natureza
+magnaminous_person	Magnanimidade

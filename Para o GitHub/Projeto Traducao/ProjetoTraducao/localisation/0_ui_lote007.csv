@@ -1,0 +1,401 @@
+#CODE;ENGLISH;FRENCH;GERMAN;;SPANISH;;;;;;;;;x
+PAY_CASH;$WHO$ pagará $WHAT$ de ouro.;$WHO$ paiera $WHAT$ pièces d'or.;$WHO$ wird $WHAT$ Gold zahlen.;;$WHO$ pagará $WHAT$ de oro.;$WHO$ pagherà $WHAT$ oro.;;;;;;;;x
+PAY_TRIBUTE;$WHO$ pagará um tributo de $WHAT$ de ouro por mês.;$WHO$ paiera un tribut de $WHAT$ pièces d'or par mois.;$WHO$ wird einen Tribut von $WHAT$ Gold monatlich zahlen.;;$WHO$ pagará un tributo de $WHAT$ oro durante un mes.;$WHO$ pagherà un tributo mensile di $WHAT$ ducati.;;;;;;;;x
+NO_CHAR_AVAIL;Nenhum personagem disponível.;Aucun personnage disponible.;Kein Charakter verfügbar.;;Ningún personaje disponible.;Nessun personaggio disponibile.;;;;;;;;x
+DESELECT_UNIT;Desmarcar Unidade Atual;Désélectionner l'unité en cours;Aktuelle Einheit entwählen;Zrezygnuj z wyboru aktualnej jednostki;Deseleccionar unidad actual;Deselezionare l'unità attuale;Jelenlegi egységed kijelölésének megszüntetése;Zrušit výbìr jednotky;;;;;;x
+DESELECT_UNIT_DRO;Este botão fecha a janela da tropa atual;Ce bouton fermera la fenêtre actuelle des troupes;Diese Schaltfläche schließt das aktuelle Truppenfenster;Za pomoc¹ tego przycisku zamkniesz okno wybranego oddzia³u.;Este botón cerrará la ventana de la tropa seleccionada.;Questo pulsante chiude la finestra dell'unità attuale;Ezzel a gombbal tudod becsukni a jelenlegi egységed ablakát.;Toto tlaèítko zavøe aktuální vojenské okno;;;;;;x
+TRANSFER_SUB;Transferir;Transférer;Transfer;Przenieœ;Transferir;Trasferire;Szállítás;Pøesun;;;;;;x
+TRANSFER_SUB_DRO;Clique aqui para transferir o regimento da unidade atual para a outra.;Cliquer ici va transférer le régiment de cette unité vers l'autre.;Klickt hier, um das Regiment von der gerade ausgewählten Einheit zur anderen zu bewegen.;Klikaj¹c tu, mo¿esz przenieœæ pu³k z jednej jednostki do drugiej.;Al hacer clic aquí se transferirá el regimiento de la unidad seleccionada a la otra.;Facendo clic qui trasferirai il reggimento dall'unità attuale all'altra.;A sergedet a jelenlegi helyérõl egy másikra tudod átszállítani az ide történõ kattintással.;Klepnutím pøesunete regiment z aktuální jednotky do jiné.;;;;;;x
+CRBBREACH;Brecha! Com uma brecha nas muralhas, os exércitos sitiantes têm chances muito maiores de tomar esta fortificação!;Une brèche ! Lorsqu'une brèche est créée dans les murs, les armées assaillantes ont bien plus de chance d'enfoncer ces fortifications !;Durchbruch! Mit einer Bresche in den Mauern haben unsere mächtigen Armeen eine weit bessere Chance, diese erbärmliche Festung zu stürmen!;Wy³om w murach! Teraz szturmuj¹ce wojska bêd¹ mia³y wiêksze szanse, atakuj¹c tê fortyfikacjê!;¡Brecha abierta! Ahora que la muralla ha caído, nuestros poderosos ejércitos podrán acabar con esta fortificación con más facilidad.;Una breccia! Aprendo una breccia nelle mura i nostri potenti eserciti avranno possibilità maggiori di conquistare questa ridicola fortificazione!;Rés! Hatalmas seregünk nagyobb eséllyel tudja lerohanni ezt a szánalmas erõdítményt, ha rést üt a falakon.;Zdi proraženy! Nyní mají naše mocná vojska vìtší šanci na dobytí této smìšné pevnùstky!;;;;;;x
+CRBSIEGE1;A cidade pode resistir por anos.;La cité peut tenir des années.;Die Stadt kann jahrelang aushalten.;Miasto mo¿e broniæ siê przez lata.;La villa puede aguantar durante años.;La città può resistere per anni.;A város évekig ki fog tartani.;Mìsto mùže odolávat roky.;;;;;;x
+CRBSIEGE2;A cidade provavelmente se renderá em doze meses.;La cité se rendra probablement d'ici douze mois.;Die Stadt wird wahrscheinlich innerhalb von 12 Monaten kapitulieren.;To miasto prawdopodobnie podda siê w ci¹gu dwunastu miesiêcy.;Probablemente la villa se rendirá antes de doce meses..;La città si arrenderà probabilmente entro dodici mesi.;A város talán tizenkét hónapon belül megadja magát.;Mìsto se pravdìpodobnì vzdá do 12 mìsícù.;;;;;;x
+CRBSIEGE3;A cidade provavelmente se renderá em nove meses.;La cité se rendra probablement d'ici neuf mois.;Die Stadt wird wahrscheinlich innerhalb von neun Monaten kapitulieren.;To miasto prawdopodobnie podda siê w ci¹gu dziewiêciu miesiêcy.;Probablemente la villa se rendirá antes de nueve meses.;La città si arrenderà probabilmente entro nove mesi.;A város talán kilenc hónapon belül megadja magát.;Mìsto se pravdìpodobnì vzdá do 9 mìsícù.;;;;;;x
+CRBSIEGE4;A cidade provavelmente se renderá em seis meses.;La cité se rendra probablement d'ici six mois.;Die Stadt wird wahrscheinlich innerhalb von sechs Monaten kapitulieren.;To miasto prawdopodobnie podda siê w ci¹gu szeœciu miesiêcy.;Probablemente la villa se rendirá antes de seis meses.;La città si arrenderà probabilmente entro sei mesi.;A város talán hat hónapon belül megadja magát.;Mìsto se pravdìpodobnì vzdá do 6 mìsícù.;;;;;;x
+CRBSIEGE5;A cidade provavelmente se renderá em três meses.;La cité se rendra probablement d'ici trois mois.;Die Stadt wird wahrscheinlich innerhalb von drei Monaten kapitulieren.;To miasto prawdopodobnie podda siê w ci¹gu trzech miesiêcy.;Probablemente la villa se rendirá antes de tres meses.;La città si arrenderà probabilmente entro tre mesi.;A város talán három hónapon belül megadja magát.;Mìsto se pravdìpodobnì vzdá do 3 mìsícù.;;;;;;x
+CRBSIEGE6;A cidade se renderá a qualquer momento.;La cité se rendra d'un jour à l'autre.;Die Stadt wird nun jederzeit kapitulieren.;To miasto podda siê lada dzieñ.;La villa se rendirá cualquier día de estos.;La città ormai potrebbe arrendersi in qualsiasi momento.;A város bármelyik nap megadhatja magát;Mìsto se vzdá každým dnem.;;;;;;x
+MAINTENANCE;Manutenção;Entretien;Unterhalt;Utrzymanie;Mantenimiento;Mantenimento:;Fenntartás;Údržba;;;;;;x
+MAINTENANCE_DUC; ¤ por mês.; ¤ chaque mois.; ¤ monatlich.;; ¤ cada mes.; ¤ al mese.;;;;;;;;x
+ATTRITION_TITLE;Atrito\n;Attrition\n;Verlust\n;;Desgaste\n;Attrito\n;;;;;;;;x
+NO_COMMANDER;Sem Comandante;Aucun commandant;Kein Kommandeur;;Sin comandante;Senza comandante;;;;;;;;x
+ST;º;re;.;.;a;°;.;;;;;;;x
+ND;º;e;.;.;a;°;.;;;;;;;x
+TH;º;e;.;.;a;°;.;;;;;;;x
+RD;º;e;.;.;a;°;.;;;;;;;x
+REGIMENT_SIZE;§Y$SIZE$§W homens.;§Y$SIZE$§W hommes.;§Y$SIZE$§W Männer.;;§Y$SIZE$§W hombres.;§Y$SIZE$§W uomini.;;;;;;;;x
+CURRENT_MORALE;Moral: $COL$$SIZE$§W\n;Moral : $COL$$SIZE$§W\n;Moral: $COL$$SIZE$§W\n;;Moral: $COL$$SIZE$§W\n;Morale: $COL$$SIZE$§W\n;;;;;;;;x
+SU_EXPERIENCE;Experiência:$COL$$SIZE$§W\n;Expérience : $COL$$SIZE$§W\n;Erfahrung:$COL$$SIZE$§W\n;;Experiencia: $COL$$SIZE$§W\n;Esperienza:$COL$$SIZE$§W\n;;;;;;;;x
+SU_HOME;Recrutado em $HOME$\n;Origine : $HOME$\n;Ausgehoben in $HOME$\n;;Creada en $HOME$\n;Creato da $HOME$\n;;;;;;;;x
+SU_MHOME;Mercenários de $HOME$\n;Mercenaires de $HOME$\n;Söldner aus $HOME$\n;;Mercenarios de $HOME$\n;Mercenari provenienti da $HOME$\n;;;;;;;;x
+SU_COMBATSTATS;Tem os seguintes modificadores de combate:\n;Dispose des modificateurs de combat suivants : \n;Hat folgende Kampfmodifikatoren:\n;;Tiene los siguientes modificadores de combate:\n;Ha i seguenti modificatori del combattimento:\n;;;;;;;;x
+SU_DISCIPLINE;Disciplina;Discipline;Disziplin;;Disciplina;Disciplina;;;;;;;;x
+SU_MORALE;Moral;Moral;Moral;;Moral;Morale;;;;;;;;x
+SU_OFF;Ofensivo;Offensive;Offensiv;;Ataque;Offensivo;;;;;;;;x
+SU_DEF;Defensivo;Défensive;Defensiv;;Defensa;Difensivo;;;;;;;;x
+UNIT_TYPE_VERSUS;Contra $NAME$: $COL$$EFFICIENCY$%;Contre $NAME$ : $COL$$EFFICIENCY$%;Vs. $NAME$: $COL$$EFFICIENCY$%;;Contra $NAME$: $COL$$EFFICIENCY$%;vs. $NAME$: $COL$$EFFICIENCY$%;;;;;;;;x
+ENABLE_COMBAT_EVENT;Permite o evento de combate '$WHICH$'.\n;Permet la bataille '$WHICH$' .\n;Erlaubt das Gefechtsereignis "$WHICH$".\n;;Permite el suceso de combate '$WHICH$'.\n;Consente l'evento di combattimento: '$WHICH$'.\n;;;;;;;;x
+RALLY;Reagrupar;Rallier;Sammeln;;Reagrupar;Adunata;;;;;;;;x
+ENVELOPE;Envolver;Envelopper;Umfassen;;Envolver;Accerchiamento;;;;;;;;x
+WEDGE;Cunha;Coincer;Keil;;Cuña;Cuneo;;;;;;;;x
+HOLD_GROUND;Manter Posição;Tenir la position;Stellung halten;;Defender terreno;Resistenza;;;;;;;;x
+FORCE_ATTACK;Forçar Ataque;Forcer l'attaque;Forcierter Angriff;;Forzar ataque;Attacco in forze;;;;;;;;x
+RALLY_DESC;Às vezes o combate é demais para um homem, e até o veterano mais resistente pode chegar ao limite de repente. Mas um comandante carismático consegue reagrupar tropas desanimadas, dando a todo o exército um bônus de moral.  ;Parfois un combat de plus est juste un de trop pour un homme, même le plus endurci des vétérans a ses limites. Cependant un commandant charismatique peut regrouper des troupes désemparées et redonner un bonus de moral à toute une armée.;Manchmal ist eine Schlacht einfach zu viel für einen Menschen, und selbst der abgebrühteste Veteran kann plötzlich an seine Grenzen stoßen. Ein charismatischer Kommandeur kann kampfmüde Truppen jedoch wieder um sich scharen, was der gesamten Armee einen Moralbonus verleiht.;;A veces, el combate es demasiado para un soldado, e incluso los veteranos más curtidos alcanzan de repente su límite. Pero un comandante carismático puede reagrupar las tropas desmoralizadas, dando así a todo el ejército una bonificación a la moral.;Quando il combattimento è troppo aspro, persino il più temprato dei veterani può cedere allo sconforto. Un comandante carismatico può chiamare a raccolta le truppe scoraggiate, conferendo un bonus al morale dell'intero esercito.  ;;;;;;;;x
+ENVELOPE_DESC;Se um general conseguir reforçar a disciplina das unidades nos flancos do seu exército, poderá lançar um ataque devastador contra o inimigo. Se os flancos inimigos cederem, todo o exército pode desmoronar;Si un général réussit à renforcer la discipline des unités sur le flanc de son armée, il pourra lancer une attaque dévastatrice. Si les flancs de l'ennemi cèdent, alors toute l'armée s'effondrera.;Wenn ein General erfolgreich die Disziplin der Flankeneinheiten seiner Armee stärkt, kann er einen verheerenden Angriff auf den Feind ausführen. Wenn die Flanken zusammenbrechen, ist die gesamte Armee eventuell dem Untergang geweiht.;;Si un general consigue reforzar la disciplina de las unidades de los flancos de su ejército, puede lanzar un ataque devastador contra el enemigo. Si sus flancos ceden, todo el ejército podría venirse abajo.;Se un generale riesce a irrobustire i fianchi del suo esercito può sferrare un attacco devastante contro il nemico. Sfondare il fianco nemico potrebbe far crollare l'intero esercito.;;;;;;;;x
+WEDGE_DESC;Com os generais obcecados pelos flancos, o centro do exército pode, por mais estranho que pareça, ficar vulnerável. Um assalto total ao centro inimigo às vezes traz os mesmos resultados de um ataque pelos flancos.;Un général obsédé par les flancs de son armée peut en oublier la vulnérabilité de son centre. Attaquer le centre de l'armée ennemie peut s'avérer aussi payant qu'attaquer ses flancs.;Wenn Generäle sich in ihren Flankenschutz hineinsteigern, kann das Zentrum der Armee perverserweise plötzlich sehr verwundbar dastehen. Ein Frontalangriff auf ein feindliches Armeezentrum kann manchmal zum selben Ergebnis führen wie eine Flankenattacke.;;Los generales obsesionados con los flancos pueden dejar vulnerable el centro del ejército. Un asalto total en el centro de las líneas enemigas a veces puede cosechar los mismos resultados que un ataque por el flanco.;Un generale che si concentri ossessivamente sui fianchi, rischia paradossalmente di lasciar scoperto il centro del suo esercito. Un assalto in forze sferrato al cuore dell'esercito nemico può avere gli stessi risultati di un attacco sul fianco.;;;;;;;;x
+HOLD_GROUND_DESC;Às vezes um general carismático consegue apelar às tropas para que se mantenham firmes diante do inimigo. Isso ajuda a tropa a resistir aos ataques inimigos. ;Parfois un général charismatique peut demander à ses troupes de ne rien lâcher face à l'ennemi et, ainsi, les aider à résister à ses attaques. ;Manchmal kann ein charismatischer General seine Truppen dazu ermutigen, dem Feind standhaft ins Auge zu sehen. Dies hilft den Soldaten, den feindlichen Attacken zu widerstehen. ;;A veces, un general carismático puede conseguir que las tropas se mantengan firmes ante el enemigo. Esto las ayudará a resistir los ataques del enemigo. ;Un generale carismatico può in taluni casi lanciare un appello alle truppe, invitandole a non cedere terreno. Questo appello aiuterà le truppe a resistere agli attacchi del nemico. ;;;;;;;;x
+FORCE_ATTACK_DESC;As batalhas têm altos e baixos, mas, se um general conseguir levar as tropas a um assalto heroico contra a linha inimiga, a batalha pode virar.;Les batailles montent et descendent, mais en réussissant à lancer ses troupes, lors d'un assaut héroïque, contre les lignes ennemies, un général peut prendre un sérieux avantage.;Schlachten wogen hin und her, doch wenn ein General es schafft, seine Truppen zu einem heldenhaften Angriff auf die feindlichen Linien zu überreden, kann sich der Gefechtsverlauf ändern.;;El ritmo de las batallas es variable pero, si un general consigue inspirar a las tropas para que realicen un asalto heroico contra la línea enemiga, el rumbo de la batalla podría cambiar.;Il corso della battaglia muta di continuo, ma se un generale riesce a guidare le sue truppe in un assalto eroico sul fronte nemico le sorti della guerra potrebbero ribaltarsi.;;;;;;;;x
+COMBAT_DICE;Rolagem de dado deste lado nesta fase.;Lancer de dés pour ce camp dans cette phase;Würfeln für diese Seite in dieser Phase.;Wydarzenia losowe dla tej strony w tej fazie walki.;Tirada de dados en esta fase.;Lancio di dadi per questo campo in questa fase.;Kockadobás ebben a szakaszban, ennek az oldalnak.;Hod kostkou pro tuto stranu v této fázi.;;;;;;x
+COMBAT_SHOCK;Modificador relativo do valor marcial do líder comandante comparado ao do líder comandante adversário.;Modificateur relatif à la valeur martiale du commandant comparée à celle du commandant ennemi.;Relativer Modifikator des Kriegskunst-Werts des kommandierenden Befehlshabers im Vergleich zum kommandierenden Befehlshaber des Feindes.;;El modificador relativo del valor de habilidad marcial del líder al mando comparado con el del líder rival.;Modificatore relativo del valore di marzialità del condottiero in comando, in rapporto al valore del condottiero in comando avversario.;;;;;;;;x
+COMBAT_TERRAIN;Penalidade de terreno para o atacante.;Pénalité de terrain sur l'attaquant.;Geländeabzug für Angreifer.;Kara terenu dla atakuj¹cego.;Penalización al atacante por terreno.;Penalità di terreno sull'attaccante.;Terepbüntetés a támadóra;Terénní postih útoèníka.;;;;;;x
+COMBAT_CROSSING;Penalidade para o atacante por cruzar um rio ou desembarcar na praia.;Pénalité de franchissement de fleuve ou de débarquement sur l'attaquant.;Abzug für Angreifer: Flussüberschreitung oder Strandlandung.;Przekroczenie rzeki lub l¹dowanie na pla¿y powoduje karê terenu dla atakuj¹cego.;Penalización al atacante por cruzar ríos o desembarcar en playa. ;Penalità di traversata di un fiume o di sbarco sull'attaccante;A támadót sújtó folyami átkelési és partraszállási büntetés.;Postih útoèníka zpùsobený pøechodem øeky èi vylodìním.;;;;;;x
+COMBAT_ASSAULT;Assalto;Assaut;Angriff;Szturm;Asaltar;Assalto;Ostrom;Pøepadení;;;;;;x
+SIEGE_DEFEAT;fome e doenças.;la faim et la maladie.;Hunger und Krankheit.;G³ód i choroby;hambre y enfermedad;Carestia e malattia;éhezés és betegség;hlad a nemoci.;;;;;;x
+FOOD_SHORTAGE;(falta de comida);(manque de nourriture);(Lebensmittelknappheit);(brak ¿ywnoœci);(escasez de alimentos);(carenza di cibo);(élelmiszerhiány);(nedostatek potravin);;;;;;x
+SURRENDER;(rendição);(reddition);(kapitulieren);(poddanie siê);(rendición);(resa);(megadás);(kapitulace);;;;;;x
+DEF_DESERT;(defensores desertam);(désertions chez les défenseurs);(Verteidiger desertieren);(dezercja obroñców);(deserción de defensores);(diserzione dei difensori);(a védõk megszöktek);(obránci dezertovali);;;;;;x
+BREACH;(muralhas rompidas);(brèche dans les murs);(Mauern durchbrochen);(wy³om w murach);(brecha en las murallas);(breccia nelle mura);(a falak áttörtek);(zdi prolomeny);;;;;;x
+WATER_SHORTAGE;(falta de água);(manque d'eau);(Wasserknappheit);(brak wody);(escasez de agua);(carenza d'acqua);(vízhiány);(nedostatek vody);;;;;;x
+STATUS_QUO;(status quo);(statu quo);(Status quo);(status quo);(statu quo);(status quo);(status quo);(status quo);;;;;;x
+MIL_CONST_TIP;Um(a) §Y$TYPE$§W estará pronto(a) aqui em §Y$DATE$§W.;§Y$TYPE$§W : cette unité sera créée ici le §Y$DATE$§W.;§Y$TYPE$§W wird am §Y$DATE$§W hier aufgestellt.;§Y$TYPE$§W zostanie sformowana §Y$DATE$§W.;El §Y$DATE$§W aquí se desplegará una unidad de §Y$TYPE$§W.;Qui verrà schierato: §Y$TYPE$§W in data §Y$DATE$§W.;§Y$TYPE$§W elkészülésének várható idõpontja: §Y$DATE$§W.;§Y$TYPE$§W zde bude od §Y$DATE$§W.;;;;;;x
+PORT;Este porto oferece um refúgio seguro para os navios.;Ce port offre un abri sûr aux navires.;Dieser Hafen bietet einen sicheren Rückzugsort für Schiffe.;Ten port zapewnia bezpieczn¹ przystañ dla okrêtów.;Este puerto proporciona un refugio seguro para los barcos.;Questo porto fornisce un riparo sicuro per le navi.;A kikötõ biztonságos menedéket nyújt a hajóknak.;Tento pøístav poskytne bezpeèné útoèištì našim lodím.;;;;;;x
+ATTR_SHIP_AT_PORT;0% - No Porto;0% - Au port;0% - Im Hafen;0% - w porcie;0% - En puerto;0% - in porto;0% - Kikötõben;0% - V pøístavu;;;;;;x
+ATTR_HOME_WATERS;0% - Águas Nacionais;0% - En eaux territoriales;0% - Heimatgewässer;0% - wody pañstwowe;0% - Aguas patrias;0% - in acque domestiche;0% - Hazai vizeken;0% - Domovské vody;;;;;;x
+ATTR_BASE;Valor Base;Valeur de base;Basiswert;Wartoœæ podstawowa;Valor base;Valore di base;Alapérték;Základní hodnota;;;;;;x
+ATTR_TIME_AT_SEA;Tempo no Mar;Temps en mer;Zeit auf See;Czas na morzu;Tiempo en el mar;Tempo in mare;Tengernél;Èas na moøi;;;;;;x
+ATTR_OPEN_SEA;Mar Aberto;Haute mer;Hohe See;Otwarte morze;Mar abierto;Mare aperto;Nyílt tenger;Otevøené moøe;;;;;;x
+LOAD_CAPACITY_LABEL;Pode transportar $NUM$ unidades.;Peut transporter $NUM$ régiments,;Kann $NUM$ Einheiten transportieren.;Mo¿e pomieœciæ $NUM$ pu³ki(-ów).;Puede llevar $NUM$ regimiento(s).;Può trasportare $NUM$ coorti.;$NUM$ ezredet tud szállítani.;Mùže vézt $NUM$ regimentù.;;;;;;x
+COMBAT_FIRE;Modificador relativo do valor MARCIAL do líder comandante comparado ao do líder comandante adversário.;Modificateur relatif à la valeur martiale du commandant comparée à celle du commandant ennemi.;Relativer Modifikator des Kriegskunstwerts des kommandierenden Befehlshabers im Vergleich zum kommandierenden Befehlshaber des Feindes.;;El modificador relativo del valor de habilidad marcial del líder al mando comparado con el del líder rival.;Modificatore relativo del valore di MARZIALITÀ del condottiero in comando, in rapporto al valore del condottiero in comando avversario.;;;;;;;;x
+PLAYER_KICKED;$NAME$ foi expulso pelo anfitrião.;$NAME$ a été expulsé par l'hôte.;$NAME$ wurde vom Host hinausgeworfen.;$NAME$ zosta³ usuniêty z gry przez gospodarza.;El anfitrión ha expulsado a $NAME$.;Il giocatore $NAME$ è stato espulso dall'host.;$NAME$-t kirúgta a hoszt.;$NAME$ byl hostitelem vylouèen.;;;;;;x
+PLAYER_BANNED;$NAME$ foi banido pelo anfitrião.;$NAME$ a été exclu par l'hôte.;$NAME$ wurde vom Host ausgeschlossen.;$NAME$ zosta³ zablokowany przez gospodarza.;El anfitrión ha excluido a $NAME$.;Il giocatore $NAME$ è stato bandito dall'host.;$NAME$-t bannolta a hoszt.;$NAME$ byl hostitelem potrestán.;;;;;;x
+ICON_RANSOM;Uma oferta de §YResgate de Prisioneiro§W;Une proposition de §Yrançonner un prisonnier§W;Ein Angebot zum §YFreikauf eines Gefangenen§W;;Una oferta de §Yrescatar un prisionero§W;Un'offerta di §Yriscattare un prigioniero§W;;;;;;;;x
+AFFORD_SHIP_COST;Você não pode pagar por este navio. Precisa de pelo menos $COST$ ¤;Vous ne pouvez pas vous permettre ce navire. Il vous faut au moins $COST$.;Ihr könnt Euch dieses Schiff nicht leisten. Ihr benötigt mindestens $COST$ ¤;Nie staæ ciê na budowê tego okrêtu. Potrzebujesz przynajmniej $COST$ ¤.;No podéis permitiros este barco. Necesitáis al menos $COST$ ¤;Non puoi permetterti questa nave. TI servono almeno $COST$ ¤;Nincs elég pénzed erre a hajóra, legalább $COST$ dukátra van szükséged.;Na tuto loï nemáte peníze. Potøebujete alespoò $COST$ ¤;;;;;;x
+ICON_TRIBUTE_CANCEL;Cancelamento de §YTributo§W;Annulation du §Ytribut§W;Abbruch von §YTribute§W;;Cancelación de §Ytributo§W;Cancellazione del §Ytributo§W;;;;;;;;x
+ICON_TRIBUTE_DEMAND;§YExigência de Tributo§W;§YDemande de tribut§W;§YTributforderung§W;;§YExigencia de tributo§W;§YRichiesta tributo§W;;;;;;;;x
+SUBJECT_PAYING_TRIBUTE;Já paga tributo a alguém;Verse déjà un tribut à quelqu'un d'autre;Bereits Entrichtung von Tributen an Fremdmacht;;Pagando ya tributo a alguien.;Sta già pagando un tributo a qualcuno;;;;;;;;x
+BATTLES_SCORE;Batalhas: ;Batailles : ;Schlachten;;Batallas: ;Battaglie: ;;;;;;;;x
+SELECT_VICTOR;Escolher Personagem;Sélectionner un personnage;Charakter auswählen;;Seleccionar personaje;Scegli personaggio;;;;;;;;x
+ALREADY_CALLED_ALLY;Já estamos em guerra com os mesmos inimigos;Nous sommes déjà en guerre contre les mêmes ennemis;Wir stehen bereits mit denselben Feinden im Krieg;;Ya estamos en guerra con los mismos enemigos.;Siamo già in guerra con gli stessi nemici;;;;;;;;x
+MAY_NOT_RETREAT;Não é possível, nem seria honroso, recuar de uma batalha enquanto ela ainda está começando.;Il n'est ni possible, ni honorable de se retirer d'une bataille lorsque la bataille n'en est qu'à ses débuts.;Es ist weder möglich noch ehrenhaft, sich im Vorfeld einer Schlacht aus selbiger zurückzuziehen.;;No es posible, ni honorable, retirarse de una batalla cuando esta aún está empezando.;Non è possibile e non sarebbe onorevole, ritirarsi da una battaglia quando è ancora in corso.;;;;;;;;x
+CH_NBATTLE_RESULT_LONG;Tinha §Y$US$§W navios e enfrentou §Y$THEM$§W sob o comando de §Y$ENEMY$§W. Perdeu §Y$OUR_LOSSES$§W e infligiu §Y$THEIR_LOSSES$§W baixas ao inimigo.;Il avait §Y$US$§W navires et a affronté §Y$THEM$§W sous §Y$ENEMY$§W. Il a perdu §Y$OUR_LOSSES$§W, tout en infligeant §Y$THEIR_LOSSES$§W à l'ennemi.; Er hatte §Y$US$§W Schiffe und stand §Y$THEM$§W unter §Y$ENEMY$§W gegenüber. Er verlor §Y$OUR_LOSSES$§W, während er dem Gegner Verluste von §Y$THEIR_LOSSES$§W beibrachte.;;Tenía §Y$US$§W barcos y enfrentó §Y$THEM$§W con §Y$ENEMY$§W. Perdió §Y$OUR_LOSSES$§W, causando §Y$THEIR_LOSSES$§W bajas al enemigo.;Aveva §Y$US$§W navi e affrontato §Y$THEM$§W di §Y$ENEMY$§W. Ha perso §Y$OUR_LOSSES$§W, facendo perdere §Y$THEIR_LOSSES$§W al nemico.;;;;;;;;x
+DIPRELCH_DEPENDENCY;Relação Tributária;Relations tributaires;Tributbeziehung;Trybutariusze;Relación tributaria;;;;;;;;;x
+DIPRELCH_WAR;Guerra;Guerre;Krieg;Wojna;Guerra;;;;;;;;;x
+DIPRELCH_NBOR_PEACE;Vizinhos em Paz;Voisins en paix;Nachbarn im Frieden;Spokojne s?siedztwo;Vecinos en paz;;;;;;;;;x
+DIPRELCH_DIFF_RELIGION;Religião Diferente;Religion différente;Andere Religion ;Inna religia;Distinta religión;;;;;;;;;x
+DIPRELCH_DIP_SKILL;Habilidade Diplomática;Talents diplomatiques;Diplomatische Fähigkeit;Umiej?tno?ci dyplomatyczne;Habilidad diplomática;;;;;;;;;x
+DIPRELCH_GUARANTEE;Garantias;Garanties;Garantiert;Gwarancje;Garantiza;;;;;;;;;x
+DIPRELCH_CULTURE;Mesma Cultura;Culture identique;Gleiche Kultur;Jednakowa kultura;Misma cultura;;;;;;;;;x
+TERM_OF_OFFICE;Mandato;Terme;Amtszeit;Kadencja;Período;;;;;;;;;x
+DISBAND_FLEET;A frota em $PROV$ será dispersada;La flotte de la province $PROV$ sera démobilisée;Flotte in $PROV$ wird aufgelöst;Flota w prowincji $PROV$ zostanie rozwi?zana.;La flota en $PROV$ se disolverá;;;;;;;;;x
+BECOMES_RULER;$WHO$ será nosso novo $TITLE$;$WHO$ deviendra notre nouveau $TITLE$;$WHO$ wird unser neuer $TITLE$ werden;$WHO$ to od teraz nasz nowy $TITLE$;$WHO$ se convertirá en nuestro nuevo $TITLE$;;;;;;;;;x
+INVOLVED_CHARACTERS;Personagens Envolvidos;Personnages impliqués;Involvierte Charaktere;Zamieszane osoby;Personajes implicados;;;;;;;;;x
+RELATION_CAPPED;A relação já é tão boa que não aumentará, a não ser por meio de ações extraordinárias.;Les relations sont déjà si bonnes que seules des actions extraordinaires pourraient encore les améliorer.;Die Beziehung ist bereits so gut, dass sie sich nur durch außergewöhnliche Schritte weiter verbessern würde.;Nasze stosunki s? na tyle dobre, ?e nie ulegn? zmianie, je?li nie zajd? pewne wyj?tkowe okoliczno?ci.;La relación es tan buena ya que no mejorará salvo mediante acciones extraordinarias.;;;;;;;;;x
+MONTHLY_BALANCE;Saldo Mensal;Solde mensuel;Monatliche Bilanz;;Balance mensual;;;;;;;;;x
+INTRIGUE_NOT_AFFORD;Não podemos pagar o ;Nous n'avons pas les moyens de ;Wir können uns nicht leisten:;;No podemos permitirnos ;;;;;;;;;x
+INTRIGUE_COST;Custo;Coût;Kosten;;Coste;;;;;;;;;x
+land_province;Base;Base;Basis;;Base;;;;;;;;;x
+CHAR_MEN;Homens;Hommes;Männer;;Hombres;;;;;;;;;x
+CHAR_WOMEN;Mulheres;Femmes;Frauen;;Mujeres;;;;;;;;;x
+IMPRISONED_BY;Preso por;Dans les geôles de;Eingekerkert durch;;Prisionero de;;;;;;;;;x
+LANDMORALE_IRO;O moral base do nosso exército é §Y$CURRENT$§W.\n;Le moral de base de notre armée est de §Y$CURRENT$§W.;Die Basismoral unserer Armeen ist §Y$CURRENT$§W.\n;Podstawowe morale naszej armii wynosi: §Y$CURRENT$§W.;La moral base de nuestro ejército es de §Y$CURRENT$§W.\n;Il morale base dei nostri eserciti è: §Y$CURRENT$§W.;A seregeink jelenlegi morálja: §Y$CURRENT$§W.;Základní morálka našich armád je §Y$CURRENT$§W.;;;;;;x
+LANDMORALE_DRO;A base é §Y$CURRENT$§W pela tecnologia atual.\n;Avec la technologie actuelle, la base est de §Y$CURRENT$§W.\n;Die Basis ist §Y$CURRENT$§W von der aktuellen Technologie.\n;Podstawowe morale to: §Y$CURRENT$§W (wynika z aktualnego poziomu technologicznego).\n;La base es de §Y$CURRENT$§W por la actual tecnología.\n;La base è §Y$CURRENT$§W dall'attuale tecnologia.\n;Az alap §Y$CURRENT$§W egységre van a jelenlegi technológiától.\n;Základ je §Y$CURRENT$§W ze souèasné technologie.\n;;;;;;x
+NAVALMORALE_IRO;O moral base da nossa frota é §Y$CURRENT$§W.\n;Le moral de base de notre flotte est de §Y$CURRENT$§W.;Die Basismoral unserer Flotten ist §Y$CURRENT$§W.\n;Podstawowe morale naszej floty wynosi: §Y$CURRENT$§W.;La moral base de nuestros ejércitos es de §Y$CURRENT$§W.;il morale di base delle nostre flotte è §Y$CURRENT$§W.;Flottáink jelenlegi morálja: §Y$CURRENT$§W.;Základní morálka naší flotily je §Y$CURRENT$§W.;;;;;;x
+NAVALMORALE_DRO;A base é §Y$CURRENT$§W pela tecnologia atual.\n;Avec la technologie actuelle, la base est de §Y$CURRENT$§W.\n;Die Basis ist §Y$CURRENT$§W von der aktuellen Technologie.\n;Podstawowe morale to: §Y$CURRENT$§W (wynika z aktualnego poziomu technologicznego).\n;La base es de §Y$CURRENT$§W por la tecnología actual.\n;La base è §Y$CURRENT$§W dall'attuale tecnologia.\n;Az alap §Y$CURRENT$§W egységre van a jelenlegi technológiától.\n;Základ je §Y$CURRENT$§W ze souèasné technologie.\n;;;;;;x
+BIRTH_DATE;Data de Nascimento;Date de naissance ;Geburtsdatum;;Fecha de nacimiento;;;;;;;;;x
+CURRENT_AMBITION;Ambição Atual;Ambition actuelle ;Derzeitige Ambition;;Actual ambición;;;;;;;;;x
+CANNOT_DISMISS_UNTIL;Não pode ser dispensado até ;Ne peut pas être renvoyé avant ;Nicht entlassbar bis;;No es posible despedir hasta ;;;;;;;;;x
+ARMY_NAME_noculturegroup;$NUM$$ORDER$ Exército;$NUM$$ORDER$ Armée;$NUM$$ORDER$ Armee;;Ejército $NUM$o;$NUM$$ORDER$ esercito;;;;;;;;x
+NAVY_NAME_noculturegroup;$NUM$$ORDER$ Esquadrão;$NUM$$ORDER$ Flotte;$NUM$$ORDER$ Flotte;;$NUM$$ORDER$ Flota;$NUM$$ORDER$ flotta;;;;;;;;x
+REGIMENT_NAME_noculturegroup;$NUM$$ORDER$ Bando de $HOME$;$NUM$$ORDER$ Troupes de $HOME$;$HOME$'s $NUM$$ORDER$ Kriegerbande;;$NUM$$ORDER$ Mesnada de $HOME$;$NUM$$ORDER$ bande di guerrieri di $HOME$;;;;;;;;x
+NOTHING_OA;Nada;Rien;Nichts;;Nada;;;;;;;;;x
+ON_ACTION_CHANCE;O seguinte pode acontecer se seguirmos nesta direção.;Ce qui suit peut se produire si nous prenons cette voie.;Folgendes kann eintreten, wenn wir in diese Richtung gehen.;;Lo siguiente puede pasar si vamos en esta dirección.;;;;;;;;;x
+CALL_ALLIED_ENEMY;Eles são aliados do inimigo;Ils sont alliés à l'ennemi.;Sie sind verbunden mit dem Feind;;Son aliados del enemigo;;;;;;;;;x
+ALREADY_AT_WAR;Eles já estão em guerra com o inimigo;Ils sont déjà en guerre contre l'ennemi.;Sie sind bereits im Krieg mit dem Feind;;Ya están en guerra con el enemigo;;;;;;;;;x
+REGIONAL;Regional;Régional;Regional;;Regional;;;;;;;;;x
+UNKNOWN_REGION;Região;Région;Region ;;Región;;;;;;;;;x
+INFIDEL;Infiel;Infidèle;Ungläubiger;;Infiel;;;;;;;;;x
+TITLES;Títulos;Titres;Titel;;Títulos;;;;;;;;;x
+TERM_FOR_LIFE;por toda a vida;à vie;lebenslang;;para siempre;;;;;;;;;x
+TERM_UNTIL;até;jusqu'à;bis;;hasta;;;;;;;;;x
+ruler_military_skill;Habilidade Marcial do Governante;Talents martiaux du souverain;Herrscher-Kriegskunstfähigkeit;;Habilidad marcial gobernante;;;;;;;;;x
+ruler_finesse;Destreza do Governante;Finesse du souverain;Herrscher-Finesse;;Sutileza del gobernante;;;;;;;;;x
+unemployed_adult_male;Quer um Título;Souhaite un titre;Möchte einen Titel;;Quiere un título;;;;;;;;;x
+character_wealth_mod;Modificador de Fortuna;Modificateur de richesses;Reichtumsmodifikator;;Modificador de riqueza;;;;;;;;;x
+LEGAL_HEIRS;Sucessão;Succession;Nachfolge ;;Sucesión;;;;;;;;;x
+PREFERRED_HEIR;Herdeiro Preferido;Héritier préféré;Bevorzugter Erbe;;Heredero preferido;;;;;;;;;x
+MONARCHY;Monarquia;Monarchie;Monarchie;;Monarquía;;;;;;;;;x
+REPUBLIC;República;République;Republik;;República;;;;;;;;;x
+TRIBALISM;Tribalismo;Tribalisme;Stammestum;;Tribalismo;;;;;;;;;x
+ACTIVE_MISSION;Missão Ativa;Mission active;Aktive Missionen;;Misión activa;;;;;;;;;x
+default_mission_header;Facções poderosas querem que nós;De puissantes factions souhaitent que nous;Mächtige Fraktionen wollen von uns:;;Poderosas facciones nos quieren para;;;;;;;;;x
+AVAILABLE_LAWS;Leis Disponíveis;Lois disponibles;Verfügbare Gesetze;;Leyes disponibles;;;;;;;;;x
+MODIFIERS;Modificadores:;Effets : ;Modifikatoren:;;Modificadores:;;;;;;;;;x
+DECISIONS;Decisões;Décisions;Entscheidungen;;Decisiones;;;;;;;;;x
+no_mission_title;Nenhuma Missão Atual;Aucune mission en cours;Keine derzeitige Mission;;Ninguna misión en curso;;;;;;;;;x
+no_mission_desc;Não temos nenhuma tarefa especial no momento.;Nous n'avons pas de tâche spécifique pour le moment.;Wir haben jetzt gerade keine spezielle Aufgabe.;;No tenemos ninguna tarea especial en este momento.;;;;;;;;;x
+CHARACTERS_MENU;Personagens;Personnage;Charaktere;;Personajes;;;;;;;;;x
+CHAR_LOCATION;Local;Emplacement;Ort;;Lugar;;;;;;;;;x
+CHAR_FREE;Todos;Tous;Alle;;Todos;;;;;;;;;x
+CHAR_EMPLOYED;Com Cargo;Employé(e);Angestellt;;Empleado;;;;;;;;;x
+CHAR_UNEMPLOYED;Sem Cargo;Non employé(e);Arbeitslos;;Desempleado;;;;;;;;;x
+CHAR_IMPRISONED;Presos;En prison;Eingekerkert;;Preso;;;;;;;;;x
+CHAR_RULER_FRIENDS;Amigos do Governante;Amis du souverain;Herrscherfreunde;;Amigos del gobernante;;;;;;;;;x
+CHAR_RULER_RIVALS;Rivais do Governante;Rivaux du souverain;Herrscherrivalen;;Rivales del gobernante;;;;;;;;;x
+CHAR_RULER_FAMILY;Família do Governante;Famille du souverain;Herrscherfamilie;;Familia del gobernante;;;;;;;;;x
+CHAR_IMPRISON;Prender;Emprisonner;Einkerkern;;Arrestar;;;;;;;;;x
+CHAR_RELEASE;Libertar;Libérer;Freilassen;;Liberar;;;;;;;;;x
+CHAR_EXECUTE;Executar;Exécuter;Hinrichten;;Ejecutar;;;;;;;;;x
+CHAR_BANISH;Banir;Bannir;Verstoßen;;Desterrar;;;;;;;;;x
+CHAR_ACTION_EXTRA_DESC;Mudanças de Lealdade:\n;Changements de loyauté : \n;Loyalitätsänderung:\n;;Cambios de lealtad:\n;;;;;;;;;x
+CHAR_MEMBERS;Membros;Membres;Mitglieder;;Miembros;;;;;;;;;x
+CHAR_GOLD_CONFISCATED;Ouro Confiscado;Or confisqué;Gold konfisziert;;Oro confiscado;;;;;;;;;x
+COUNTRY_MODIFIER;Modificador do País;Modificateur de pays;Landesmodifikator;;Modificador de país;;;;;;;;;x
+BIRTH_PROVINCE;Província de Nascimento;Province de naissance;Geburtsprovinz;;Provincia natal;;;;;;;;;x
+INTRIGUE_NOT_AGAINST_HEIR;Não é possível contra seu herdeiro legal.;Impossible contre votre héritier légitime.;Nicht möglich gegen Euren legalen Nachfolger.;;No es posible contra tu heredero legal.;;;;;;;;;x
+INTRIGUE_NOT_AGAINST_SPOUSE;Não é possível contra o cônjuge do seu governante.;Impossible contre le conjoint de votre souverain.;Nicht möglich gegen den Ehepartner Eures Herrschers.;;No es posible contra la esposa de tu gobernante.;;;;;;;;;x
+INTRIGUE_NOT_AGAINST_OFFSPRING;Não é possível contra os filhos do seu governante.;Impossible contre les enfants de votre souverain.;Nicht möglich gegen die Kinder Eures Herrschers.;;No es posible contra los hijos de tu gobernante.;;;;;;;;;x
+INTRIGUE_NOT_AGAINST_RULER;Não é possível contra seu próprio governante!;Impossible contre votre propre souverain !;Nicht möglich gegen Euren eigenen Herrscher!;;¡No es posible contra tu propio gobernante!;;;;;;;;;x
+SUCCESS_CHANCE;Chance de Sucesso;Chance de réussite;Erfolgschance;;Probabilidad de éxito;;;;;;;;;x
+IF_DISCOVERED;Se Descoberto;Si découvert;Wenn entdeckt;;De ser descubierto;;;;;;;;;x
+INTRIGUE_USE_DIPLO_ACTION;Contra personagens estrangeiros, você deve usar a Ação Diplomática correspondente.;Contre des personnages étrangers, il vous faut recourir à l'action diplomatique correspondante.;Gegen fremde Charaktere müsst Ihr die jeweilige diplomatische Aktion benutzen.;;Contra personajes extranjeros, debes usar la correspondiente acción diplomática.;;;;;;;;;x
+SENATE_INFLUENCE;Influência no Senado;Influence du sénat;Senatseinfluss;;Influencia del senado;;;;;;;;;x
+LEADER;Líder;Chef;Anführer;;Jefe;;;;;;;;;x
+CHAR_BRIBE;Subornar;Soudoyer;Bestechung;;Soborno;;;;;;;;;x
+TO;para;vers;an ;;a;;;;;;;;;x
+CANT_AFFORD_BRIBE;Não é possível pagar o suborno.;N'a pas les moyens de soudoyer.;Können uns die Bestechung nicht leisten.;;No es posible sobornar.;;;;;;;;;x
+ALREADY_LOYAL;Já é leal.;Déjà loyal.;Bereits loyal.;;Ya es leal.;;;;;;;;;x
+RULER_TERM;Os governantes reinam $DURATION$.;Les souverains règnent $DURATION$.;Herrscher regieren $DURATION$.;;Soberanos reinan $DURATION$.;;;;;;;;;x
+TERM_FOR_X_YEARS;por §Y$YEARS$§W anos;depuis §Y$YEARS$§W années;für §Y$YEARS$§W Jahren;;durante §Y$YEARS$§W años;;;;;;;;;x
+ELECTION_DELAY;Os governantes podem ser reeleitos $DURATION$.;Les souverains peuvent être réélus $DURATION$.;Herrscher können wiedergewählt werden für $DURATION$.;;Soberanos pueden ser reelegidos $DURATION$.;;;;;;;;;x
+AT_ONCE;imediatamente;immédiatement;sofort;;de inmediato;;;;;;;;;x
+AFTER_X_YEARS;após §Y$YEARS$§W anos;après §Y$YEARS$§W années;nach §Y$YEARS$§W Jahren;;tras §Y$YEARS$§W años;;;;;;;;;x
+LOSE_MODIFIERS;Perde Modificadores:;Modificateurs d'échec : ;Verlorene Modifikatoren:;;Modificadores de pérdida:;;;;;;;;;x
+GRANT_TITLE;Conceder Título;Accorder un titre;Titel vergeben;;Concede título;;;;;;;;;x
+RETREAT_DELAY;Atraso na Retirada;Délai de repli;Rückzugsverzögerung;;Retraso retirada;;;;;;;;;x
+MISSION_EXPIRY;Data de Expiração da Missão;Date d'expiration de la mission;Missionsauslaufdatum;;Fecha límite de misión;;;;;;;;;x
+MODIFIER_PIRATE_SPAWN_CHANCE;Chance de Surgirem Piratas;Chance de réapparition des pirates;Wahrsch. für das Erscheinen von Piraten;;Probabilidad regeneración pirata;;;;;;;;;x
+GRANT_TITLE_FOREIGNER;Você não pode conceder títulos a estrangeiros;Vous ne pouvez pas accorder de titres aux étrangers;Ihr könnt keine Titel an Ausländer vergeben.;;No puedes conceder títulos a extranjeros;;;;;;;;;x
+GRANT_TITLE_IMPRISONED;Você não pode conceder títulos a personagens presos;Vous ne pouvez pas accorder de titres à des captifs;Ihr könnt keine Titel an inhaftierte Charaktere vergeben.;;No puedes conceder títulos a personajes presos;;;;;;;;;x
+RIVALSWITH;Vê $LIST$ como rivais naturais.;Affiche $LIST$ comme étant des rivaux naturels.;Sieht $LIST$ als natürliche Rivalen an.;;Ver $LIST$ de rivales naturales.;;;;;;;;;x
+THREATENEDBY;Sente-se ameaçado por $LIST$.;Se sent menacé(e) par $LIST$.;Fühlt sich bedroht von $LIST$.;;Se siente amenazado por $LIST$.;;;;;;;;;x
+ON_MISSION;Tem a missão ;A pour mission ;Hat die Mission;;Tiene la misión ;;;;;;;;;x
+BASE_COST;Custo Base;Coût de base;Basiskosten;;Coste base;;;;;;;;;x
+BASE_TIME;Tempo Base;Temps de base;Basiszeit;;Tiempo base;;;;;;;;;x
+ALLOW_DESCRIPTION;Personagens podem ser §Y$TITLE$§W se o seguinte for verdade:\n;Les personnages peuvent être §Y$TITLE$§W si ce qui suit se vérifie : \n;Charaktere können §Y$TITLE$§W werden wenn Folgendes zutrifft:\n;;Los personajes pueden ser §Y$TITLE$§W si se cumple lo siguiente:\n;;;;;;;;;x
+CHAR_IMPRISON_FOREIGNERS;Você não pode prender dignitários estrangeiros depois que eles foram autorizados a entrar no país.;Vous ne pouvez pas emprisonner des dignitaires étrangers s'ils ont été autorisés à entrer dans le pays.;Ihr könnt fremde Würdenträger nicht festnehmen, nachdem sie ins Land gelassen wurden.;;No puedes encarcelar a dignatarios extranjeros una vez han obtenido permiso de entrar en el país.;;;;;;;;;x
+NOT_DURING_TRUCE;Não podemos cancelar nosso tributo enquanto houver trégua.;Nous ne pouvons pas annuler notre tribut lors d'une trêve.;Wir können unseren Tribut nicht aufkündigen, während wir einen Waffenstillstand haben.;;No podemos cancelar nuestro tributo mientras tenemos una tregua.;;;;;;;;;x
+GRANT_TITLE_NONE;Não temos títulos para conceder a este personagem;Nous n'avons aucun titre à accorder à ce personnage.;Wir haben keine Titel, die wir diesem Charakter verleihen können.;;No tenemos títulos que conceder a este personaje;;;;;;;;;x
+CH_LOST_TITLE;Deixou de ser $TITLE$.;N'est plus $TITLE$.;Nicht mehr $TITLE$.;;Ya no hay $TITLE$.;;;;;;;;;x
+CH_GAINED_TITLE;Tornou-se $TITLE$.;Est $TITLE$.;Wurde $TITLE$.;;Se ha convertido en $TITLE$.;;;;;;;;;x
+Objective;Objetivo;Objectif;Ziel;;Objetivo;;;;;;;;;x
+EFFECT;EFEITO;EFFET;EFFEKT;;EFECTO;;;;;;;;;x
+maneuver;Manobra;Manoeuvre;Manöver;Manewr;Maniobra;manovra;Manõver;Manévrovatelnost;;;;;;x
+SIEGES;Cercos;Sièges offensifs;Belagerungen;Oblê¿enia;Asedios;Assedi;Ostromok;Obležení;;;;;;x
+COMBATS;Combate Terrestre;Combats;Gefechte;Walki;Combates;Combattimento terrestre;Csaták;Pozemní boj;;;;;;x
+ARMY_RECRUITMENTS;Recrutando Regimentos;Recrutement de régiments;Rekrutierungen;Werbowane pu³ki;Reclutar regimientos;Reclutamento;Ezredtoborzás;Rekrutování regimentù;;;;;;x
+NAVY_RECRUITMENTS;Construindo navios;Construction de navires;Schiffe im Bau;Budowa okrêtów;Construyendo barcos;Costruzione navi;Hajóépítés;Výstavba lodí;;;;;;x
+COLONISTS_ENROUTE;Colonos;Colons;Kolonisten;Koloniœci;Colonos;Coloni;Gyarmatosok;Kolonisté;;;;;;x
+BUILDING_CONSTRUCTIONS;Edifícios;Bâtiments;Gebäude;Budynki;Edificios;Edifici;Épületek;Budovy;;;;;;x
+MISSIONARY_CONSTRUCTIONS;Missionários;Missionnaires;Missionare;Misjonarze;Misioneros;Missionari;Hittérítõk;Misionáøi;;;;;;x
+COTS;Centros de Comércio;Centre de commerce;Handelszentren;Oœrodki handlu;Centros de comercio;Centri di commercio;Kereskedelmi központ;Obchodní centra;;;;;;x
+DAYS_LEFT;dias restantes.;jours restants.;Tage übrig.;dni do koñca.;días restantes.;giorni rimasti.;nap van hátra.;dnù zbývá.;;;;;;x
+OL_COT_DESC;Este Centro de Comércio vale um total de §Y$TOTAL$§W¤ por ano. Nossos §Y$NUM$§W mercadores ficam com §Y$VALUE$§W¤ desse valor.;Ce centre de commerce vaut un total de §Y$TOTAL$§W¤ annuel. Nos §Y$NUM$§W marchands en récupèrent §Y$VALUE$§W¤.;Dieses Handelszentrum ist jährlich §Y$TOTAL$§W¤ wert. Unsere §Y$NUM$§W Händler bekommen davon §Y$VALUE$§W¤.;Ten oœrodek handlu przynosi ka¿dego roku §Y$TOTAL$§W¤. §Y$NUM$§W naszych kupców zarabia z tej sumy §Y$VALUE$§W¤.;Este centro de comercio genera un valor total anual de §Y$TOTAL$§W¤. §Y$NUM$§W comerciante(s) de los nuestros obtiene(n) de ello un beneficio por valor de §Y$VALUE$§W.;Questo centro di commercio vale in totale §Y$TOTAL$§W¤ all'anno. I nostri §Y$NUM$§W mercanti ne ricavano §Y$VALUE$§W¤.;Ez a kereskedelmi központ évente §Y$TOTAL$§W¤ értékû kereskedelmet bonyolít. §Y$NUM$§W kereskedõnk ebbõl §Y$VALUE$§W¤-t szerez meg.;Toto obchodní centrum celkovì generuje §Y$TOTAL$§W¤ roènì. Našich §Y$NUM$§W obchodníkù z toho získává §Y$VALUE$§W¤.;;;;;;x
+OL_ENROUTE_COT_DESC;Quando nossos §Y$NUM$§W mercadores adicionais chegarem, nossos lucros devem aumentar. \n O primeiro chegará em $DATE$.;Lorsque nos §Y$NUM$§W marchands supplémentaires arriveront, nos profits devraient augmenter.;Wenn unsere §Y$NUM$§W zusätzlichen Händler ankommen, sollten unsere Profite steigen. \n Der erste kommt am $DATE$ an.;Kiedy nasi dodatkowi §Y$NUM$§W kupcy przybêd¹, nasze zyski powinny wzrosn¹æ. \nPierwszy kupiec pojawi siê $DATE$.;Cuando llegue(n) §Y$NUM$§W comerciante(s) más, nuestros ingresos deberían aumentar.\nEl primero llegará el $DATE$.;Quando altri §Y$NUM$§W nostri mercanti arriveranno, i profitti dovrebbero aumentare. \n Il primo arriverà in data $DATE$.;Ha megérkezik a további $NUM$ további kereskedõnk, a bevételeink megnõnek.;Až našich §Y$NUM$§W nových obchodníkù dorazí, naše zisky vzrostou. \n První dorazí: $DATE$.;;;;;;x
+NAVAL_COMBAT;Combate Naval;Combat naval;Seekampf;Bitwa morska;Combate naval;Combattimento navale;Tengeri ütközet;Boj na moøi;;;;;;x
+OL_SHIPS;Navios;navires;Schiffe;Okrêty;Barcos;Navi;Hajók;Lodi;;;;;;x
+OL_TROOPS;Tropas;troupes;Truppen;Wojsko;Tropas;Truppe;Szakaszok;Vojáci;;;;;;x
+OL_NONE;não;non;nein;nie;ningún;nessuno;nem;ne;;;;;;x
+OL_ARMY;Este exército $COMMANDER$ e está em §Y$PROV$§W.;Pour l'instant, cette armée $COMMANDER$. \nElle se trouve dans la province suivante : §Y$PROV$§W.;Diese Armee $COMMANDER$ und befindet sich in §Y$PROV$§W.;Dowództwo: $COMMANDER$. Stacjonuje ona w prowincji §Y$PROV$§W.;Actualmente, este ejército $COMMANDER$ y se encuentra en §Y$PROV$§W.;Questo esercito al momento $COMMANDER$ e si trova in §Y$PROV$§W.;Ez a hadsereg jelenleg $COMMANDER$ és $PROV$ tartományban állomásozik.;Této armádì velí $COMMANDER$ a nachází se v §Y$PROV$§W.;;;;;;x
+OL_NOCOMMANDER;não tem comandante;n'a pas de commandant;hat keinen Kommandeur;brak dowódcy;no tiene comandante;non ha un comandante;parancsnok nélküli;nemá velitele;;;;;;x
+OL_COMMANDER;está sob o comando de $COMMANDER$;est sous le commandement de $COMMANDER$;steht unter dem Befehl von $COMMANDER$;$COMMANDER$;está bajo las órdenes de $COMMANDER$;è al comando di $COMMANDER$;$COMMANDER$ irányítása alatt áll;je pod velením $COMMANDER$;;;;;;x
+OL_ARMY_MOVE;Está a caminho de §Y$DEST$§W.;Est en déplacement vers la destination suivante : §Y$DEST$§W.;Sie marschiert in Richtung §Y$DEST$§W.;Zmierza w kierunku §Y$DEST$§W.;Se dirige hacia §Y$DEST$§W.;Si sta dirigendo verso §Y$DEST$§W.;Úton $DEST$ felé.;Smìøuje do §Y$DEST$§W.;;;;;;x
+OL_NAVY;Esta marinha $COMMANDER$ e está em §Y$PROV$§W.;En ce moment, la marine $COMMANDER$ et se trouve dans la province suivante : §Y$PROV$§W.;Diese Flotte hat momentan $COMMANDER$ und liegt in §Y$PROV$§W.;Dowództwo: $COMMANDER$. Znajduje siê ona w prowincji §Y$PROV$§W.;Actualmente, está flota $COMMANDER$ y se encuentra en §Y$PROV$§W.;Questa flotta al momento $COMMANDER$ e si trova in §Y$PROV$§W.;A flotta jelenleg $COMMANDER$ és $PROV$ tartományban állomásozik.;Této námoøní armádì velí $COMMANDER$ a nachází se v §Y$PROV$§W.;;;;;;x
+OL_NAVY_MOVE;Zarpou rumo a §Y$DEST$§W.;Elle se rend à §Y$DEST$§W.;Sie hat Segel gen §Y$DEST$§W gesetzt.;Wyruszy³ w kierunku §Y$DEST$§W.;Se le ha mandado navegar hacia §Y$DEST$§W.;Si sta dirigendo verso §Y$DEST$§W.;$DEST$ felé hajózik.;Pluje do §Y$DEST$§W.;;;;;;x
+OL_MP_PLAYERLIST;Jogadores no Multijogador;Joueurs;Spieler im Mehrspielermodus;;Jugadores en multijugador;;;;;;;;;x
+OL_COURT;Corte;Cour;Hof;;Corte;;;;;;;;;x
+LEADING_TROOPS;Liderando Tropas;Mène des troupes;Führt Truppen an;;Tropas principales;;;;;;;;;x
+OL_SETTLEMENTITEM;Propriedades;Peuplement;Siedlungen;;Asentamientos;;;;;;;;;x
+OL_MANPOWER;Contingente;Effectifs;Mannstärke;Si³a ludzka;Soldadesca;Reclutamento;Munkaerõ;Poèetní stav obyvatelstva;;;;;;x
+TAX_INCOME;Renda de Impostos;Revenus fiscaux;Steuereinnahmen;Przychód z podatków;Ingresos por impuestos;Entrate per tasse;Adóbevétel;Pøíjem z daní;;;;;;x
+OL_MISSION_DESC;Nosso missionário tem §Y$CHANCE$§W% de chance de sucesso.;Notre missionnaire a §Y$CHANCE$§W% de chance de réussir.;Unser Missionar hat §Y$CHANCE$§W% Erfolgschance.;Szansa powodzenia misjonarza wynosi §Y$CHANCE$§W%.;Nuestro misionero tiene una probabilidad de éxito del §Y$CHANCE$%§W.;Il nostro missionario ha: §Y$CHANCE$§W% di probabilità di successo.;Hittérítõinknek $CHANCE$% esélyük van a sikerre.;Náš misionáø má §Y$CHANCE$§W% šanci na úspìch.;;;;;;x
+OL_BUILD_ARMY;Nosso(a) §Y$TYPE$§W está sendo recrutado(a) em §Y$PROV$§W.;Notre unité de §Y$TYPE$§W est recrutée dans la province suivante : §Y$PROV$§W.;Unser §Y$TYPE$§W wird in §Y$PROV$§W rekrutiert.;Jednostka §Y$TYPE$§W jest w trakcie formowania w prowincji §Y$PROV$§W.;Nuestro §Y$TYPE$§W está siendo reclutado en §Y$PROV$§W.;Abbiamo reclutato: §Y$TYPE$§W in §Y$PROV$§W.;$TYPE$ toborozva $PROV$ provincián.;Naše §Y$TYPE$§W je rekrutována v §Y$PROV$§W.;;;;;;x
+OL_BUILD_NAVY;Nosso(a) §Y$TYPE$§W está sendo construído(a) em §Y$PROV$§W.;Notre §Y$TYPE$§W est en construction dans la province suivante : §Y$PROV$§W.;Unser §Y$TYPE$§W wird in §Y$PROV$§W gebaut.;Obiekt §Y$TYPE$§W jest w trakcie budowy w prowincji §Y$PROV$§W.;Nuestro §Y$TYPE$§W se está construyendo en §Y$PROV$§W.;Abbiamo costruito: §Y$TYPE$§W in §Y$PROV$§W.;$TYPE$ megépítve $PROV$ provincián.;Naše §Y$TYPE$§W je stavìna v §Y$PROV$§W.;;;;;;x
+ENEMY_SIEGES;Cercos Hostis;Sièges défensifs;Feindliche Belagerungen;;Asedios hostiles;Assedi del nemico;;;;;;;;x
+ARMIES;Exércitos;Armées;Armeen;;Ejércitos;Eserciti;;;;;;;;x
+NAVIES;Marinhas;Flottes;Flotten;;Armada;Flotte;;;;;;;;x
+MESSAGERULES;Regras de Mensagens;Règles des messages;Nachrichtenregeln;;Reglas de mensaje;;;;;;;;;x
+MESSAGESETTING_DYNASTY0;Você receberá mensagens sobre sua família próxima;Vous recevrez les messages ayant trait à votre proche famille.;Ihr erhaltet Nachrichten über Euren engen Familienkreis;;Recibirás mensajes relativos a tus familiares allegados.;;;;;;;;;x
+MESSAGESETTING_DYNASTY1;Você receberá mensagens sobre sua família estendida;Vous recevrez les messages ayant trait à votre famille étendue.;Ihr erhaltet Nachrichten über Euren erweiterten Familienkreis;;Recibirás mensajes relativos al resto de tu familia.;;;;;;;;;x
+MESSAGESETTING_DYNASTY2;Você receberá mensagens sobre todos os membros da dinastia;Vous recevrez les messages ayant trait à tous les membres de la dynastie.;Ihr erhaltet Nachrichten über alle Dynastiemitglieder;;Recibirás mensajes relativos a todos los miembros de la dinastía;;;;;;;;;x
+MESSAGESETTING_FAMILY_SHORT0;Família Próxima;Proche famille;Enger Familienkreis;;Allegados;;;;;;;;;x
+MESSAGESETTING_FAMILY_SHORT1;Família Estendida;Famille étendue;Erweiterter Familienkreis;;Resto de familiares;;;;;;;;;x
+MESSAGESETTING_FAMILY_SHORT2;Todos os Membros da Dinastia;Tous les membres de la dynastie;Alle Dynastiemitglieder;;Todos los miembros de la dinastía;;;;;;;;;x
+MESSAGESETTING_RULERS0;Você não receberá mensagens sobre governantes independentes;Vous recevrez les messages ayant trait aux souverains indépendants.;Ihr erhaltet keine Nachrichten über unabhängige Herrscher;;No recibirás mensajes relativos a gobernantes independientes.;;;;;;;;;x
+MESSAGESETTING_RULERS1;Você receberá mensagens sobre governantes independentes da sua religião;Vous recevrez les messages ayant trait aux souverains indépendants de même religion que vous.;Ihr erhaltet Nachrichten über unabhängige Herrscher, die Eurer Religion angehören;;Recibirás mensajes relativos a gobernantes independientes de tu misma religión;;;;;;;;;x
+MESSAGESETTING_RULERS2;Você receberá mensagens sobre todos os governantes independentes;Vous recevrez les messages ayant trait à tous les souverains indépendants.;Ihr erhaltet Nachrichten über alle unabhängigen Herrscher;;Recibirás mensajes relativos a todos los gobernantes independientes;;;;;;;;;x
+MESSAGESETTING_RULERS_SHORT0;Sem Mensagens de Governantes;Pas de messages de souverains;Keine Herrscher-Nachrichten;;Sin mensajes de gobernantes;;;;;;;;;x
+MESSAGESETTING_RULERS_SHORT1;Só Governantes da Sua Fé;Souverains de votre religion uniquement;Nur Herrscher Eures Glaubens;;Solo gobernantes de tu credo;;;;;;;;;x
+MESSAGESETTING_RULERS_SHORT2;Todos os Governantes;Tous les souverains;Alle Herrscher;;Todos los gobernantes;;;;;;;;;x
+MESSAGESETTING_VASSALS0;Você não receberá mensagens sobre seus vassalos;Vous ne recevrez pas les messages ayant trait à vos vassaux.;Ihr erhaltet keine Nachrichten über Eure Vasallen;;No recibirás mensajes relativos a tus vasallos;;;;;;;;;x
+MESSAGESETTING_VASSALS1;Você receberá mensagens sobre seus vassalos diretos;Vous recevrez les messages ayant trait à vos vassaux directs.;Ihr erhaltet Nachrichten über Eure direkten Vasallen;;Recibirás mensajes relativos a tus vasallos directos;;;;;;;;;x
+MESSAGESETTING_VASSALS2;Você receberá mensagens sobre todo o seu reino;Vous recevrez les messages ayant trait à votre Royaume tout entier.;Ihr erhaltet Nachrichten über Euer gesamtes Reich;;Recibirás mensajes relativos a todo tu reino;;;;;;;;;x
+MESSAGESETTING_VASSALS_SHORT0;Sem Mensagens de Vassalos;Pas de messages de vassaux;Keinen Vasallen-Nachrichten;;Sin mensajes de vasallos;;;;;;;;;x
+MESSAGESETTING_VASSALS_SHORT1;Só Vassalos Diretos;Vassaux directs uniquement;Nur direkte Vasallen;;Solo vasallos directos;;;;;;;;;x
+MESSAGESETTING_VASSALS_SHORT2;Todos os Vassalos;Tous les vassaux;Alle Vasallen;;Todos los vasallos;;;;;;;;;x
+MESSAGESETTING_LIEGE0;Você não receberá mensagens sobre seu suserano;Vous ne recevrez pas les messages ayant trait à votre seigneur.;Ihr erhaltet keine Nachrichten über Euren Lehnsherrn;;No recibirás mensajes relativos a tu señor;;;;;;;;;x
+MESSAGESETTING_LIEGE1;Você receberá mensagens sobre seu suserano direto;Vous recevrez les messages ayant trait à votre seigneur direct.;Ihr erhaltet Nachrichten über Euren direkten Lehnsherrn;;Recibirás mensajes relativos a tu señor directo;;;;;;;;;x
+MESSAGESETTING_LIEGE2;Você receberá mensagens sobre todos os suseranos acima de você;Vous recevrez les messages ayant trait à tous les seigneurs au-dessus de vous.;Ihr erhaltet Nachrichten über alle Euch vorgesetzten Lehnsherrn;;Recibirás mensajes relativos a todos los señores por encima de ti;;;;;;;;;x
+MESSAGESETTING_LIEGE_SHORT0;Sem Mensagens do Suserano;Pas de messages du seigneur lige;Keine Lehnsherr-Nachrichten;;Sin mensajes de señor;;;;;;;;;x
+MESSAGESETTING_LIEGE_SHORT1;Mensagens do Suserano Direto;Messages du seigneur lige;Direkte Lehnsherr-Nachrichten;;Mensajes de señor directo;;;;;;;;;x
+MESSAGESETTING_LIEGE_SHORT2;Mensagens de Todos os Suseranos;Message de tous les seigneurs;Alle Lehnsherr-Nachrichten;;Todos los mensajes de señor;;;;;;;;;x
+MESSAGESETTINGS_CHAR_ADD;Você receberá mensagens de:;Vous recevrez les messages de : ;Ihr erhaltet Nachrichten von:;;Recibirás mensajes de:;;;;;;;;;x
+MESSAGESETTINGS_CHAR_DONTADD;Você não receberá mensagens de:;Vous ne recevrez pas les messages de : ;Ihr erhaltet keine Nachrichten von:;;No recibirás mensajes de:;;;;;;;;;x
+MESSAGESETTINGS_GENERAL_TOOLTIP_END;Clique para alterar;Cliquer pour modifier;Zum Ändern klicken;;Clic para cambiar;;;;;;;;;x
+MESSAGESETTINGS_REMOVE_TOOLTIP;Remover Exceção;Supprimer une exception;Ausnahme entfernen;;Quitar excepción;;;;;;;;;x
+OL_COMBAT_DESC;Combate em $PROV$\nAtacante: §Y$ATT$\n$ATT_SIZE$§W homens\nDefensor: §Y$DEF$\n$DEF_SIZE$§W homens;Combat dans la province $PROV$\nAttaquant : §Y$ATT$\n$ATT_SIZE$§W hommes\nDéfenseur : §Y$DEF$\n$DEF_SIZE$§W hommes;Gefecht in $PROV$\nAngreifer: §Y$ATT$\n$ATT_SIZE$§W Männer\nVerteidiger: §Y$DEF$\n$DEF_SIZE$§W Männer;;Combate en $PROV$\nAtacante: §Y$ATT$\n$ATT_SIZE$§W hombres\nDefensor: §Y$DEF$\n$DEF_SIZE$§W hombres;;;;;;;;;x
+OL_SIEGE_DESC;Cerco de $SETT$ em $PROV$\nAtacante: §Y$ATT$\n$ATT_SIZE$§W homens\nDefensor: §Y$DEF_SIZE$ homens\n$MORALE$§W de moral;Siège de $SETT$ dans la province $PROV$\nAttaquant : §Y$ATT$\n$ATT_SIZE$§W hommes\nDéfenseur : §Y$DEF_SIZE$ hommes\n$MORALE$§W moral;Belagerung von $SETT$ in $PROV$\nAngreifer: §Y$ATT$\n$ATT_SIZE$§W Männer\nVerteidiger: §Y$DEF_SIZE$ Männer\n$MORALE$§W Moral;;Asedio de $SETT$ en $PROV$\nAtacante: §Y$ATT$\n$ATT_SIZE$§W hombres\nDefensor: §Y$DEF_SIZE$ hombres\n$MORALE$§W moral;;;;;;;;;x
+plot_gain_title_decision_desc;Coloque a trama em ação enviando um ultimato a [Root.PlotTarget.GetTitledName].;Initier le complot en envoyant un ultimatum [Root.PlotTarget.Get_au_TitledName].;Verschwörung durch Senden eines Ultimatums an [Root.PlotTarget.GetTitledName] in Bewegung setzen.;;Pon en marcha el complot enviando un ultimátum a [Root.PlotTarget.GetTitledName].;;;;;;;;;x
+plot_succ_feudal_elective_decision_desc;Coloque a trama em ação enviando um ultimato a [Root.PlotTarget.GetTitledName].;Initier le complot en envoyant un ultimatum [Root.PlotTarget.Get_au_TitledName].;Verschwörung durch Senden eines Ultimatums an [Root.PlotTarget.GetTitledName] in Bewegung setzen.;;Pon en marcha el complot enviando un ultimátum a [Root.PlotTarget.GetTitledName].;;;;;;;;;x
+plot_kill_spouse_decision_50_desc;Coloque a trama em ação tentando assassinar [Root.PlotTarget.GetTitledName]. O fracasso terá consequências terríveis...;Initier le complot en essayant d'assassiner [Root.PlotTarget.Get_le_TitledName]. En cas d'échec, les conséquences seront terribles...;Verschwörung zum Mordversuch an [Root.PlotTarget.GetTitledName] in Bewegung setzen. Ein Fehlschlag würde grässliche Konsequenzen haben ...;;Pon en marcha el complot tratando de asesinar a [Root.PlotTarget.GetTitledName]. El fracaso tendrá terribles consecuencias...;;;;;;;;;x
+plot_kill_spouse_decision_75_desc;Coloque a trama em ação tentando assassinar [Root.PlotTarget.GetTitledName]. O fracasso terá consequências terríveis...;Initier le complot en essayant d'assassiner [Root.PlotTarget.Get_le_TitledName]. En cas d'échec, les conséquences seront terribles...;Verschwörung zum Mordversuch an [Root.PlotTarget.GetTitledName] in Bewegung setzen. Ein Fehlschlag würde grässliche Konsequenzen haben ...;;Pon en marcha el complot tratando de asesinar a [Root.PlotTarget.GetTitledName]. El fracaso tendrá terribles consecuencias...;;;;;;;;;x
+plot_kill_spouse_decision_100_desc;Coloque a trama em ação tentando assassinar [Root.PlotTarget.GetTitledName]. O fracasso terá consequências terríveis...;Initier le complot en essayant d'assassiner [Root.PlotTarget.Get_le_TitledName]. En cas d'échec, les conséquences seront terribles...;Verschwörung zum Mordversuch an [Root.PlotTarget.GetTitledName] in Bewegung setzen. Ein Fehlschlag würde grässliche Konsequenzen haben ...;;Pon en marcha el complot tratando de asesinar a [Root.PlotTarget.GetTitledName]. El fracaso tendrá terribles consecuencias...;;;;;;;;;x
+plot_kill_character_decision_50_desc;Coloque a trama em ação tentando assassinar [Root.PlotTarget.GetTitledName]. O fracasso terá consequências terríveis...;Initier le complot en essayant d'assassiner [Root.PlotTarget.Get_le_TitledName]. En cas d'échec, les conséquences seront terribles...;Verschwörung zum Mordversuch an [Root.PlotTarget.GetTitledName] in Bewegung setzen. Ein Fehlschlag würde grässliche Konsequenzen haben ...;;Pon en marcha el complot tratando de asesinar a [Root.PlotTarget.GetTitledName]. El fracaso tendrá terribles consecuencias...;;;;;;;;;x
+plot_kill_character_decision_75_desc;Coloque a trama em ação tentando assassinar [Root.PlotTarget.GetTitledName]. O fracasso terá consequências terríveis...;Initier le complot en essayant d'assassiner [Root.PlotTarget.Get_le_TitledName]. En cas d'échec, les conséquences seront terribles...;Verschwörung zum Mordversuch an [Root.PlotTarget.GetTitledName] in Bewegung setzen. Ein Fehlschlag würde grässliche Konsequenzen haben ...;;Pon en marcha el complot tratando de asesinar a [Root.PlotTarget.GetTitledName]. El fracaso tendrá terribles consecuencias...;;;;;;;;;x
+plot_kill_character_decision_100_desc;Coloque a trama em ação tentando assassinar [Root.PlotTarget.GetTitledName]. O fracasso terá consequências terríveis...;Initier le complot en essayant d'assassiner [Root.PlotTarget.Get_le_TitledName]. En cas d'échec, les conséquences seront terribles...;Verschwörung zum Mordversuch an [Root.PlotTarget.GetTitledName] in Bewegung setzen. Ein Fehlschlag würde grässliche Konsequenzen haben ...;;Pon en marcha el complot tratando de asesinar a [Root.PlotTarget.GetTitledName]. El fracaso tendrá terribles consecuencias...;;;;;;;;;x
+STATE_ATRIBS;Atributos do Estado;Compétences d'État;Staatsattribute;;Atributos estatales;;;;;;;;;x
+TECH_BEHIND;Bônus por Atraso;Bonus de retard;Nachzüglerbonus;;Bonificación por retraso;;;;;;;;;x
+SPREAD_FROM_NEIGH;Bônus dos Vizinhos;Bonus des provinces voisines;Nachbarbonus;;Bonificación de vecindad;;;;;;;;;x
+SPREAD_FROM_DEM;Bônus do Domínio;Bonus de domaine;Domäne-Bonus;;Bonificación de heredad;;;;;;;;;x
+FOCUS_BONUS;Bônus de Foco;Bonus d'intérêt;Fokus-Bonus;;Bonificación por enfoque;;;;;;;;;x
+INC_PER_YEAR;chance de aumento / ano;chance d'augmentation / an;Chance auf Zuwachs / Jahr;;probabilidad de aumento/año;;;;;;;;;x
+fraticelli;Fraticelli;fraticelle;Fratizellisch;;Fraticelli;;;;;;;;;x
+zikri;Zikri;zikrie;Zikrisch;;Zikri;;;;;;;;;x
+yazidi;Yazidi;yézidie;Yazidisch;;Yazidí;;;;;;;;;x
+bektashi;Bektashi;bektachi;Bektaschisch;;Bektashi;;;;;;;;;x
+hurufi;Hurufi;hurufite;Hurufisch;;Hurufi;;;;;;;;;x
+tengri_pagan;Tengri;tengriste;Tengrisch;;Tengrista;;;;;;;;;x
+baltic_pagan;Romuva;romuvienne;Romuvaisch;;Romuvita;;;;;;;;;x
+GOD_JESUS;Jesus;Jésus;Jesus;;Jesús;;;;;;;;;x
+GOD_THOR;Thor;Thor;Thor;;Thor;;;;;;;;;x
+GOD_ODIN;Odin;Odin;Odin;;Odín;;;;;;;;;x
+GOD_TENGRI;Tengri;Tengri;Tengri;;Tengri;;;;;;;;;x
+GOD_ERLIK_KHAN;Erlik Khan;Erlik Khan;Erlik Khan;;Erlik Khan;;;;;;;;;x
+GOD_TUNG-AK;Tung-ak;Tung-ak;Tung-ak;;Tung-ak;;;;;;;;;x
+GOD_GABIJA;Gabija;Gabija;Gabija;;Gabija;;;;;;;;;x
+GOD_PERKUNAS;Perkunas;Perkunas;Perkunas;;Perkunas;;;;;;;;;x
+GOD_UKKO;Ukko;Ukko;Ukko;;Ukko;;;;;;;;;x
+GOD_PERKELE;Perkele;Perkele;Perkele;;Perkele;;;;;;;;;x
+GOD_JUMI;Jumi;Jumi;Jumi;;Jumi;;;;;;;;;x
+GOD_AHURA_MAZDA;Ahura Mazda;Ahura Mazda;Ahura Mazda;;Ahura Mazda;;;;;;;;;x
+TECH_MISSING;Falta Avanço Tecnológico;Progrès technologiques manquants;Fehlender technologischer Fortschritt;;Avance tecnológico pendiente;;;;;;;;;x
+NOT_BUILT;Não Construído;Non construit;Nicht gebaut;;Sin construir;;;;;;;;;x
+NO_BUILD_NOT_PLAYER;Você só pode construir em suas próprias Propriedades;Vous ne pouvez construire que dans vos propres propriétés;Ihr könnt nur in Euren eigenen Besitztümern bauen;;Solo puedes construir en tus propiedades.;;;;;;;;;x
+BUILDING_BUILD;Construir §Y$NAME$§!;Construire §Y$NAME$§!;§Y$NAME$§! bauen;;Construir '$NAME$';;;;;;;;;x
+BUILDING_UPGRADE;Melhorar para §Y$NAME$§!;Améliorer en §Y$NAME$§!;Verbessern zu: §Y$NAME$§!;;Actualizar a $NAME$;;;;;;;;;x
+MISSING_BUILDINGS;Faltam os seguintes edifícios exigidos:;Bâtiments prérequis suivants manquants : ;Die folgenden vorausgesetzten Gebäude fehlen:;;No se cumplen los siguientes requisitos de construcción:;;;;;;;;;x
+BASE_TROOP_SIZE;Tamanho Base da Tropa:;Taille des troupes de base : ;Truppenstärkebasis:;;Tamaño de la tropa base:;;;;;;;;;x
+OUTNUMBERED;Em Inferioridade Numérica;Sous-nombre;In der Unterzahl;;Superado en número;;;;;;;;;x
+WRONG_GOV_TYPE;§W(§RO titular tem o Tipo de Propriedade errado§W);§W(§RLe type de gouvernement du détenteur ne correspond pas au type de propriété§!);§W(§RHalter ist vom falschen Besitztumstyp§W);;§W(§REl propietario es de un tipo de asentamiento equivocado§W);;;;;;;;;x
+WRONG_GOV_TYPE_SHORT;Tipo de governo errado;Type de gouvernement inadéquat;Falscher Regierungstyp;;Tipo de gobierno equivocado;;;;;;;;;x
+TECHNOLOGY_NAME_LABEL;Nome da Tecnologia:;Nom de la technologie : ;Technologiename:;;Nombre de la tecnología:;;;;;;;;;x
+TECHNOLOGY_LEVEL_LABEL;Nível Mais Alto: (dom/rei/mun);Plus haut niveau : (dem/rel/wld);Höchste Stufe: (Dom/Rei/Wlt);;Nivel superior: (dem/rel/wld);;;;;;;;;x
+TECH_INC_FOCUS;E um aumento adicional de §Y$CHANCE$§W% para §Y$FOCUS$§W, por ser o foco deste grupo;Plus §Y$CHANCE$§W% de chance d'amélioration pour §Y$FOCUS$§W, s'agissant de la priorité de ce groupe;Und eine zusätzliche §Y$CHANCE$§W%-Erhöhung auf §Y$FOCUS$§W, da es als Fokus für diese Gruppe eingestellt ist;;Y un §Y$CHANCE$§W% de probabilidad adicional para §Y$FOCUS$§W, ya que es el área en que se centra este grupo.;;;;;;;;;x
+TECH_BOWS;Arcos;Arcs;Bögen;;Arcos;;;;;;;;;x
+TECH_BOWS_DESC;Arcos e Bestas aprimorados.;Arcs et arbalètes améliorés.;Verbesserte Bögen und Armbrüste.;;Arcos y ballestas mejorados.;;;;;;;;;x
+TECH_LIGHT_ARMOUR;Armadura Leve;Armure légère;Leichte Rüstung;;Armadura ligera;;;;;;;;;x
+TECH_LIGHT_ARMOUR_DESC;Armadura aprimorada para tropas de escaramuça.;Armure améliorée pour les troupes d'escarmouches.;Verbesserte Rüstung für Plänkler.;;Armadura mejorada para operaciones de escaramuza.;;;;;;;;;x
+TECH_HEAVY_ARMOUR;Armadura Pesada;Armure lourde;Schwere Rüstung;;Armadura pesada;;;;;;;;;x
+TECH_HEAVY_ARMOUR_DESC;Armadura aprimorada para infantaria pesada e cavaleiros.;Armure améliorée pour l'infanterie lourde et les chevaliers.;Verbesserte Rüstung für schwere Infanterie und Ritter.;;Armadura mejorada para infantería pesada y caballeros.;;;;;;;;;x
+TECH_INFANTRY_MELEE_WEAPONS;Armas Corpo a Corpo de Infantaria;Armes de l'Infanterie;Infanterie-Nahkampfwaffen;;Armas de combate cercano para infantería;;;;;;;;;x
+TECH_INFANTRY_MELEE_WEAPONS_DESC;Armamento aprimorado para infantaria leve, infantaria pesada e piqueiros.;Armement amélioré pour l'infanterie, l'infanterie lourde et les piquiers.;Verbesserte Bewaffnung für leichte Infanterie, schwere Infanterie und Spießträger;;Armamento mejorado para infantería ligera, infantería pesada y lanceros.;;;;;;;;;x
+TECH_CAVALRY_MELEE_WEAPONS;Armas Corpo a Corpo de Cavalaria;Armes de la cavalerie;Kavallerie-Nahkampfwaffen;;Armas de combate cercano para caballería;;;;;;;;;x
+TECH_CAVALRY_MELEE_WEAPONS_DESC;Armamento aprimorado para cavalaria leve e pesada;Armement amélioré pour la cavalerie légère et lourde;Verbesserte Bewaffnung für leichte und schwere Kavallerie;;Armamento mejorado para caballería ligera y pesada;;;;;;;;;x
+TECH_CASTLES;Fortificações Militares;Fortifications militaires;Befestigungsanlagen;;Fuertes militares;;;;;;;;;x
+TECH_CASTLES_DESC;Muralhas maiores e melhores para Propriedades do tipo Castelo.;Fortifications renforcées pour les châteaux.;Größere und bessere Mauern für Burgen.;;Muros para castillos más grandes y mejores.;;;;;;;;;x
+TECH_TACTICS;Táticas;Tactiques;Taktiken;;Tácticas;;;;;;;;;x
+TECH_TACTICS_DESC;Táticas melhores permitem vencer batalhas com menos perdas.;De meilleures tactiques permettent de limiter les pertes lors des batailles.;Bessere Taktiken führen zu geringeren Verlusten in der Schlacht.;;Mejorar las tácticas ayuda a ganar batallas con menos bajas.;;;;;;;;;x
+TECH_CASTLE_TAXES;Agricultura;Progrès agricoles;Ackerbau;;Agricultura;;;;;;;;;x
+TECH_CASTLE_TAXES_DESC;Métodos agrícolas aprimorados aumentam a renda das Propriedades do tipo Castelo.;De meilleures méthodes agricoles permettent de d'augmenter les revenus issus du château.;Verbesserte Ackerbaumethoden führen zu größeren Einkommen aus Burgen.;;Los métodos agrícolas mejorados dan más ingresos para los castillos.;;;;;;;;;x
+TECH_TEMPLE_TAXES;Impostos da Igreja;Impôt religieux;Kirchensteuern;;Impuestos de iglesia;;;;;;;;;x
+TECH_TEMPLE_TAXES_DESC;Pesquise novas formas de arrancar seus tributos do Clero local.;Examiner de nouveaux moyens pour percevoir votre dû auprès du clergé local.;Erkundet neue Möglichkeiten, Euren Anteil aus den örtlichen Kirchenmännern zu quetschen.;;Busca nuevas formas de sonsacar dinero al clero local.;;;;;;;;;x
+TECH_TEMPLE_CONSTRUCTION;Infraestrutura da Igreja;Infrastructure religieuse;Kirchen-Infrastruktur;;Infraestructura de iglesia;;;;;;;;;x
+TECH_TEMPLE_CONSTRUCTION_DESC;Edifícios aprimorados para Propriedades da Igreja.;Bâtiments des propriétés religieuses améliorés.;Verbesserte Gebäude für Kirchenbesitztümer;;Mejores edificios para las iglesias;;;;;;;;;x
+TECH_SPIRITUAL_ART;Arte Sacra;Art spirituel;Sakrale Kunst;;Arte espiritual;;;;;;;;;x
+TECH_SPIRITUAL_ART_DESC;Arte para glorificar a Fé.;Art visant à rendre gloire à la foi.;Kunst zum Ruhme des Glaubens.;;Arte para glorificar la Fe.;;;;;;;;;x
+TECH_RELIGION_FLEX;Flexibilidade Religiosa;Souplesse religieuse;Religiöse Flexibilität;;Tolerancia religiosa;;;;;;;;;x
+TECH_RELIGION_FLEX_DESC;Aceitação de pessoas de outra fé.;Acceptation des personnes issues d'une foi différente.;Akzeptanz von Menschen anderer Glaubensrichtungen.;;Aceptación de aquellos con distinta religión.;;;;;;;;;x
+TECH_FOCUS;Foco Tecnológico;Intérêt technologique;Tech-Fokus;;Enfoque tecnológico;;;;;;;;;x
+TECH_FOCUS_DESC;Estamos concentrando nossos esforços em §Y$TECH_NAME$§!, aumentando a chance de novas descobertas em §Y$CHANCE$%§!.;Nous concentrons nos efforts sur §Y$TECH_NAME$§!, pour augmenter nos chances de faire de nouvelles découvertes de §Y$CHANCE$%§!.;Wir konzentrieren unsere Anstrengungen auf §Y$TECH_NAME$§! und erhöhen damit die Chance auf neue Entdeckungen durch §Y$CHANCE$%§!.;;Estamos centrándonos en §Y$TECH_NAME$§!, lo que aumenta las probabilidades de descubrir algo nuevo en un §Y$CHANCE$%§!.;;;;;;;;;x
+TECH_SET_FOCUS;Definir Foco;Intérêt défini;Fokus einstellen;;Establecer enfoque;;;;;;;;;x
+TECH_SET_FOCUS_DESC;Define o foco de $GROUP$ neste avanço, aumentando a chance de novas descobertas em §Y$CHANCE$%§!;Définit l'intérêt $GROUP$ sur ces progrès, pour augmenter nos chances de faire de nouvelles découvertes de §Y$CHANCE$%§!;Stellt den $GROUP$-Fokus auf diesen Fortschritt, was die Chance auf neue Entdeckungen durch §Y$CHANCE$%§! erhöht;;Establece el enfoque de $GROUP$ en este avance, lo que aumenta las probabilidades de descubrir algo nuevo en un §Y$CHANCE$%§!.;;;;;;;;;x
+TECH_DESC_DEFAULT;Avanços §Ymédios§! e §Bmais altos§! em seu:;Affichage des progrès §Ymoyens§! et des §Bplus élevés§! de votre :;§YDurchschnittliche§! und §Bhöchste§! Fortschritte in Eurem/r:;;Mostrando los avances §Ymedios§! y §Bmás altos§! en tu:;;;;;;;;;x
+TECH_PROV_TT_DESC;Nome: §YNível§W ( % de chance de aumento / 10 anos );Nom : §YLevel§W ( % chances d'augmenter / 10 ans);Name: §YLevel§W ( % Chance auf Zuwachs / 10 Jahre );;Nombre: §YLevel§W ( % de probabilidad de aumento/10 años);;;;;;;;;x
+TECH_PROGRESS;Progresso até o próximo nível: §G$PROGRESS$%§!;Progression vers le niveau suivant : §G$PROGRESS$%§!;Fortschritt zur nächsten Stufe: §G$PROGRESS$%§!;;Progreso hasta nivel siguiente: §G$PROGRESS$%§!;;;;;;;;;x
+TECH_HIGHEST_AND_AVERAGE;Nível mais alto: §G$HIGHEST$§! ( média de §G$AVRG$§! );Plus haut niveau : §G$HIGHEST$§! ( §G$AVRG$§! moyen);Höchste Stufe: §G$HIGHEST$§! ( §G$AVRG$§! Durchschnitt );;Nivel superior: §G$HIGHEST$§! (medio: §G$AVRG$§!);;;;;;;;;x
+TECH_AVRG_INC_CHANCE;Chance média de aumento: §G$CHANCE$%§!;Chances d'amélioration moyennes : §G$CHANCE$%§!;Durchschnittliche Chance auf Zuwachs: §G$CHANCE$%§!;;Probabilidad media de aumento: §G$CHANCE$%§!;;;;;;;;;x
+TECH_DEMESNE;Domínio;Domaine;Domäne;;Heredad;;;;;;;;;x
+INDEPENDENT;Independente;Indépendant;Unabhängig;;Independiente;Indipendente;;;;;;;;x
+VASSAL_SUBJECT;Vassalo de $LORD$;Vassal de $LORD$;Vasall von $LORD$;;Vasallo de $LORD$;;;;;;;;;x
+CH_STEWARDSHIP_CHANGE;Administração $DIRECTION$ em $CHANGE$;Intendance $DIRECTION$ de $CHANGE$;Verwaltung $DIRECTION$ um $CHANGE$;;Administración: $DIRECTION$ en $CHANGE$;;;;;;;;;x
+CH_INTRIGUE_CHANGE;Intriga $DIRECTION$ em $CHANGE$;Intrigue $DIRECTION$ de $CHANGE$;Intrige $DIRECTION$ um $CHANGE$;;Intriga: $DIRECTION$ en $CHANGE$;;;;;;;;;x
+CH_DIPLOMACY_CHANGE;Diplomacia $DIRECTION$ em $CHANGE$;Diplomatie $DIRECTION$ de $CHANGE$;Diplomatie $DIRECTION$ um $CHANGE$;;Diplomacia: $DIRECTION$ en $CHANGE$;;;;;;;;;x
+CH_MARTIAL_CHANGE;Marcial $DIRECTION$ em $CHANGE$;Martial $DIRECTION$ de $CHANGE$;Kriegskunst $DIRECTION$ um $CHANGE$;;Marcial: $DIRECTION$ en $CHANGE$;;;;;;;;;x
+CH_LEARNING_CHANGE;Aprendizado $DIRECTION$ em $CHANGE$;Érudition $DIRECTION$ de $CHANGE$;Bildung $DIRECTION$ um $CHANGE$;;Aprendizaje: $DIRECTION$ en $CHANGE$;;;;;;;;;x
+CH_HEALTH_CHANGE;Saúde $DIRECTION$ em $CHANGE$;Santé $DIRECTION$ de $CHANGE$;Gesundheit $DIRECTION$ um $CHANGE$;;Salud: $DIRECTION$ en $CHANGE$;;;;;;;;;x
+CH_PRESTIGE_CHANGE;Prestígio $DIRECTION$ em $CHANGE$;Prestige $DIRECTION$ de $CHANGE$;Prestige $DIRECTION$ um $CHANGE$;;Prestigio: $DIRECTION$ en $CHANGE$;;;;;;;;;x
+CH_PIETY_CHANGE;[Player.Religion.GetPietyName] $DIRECTION$ em $CHANGE$;[Player.Religion.GetPietyName] $DIRECTION$ de $CHANGE$;[Player.Religion.GetPietyName] $DIRECTION$ um $CHANGE$;;[Player.Religion.GetPietyName]: $DIRECTION$ en $CHANGE$;;;;;;;;;x
+STAT_MARTIAL_DESC;A habilidade Marcial é importante para generais e também afeta o resultado das tarefas dadas ao Marechal.;La compétence martiale est importante pour les commandants et affecte également l'issue des missions confiées au maréchal.;Kriegskunst ist wichtig für Generäle und beeinflusst den Ausgang von Aufgaben für den Marschall.;;La habilidad Marcial es importante para los generales, y afecta al resultado de tareas encomendadas al mariscal.;;;;;;;;;x
+STAT_REALM_SIZE;Tamanho do Reino;Taille du royaume;Reichsgröße;;Tamaño del reino;;;;;;;;;x
+NEW_SETTLEMENT;Nova Propriedade;Nouvelle propriété;Neues Besitztum;;Nueva propiedad;;;;;;;;;x
+hold_grand_hunt;Fazer uma Grande Caçada;Participer à une grande partie de chasse;Auf eine Hofjagd gehen;;Únete a una gran cacería;;;;;;;;;x
+hold_grand_hunt_desc;Faça uma Grande Caçada com os melhores caçadores dos nossos domínios!;Participez à une grande partie de chasse avec les meilleurs chasseurs de nos domaines !;Mit den besten Jägern unserer Domänen auf eine Hofjagd gehen!;;¡Ve a una gran cacería con los mejores cazadores de nuestros dominios!;;;;;;;;;x
+CONFIRMBUILDTITLE;Confirmar construção;Confirmer la construction;Bau bestätigen;PotwierdŸ budowê.;Confirmar construcción.;Confermare la costruzione;Építés elfogadása.;Potvrdit stavbu.;;;;;;x
+CONFIRMBUILDTEXTLEDGER;Tem certeza de que deseja construir $BUILDING$ em $SETTLEMENT$?;Voulez-vous vraiment construire '$BUILDING$' à $SETTLEMENT$ ?;Möchtet Ihr wirklich $BUILDING$ in $SETTLEMENT$ bauen?;;¿Seguro que queréis construir un(a) $BUILDING$ en $SETTLEMENT$?;Sei certo di voler costruire: $BUILDING$ nella provincia di $SETTLEMENT$?;;;;;;;;x
+INCOMECONFISCATED;Confiscos;Confiscations;Beschlagnahmtes;;Confiscaciones;;;;;;;;;x
+INCOMESALARY;Salários;Salaires;Gehälter;;Salarios;;;;;;;;;x
+HERESY;Heresia;hérésie;Ketzerei;;Herejía;;;;;;;;;x
+CH_GUARDIAN;Educado por $WHERE$.;Éducation par $WHERE$.;Erzogen von $WHERE$.;;Educado por $WHERE$;;;;;;;;;x
+POPE_FOA;Vossa Santidade;Votre Sainteté;Eure Heiligkeit;;Su Santidad;;;;;;;;;x
+HIGH_CHIEF;Grande Chefe;Grand chef;Großhäuptling;;Alto mandatario;;;;;;;;;x
+HIGH_CHIEF_FOA;Grande Chefe;Grand chef;Großhäuptling;;Alto mandatario;;;;;;;;;x
+TRIBE_OF;Tribo de;Tribu de;Stamm der;;Tribu de;;;;;;;;;x
+ECUMENICAL_PATRIARCH;Patriarca Ecumênico;Patriarche oecuménique;Ökumenischer Patriarch;;Patriarca ecuménico;;;;;;;;;x
+ECUMENICAL_PATRIARCH_FOA;Vossa Santidade;Votre Sainteté;Eure Heiligkeit;;Su Santidad;;;;;;;;;x
+CALIPH;Califa;Calife;Kalif;;Califa;;;;;;;;;x
+CALIPH_FOA;Vossa Majestade Imperial;Votre Majesté Impériale;Eure Kaiserliche Majestät;;Su Real Majestad;;;;;;;;;x
+GRANDMASTER;Grão-Mestre;Grand maître;Großmeister;;Gran maestro;;;;;;;;;x
+GRANDMASTER_FOA;Vossa Excelência;Votre Excellence;Eure Exzellenz;;Su Excelencia;;;;;;;;;x
+HOCHMEISTER;Hochmeister;Hochmeister;Hochmeister;;Hochmeister;;;;;;;;;x
+HOCHMEISTER_FOA;Vossa Excelência;Votre Excellence;Eure Exzellenz;;Su Excelencia;;;;;;;;;x
+CAPTAIN;Capitão;Capitaine;Hauptmann;;Capitán;;;;;;;;;x
+CAPTAIN_FOA;Capitão;Capitaine;Hauptmann;;Capitán;;;;;;;;;x
+CONDOTTIERO;Condottiere;Condottiere;Condottiere;;Condotiero;;;;;;;;;x
+CONDOTTIERO_FOA;Condottiere;Condottiere;Condottiere;;Condotiero;;;;;;;;;x
+CRUSADE;Cruzada;Croisade;Kreuzzug;;Cruzada;;;;;;;;;x
+JIHAD;Jihad;Guerre djihadique;Dschihad;;Jihad;;;;;;;;;x
+HOLY_WAR;Guerra Santa;Guerre sainte;Heiliger Krieg;;Guerra Santa;;;;;;;;;x
+obj_become_chancellor_desc;[This.GetTitledFirstName] gostaria de tratar com dignitários estrangeiros na corte do seu suserano.;[This.Get_Le_TitledFirstName] aimerait traiter avec des dignitaires étrangers à la Cour de son seigneur lige.;[This.GetTitledFirstName] möchte am Hof [This.GetPossPronoun]es Lehnsherrn mit auswärtigen Würdenträgern verhandeln.;;A [This.GetTitledFirstName] le gustaría relacionarse con dignatarios extranjeros en la corte de su señor.;;;;;;;;;x
+obj_become_marshal_desc;[This.GetTitledFirstName] sonha em liderar tropas a serviço do seu suserano.;[This.Get_Le_TitledFirstName] rêve de mener des troupes au service de son seigneur lige.;[This.GetTitledFirstName] träumt davon, Truppen im Dienste [This.GetPossPronoun]es Lehnsherrn anzuführen.;;[This.GetTitledFirstName] sueña con dirigir tropas al servicio de su señor.;;;;;;;;;x
+obj_become_treasurer_desc;[This.GetTitledFirstName] acha que seria excelente como [This.GetTreasurerName].;[This.Get_Le_TitledFirstName] pense qu' [This.GetIlElle] serait un excellent intendant.;[This.GetTitledFirstName] glaubt, [This.GetSubjectPronoun] würde einen sehr guten [This.GetTreasurerName] abgeben.;;[This.GetTitledFirstName] piensa que [This.GetSubjectPronoun] podría ser un gran [Root.GetTreasurerName].;;;;;;;;;x
+obj_become_spymaster_desc;[This.GetTitledFirstName] adora intrigas e gostaria de usar suas habilidades de forma oficial.;[This.Get_Le_TitledFirstName] adore les intrigues et aimerait employer officiellement ses talents.;[This.GetTitledFirstName] liebt Intrigen und möchte [This.GetPossPronoun]e Fähigkeiten in der Praxis anwenden.;;A [This.GetTitledFirstName] le encanta la intriga y le gustaría usar sus habilidades profesionalmente.;;;;;;;;;x
+obj_become_spiritual_desc;[This.GetTitledFirstName] gostaria de aconselhar seu suserano em assuntos espirituais.;[This.Get_Le_TitledFirstName] aimerait conseiller son seigneur lige sur les questions religieuses.;[This.GetTitledFirstName] möchte [This.GetPossPronoun]en Lehnsherrn in spirituellen Dingen beraten.;;A [This.GetTitledFirstName] le gustaría asesorar a su señor en cuestiones espirituales.;;;;;;;;;x
+plot_kill_character_title;Matar [This.GetBestName];Tuer [This.GetBestName];[This.GetBestName] töten;;Matar a [This.GetBestName];;;;;;;;;x
+plot_kill_spouse_title;Ver a morte de [This.GetBestName];Éliminer [This.Get_only_le_Title][This.GetBestName];[This.GetBestName] töten lassen;;Hacer que [This.GetBestName] muera;;;;;;;;;x
+MISSION_MENU;Missões e Decisões;Missions et décisions;Missionen & Entscheidungen;;Misiones y decisiones;;;;;;;;;x
+EVENTHAPPENUS_SETUP;Quando um evento acontece conosco.;Lorsqu'un événement nous arrive.;Wenn uns ein Ereignis widerfährt.;;Cuando nos suceda un evento.;;;;;;;;;x
+EVENTHAPPENUS_HEADER;Nosso [GetMyChancellorName] informa;Notre [GetMyChancellorName] rapporte que;Unser [GetMyChancellorName] berichtet:;;Nuestro [GetMyChancellorName] informa;;;;;;;;;x
+EVENTHAPPENUS_2;aconteceu;nous est;widerfuhr;;en los que estamos;;;;;;;;;x
+EVENTHAPPENUS_3;conosco;arrivé;uns;;implicados;;;;;;;;;x
+EVENTHAPPENUS_LOG;Evento: $EVENT$ para o jogador.;Événement : $EVENT$ pour le joueur;Ereignis: $EVENT$ für Spieler.;Wydarzenie: $EVENT$ dla gracza.;Suceso: $EVENT$ para jugador.;Evento: $EVENT$ per il giocatore.;Esemény: $EVENT$ a játékosnál.;Událost: $EVENT$ pro hráèe.;;;;;;x
+EVENTHAPPENUS_BTN1;OK;OK;OK;OK;Aceptar;OK;Rendben;OK;;;;;;x
+EVENTHAPPENUS_BTN2;OK;OK;OK;OK;Aceptar;OK;Rendben;OK;;;;;;x
+DE_JURE;De Jure;de jure;De-jure;;De iure;;;;;;;;;x
+SUCCESSION;Sucessão;Succession;Nachfolge;;Sucesión;;;;;;;;;x
+NOMINATE_SUCCESSOR;Nomear;Désigner;Nominieren;;Designado;;;;;;;;;x
+COUNTY;Condado;(Comté);Gräfliche;;Condado;;;;;;;;;x
+DUCAL;Ducal;(Duché);Herzögliche;;Ducal;;;;;;;;;x
+ROYAL;Real;(Royaume);Königliche;;Real;;;;;;;;;x
+IMPERIAL;Imperial;(Empire);Kaiserliche;;Imperial;;;;;;;;;x
+CURRENT_LAWS;Leis;Lois en vigueur;Gesetze;;Leyes;;;;;;;;;x
+NOMINATED_BY;Nomeado por;Nommé(e) par;Nominiert von;;Designado por;;;;;;;;;x
+CHAR_IS_BUILDING_A_NEW;§Y[GetBestName]§! está construindo uma nova propriedade do tipo §Y$HOLDING$§!. Deve ficar pronta em §Y$DATE$§!.;§Y[GetBestName]§! établit une nouvelle propriété de type '§Y$HOLDING$§!', ce qui devrait se terminer le §Y$DATE$§!.;§Y[GetBestName]§! baut ein neues §Y$HOLDING$§! Besitztum. Es sollte am §Y$DATE$§! fertig sein.;;Nueva construcción de §Y[GetBestName]§!: §Y$HOLDING$§!. Debe finalizar el §Y$DATE$§!.;;;;;;;;;x
+BUILD_SETTLEMENT_TIME_DESC;Um(a) §Y$HOLDING$§! leva §Y$DAYS$§! dias para ser construído(a);Notre '§Y$HOLDING$§!' prendrait §Y$DAYS$§! jours;Ein §Y$HOLDING$§! braucht §Y$DAYS$§! Tage zum Bau;;§Y$HOLDING$§!: su construcción tarda §Y$DAYS$§!.;;;;;;;;;x
+BUILD_NEW_SETTLEMENT;Construir uma nova Propriedade;Établir une nouvelle propriété;Neues Besitztum bauen;;Construir una nueva propiedad;;;;;;;;;x

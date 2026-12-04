@@ -1,0 +1,400 @@
+HINTS_DISABLE_ALL_HINTS	Desativar Todas as Dicas
+HINTS_DISABLE_HINT	Desativar Dica
+NO_HEAD	Sem Líder
+MIL_NUM_ARMIES	$NUM$ Exércitos
+MIL_NUM_NAVIES	$NUM$ Frotas
+TITULAR	Titular
+TITULAR_TITLE	§YTítulo Titular§! (sem vassalos de jure)
+UNKNOWN_SUCCESSOR	Sucessor Desconhecido
+ENEMY_OCCUPATION	Ocupação Inimiga
+CANNOT_FIRE_YOUR_REGENT	Você não pode destituir seu Regente do cargo!
+FE_INTERESTING_CHARACTERS	Personagens Interessantes
+FE_CHARACTER	Personagem
+FE_PLAYERS	Jogadores
+FE_DIPLOMATIC_RELATIONS	Relações Diplomáticas:
+PAUSED_BY	§Y$PLAYER$§W pausou o jogo.
+LAG_PAUSE	$PLAYER$ está atrasado, pausando o jogo.
+LAG_DECREASE_SPEED	$PLAYER$ está atrasado, reduzindo a velocidade.
+CLICK_TO_APPOINT_LEADER	Clique para Nomear um Líder
+LEADER_APP_NEEDS_LAW	Os nobres de §Y$TITLE$§! são autônomos demais para aceitar ser substituídos como líderes.\n(A Autoridade da Coroa está baixa demais.)
+WRONG_GOVERNMENT_TYPE	§RTipo de Propriedade da Capital Errado!§!
+COMBAT_TACTICS_AVAILABLE	As seguintes táticas podem ser usadas por este flanco:
+COMBAT_DEFENDERS	Defensores
+COMBAT_ATTACKERS	Atacantes
+ALLIANCES	Alianças
+MARRYING_INTO_HOUSE	Casar-se com a §YCasa $HOUSE$§!: $PRESTIGE$
+MARRYING_PERSON_PRESTIGE	Casar-se com §Y$PERSON_DESC$§!: $PRESTIGE$
+RELATION_OF_A_TITLE	$RELATION$ de $TITLE$
+AUTO_BALANCE	Equilibrar unidade automaticamente
+SPANISH_SUPPORTED	Sim
+GERMAN_SUPPORTED	Sim
+FRENCH_SUPPORTED	Sim
+WAR_PLOT	§!(A trama de §Y$CHARACTER$§!)
+IMPASSABLE	§YIntransponível§!
+defenderbonus_farmlands	Terras Cultiváveis
+defenderbonus_desert	Deserto
+defenderbonus_mountain	Montanhas
+farmlands	Terras Cultiváveis
+coastal_desert	Oceano
+river_crossing	Travessia de rio
+strait_crossing	Travessia de estreito
+PART_OF_CONTINENT	Parte da região de §Y$NAME$§W.
+CANNOT_ACTUALLY_CALL	Não Pode Chamar à Guerra
+CANNOT_ACTUALLY_CALL_DESC_1	Como vassalo, você só pode chamar outros vassalos do mesmo reino.
+CANNOT_ACTUALLY_CALL_DESC_2	Você não pode chamar vassalos à guerra (a menos que tenham o mesmo suserano).
+DEJURE_LAW	§YLeis da Coroa $TITLE_ADJ$:§!
+ACTIVE_CROWN_LAWS_OF_TITLE	Leis da Coroa Ativas (§Y$TITLE$§!)
+AI_WILL_NOT_ACCEPT_OFFER	$CHAR$ não aceitará sua oferta
+LOGGER_MENU	Registro de Mensagens
+province_base_values	Base
+CANCEL_LAW_CHANGE	§YCancelar Mudança de Lei§!
+CANCEL_LAW_CHANGE_DELAYED	Abandone a tentativa de mudar esta lei, para poder tentar instituir outra.
+TITLE_KING_CREATION_PIETY_COST	Você precisa de §R$COST$§! de $PIETYNAME$ para criar um Reino.
+CANNOT_CANCEL_LAW_CHANGE	§RSomos obrigados a levar esta mudança de lei até o fim§!
+convert_to_liege_religion	Converter-se à Religião do Suserano
+convert_to_liege_religion_desc	Tenho certeza de que meu suserano ficaria satisfeito se tivéssemos a mesma fé...
+convert_to_liege_culture	Adotar a Cultura do Suserano
+convert_to_liege_culture_desc	Estou impressionado com a língua e os costumes do meu suserano. Gostaria de ser assim...
+title_regent	Regente
+title_prince_iranian	Shahzada
+title_prince_female_iranian	Shahdokht
+title_anthypatos	Anthypatos
+zealous	Zeloso
+zealous_desc	Este personagem arde em fervor religioso e não tolera hereges, infiéis ou pagãos.
+just	Justo
+just_desc	O personagem tem um senso de justiça bem desenvolvido, uma característica muito respeitada por vassalos e cortesãos.
+ugly	Feio
+ill	Doente
+homosexual	Homossexual
+cruel	Cruel
+TECHNOLOGY_LOWER_THAN	 menor que
+TECHNOLOGY_HIGHER_THAN	 pelo menos
+THE_YEAR_IS_BEFORE	O ano é anterior a
+THE_YEAR_IS_AFTER	O ano é posterior a
+HAVE_LESS_THAN	Tem menos de
+HAVE_MORE_THAN	Tem mais de
+ISNT_LUCKY	Não tem sorte
+IS_LUCKY	Tem sorte
+ATWAR	Em Guerra
+STABILITY_LESS_THAN	Estabilidade menor que
+STABILITY_MORE_THAN	Estabilidade de pelo menos
+WAR_EXHAUSTION_MORE_THAN	Cansaço de guerra maior que
+WAR_EXHAUSTION_LESS_THAN	Cansaço de guerra menor que
+TRIGGER_ALLY	Qualquer Aliado
+TRIGGER_OWNER	Dono da Província
+TRIGGER_CONTROLLER	Controlador
+TRIGGER_CAPITAL	Capital
+TRIGGER_EMPLOYER	Empregador
+TRIGGER_SPOUSE	Cônjuge
+TRIGGER_LOCATION	Local
+TRIGGER_THIS	Este
+ISNT_CAPITAL	NÃO é a capital
+IS_CAPITAL	é a capital
+DO_NOT_OWN	Não possui
+OWNS	Possui
+DO_NOT_CONTROL	Não controla
+CONTROLS	Controla
+THEN_NUMBER_OF_REVOLTS_ARE_LESS_THAN	O número de revoltas é menor que
+THEN_NUMBER_OF_REVOLTS_ARE_MORE_THAN	O número de revoltas é maior que
+THE_NUMBER_OF_REVOLT_FRACTION_IS_MORE_THAN	A fração de revolta é maior que
+THE_NUMBER_OF_REVOLT_FRACTION_IS_LESS_THAN	A fração de revolta é menor que
+HAVE_LESS_PORTS_THAN	Tem menos portos que
+HAVE_MORE_PORTS_THAN	Tem mais portos que
+HAVE_LESS_ALLIES_THAN	Tem menos aliados que
+HAVE_MORE_ALLIES_THAN	Tem mais aliados que
+HAVE_LESS_ROYAL_MARRIGES_THAN	Tem menos casamentos reais que
+HAVE_MORE_ROYAL_MARRIGES_THAN	Tem mais casamentos reais que
+HAVE_LESS_VASSALS_THAN	Tem menos vassalos que
+HAVE_MORE_VASSALS_THAN	Tem mais vassalos que
+HAVNT_CULTURE	Não tem a cultura
+IS_NOT_PRIMARY_CULTURE	NÃO é a cultura principal
+IS_PRIMARY_CULTURE	É a cultura principal
+IS_NOT_ACCEPTED_CULTURE	NÃO é cultura aceita
+IS_ACCEPTED_CULTURE	É cultura aceita
+HAVE_NOT_CULTURE_GROUP	Não tem o grupo cultural
+HAVE_LESS_RELIGIONS_THAN	Tem menos religiões que
+HAVE_MORE_RELIGIONS_THAN	Tem mais religiões que
+IS_NOT	NÃO é
+IS	É
+HAVE	Tem
+HAVE_NOT	Não tem
+EXISTS	 existe
+DOSNT_EXIST	 não existe
+HAVE_AT_LEAST_ONE_OWNED_NEIGHBORING_PROVINCE	Tem pelo menos um condado vizinho próprio
+HAVE_NO_OWNED_NEIGHBORING_PROVINCE	Não tem condados vizinhos próprios
+HAVE_AT_LEAST_ONE_EMPTY_NEIGHBORING_PROVINCE	Tem pelo menos um condado vizinho vazio
+HAVE_NO_EMPTY_NEIGHBORING_PROVINCE	Não tem condados vizinhos vazios
+HAVE_AT_LEAST_ONE_PROVINCE	Tem pelo menos um Condado
+HAVE_NO_PROVINCES	Não tem Condados
+HAVE_AT_LEAST_ONE_CHARACTER	Tem pelo menos um personagem
+HAVE_NO_CHARACTERS	Não tem personagem
+HAVE_NOT_SIEGE_IN	Não tem cerco em
+HAVE_SIEGE_IN	Tem cerco em
+HAVE_A_PORT_IN	Tem um porto em
+HAVE_NOT_A_PORT_IN	Não tem porto em
+HAVE_COUNTRY_FLAG	Tem a marca de país
+HAVE_NOT_COUNTRY_FLAG	Não tem a marca de país
+HAVE_PROVINCE_FLAG	Tem a Marca de Condado
+HAVE_NOT_PROVINCE_FLAG	Não tem a Marca de Condado
+IS_GREATER_THAN	 é maior que
+IS_EQUAL_OR_LESS_THAN	 é igual ou menor que
+DONT_HAVE_A_X_INY	Não tem §Y$X$§! em §Y$Y$§!
+HAVE_A_X_INY	Tem §Y$X$§! em §Y$Y$§!
+IS_NOT_ON_THE_CONTINENT	 NÃO está no continente
+IS_ON_THE_CONTINENT	 está no continente
+NEIGHBOR_PROVINCE_STARTS	Condado Vizinho
+EMPTY_NEIGHBOR_PROVINCE_STARTS	Condado vizinho vazio
+ANY_PROVINCE_STARTS	Qualquer Condado
+ANY_RIVAL_STARTS	Qualquer Rival
+ANY_FRIEND_STARTS	Qualquer Amigo
+ANY_CHILD_STARTS	Qualquer Filho
+PURE_REVOLT_RISK_LOWER_THAN	Risco de revolta puro menor que
+PURE_REVOLT_RISK_HIGHER_THAN	Risco de revolta puro maior que
+REVOLT_RISK_LOWER_THAN	Risco de revolta menor que
+REVOLT_RISK_HIGHER_THAN	Risco de revolta maior que
+HAVE_NOT_CASUS_BELLI_AGAINST	Não tem Casus Belli contra
+HAVE_CASUS_BELLI_AGAINST	Tem Casus Belli contra
+MONTHLY_INCOME_LESS_THAN	Renda mensal menor que
+MONTHLY_INCOME_GREATER_THAN	Renda mensal maior que
+IS_NOT_NEIGHBOUR_WITH	NÃO é vizinho de
+IS_NEIGHBOUR_WITH	É vizinho de
+HAVE_LESS_UNITS_IN_THAN	Tem menos unidades em $PROVINCE$ que
+HAVE_MORE_UNITS_IN_THAN	Tem mais unidades em $PROVINCE$ que
+HAVE_LESS_CAVALRY_THAN	Tem menos cavalaria que
+HAVE_MORE_CAVALRY_THAN	Tem mais cavalaria que
+HAVE_MORE_THAN_INFANTRY_IN	Tem mais de $UNITS$ de infantaria em $PROVINCE$
+HAVE_LESS_THAN_INFANTRY_IN	Tem menos de $UNITS$ de infantaria em $PROVINCE$
+IS_AT_PEACE_WITH	Está em paz com
+IS_AT_WAR_WITH	Está em guerra com
+HAVE_NO_UNITS_IN_BATTLE	Não tem unidades em batalha
+HAVE_UNITS_IN_BATTLE	Tem unidades em batalha
+HAVE_UNITS_IN_SIEGE	Tem unidades em cerco
+HAVE_NO_UNITS_IN_SIEGE	Não tem unidades em cerco
+HAVE_A_UNITS_WITH_A_LEADER	Tem uma unidade com líder
+HAVE_NO_UNITS_WITH_A_LEADER	Não tem unidades com líder
+HAS_FEWER_CHILDREN_THAN	Tem menos filhos que
+HAS_MORE_CHILDREN_THAN	Tem mais filhos que
+IS_NOT_OF_CULTURE	NÃO é da Cultura:
+IS_OF_CULTURE	É da Cultura:
+DOESNT_HAVE_ANY_FRIENDS	NÃO tem Amigos
+HAS_A_FRIEND	Tem amigos
+DOESNT_HAVE_ANY_RIVALS	NÃO tem Rivais
+HAS_A_RIVAL	Tem rivais
+HAS_LOWER_HEALTH_THAN	Tem Saúde menor que
+HAS_HIGHER_HEALTH_THAN	Tem Saúde maior que
+HAS_LOWER_FERTILITY_THAN	Tem Fertilidade menor que
+HAS_HIGHER_FERTILITY_THAN	Tem Fertilidade maior que
+HAS_LOWER_WEALTH_THAN	NÃO tem Fortuna de pelo menos
+HAS_HIGHER_WEALTH_THAN	Tem Fortuna Pessoal de pelo menos
+IS_NOT_A_RIVAL_OF	NÃO é Rival de
+IS_A_RIVAL_OF	É Rival de
+IS_NOT_A_FRIEND_OF	NÃO é Amigo de
+IS_A_FRIEND_OF	É Amigo de
+HAS_LESS_RIVALS_THAN	Tem menos Rivais que
+HAS_MORE_RIVALS_THAN	Número de Rivais de pelo menos
+HAS_LESS_FRIENDS_THAN	Tem menos amigos que
+HAS_MORE_FRIENDS_THAN	Número de amigos de pelo menos
+IS_FEMALE	É mulher
+IS_NOT_COMMANDER	NÃO é Comandante
+IS_COMMANDER	É Comandante
+IS_NOT_RULER	NÃO é Governante
+IS_RULER	É Governante
+IS_NOT_MARRIED	NÃO é casado
+HAS_LESS_TRAITS_THAN	Tem menos Características que
+HAS_MORE_TRAITS_THAN	Tem mais Características que
+IS_NOT_RUNNING	NÃO está em execução
+IS_RUNNING	Está em execução
+IS_PLAYER_CONTROLLED	É controlado pelo jogador
+IS_AI_CONTROLLED	É controlado pela IA
+DIFFICULTY_LESS_THAN	A dificuldade é menor que
+DIFFICULTY_GREATER_THAN	A dificuldade é maior que
+IS_PRISONER	É Prisioneiro
+IS_NOT_AN_ENVOY	NÃO é emissário
+IS_AN_ENVOY	É emissário
+HAVE_CHARACTER_FLAG	Tem a marca de personagem
+HAVE_NOT_CHARACTER_FLAG	NÃO tem a marca de personagem
+CHECKING	Verificando
+CONTROLLED_BY	controlado por
+NOT_CONTROLLED_BY	não controlado por
+ITS_OWNER	seu dono
+HAVE_A_NAVY_SMALLER_THAN	Tem marinha menor que
+HAVE_A_NAVY_LARGER_THAN	Tem marinha de pelo menos
+HAVE_A_ARMY_SMALLER_THAN	Tem exército menor que
+HAVE_A_ARMY_LARGER_THAN	Tem exército de pelo menos
+IS_NOT_LOCATED_IN	NÃO está em
+IS_LOCATED_IN	está em
+ISNT_PRETENDER	NÃO é pretendente
+IS_PRETENDER	É pretendente
+IS_BASTARD	Nasceu bastardo
+ISNT_BASTARD	NÃO nasceu bastardo
+THE_MONTH_IS_BEFORE	O mês é anterior a
+THE_MONTH_IS_AFTER	O mês é igual ou posterior a
+IS_NOT_GENERAL	NÃO é general
+IS_GENERAL	É general
+IS_NOT_ADMIRAL	NÃO é almirante
+IS_ADMIRAL	É almirante
+HAD_TITLE_LESS_THAN	É $TITLE$ há menos de $DAYS$ dias
+HAD_TITLE_MORE_THAN	É $TITLE$ há mais de $DAYS$ dias
+DOES_NOT_HAVE_TITLE	NÃO é
+HAS_TITLE	É
+ISNT_COURTIER	NÃO é Conselheiro
+IS_COURTIER	É Conselheiro
+HAS_COMPLETED_OBJECTIVE	Cumpriu a Ambição
+DOES_NOT_HAVE_LAW	NÃO tem a Lei
+HAVE_N0T_ALLIANCE_WITH	Não é aliado de
+HAVE_ALLIANCE_WITH	É aliado de
+HAVE_LESS_REGS_THAN	Tem menos coortes que
+HAVE_MORE_REGS_THAN	Tem mais coortes que
+HAVE_LESS_SHIPS_THAN	Tem menos navios que
+HAVE_MORE_SHIPS_THAN	Tem mais navios que
+ANY_SIBLING_STARTS	Qualquer irmão
+ANY_DYNASTY_MEMBER_STARTS	Qualquer membro da Dinastia
+ANY_INDEP_RULER_STARTS	Qualquer governante independente
+ANY_PLAYABLE_RULER_STARTS	Qualquer governante jogável
+ANY_CURRENT_ENEMY_STARTS	Qualquer inimigo de guerra
+IS_NOT_BANISHED	NÃO está exilado
+IS_BANISHED	Está exilado
+IS_ALIVE	Está Vivo
+TRIGGER_CURRENT_HEIR_SCOPE	Herdeiro Atual
+TRIGGER_PREFERRED_HEIR_SCOPE	Herdeiro Preferido
+IS_NOT_CURRENT_HEIR	NÃO é o herdeiro atual
+IS_CURRENT_HEIR	É o herdeiro atual
+IS_CURRENT_HEIR_TO	É o herdeiro atual de §Y[GetFullName]§!
+RIVAL_COUNTRY_STARTS	Qualquer País Rival
+THREAT_COUNTRY_STARTS	Qualquer País Ameaçador
+IS_NOT_RIVAL_WITH	NÃO é rival de
+IS_RIVAL_WITH	É rival de
+IS_THREAT1	Vê
+IS_THREAT2	como ameaça.
+IS_NOT_THREAT1	NÃO vê
+IS_NOT_THREAT2	como ameaça.
+IS_NOT_FROM_RULER_FAMILY	NÃO é da dinastia governante
+IS_FROM_RULER_FAMILY	É da dinastia governante
+HAS_LOWER_PRESTIGE_THAN	Tem Prestígio menor que
+HAS_HIGHER_PRESTIGE_THAN	Tem Prestígio de pelo menos
+ISNT_FEUDAL	O governo NÃO é Feudal
+IS_FEUDAL	O governo é Feudal
+ISNT_THEOCRACY	O governo NÃO é Teocracia
+IS_THEOCRACY	O governo é Teocracia
+ISNT_REPUBLIC	O governo NÃO é República
+IS_REPUBLIC	O governo é República
+TRIGGER_HOST	Anfitrião
+TRIGGER_RELIGION_HEAD	Líder Religioso
+TRIGGER_PLOT_TARGET_CHAR	Personagem Alvo da Trama
+TRIGGER_PLOT_TARGET_TITLE	Título Alvo da Trama
+TRIGGER_GUARDIAN	Tutor
+TRIGGER_NEW_CHAR	Novo Personagem
+ISNT_STATE_RELIGION	Tem religião diferente da do Suserano
+IS_STATE_RELIGION	Tem a mesma religião do Suserano
+ALWAYS	Sempre
+CANNOT_HOLD_TITLE	Não pode ter o título
+CAN_HOLD_TITLE	Pode ter o título
+IS_NOT_LAND	NÃO é Terra
+IS_LAND	É Terra
+HAS_LOWER_MARTIAL_THAN	Marcial menor que
+HAS_HIGHER_MARTIAL_THAN	Marcial de pelo menos
+HAS_LOWER_REALM_MARTIAL_THAN	Marcial do Estado menor que
+HAS_HIGHER_REALM_MARTIAL_THAN	Marcial do Estado de pelo menos
+HAS_LOWER_DIPLOMACY_THAN	Diplomacia menor que
+HAS_HIGHER_DIPLOMACY_THAN	Diplomacia de pelo menos
+HAS_LOWER_REALM_DIPLOMACY_THAN	Diplomacia do Estado menor que
+HAS_HIGHER_REALM_DIPLOMACY_THAN	Diplomacia do Estado de pelo menos
+HAS_LOWER_STEWARDSHIP_THAN	Administração menor que
+HAS_HIGHER_STEWARDSHIP_THAN	Administração de pelo menos
+HAS_LOWER_REALM_STEWARDSHIP_THAN	Administração do Estado menor que
+HAS_HIGHER_REALM_STEWARDSHIP_THAN	Administração do Estado de pelo menos
+HAS_LOWER_INTRIGUE_THAN	Intriga menor que
+HAS_HIGHER_INTRIGUE_THAN	Intriga de pelo menos
+HAS_LOWER_REALM_INTRIGUE_THAN	Intriga do Estado menor que
+HAS_HIGHER_REALM_INTRIGUE_THAN	Intriga do Estado de pelo menos
+HAS_LOWER_LEARNING_THAN	Aprendizado menor que
+HAS_HIGHER_LEARNING_THAN	Aprendizado de pelo menos
+HAS_LOWER_REALM_LEARNING_THAN	Aprendizado do Estado menor que
+HAS_HIGHER_REALM_LEARNING_THAN	Aprendizado do Estado de pelo menos
+NOT_SAME_FAMILY_AS	Dinastia diferente de $DYNASTY|Y$
+SAME_FAMILY_AS	Mesma dinastia que $DYNASTY|Y$
+IS_WEALTHIER_THAN_RULER	É mais rico que o Suserano
+IS_NOT_WEALTHIER_THAN_RULER	NÃO é mais rico que o Suserano
+HAVE_NO_OWNER	Não pertence a ninguém
+HAVE_OWNER	Pertence a alguém
+IS_ROOT	É ROOT
+IS_PREV	É PREV
+IS_FROM	É FROM
+IS_NOT_INDEPENDENT	NÃO é governante independente
+IS_INDEPENDENT	É Governante Independente
+DOES_NOT_HAVE_LANDED_TITLE	NÃO é $RULERTITLE$ de $TITLE$
+HAS_LANDED_TITLE	É $RULERTITLE$ de $TITLE$
+OPINION_LOWER_THAN	Opinião menor que
+OPINION_AT_LEAST	Opinião de pelo menos
+NUM_PERS_TRAITS_FEWER_THAN	Menos Características de Personalidade que
+NUM_PERS_TRAITS_AT_LEAST	Características de Personalidade de pelo menos
+NUM_CON_TRAITS_FEWER_THAN	Menos Características Congênitas que
+NUM_CON_TRAITS_AT_LEAST	Características Congênitas de pelo menos
+NUM_LIFE_TRAITS_FEWER_THAN	Menos Características de Estilo de Vida que
+NUM_LIFE_TRAITS_AT_LEAST	Características de Estilo de Vida de pelo menos
+NUM_HEALTH_TRAITS_FEWER_THAN	Menos Características de Saúde que
+NUM_HEALTH_TRAITS_AT_LEAST	Características de Saúde de pelo menos
+NUM_TRAITS_FEWER_THAN	Menos Características que
+NUM_TRAITS_AT_LEAST	Características de pelo menos
+DOES_NOT_HAVE_CLAIM	NÃO tem Reivindicação sobre $TITLE$
+HAS_CLAIM	Tem Reivindicação sobre $TITLE$
+NOT_CLAIMED_BY	NÃO é Reivindicado por §Y[GetBestName]§!
+CLAIMED_BY	Reivindicado por §Y[GetBestName]§!
+IS_NOT_HOLDER	NÃO é titular:
+IS_HOLDER	É titular:
+TITLE_TIER_IS	A Hierarquia do Título é
+TITLE_TIER_IS_NOT	A Hierarquia do Título NÃO é
+TRIGGER_REGENT	Regente
+TRIGGER_TOP_LIEGE	Suserano Supremo
+TRIGGER_COUNTRY	Terra
+IS_NOT_DE_FACTO_LIEGE	NÃO é suserano de fato
+IS_DE_JURE_LIEGE	É suserano de jure
+IS_PRIMARY_HOLDER_TITLE	É o título principal do titular
+WOULD_NOT_BE_HEIR_UNDER	NÃO seria o Herdeiro sob
+WOULD_BE_HEIR_UNDER	Seria o Herdeiro sob
+IS_NOT_OVERLORD_OF	NÃO é senhor de §Y[GetBestName]§!
+IS_OVERLORD_OF	É senhor de §Y[GetBestName]§!
+IS_NOT_VASSAL_OF	NÃO é vassalo de §Y[GetBestName]§!
+IS_VASSAL_OF	É vassalo de §Y[GetBestName]§!
+ISNT_PRIMARY_TYPE_TITLE	Não pode ser mantido como título secundário
+IS_PRIMARY_TYPE_TITLE	Pode ser mantido como título secundário
+ISNT_LANDLESS_TYPE_TITLE	Não pode existir sem propriedades
+IS_LANDLESS_TYPE_TITLE	Pode existir sem propriedades
+IS_NOT_MOTHER_OF	NÃO é Mãe de §Y[GetBestName]§!
+IS_MOTHER_OF	É Mãe de §Y[GetBestName]§!
+IS_NOT_FATHER_OF	NÃO é Pai de §Y[GetBestName]§!
+IS_FATHER_OF	É Pai de §Y[GetBestName]§!
+IS_NOT_GUARDIAN_OF	NÃO é Tutor de §Y[GetBestName]§!
+IS_GUARDIAN_OF	É Tutor de §Y[GetBestName]§!
+IS_NOT_LIEGE_OF	NÃO é Suserano de §Y[GetBestName]§!
+IS_LIEGE_OF	É Suserano de §Y[GetBestName]§!
+IS_CHILD_OF	É Filho de §Y[GetBestName]§!
+DOESNT_CONTROL_RELIGION	NÃO controla uma Religião
+CONTROLS_RELIGION	Controla uma Religião
+TITLE_IS_NOT	O título NÃO é
+TITLE_IS	O título é
+CANNOT_CALL_CRUSADE	Não Pode Convocar uma Guerra Santa
+CAN_CALL_CRUSADE	Pode Convocar uma Guerra Santa
+TRIGGER_COUNTY	Condado
+TRIGGER_DUCHY	Ducado
+TRIGGER_KINGDOM	Reino
+HAS_MISSION	Tem a Missão
+PHASE_IS_NOT	A fase do combate NÃO é
+PHASE_IS	A fase do combate é
+RETREATING_IS_NOT	NÃO está em retirada
+RETREATING_IS	Está em retirada
+TACTIC_IS_NOT	A tática de combate NÃO é
+TACTIC_IS	A tática de combate é
+COMBAT_DAYS_LESS_THAN	O combate durou menos de §Y$DAYS$§! dias
+COMBAT_DAY_AT_LEAST	O combate durou pelo menos §Y$DAYS$§! dias
+TROOP_LESS_THAN	O flanco tem menos de §Y$PERCENT$% $TROOP$§!
+TROOP_AT_LEAST	O flanco tem pelo menos §Y$PERCENT$% $TROOP$§!
+LIGHT_TROOPS	de tropas leves
+HEAVY_TROOPS	de tropas pesadas
+ATTACKING_IS_NOT	NÃO é atacante
+ATTACKING_IS	É atacante
+IS_NOT_LEADING_ARMY	NÃO está liderando um exército
+IS_LEADING_ARMY	Está liderando um exército
+IS_NOT_LEADING_FLANK	NÃO está liderando um flanco
+IS_LEADING_FLANK	Está liderando um flanco
+IS_PLAYABLE	É jogável

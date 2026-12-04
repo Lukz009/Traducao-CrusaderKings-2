@@ -1,0 +1,50 @@
+AIREASON_TOO_OLD	§Y[GetTitledFirstName]§! já passou da idade fértil
+AIREASON_OPINION	Opinião sobre §Y[GetTitledFirstName]§!
+AIREASON_SKILLS	Habilidades de §Y[GetTitledFirstName]§!
+AIREASON_REALPOLITIK	Interesses Políticos
+AIREASON_REALPOLITIK_VS	Interesses Políticos vs. §Y[GetTitledFirstName]§!
+AIREASON_WRONG_RELIGION	Religião Falsa
+AIREASON_WRONG_CULTURE	Cultura Estrangeira
+AIREASON_TOO_WEAK	Mais fraco que eu
+AIREASON_WEAKNESS	Falta de Poder
+AIREASON_STRENGTH	Poder
+AIREASON_IS_RULER	É um Governante
+AIREASON_NOT_DE_JURE_LIEGE	Não é meu Suserano de jure
+AIREASON_CANNOT_AFFORD	Não Pode Pagar
+AIREASON_NO_INTEREST_IN_CHAR	Sem interesse em §Y[GetTitledFirstName]§!
+AIREASON_SAME_DYNASTY_AS_TARGET	Mesma Dinastia que §Y[GetTitledFirstName]§!
+AIREASON_TOO_CLOSE_FOR_SUCC_MARR	§Y[GetTitledFirstName]§! está alto demais na linha de sucessão
+AIREASON_SUCC_LOWLY_RANK	§Y[GetTitledFirstName]§! tem posição baixa demais para um casamento comum
+AIREASON_NOT_A_SUCCESSION_MARRIAGE	§Y[GetTitledFirstName]§! preferiria um casamento matrilinear
+AIREASON_POWER_TO_PRESS_CLAIMS	§Y[GetTitledFirstName]§! tem poder para fazer valer minhas reivindicações
+AIREASON_UNABLE_PRESS_CLAIMS	§Y[GetTitledFirstName]§! não pode fazer valer minhas reivindicações
+AIREASON_REBELLIOUS	Rebelde
+AIREASON_AGE_FACTOR	Idade de §Y[GetTitledFirstName]§!
+AIREASON_IS_MY_LIEGE	§Y[GetTitledFirstName]§! é meu Suserano
+AIREASON_PRESTIGE_EFFECTS	Efeitos do Prestígio
+AIREASON_WANTS_FREEDOM	Deseja Liberdade
+AIREASON_CLOSE_RELATIVE	§Y[GetTitledFirstName]§! é Parente Próximo
+AIREASON_DARE_NOT_REFUSE	Não ousa recusar
+AIREASON_CONFLICTING_INTERESTS	Interesses Conflitantes
+AIREASON_SAME_REALM	Mesmo Reino
+AIREASON_GREED	Ganância
+AIREASON_LAND_IS_GOOD	Terras São Valiosas
+AIREASON_FEAR	Medo de §Y[GetTitledFirstName]§!
+AIREASON_GOLD_IS_GOOD	Ouro é Valioso
+AIREASON_CONSANGUINITY	Consanguinidade
+AIREASON_TOO_YOUNG	§Y[GetTitledFirstName]§! é jovem demais
+AIREASON_GOT_MORE_ADVANCED_PLOT	Já lidera uma Trama semelhante
+AIREASON_GOT_SAME_PLOT	Tem a mesma Trama
+AIREASON_BACKING_SIMILAR_PLOT	Já apoia uma Trama semelhante
+AIREASON_LIEGE_REALM_ATTACKED	Reino sob Ataque Estrangeiro
+AIREASON_FIGHTING_WAR	Ocupado em Guerra
+AIREASON_WARY_OF_FOREIGN_INTERVENTION	Receio de Intervenção Estrangeira
+AIREASON_AGE_POWER_DIFFERENCE	Idade vs. Poder do Pretendente
+AIREASON_WE_LIKE_ENEMY_BETTER	Gostamos demais dos seus inimigos
+AIREASON_WE_LIKE_YOU_BETTER	Gostamos mais de você do que dos seus inimigos
+AIREASON_BASE_RELUCTANCE	Relutância Base
+AIREASON_SMALL_TIER_DIFF	Pouca diferença de Hierarquia
+AIREASON_NOT_NEIGHBOR	Reino Distante
+AIREASON_INFERTILE	Pouca chance de ter Filhos
+alert_casus_belli_will_expire_instant	§YCasus Belli temporário contra:§!
+alert_casus_belli_will_expire_delayed	$LIST$.

@@ -1,0 +1,10871 @@
+# Relatório de validação CK2
+
+Arquivos: 00_traducao_lotes.csv, 01_menus_e_configs.csv, 02_interface_geral.csv, 03_sociedade_e_geopolitica.csv, 04_sistemas_e_mescelanea.csv  
+Comparação com o inglês do jogo: sim  
+Entradas verificadas: 16212
+
+| Gravidade | Categoria | Qtd |
+|---|---|---|
+| ERRO | Chave duplicada com textos DIFERENTES (o jogo usa só a primeira) | 108 |
+| ERRO | Chave não existe no jogo — provavelmente corrompida (a linha não tem efeito) | 42 |
+| ERRO | palavra colada a "Como" (substituição "as a"→"Como") | 27 |
+| ERRO | Colunas a mais — provável ";" dentro do texto (o jogo corta o texto ali) | 20 |
+| ERRO | palavra quebrada pela substituição "and"→"e" (ex.: grande→gree) | 18 |
+| ERRO | Variáveis/comandos diferentes do inglês | 11 |
+| ERRO | Espaço na chave (chave grudada no texto ou espaço extra) | 9 |
+| ERRO | Acentos corrompidos (texto UTF-8 colado em arquivo cp1252: "Ã§", "Ã£"…) | 4 |
+| ERRO | Comando [..] traduzido ou com espaço (deve ficar igual ao inglês) | 3 |
+| ERRO | "Você" com maiúscula no meio da frase | 2 |
+| ERRO | Código de cor incompleto (§ sem letra/!) | 2 |
+| ERRO | Duas entradas coladas na mesma linha (falta quebra de linha) | 1 |
+| ERRO | Texto PT vazio | 1 |
+| ERRO | Número ímpar de "$" (variável $X$ quebrada) | 1 |
+| AVISO | Outro arquivo do mod define esta chave antes (o texto dele é que aparece) | 161 |
+| AVISO | Texto idêntico ao inglês (não traduzido) | 125 |
+| AVISO | Chave não existe no jogo (sem efeito, a menos que seja chave nova do mod) | 76 |
+| AVISO | Só pronomes do inglês diferentes (normal em PT se a frase ficou correta) | 73 |
+| AVISO | Quantidade de códigos de cor § diferente do inglês | 46 |
+| AVISO | Linha não termina em "x" | 10 |
+| AVISO | Quantidade de \n diferente do inglês | 7 |
+| AVISO | Código de cor desconhecido | 2 |
+| INFO | Nome igual ao inglês (normal para nomes próprios; confira se há forma em PT) | 9550 |
+| INFO | Chave duplicada com o mesmo texto (pode apagar as extras) | 154 |
+| INFO | Texto curto muito maior que o inglês (pode não caber na interface) | 113 |
+| INFO | Menos de 15 colunas (o jogo aceita, mas foge do padrão) | 103 |
+| INFO | Espaço no fim do texto | 25 |
+| INFO | Chaves que só diferem em maiúsculas/minúsculas | 25 |
+| INFO | Espaço duplo | 20 |
+| INFO | Ponto duplo ".." | 4 |
+
+## [ERRO] Chave duplicada com textos DIFERENTES (o jogo usa só a primeira) — 108
+
+- `00_traducao_lotes.csv:447` **alan** — 00_traducao_lotes.csv:447 | 03_sociedade_e_geopolitica.csv:564  → vale 00_traducao_lotes.csv:447
+- `00_traducao_lotes.csv:448` **pecheneg** — 00_traducao_lotes.csv:448 | 03_sociedade_e_geopolitica.csv:579  → vale 00_traducao_lotes.csv:448
+- `00_traducao_lotes.csv:486` **DYNATREE_EXPAND** — 00_traducao_lotes.csv:486 | 02_interface_geral.csv:1795  → vale 00_traducao_lotes.csv:486
+- `00_traducao_lotes.csv:691` **FE_BOOKEDMARKED** — 00_traducao_lotes.csv:691 | 01_menus_e_configs.csv:20  → vale 00_traducao_lotes.csv:691
+- `00_traducao_lotes.csv:1166` **city_contract_3** — 00_traducao_lotes.csv:1166 | 02_interface_geral.csv:171  → vale 00_traducao_lotes.csv:1166
+- `00_traducao_lotes.csv:1430` **claimant_vs_holder** — 00_traducao_lotes.csv:1430 | 02_interface_geral.csv:531  → vale 00_traducao_lotes.csv:1430
+- `00_traducao_lotes.csv:2245` **SM_GAMMA** — 00_traducao_lotes.csv:2245 | 01_menus_e_configs.csv:109  → vale 00_traducao_lotes.csv:2245
+- `00_traducao_lotes.csv:2989` **PLOT** — 00_traducao_lotes.csv:2989 | 02_interface_geral.csv:1130  → vale 00_traducao_lotes.csv:2989
+- `00_traducao_lotes.csv:3040` **nick_the_ironside** — 00_traducao_lotes.csv:3040 | 04_sistemas_e_mescelanea.csv:8990  → vale 00_traducao_lotes.csv:3040
+- `00_traducao_lotes.csv:3070` **REL_WARD** — 00_traducao_lotes.csv:3070 | 02_interface_geral.csv:1378  → vale 00_traducao_lotes.csv:3070
+- `00_traducao_lotes.csv:3105` **PLOT_BACKERS** — 00_traducao_lotes.csv:3105 | 02_interface_geral.csv:1128  → vale 00_traducao_lotes.csv:3105
+- `00_traducao_lotes.csv:3107` **PLOTS_PLOT** — 00_traducao_lotes.csv:3107 | 02_interface_geral.csv:1131  → vale 00_traducao_lotes.csv:3107
+- `00_traducao_lotes.csv:3108` **PLOTS_TARGET** — 00_traducao_lotes.csv:3108 | 02_interface_geral.csv:1132  → vale 00_traducao_lotes.csv:3108
+- `00_traducao_lotes.csv:3109` **PLOTS_BACKERS** — 00_traducao_lotes.csv:3109 | 02_interface_geral.csv:1129  → vale 00_traducao_lotes.csv:3109
+- `00_traducao_lotes.csv:3220` **CHAR_SETTLEMENTS** — 00_traducao_lotes.csv:3220 | 02_interface_geral.csv:1804  → vale 00_traducao_lotes.csv:3220
+- `01_menus_e_configs.csv:316` **LOADING_TIP_0** — 01_menus_e_configs.csv:316 | 01_menus_e_configs.csv:326  → vale 01_menus_e_configs.csv:316
+- `01_menus_e_configs.csv:319` **LOADING_TIP_15** — 01_menus_e_configs.csv:319 | 01_menus_e_configs.csv:339  → vale 01_menus_e_configs.csv:319
+- `01_menus_e_configs.csv:321` **LOADING_TIP_21** — 01_menus_e_configs.csv:321 | 01_menus_e_configs.csv:344  → vale 01_menus_e_configs.csv:321
+- `01_menus_e_configs.csv:322` **LOADING_TIP_16** — 01_menus_e_configs.csv:322 | 01_menus_e_configs.csv:340  → vale 01_menus_e_configs.csv:322
+- `01_menus_e_configs.csv:323` **LOADING_TIP_17** — 01_menus_e_configs.csv:323 | 01_menus_e_configs.csv:341  → vale 01_menus_e_configs.csv:323
+- `01_menus_e_configs.csv:324` **LOADING_TIP_18** — 01_menus_e_configs.csv:324 | 01_menus_e_configs.csv:342  → vale 01_menus_e_configs.csv:324
+- `01_menus_e_configs.csv:325` **LOADING_TIP_20** — 01_menus_e_configs.csv:325 | 01_menus_e_configs.csv:343  → vale 01_menus_e_configs.csv:325
+- `01_menus_e_configs.csv:408` **MATCHMAKING_SERVERS_SEARCHING** — 01_menus_e_configs.csv:408 | 01_menus_e_configs.csv:435  → vale 01_menus_e_configs.csv:408
+- `02_interface_geral.csv:18` **STAT_DEMESNE_SIZE** — 02_interface_geral.csv:18 | 02_interface_geral.csv:20 | 04_sistemas_e_mescelanea.csv:6  → vale 02_interface_geral.csv:18
+- `02_interface_geral.csv:49` **MAPMODE_DUCHIES_DESC** — 02_interface_geral.csv:49 | 02_interface_geral.csv:73  → vale 02_interface_geral.csv:49
+- `02_interface_geral.csv:51` **MAPMODE_KINGDOMS_DESC** — 02_interface_geral.csv:51 | 02_interface_geral.csv:74  → vale 02_interface_geral.csv:51
+- `02_interface_geral.csv:132` **REL_LIEGE** — 02_interface_geral.csv:132 | 02_interface_geral.csv:1379  → vale 02_interface_geral.csv:132
+- `02_interface_geral.csv:159` **city_kingdom_of** — 02_interface_geral.csv:159 | 03_sociedade_e_geopolitica.csv:198  → vale 02_interface_geral.csv:159
+- `02_interface_geral.csv:161` **city_county_of** — 02_interface_geral.csv:161 | 03_sociedade_e_geopolitica.csv:200  → vale 02_interface_geral.csv:161
+- `02_interface_geral.csv:237` **crown_authority_1** — 02_interface_geral.csv:237 | 02_interface_geral.csv:519  → vale 02_interface_geral.csv:237
+- `02_interface_geral.csv:254` **investiture_law_1** — 02_interface_geral.csv:254 | 02_interface_geral.csv:521  → vale 02_interface_geral.csv:254
+- `02_interface_geral.csv:283` **temple_county_of_christian** — 02_interface_geral.csv:283 | 03_sociedade_e_geopolitica.csv:211  → vale 02_interface_geral.csv:283
+- `02_interface_geral.csv:284` **temple_county_of_muslim** — 02_interface_geral.csv:284 | 03_sociedade_e_geopolitica.csv:212  → vale 02_interface_geral.csv:284
+- `02_interface_geral.csv:320` **cynical** — 02_interface_geral.csv:320 | 03_sociedade_e_geopolitica.csv:390  → vale 02_interface_geral.csv:320
+- `02_interface_geral.csv:358` **alert_available_minor_title_instant** — 02_interface_geral.csv:358 | 02_interface_geral.csv:541  → vale 02_interface_geral.csv:358
+- `02_interface_geral.csv:374` **title_high_almoner** — 02_interface_geral.csv:374 | 02_interface_geral.csv:1640  → vale 02_interface_geral.csv:374
+- `02_interface_geral.csv:445` **DIPLOMATIC_ACTION** — 02_interface_geral.csv:445 | 02_interface_geral.csv:1735  → vale 02_interface_geral.csv:445
+- `02_interface_geral.csv:474` **MAX_SIZE_FORMULA** — 02_interface_geral.csv:474 | 02_interface_geral.csv:483 | 04_sistemas_e_mescelanea.csv:13  → vale 02_interface_geral.csv:474
+- `02_interface_geral.csv:479` **GAVELKIND_DEMESNE_BONUS** — 02_interface_geral.csv:479 | 04_sistemas_e_mescelanea.csv:23  → vale 02_interface_geral.csv:479
+- `02_interface_geral.csv:498` **TECH_NOBLE_CUSTOMS_DESC** — 02_interface_geral.csv:498 | 02_interface_geral.csv:845  → vale 02_interface_geral.csv:498
+- `02_interface_geral.csv:499` **TECH_POPULAR_CUSTOMS_DESC** — 02_interface_geral.csv:499 | 02_interface_geral.csv:847  → vale 02_interface_geral.csv:499
+- `02_interface_geral.csv:500` **TECH_RELIGIOUS_CUSTOMS_DESC** — 02_interface_geral.csv:500 | 02_interface_geral.csv:849  → vale 02_interface_geral.csv:500
+- `02_interface_geral.csv:520` **faction_succ_gavelkind_short** — 02_interface_geral.csv:520 | 04_sistemas_e_mescelanea.csv:22  → vale 02_interface_geral.csv:520
+- `02_interface_geral.csv:528` **CHAR_BOTH** — 02_interface_geral.csv:528 | 04_sistemas_e_mescelanea.csv:24  → vale 02_interface_geral.csv:528
+- `02_interface_geral.csv:532` **opinion_realm_foreign_culture** — 02_interface_geral.csv:532 | 02_interface_geral.csv:537 | 04_sistemas_e_mescelanea.csv:18  → vale 02_interface_geral.csv:532
+- `02_interface_geral.csv:533` **opinion_realm_related_culture** — 02_interface_geral.csv:533 | 04_sistemas_e_mescelanea.csv:19  → vale 02_interface_geral.csv:533
+- `02_interface_geral.csv:535` **VASSAL_OPINION_CHANGE** — 02_interface_geral.csv:535 | 02_interface_geral.csv:536  → vale 02_interface_geral.csv:535
+- `02_interface_geral.csv:572` **title_cupbearer** — 02_interface_geral.csv:572 | 02_interface_geral.csv:1641  → vale 02_interface_geral.csv:572
+- `02_interface_geral.csv:582` **b_liege** — 02_interface_geral.csv:582 | 04_sistemas_e_mescelanea.csv:1275  → vale 02_interface_geral.csv:582
+- `02_interface_geral.csv:586` **GetRelation_Liege** — 02_interface_geral.csv:586 | 02_interface_geral.csv:1306  → vale 02_interface_geral.csv:586
+- `02_interface_geral.csv:758` **MIL_RANK** — 02_interface_geral.csv:758 | 02_interface_geral.csv:1429  → vale 02_interface_geral.csv:758
+- `02_interface_geral.csv:916` **employ_stewardess** — 02_interface_geral.csv:916 | 02_interface_geral.csv:1125  → vale 02_interface_geral.csv:916
+- `02_interface_geral.csv:917` **employ_stewardess_desc** — 02_interface_geral.csv:917 | 02_interface_geral.csv:1126  → vale 02_interface_geral.csv:917
+- `02_interface_geral.csv:955` **PLOT_TARGET** — 02_interface_geral.csv:955 | 02_interface_geral.csv:1133  → vale 02_interface_geral.csv:955
+- `02_interface_geral.csv:1182` **DYNA_CHILDREN** — 02_interface_geral.csv:1182 | 03_sociedade_e_geopolitica.csv:482  → vale 02_interface_geral.csv:1182
+- `02_interface_geral.csv:1324` **WONDERS_INTERFACE_LABEL** — 02_interface_geral.csv:1324 | 02_interface_geral.csv:1733 | 03_sociedade_e_geopolitica.csv:517 | 03_sociedade_e_geopolitica.csv:528  → vale 02_interface_geral.csv:1324
+- `02_interface_geral.csv:1330` **FAM_CHILDREN** — 02_interface_geral.csv:1330 | 03_sociedade_e_geopolitica.csv:491  → vale 02_interface_geral.csv:1330
+- `02_interface_geral.csv:1493` **OFFER_MARRIGE_INTERACTION_TITLE** — 02_interface_geral.csv:1493 | 03_sociedade_e_geopolitica.csv:432  → vale 02_interface_geral.csv:1493
+- `02_interface_geral.csv:1586` **RULES_ACHIEVEMENT_REQUIRE_RULES** — 02_interface_geral.csv:1586 | 02_interface_geral.csv:1589  → vale 02_interface_geral.csv:1586
+- `02_interface_geral.csv:1690` **CIW_GOTOLOCATION_DEL** — 02_interface_geral.csv:1690 | 03_sociedade_e_geopolitica.csv:622  → vale 02_interface_geral.csv:1690
+- `02_interface_geral.csv:1697` **CH_BORN** — 02_interface_geral.csv:1697 | 03_sociedade_e_geopolitica.csv:614  → vale 02_interface_geral.csv:1697
+- `03_sociedade_e_geopolitica.csv:232` **proud** — 03_sociedade_e_geopolitica.csv:232 | 04_sistemas_e_mescelanea.csv:33  → vale 03_sociedade_e_geopolitica.csv:232
+- `03_sociedade_e_geopolitica.csv:234` **humble** — 03_sociedade_e_geopolitica.csv:234 | 04_sistemas_e_mescelanea.csv:29  → vale 03_sociedade_e_geopolitica.csv:234
+- `03_sociedade_e_geopolitica.csv:376` **envious** — 03_sociedade_e_geopolitica.csv:376 | 04_sistemas_e_mescelanea.csv:26  → vale 03_sociedade_e_geopolitica.csv:376
+- `03_sociedade_e_geopolitica.csv:417` **ABROAD_TAB_IRO** — 03_sociedade_e_geopolitica.csv:417 | 03_sociedade_e_geopolitica.csv:504  → vale 03_sociedade_e_geopolitica.csv:417
+- `03_sociedade_e_geopolitica.csv:623` **k_almohad** — 03_sociedade_e_geopolitica.csv:623 | 04_sistemas_e_mescelanea.csv:8807  → vale 03_sociedade_e_geopolitica.csv:623
+- `03_sociedade_e_geopolitica.csv:624` **k_almohad_adj** — 03_sociedade_e_geopolitica.csv:624 | 04_sistemas_e_mescelanea.csv:8808  → vale 03_sociedade_e_geopolitica.csv:624
+- `03_sociedade_e_geopolitica.csv:625` **k_al-murabitids** — 03_sociedade_e_geopolitica.csv:625 | 04_sistemas_e_mescelanea.csv:8809  → vale 03_sociedade_e_geopolitica.csv:625
+- `03_sociedade_e_geopolitica.csv:626` **k_al-murabitids_adj** — 03_sociedade_e_geopolitica.csv:626 | 04_sistemas_e_mescelanea.csv:8810  → vale 03_sociedade_e_geopolitica.csv:626
+- `03_sociedade_e_geopolitica.csv:628` **k_cyprus** — 03_sociedade_e_geopolitica.csv:628 | 04_sistemas_e_mescelanea.csv:8812  → vale 03_sociedade_e_geopolitica.csv:628
+- `03_sociedade_e_geopolitica.csv:629` **k_cyprus_adj** — 03_sociedade_e_geopolitica.csv:629 | 04_sistemas_e_mescelanea.csv:8813  → vale 03_sociedade_e_geopolitica.csv:629
+- `03_sociedade_e_geopolitica.csv:635` **k_cuman_adj** — 03_sociedade_e_geopolitica.csv:635 | 04_sistemas_e_mescelanea.csv:8819  → vale 03_sociedade_e_geopolitica.csv:635
+- `03_sociedade_e_geopolitica.csv:636` **k_eretnid** — 03_sociedade_e_geopolitica.csv:636 | 04_sistemas_e_mescelanea.csv:8820  → vale 03_sociedade_e_geopolitica.csv:636
+- `03_sociedade_e_geopolitica.csv:637` **k_fatimids** — 03_sociedade_e_geopolitica.csv:637 | 04_sistemas_e_mescelanea.csv:8821  → vale 03_sociedade_e_geopolitica.csv:637
+- `03_sociedade_e_geopolitica.csv:638` **k_fatimids_adj** — 03_sociedade_e_geopolitica.csv:638 | 04_sistemas_e_mescelanea.csv:8822  → vale 03_sociedade_e_geopolitica.csv:638
+- `03_sociedade_e_geopolitica.csv:640` **e_golden_horde** — 03_sociedade_e_geopolitica.csv:640 | 04_sistemas_e_mescelanea.csv:8824  → vale 03_sociedade_e_geopolitica.csv:640
+- `03_sociedade_e_geopolitica.csv:642` **k_hammadid** — 03_sociedade_e_geopolitica.csv:642 | 04_sistemas_e_mescelanea.csv:8826  → vale 03_sociedade_e_geopolitica.csv:642
+- `03_sociedade_e_geopolitica.csv:643` **e_il-khanate** — 03_sociedade_e_geopolitica.csv:643 | 04_sistemas_e_mescelanea.csv:8827  → vale 03_sociedade_e_geopolitica.csv:643
+- `03_sociedade_e_geopolitica.csv:647` **k_marinid** — 03_sociedade_e_geopolitica.csv:647 | 04_sistemas_e_mescelanea.csv:8831  → vale 03_sociedade_e_geopolitica.csv:647
+- `03_sociedade_e_geopolitica.csv:649` **k_naples** — 03_sociedade_e_geopolitica.csv:649 | 04_sistemas_e_mescelanea.csv:8833  → vale 03_sociedade_e_geopolitica.csv:649
+- `03_sociedade_e_geopolitica.csv:650` **k_naples_adj** — 03_sociedade_e_geopolitica.csv:650 | 04_sistemas_e_mescelanea.csv:8834  → vale 03_sociedade_e_geopolitica.csv:650
+- `03_sociedade_e_geopolitica.csv:652` **k_navarra_adj** — 03_sociedade_e_geopolitica.csv:652 | 04_sistemas_e_mescelanea.csv:8836  → vale 03_sociedade_e_geopolitica.csv:652
+- `03_sociedade_e_geopolitica.csv:653` **k_bosnia** — 03_sociedade_e_geopolitica.csv:653 | 04_sistemas_e_mescelanea.csv:8837  → vale 03_sociedade_e_geopolitica.csv:653
+- `03_sociedade_e_geopolitica.csv:654` **k_bosnia_adj** — 03_sociedade_e_geopolitica.csv:654 | 04_sistemas_e_mescelanea.csv:8838  → vale 03_sociedade_e_geopolitica.csv:654
+- `03_sociedade_e_geopolitica.csv:655` **k_nubia** — 03_sociedade_e_geopolitica.csv:655 | 04_sistemas_e_mescelanea.csv:8839  → vale 03_sociedade_e_geopolitica.csv:655
+- `03_sociedade_e_geopolitica.csv:656` **k_nubia_adj** — 03_sociedade_e_geopolitica.csv:656 | 04_sistemas_e_mescelanea.csv:8840  → vale 03_sociedade_e_geopolitica.csv:656
+- `03_sociedade_e_geopolitica.csv:657` **k_ottoman** — 03_sociedade_e_geopolitica.csv:657 | 04_sistemas_e_mescelanea.csv:8841  → vale 03_sociedade_e_geopolitica.csv:657
+- `03_sociedade_e_geopolitica.csv:658` **k_ottoman_adj** — 03_sociedade_e_geopolitica.csv:658 | 04_sistemas_e_mescelanea.csv:8842  → vale 03_sociedade_e_geopolitica.csv:658
+- `03_sociedade_e_geopolitica.csv:660` **k_rum_adj** — 03_sociedade_e_geopolitica.csv:660 | 04_sistemas_e_mescelanea.csv:8844  → vale 03_sociedade_e_geopolitica.csv:660
+- `03_sociedade_e_geopolitica.csv:663` **k_spanish_galicia** — 03_sociedade_e_geopolitica.csv:663 | 04_sistemas_e_mescelanea.csv:8847  → vale 03_sociedade_e_geopolitica.csv:663
+- `03_sociedade_e_geopolitica.csv:664` **k_spanish_galicia_adj** — 03_sociedade_e_geopolitica.csv:664 | 04_sistemas_e_mescelanea.csv:8848  → vale 03_sociedade_e_geopolitica.csv:664
+- `03_sociedade_e_geopolitica.csv:666` **k_trebizond** — 03_sociedade_e_geopolitica.csv:666 | 04_sistemas_e_mescelanea.csv:8850  → vale 03_sociedade_e_geopolitica.csv:666
+- `03_sociedade_e_geopolitica.csv:667` **k_trebizond_adj** — 03_sociedade_e_geopolitica.csv:667 | 04_sistemas_e_mescelanea.csv:8851  → vale 03_sociedade_e_geopolitica.csv:667
+- `03_sociedade_e_geopolitica.csv:669` **k_trinacria_adj** — 03_sociedade_e_geopolitica.csv:669 | 04_sistemas_e_mescelanea.csv:8853  → vale 03_sociedade_e_geopolitica.csv:669
+- `03_sociedade_e_geopolitica.csv:670` **k_venice** — 03_sociedade_e_geopolitica.csv:670 | 04_sistemas_e_mescelanea.csv:8854  → vale 03_sociedade_e_geopolitica.csv:670
+- `03_sociedade_e_geopolitica.csv:671` **k_venice_adj** — 03_sociedade_e_geopolitica.csv:671 | 04_sistemas_e_mescelanea.csv:8855  → vale 03_sociedade_e_geopolitica.csv:671
+- `03_sociedade_e_geopolitica.csv:673` **k_zenata_adj** — 03_sociedade_e_geopolitica.csv:673 | 04_sistemas_e_mescelanea.csv:8857  → vale 03_sociedade_e_geopolitica.csv:673
+- `03_sociedade_e_geopolitica.csv:674` **k_zirid** — 03_sociedade_e_geopolitica.csv:674 | 04_sistemas_e_mescelanea.csv:8858  → vale 03_sociedade_e_geopolitica.csv:674
+- `03_sociedade_e_geopolitica.csv:675` **k_ziyanids** — 03_sociedade_e_geopolitica.csv:675 | 04_sistemas_e_mescelanea.csv:8859  → vale 03_sociedade_e_geopolitica.csv:675
+- `03_sociedade_e_geopolitica.csv:676` **k_ziyanids_adj** — 03_sociedade_e_geopolitica.csv:676 | 04_sistemas_e_mescelanea.csv:8860  → vale 03_sociedade_e_geopolitica.csv:676
+- `03_sociedade_e_geopolitica.csv:677` **k_seljuk_turks_adj** — 03_sociedade_e_geopolitica.csv:677 | 04_sistemas_e_mescelanea.csv:8861  → vale 03_sociedade_e_geopolitica.csv:677
+- `03_sociedade_e_geopolitica.csv:678` **k_papal_state** — 03_sociedade_e_geopolitica.csv:678 | 04_sistemas_e_mescelanea.csv:8862  → vale 03_sociedade_e_geopolitica.csv:678
+- `03_sociedade_e_geopolitica.csv:680` **k_orthodox** — 03_sociedade_e_geopolitica.csv:680 | 04_sistemas_e_mescelanea.csv:8864  → vale 03_sociedade_e_geopolitica.csv:680
+- `03_sociedade_e_geopolitica.csv:681` **k_orthodox_adj** — 03_sociedade_e_geopolitica.csv:681 | 04_sistemas_e_mescelanea.csv:8865  → vale 03_sociedade_e_geopolitica.csv:681
+- `04_sistemas_e_mescelanea.csv:64` **String_November** — 04_sistemas_e_mescelanea.csv:64 | 04_sistemas_e_mescelanea.csv:132  → vale 04_sistemas_e_mescelanea.csv:64
+- `04_sistemas_e_mescelanea.csv:65` **String_December** — 04_sistemas_e_mescelanea.csv:65 | 04_sistemas_e_mescelanea.csv:133  → vale 04_sistemas_e_mescelanea.csv:65
+- `04_sistemas_e_mescelanea.csv:99` **string_steppe** — 04_sistemas_e_mescelanea.csv:99 | 04_sistemas_e_mescelanea.csv:111  → vale 04_sistemas_e_mescelanea.csv:99
+- `04_sistemas_e_mescelanea.csv:100` **string_desert** — 04_sistemas_e_mescelanea.csv:100 | 04_sistemas_e_mescelanea.csv:108  → vale 04_sistemas_e_mescelanea.csv:100
+
+## [ERRO] Chave não existe no jogo — provavelmente corrompida (a linha não tem efeito) — 42
+
+- `02_interface_geral.csv:375` **itle_cupbearer** — original: title_cupbearer
+- `02_interface_geral.csv:379` **title_commeer** — original: title_commander
+- `02_interface_geral.csv:380` **title_commeer_desc** — original: title_commander_desc
+- `02_interface_geral.csv:543` **SHOW_COMMeERS_ONLY** — original: SHOW_COMMANDERS_ONLY
+- `02_interface_geral.csv:544` **AUTO_ASSIGN_COMMeERS** — original: AUTO_ASSIGN_COMMANDERS
+- `02_interface_geral.csv:553` **CeIDATE_OPINION** — original: CANDIDATE_OPINION
+- `02_interface_geral.csv:571` **NO_CeIDATES** — original: NO_CANDIDATES
+- `02_interface_geral.csv:578` **e_TRIGGER_STARTS** — original: AND_TRIGGER_STARTS
+- `02_interface_geral.csv:579` **Ne_TRIGGER_STARTS** — original: NAND_TRIGGER_STARTS
+- `02_interface_geral.csv:924` **hold_gre_hunt** — original: hold_grand_hunt
+- `02_interface_geral.csv:925` **hold_gre_hunt_desc** — original: hold_grand_hunt_desc
+- `02_interface_geral.csv:941` **NAMED_CHARACTER_CREATED_FEMALE** — original: NAMED_CHARACTER_CREATED
+- `02_interface_geral.csv:1098` **JORMUNGeR** — original: JORMUNGANDR
+- `02_interface_geral.csv:1172` **DYNATREE_CasaOF** — original: DYNATREE_HOUSEOF
+- `02_interface_geral.csv:1179` **DYNATREE_EXPe** — original: DYNATREE_EXPAND
+- `02_interface_geral.csv:1185` **DYNA_GRePARENTS** — original: DYNA_GRANDPARENTS
+- `02_interface_geral.csv:1186` **DYNA_GREATGRePARENTS** — original: DYNA_GREATGRANDPARENTS
+- `02_interface_geral.csv:1192` **DYNA_F_ONLYLeED** — original: DYNA_F_ONLYLANDED
+- `02_interface_geral.csv:1193` **DYNA_F_ONLYLeED_TT** — original: DYNA_F_ONLYLANDED_TT
+- `02_interface_geral.csv:1207` **e** — original: AND
+- `02_interface_geral.csv:1237` **opinion_breed_heretic** — original: opinion_branded_heretic
+- `02_interface_geral.csv:1276` **RELATIONAL_CHAR_FAMILY_REL_FEMALE** — original: RELATIONAL_CHAR_FAMILY_REL
+- `02_interface_geral.csv:1277` **GetRelation_Husbe** — original: GetRelation_Husband
+- `02_interface_geral.csv:1279` **GetRelation_FatherHusbe** — original: GetRelation_FatherHusband
+- `02_interface_geral.csv:1281` **GetRelation_SonHusbe** — original: GetRelation_SonHusband
+- `02_interface_geral.csv:1283` **GetRelation_BrotherHusbe** — original: GetRelation_BrotherHusband
+- `02_interface_geral.csv:1286` **GetRelation_Gremother** — original: GetRelation_Grandmother
+- `02_interface_geral.csv:1287` **GetRelation_Grefather** — original: GetRelation_Grandfather
+- `02_interface_geral.csv:1290` **GetRelation_Gredaughter** — original: GetRelation_Granddaughter
+- `02_interface_geral.csv:1291` **GetRelation_Greson** — original: GetRelation_Grandson
+- `02_interface_geral.csv:1364` **REL_HUSBe** — original: REL_HUSBAND
+- `02_interface_geral.csv:1391` **GOV_ADDITIONAL_COMMeERS_DESC** — original: GOV_ADDITIONAL_COMMANDERS_DESC
+- `02_interface_geral.csv:1392` **GOV_FEWER_COMMeERS_DESC** — original: GOV_FEWER_COMMANDERS_DESC
+- `02_interface_geral.csv:1444` **tring_ambition** — original: String_ambition
+- `03_sociedade_e_geopolitica.csv:682` **k_seljuk_turks** — original: e_seljuk_turks
+- `04_sistemas_e_mescelanea.csv:1` **TAT_WEALTH** — original: STAT_WEALTH
+- `04_sistemas_e_mescelanea.csv:81` **tring_plains** — original: string_plains
+- `04_sistemas_e_mescelanea.csv:9027` **nick_the_young_female** — original: nick_the_young_eagle
+- `04_sistemas_e_mescelanea.csv:9074` **nick_the_magnificent_female** — original: nick_the_magnificent
+- `04_sistemas_e_mescelanea.csv:9089` **nick_the_magnanimous_female** — original: nick_the_magnanimous
+- `04_sistemas_e_mescelanea.csv:9097` **nick_the_great_female** — original: nick_the_great_eagle
+- `04_sistemas_e_mescelanea.csv:9100` **nick_the_ill_tempered_female** — original: nick_the_ill_tempered
+
+## [ERRO] palavra colada a "Como" (substituição "as a"→"Como") — 27
+
+- `00_traducao_lotes.csv:259` **GIFT_SCREEN1_TEXT** — sco há mais de um mês!\n\nComo agradecimento, prep
+- `00_traducao_lotes.csv:263` **GIFT_SCREEN2_TEXT** — há mais de dois meses!\n\nComo agradecimento, prep
+- `02_interface_geral.csv:11` **STAT_DEMESNE_SIZE_DESC** — eu domínio consiste em todComos suas propriedades 
+- `02_interface_geral.csv:80` **MAPMODE_TRADE_ZONES_DESC** — TodComos Zonas Comerciais, 
+- `02_interface_geral.csv:174` **city_tax_desc** — e ouro de qualquer país, mComo sua tributação pode
+- `02_interface_geral.csv:191` **feudal_contract_0_desc** — devem fornecer a você apenComo maioria de suas tro
+- `02_interface_geral.csv:213` **tribal_contract_desc** — as tribos de fornecer tropComoo seu suserano.
+- `02_interface_geral.csv:223` **tribal_tax_desc** — os não geram muito ouro, mComo tributação delas po
+- `02_interface_geral.csv:417` **desc_job_marshal** — heiro encarregado das forçComormadas. Queo o gover
+- `02_interface_geral.csv:419` **desc_job_spymaster** — argo é responsável por todComos questões de intrig
+- `02_interface_geral.csv:511` **action_inquisition_desc** — iritualName] para cuidar dComolmas perdidas em um 
+- `02_interface_geral.csv:734` **ARMY_EXPL** — am o montante atual de todComos tropas instituídas
+- `02_interface_geral.csv:787` **ARMY_EXPL_DEL** — uas levas podem ser reunidComo partir de seus domí
+- `02_interface_geral.csv:788` **NAVY_EXPL_DEL** —  navais podem ser convocadComo partir de seus domí
+- `02_interface_geral.csv:789` **RETINUE_EXPL_DEL** — itar§! e do tamanho de todComos tropas de convocaç
+- `02_interface_geral.csv:836` **TECH_FORTIFICATIONS_CONSTRUCTION** — FortalezComoprimoradas
+- `02_interface_geral.csv:855` **TECH_LEGALISM_DESC** — mais provável que as pessoComoceitem novos governa
+- `02_interface_geral.csv:933` **is_not_busy_trigger_tooltip** — tes, caça, viagens ou outrComotividades especiais\
+- `02_interface_geral.csv:1070` **monothelite_DESC** — umana quanto uma divina, mComopenas uma única vont
+- `02_interface_geral.csv:1071` **sunni_DESC** — tureza política. Os sunnitComoceitaram o primeiro 
+- `02_interface_geral.csv:1075` **druze_DESC** — ismaelita do Islã xiita, mComopresenta muitas cara
+- `02_interface_geral.csv:1111` **RELIGION_UNIT_MODIFIER** — Modificador para todComos Unidades e Domínio
+- `02_interface_geral.csv:1154` **DE_JURE_CHECKBOX_DESC** — resenteo regiões geográficComontigas e tradicionai
+- `02_interface_geral.csv:1191` **DYNA_F_ONLYMEN_TT** — Filtrar e excluir todComos mulheres sem filho
+- `02_interface_geral.csv:1402` **GOV_VASSAL_CALL_TO_ARMS_DESC** — e $GOVERNMENT_LIST$ para Comormas em vez de usar a
+- `02_interface_geral.csv:1404` **GOV_FORCED_CONTRACT_DESC** —  fornecerão impostos e levComoo suserano em níveis
+- `02_interface_geral.csv:1495` **OFFER_MARRIGE_INTERACTION_LONG_DESC** — ígio ao se casar com pessoComocima de sua posição\
+
+## [ERRO] Colunas a mais — provável ";" dentro do texto (o jogo corta o texto ali) — 20
+
+- `01_menus_e_configs.csv:96` **SM_COMPRESSAUTOSAVES** — 27 colunas: …Condensar S.A
+- `01_menus_e_configs.csv:374` **LOADING_TIP_51** — 16 colunas: …o vem antes de uma filha mais velha sem.
+- `02_interface_geral.csv:205` **feudal_tax_0_desc** — 16 colunas: …ores feudais estão isentos de tributação
+- `02_interface_geral.csv:213` **tribal_contract_desc** — 16 colunas: …ibos de fornecer tropComoo seu suserano.
+- `02_interface_geral.csv:376` **title_cupbearer_desc** — 16 colunas: …O veneno é sempre um perigo
+- `02_interface_geral.csv:564` **duel_tooltip_excommunicated** — 16 colunas: …stá §YExcomungado§! na mesma religião.\n
+- `02_interface_geral.csv:747` **WONDER_UPGRADE_TICKING_COST_TT** — 16 colunas: …Custo mensal
+- `02_interface_geral.csv:748` **WONDER_STAGE_TICKING_COST_TT** — 16 colunas: …Custo mensal
+- `02_interface_geral.csv:766` **LIEGE_LEVY_DESC_LIEGE_TOTAL** — 17 colunas: …evantar $PERC$ ( §Y$NUM$§! ) devido a:\n
+- `02_interface_geral.csv:791` **LIEGE_LEVY_DESC_COULD_SUPPLY** — 17 colunas: …ia fornecer no máximo §Y$NUM$§! $TYPE$\n
+- `02_interface_geral.csv:792` **LIEGE_LEVY_DESC_CROWN** — 17 colunas: …a Coroa definindo o mínimo para: $VALUE$
+- `02_interface_geral.csv:1079` **aztec_DESC** — 18 colunas: …i, deus da guerra e do sacrifício humano
+- `02_interface_geral.csv:1642` **title_cupbearer_desc** — 16 colunas: …O veneno é sempre um perigo
+- `02_interface_geral.csv:1764` **DYN2_DESC** — 16 colunas: …expansão constante das terras da família
+- `02_interface_geral.csv:1774` **DYN13_DESC** — 16 colunas: … No entanto, tudo isso se provou efêmero
+- `03_sociedade_e_geopolitica.csv:111` **e_france** — 16 colunas: …França
+- `03_sociedade_e_geopolitica.csv:443` **CLAIMS_TOOLTIP_DELAYED** — 16 colunas: …eivindicações podem ser fortes ou fracas
+- `03_sociedade_e_geopolitica.csv:507` **CLAIMS_TOOLTIP_DELAYED** — 16 colunas: …eivindicações podem ser fortes ou fracas
+- `03_sociedade_e_geopolitica.csv:527` **OPEN_TREASURY_EMPTY** — 16 colunas: …§RNão é possível abrir
+- `03_sociedade_e_geopolitica.csv:530` **MODIFIER_COMBAT_RATING_DESC** — 16 colunas: …enho em duelos contra outros personagens
+
+## [ERRO] palavra quebrada pela substituição "and"→"e" (ex.: grande→gree) — 18
+
+- `02_interface_geral.csv:11` **STAT_DEMESNE_SIZE_DESC** — nio for inaceitavelmente gree, você começará a so
+- `02_interface_geral.csv:186` **city_tax_3_desc** — e os burgueses façam uma gree contribuição financ
+- `02_interface_geral.csv:211` **feudal_tax_3_desc** — nhores feudais façam uma gree contribuição financ
+- `02_interface_geral.csv:221` **tribal_contract_3_desc** — ue as tribos forneçam um gree contingente de trop
+- `02_interface_geral.csv:304` **temple_contract_3_desc** — cipes-bispos forneçam um gree contingente de trop
+- `02_interface_geral.csv:315` **temple_tax_3** — Imposto sobre grees igrejas
+- `02_interface_geral.csv:365` **title_master_of_the_horse_desc** — poder, continua sendo de gree importância. Embora
+- `02_interface_geral.csv:367` **title_high_almoner_desc** — a tarefa é uma figura de gree importância.
+- `02_interface_geral.csv:503` **MNM.70013.d** — _commeer.GetManWoman] de gree talento militar, ch
+- `02_interface_geral.csv:542` **MINOR_TITLES_INSTANT** —  honorários e títulos de comeante.
+- `02_interface_geral.csv:543` **SHOW_COMMeERS_ONLY** — Mostrar apenas comeantes
+- `02_interface_geral.csv:544` **AUTO_ASSIGN_COMMeERS** — Atribuir comeantes automaticamente
+- `02_interface_geral.csv:571` **NO_CeIDATES** — §RNenhum ceidato válido§!
+- `02_interface_geral.csv:596` **MINOR_TITLES_DELAYED** — terar a opinião deles, e comeantes são usados para lid
+- `02_interface_geral.csv:1054` **ASK_FOR_INVASION_TT_DESC** — s provenientes de reinos grees ou que tenham como 
+- `02_interface_geral.csv:1071` **sunni_DESC** —  e xiitas tenha sido, em gree medida, de natureza
+- `02_interface_geral.csv:1082` **zoroastrian_DESC** — iga da religião envolvia grees fogueiras sagradas 
+- `02_interface_geral.csv:1272` **REL_CASTE_OPINIONS_DESC** — s traços de casta têm um gree impacto nas opiniõe
+
+## [ERRO] Variáveis/comandos diferentes do inglês — 11
+
+- `02_interface_geral.csv:503` **MNM.70013.d** — faltam ['[found_commander.GetFirstName]', '[found_commander.GetManWoman]'] · sobram ['[found_commeer.GetFirstName]', '[found_commeer.GetManWoman]']
+- `02_interface_geral.csv:535` **VASSAL_OPINION_CHANGE** — faltam ['$ACTIVE$'] · sobram ['$ABOUT$']
+- `02_interface_geral.csv:536` **VASSAL_OPINION_CHANGE** — faltam ['$ACTIVE$'] · sobram ['$ABOUT$']
+- `02_interface_geral.csv:560` **TITLE_MADE_PRIMARY_LOG** — faltam ['$PRONOUN$'] · sobram []
+- `02_interface_geral.csv:564` **duel_tooltip_excommunicated** — faltam ['[From.GetTitledFirstName]', '[Root.GetTitledFirstName]'] · sobram []
+- `02_interface_geral.csv:1046` **POPE_AIREASON_MODIFIER_RULER_PATIENT_TARGET** — faltam ['[FromFrom.GetTitledFirstName]'] · sobram ['[From From.GetTitledFirstName]']
+- `02_interface_geral.csv:1047` **POPE_AIREASON_MODIFIER_RULER_PATIENT_NEGATIVE_TARGET** — faltam ['[FromFrom.GetTitledFirstName]'] · sobram ['[From From.GetTitledFirstName]']
+- `02_interface_geral.csv:1264` **REL_CONCUBINAGE_DESC** — faltam ['$NAME$'] · sobram []
+- `02_interface_geral.csv:1325` **MONTHLY_CHARACTER_PIETY** — faltam ['$PIETYNAME$'] · sobram []
+- `02_interface_geral.csv:1540` **OFFER_SUCCESSION_MARRIGE_INTERACTION_2B** — faltam ['$MYPARTY$'] · sobram []
+- `02_interface_geral.csv:1699` **INTERACTION_REQ_REC_IS_DJ_LIEGE_OR_ADJ** — faltam ['[Recipient.GetTitledFirstName]'] · sobram ['[Destinatário.GetTitledFirstName]']
+
+## [ERRO] Espaço na chave (chave grudada no texto ou espaço extra) — 9
+
+- `00_traducao_lotes.csv:2139` **'Army Maintenance'**
+- `00_traducao_lotes.csv:2140` **'Navy Maintenance'**
+- `00_traducao_lotes.csv:2146` **'§WWorld Religions'**
+- `00_traducao_lotes.csv:2155` **'§bRevolt Risk:'**
+- `00_traducao_lotes.csv:2156` **'§bMax Attrition:'**
+- `00_traducao_lotes.csv:2162` **'Take Action'**
+- `02_interface_geral.csv:24` **'STAT_MARTIAL_DESCA habilidade marcial é importante para os comandantes'**
+- `02_interface_geral.csv:415` **'job_viceroy name'**
+- `04_sistemas_e_mescelanea.csv:15` **'§bSupply Limit:'**
+
+## [ERRO] Acentos corrompidos (texto UTF-8 colado em arquivo cp1252: "Ã§", "Ã£"…) — 4
+
+- `01_menus_e_configs.csv:318` **LOADING_TIP_12** — Ã¡ … As Ordens Militares não lutarão contra seus irmãos de fé. Te
+- `01_menus_e_configs.csv:319` **LOADING_TIP_15** — Ã§ … Você pode clicar com o botão direito em uma mensagem recebid
+- `01_menus_e_configs.csv:324` **LOADING_TIP_18** — Ã­ … Se Você não tem filhos e é idoso, seus familiares podem exig
+- `01_menus_e_configs.csv:325` **LOADING_TIP_20** — Ã­ … Quanto maior é a autoridade de uma religião é desgastada, ma
+
+## [ERRO] Comando [..] traduzido ou com espaço (deve ficar igual ao inglês) — 3
+
+- `02_interface_geral.csv:1046` **POPE_AIREASON_MODIFIER_RULER_PATIENT_TARGET** — [From From.GetTitledFirstName]
+- `02_interface_geral.csv:1047` **POPE_AIREASON_MODIFIER_RULER_PATIENT_NEGATIVE_TARGET** — [From From.GetTitledFirstName]
+- `02_interface_geral.csv:1699` **INTERACTION_REQ_REC_IS_DJ_LIEGE_OR_ADJ** — [Destinatário.GetTitledFirstName]
+
+## [ERRO] "Você" com maiúscula no meio da frase — 2
+
+- `01_menus_e_configs.csv:322` **LOADING_TIP_16** — Se Você tiver investidura l
+- `01_menus_e_configs.csv:324` **LOADING_TIP_18** — Se Você não tem filhos e é 
+
+## [ERRO] Código de cor incompleto (§ sem letra/!) — 2
+
+- `02_interface_geral.csv:64` **MAPMODE_DYNASTY** — §YDinastias§
+- `02_interface_geral.csv:1115` **ANTI_POPE_CREATION_DESC** — rá §R$PRESTIGE_COST$§ de Prestíg
+
+## [ERRO] Duas entradas coladas na mesma linha (falta quebra de linha) — 1
+
+- `01_menus_e_configs.csv:96` **SM_COMPRESSAUTOSAVES** — STRAIGHTEN_UP
+
+## [ERRO] Texto PT vazio — 1
+
+- `02_interface_geral.csv:1449` **string_DE_endingIN**
+
+## [ERRO] Número ímpar de "$" (variável $X$ quebrada) — 1
+
+- `02_interface_geral.csv:1540` **OFFER_SUCCESSION_MARRIGE_INTERACTION_2B** — Propor que [ActorExtra.GetTitledFirstName] e [RecipientExtra.GetTitled
+
+## [AVISO] Outro arquivo do mod define esta chave antes (o texto dele é que aparece) — 161
+
+- `01_menus_e_configs.csv:20` **FE_BOOKEDMARKED** — vence 00_traducao_lotes.csv:691 — "Datas marcadas:"
+- `01_menus_e_configs.csv:109` **SM_GAMMA** — vence 00_traducao_lotes.csv:2245 — "Gama"
+- `02_interface_geral.csv:171` **city_contract_3** — vence 00_traducao_lotes.csv:1166 — "Levas Máximas das Cidades"
+- `02_interface_geral.csv:531` **claimant_vs_holder** — vence 00_traducao_lotes.csv:1430 — "Reivindicante do Título"
+- `02_interface_geral.csv:1128` **PLOT_BACKERS** — vence 00_traducao_lotes.csv:3105 — "Apoiadores"
+- `02_interface_geral.csv:1129` **PLOTS_BACKERS** — vence 00_traducao_lotes.csv:3109 — "Apoiadores"
+- `02_interface_geral.csv:1130` **PLOT** — vence 00_traducao_lotes.csv:2989 — "Trama"
+- `02_interface_geral.csv:1131` **PLOTS_PLOT** — vence 00_traducao_lotes.csv:3107 — "Trama"
+- `02_interface_geral.csv:1132` **PLOTS_TARGET** — vence 00_traducao_lotes.csv:3108 — "Alvo"
+- `02_interface_geral.csv:1134` **MENU_BAR_CLOSE** — vence 01_menus_e_configs.csv:31 — "Fechar"
+- `02_interface_geral.csv:1208` **FERTILITY_MOD** — vence 01_menus_e_configs.csv:165 — "Fertilidade"
+- `02_interface_geral.csv:1378` **REL_WARD** — vence 00_traducao_lotes.csv:3070 — "pupilo"
+- `02_interface_geral.csv:1424` **MESSAGE_BUTTON_SEARCH** — vence 01_menus_e_configs.csv:437 — "Buscar"
+- `02_interface_geral.csv:1432` **MESSCAT_DYNASTY** — vence 01_menus_e_configs.csv:68 — "Dinastia"
+- `02_interface_geral.csv:1611` **ENGLISH_SUPPORTED** — vence 01_menus_e_configs.csv:154 — "Sim"
+- `02_interface_geral.csv:1612` **SEND** — vence 01_menus_e_configs.csv:439 — "Enviar"
+- `02_interface_geral.csv:1795` **DYNATREE_EXPAND** — vence 00_traducao_lotes.csv:486 — "Expandir/Recolher filhos"
+- `02_interface_geral.csv:1804` **CHAR_SETTLEMENTS** — vence 00_traducao_lotes.csv:3220 — "Propriedades do Domínio"
+- `03_sociedade_e_geopolitica.csv:114` **king** — vence 02_interface_geral.csv:1167 — "Rei"
+- `03_sociedade_e_geopolitica.csv:116` **count** — vence 02_interface_geral.csv:477 — "Conde"
+- `03_sociedade_e_geopolitica.csv:187` **empire_of** — vence 02_interface_geral.csv:148 — "Império de"
+- `03_sociedade_e_geopolitica.csv:188` **kingdom_of** — vence 02_interface_geral.csv:149 — "Reino de"
+- `03_sociedade_e_geopolitica.csv:189` **duchy_of** — vence 02_interface_geral.csv:150 — "Ducado de"
+- `03_sociedade_e_geopolitica.csv:190` **county_of** — vence 02_interface_geral.csv:151 — "Condado de"
+- `03_sociedade_e_geopolitica.csv:191` **barony_of** — vence 02_interface_geral.csv:152 — "Baronia de"
+- `03_sociedade_e_geopolitica.csv:192` **empires** — vence 02_interface_geral.csv:153 — "Impérios"
+- `03_sociedade_e_geopolitica.csv:193` **kingdoms** — vence 02_interface_geral.csv:154 — "Reinos"
+- `03_sociedade_e_geopolitica.csv:194` **duchies** — vence 02_interface_geral.csv:155 — "Ducados"
+- `03_sociedade_e_geopolitica.csv:195` **counties** — vence 02_interface_geral.csv:156 — "Condados"
+- `03_sociedade_e_geopolitica.csv:196` **baronies** — vence 02_interface_geral.csv:157 — "Baronias"
+- `03_sociedade_e_geopolitica.csv:197` **city_empire_of** — vence 02_interface_geral.csv:158 — "Principado de"
+- `03_sociedade_e_geopolitica.csv:198` **city_kingdom_of** — vence 02_interface_geral.csv:159 — "República Sereníssima de"
+- `03_sociedade_e_geopolitica.csv:199` **city_duchy_of** — vence 02_interface_geral.csv:160 — "República de"
+- `03_sociedade_e_geopolitica.csv:200` **city_county_of** — vence 02_interface_geral.csv:161 — "Gree Cidade ded"
+- `03_sociedade_e_geopolitica.csv:201` **city_barony_of** — vence 02_interface_geral.csv:162 — "Cidade de"
+- `03_sociedade_e_geopolitica.csv:202` **temple_kingdom_of_catholic** — vence 02_interface_geral.csv:274 — "Teocracia de"
+- `03_sociedade_e_geopolitica.csv:203` **temple_kingdom_of_orthodox** — vence 02_interface_geral.csv:275 — "Patriarcado de"
+- `03_sociedade_e_geopolitica.csv:204` **temple_kingdom_of_muslim** — vence 02_interface_geral.csv:276 — "Califado de"
+- `03_sociedade_e_geopolitica.csv:205` **temple_kingdom_of_pagan_group** — vence 02_interface_geral.csv:277 — "Teocracia de"
+- `03_sociedade_e_geopolitica.csv:206` **temple_kingdom_of_jewish_group** — vence 02_interface_geral.csv:278 — "Teocracia de"
+- `03_sociedade_e_geopolitica.csv:207` **temple_duchy_of_christian** — vence 02_interface_geral.csv:279 — "Príncipe-Arcebispado de"
+- `03_sociedade_e_geopolitica.csv:208` **temple_duchy_of_muslim** — vence 02_interface_geral.csv:280 — "Teocracia de"
+- `03_sociedade_e_geopolitica.csv:209` **temple_duchy_of_pagan_group** — vence 02_interface_geral.csv:281 — "Teocracia de"
+- `03_sociedade_e_geopolitica.csv:210` **temple_duchy_of_jewish** — vence 02_interface_geral.csv:282 — "Teocracia de"
+- `03_sociedade_e_geopolitica.csv:211` **temple_county_of_christian** — vence 02_interface_geral.csv:283 — "Príncipe-Bispado de"
+- `03_sociedade_e_geopolitica.csv:212` **temple_county_of_muslim** — vence 02_interface_geral.csv:284 — "Xeicado de"
+- `03_sociedade_e_geopolitica.csv:213` **temple_county_of_pagan_group** — vence 02_interface_geral.csv:285 — "Teocracia de"
+- `03_sociedade_e_geopolitica.csv:214` **temple_county_of_jewish_group** — vence 02_interface_geral.csv:286 — "Teocracia de"
+- `03_sociedade_e_geopolitica.csv:215` **temple_barony_of_christian** — vence 02_interface_geral.csv:287 — "Bispado de"
+- `03_sociedade_e_geopolitica.csv:216` **temple_barony_of_muslim** — vence 02_interface_geral.csv:288 — "Mesquita de"
+- `03_sociedade_e_geopolitica.csv:217` **temple_barony_of_pagan_group** — vence 02_interface_geral.csv:289 — "Templo de"
+- `03_sociedade_e_geopolitica.csv:218` **temple_barony_of_jewish_group** — vence 02_interface_geral.csv:290 — "Templo de"
+- `03_sociedade_e_geopolitica.csv:390` **cynical** — vence 02_interface_geral.csv:320 — "Cinismo"
+- `03_sociedade_e_geopolitica.csv:425` **FERTILITY_MOD** — vence 01_menus_e_configs.csv:165 — "Fertilidade"
+- `03_sociedade_e_geopolitica.csv:426` **HEALTH_MOD** — vence 02_interface_geral.csv:1209 — "Saúde"
+- `03_sociedade_e_geopolitica.csv:427` **MARTIAL_MOD** — vence 02_interface_geral.csv:1210 — "Marcial"
+- `03_sociedade_e_geopolitica.csv:428` **INTRIGUE_MOD** — vence 02_interface_geral.csv:1211 — "Intriga"
+- `03_sociedade_e_geopolitica.csv:429` **LEARNING_MOD** — vence 02_interface_geral.csv:1212 — "Aprendizado"
+- `03_sociedade_e_geopolitica.csv:430` **DIPLOMACY_MOD** — vence 02_interface_geral.csv:1213 — "Diplomacia"
+- `03_sociedade_e_geopolitica.csv:431` **STEWARDSHIP_MOD** — vence 02_interface_geral.csv:1198 — "Administração"
+- `03_sociedade_e_geopolitica.csv:432` **OFFER_MARRIGE_INTERACTION_TITLE** — vence 02_interface_geral.csv:1493 — "Casamento arranjado"
+- `03_sociedade_e_geopolitica.csv:481` **DYNA_PRESTIGE** — vence 02_interface_geral.csv:1181 — "Prestígio:"
+- `03_sociedade_e_geopolitica.csv:482` **DYNA_CHILDREN** — vence 02_interface_geral.csv:1182 — "Filhos"
+- `03_sociedade_e_geopolitica.csv:483` **DYNA_FAMILYTREE** — vence 02_interface_geral.csv:1183 — "Família"
+- `03_sociedade_e_geopolitica.csv:484` **DYNA_PARENTS** — vence 02_interface_geral.csv:1184 — "Pais"
+- `03_sociedade_e_geopolitica.csv:489` **FAM_RIVALS** — vence 02_interface_geral.csv:1328 — "Rivais"
+- `03_sociedade_e_geopolitica.csv:490` **FAM_FRIENDS** — vence 02_interface_geral.csv:1329 — "Amigos"
+- `03_sociedade_e_geopolitica.csv:491` **FAM_CHILDREN** — vence 02_interface_geral.csv:1330 — "Filhos"
+- `03_sociedade_e_geopolitica.csv:492` **FAM_SIBLINGS** — vence 02_interface_geral.csv:1331 — "Irmãos"
+- `03_sociedade_e_geopolitica.csv:493` **FAM_MOTHER** — vence 02_interface_geral.csv:1332 — "Mãe"
+- `03_sociedade_e_geopolitica.csv:494` **FAM_FATHER** — vence 02_interface_geral.csv:1333 — "Pai"
+- `03_sociedade_e_geopolitica.csv:517` **WONDERS_INTERFACE_LABEL** — vence 02_interface_geral.csv:1324 — "§YGrees Obras§!"
+- `03_sociedade_e_geopolitica.csv:528` **WONDERS_INTERFACE_LABEL** — vence 02_interface_geral.csv:1324 — "§YGrees Obras§!"
+- `03_sociedade_e_geopolitica.csv:564` **alan** — vence 00_traducao_lotes.csv:447 — "Alano"
+- `03_sociedade_e_geopolitica.csv:579` **pecheneg** — vence 00_traducao_lotes.csv:448 — "Pechenegue"
+- `03_sociedade_e_geopolitica.csv:610` **String_King** — vence 02_interface_geral.csv:1166 — "Rei"
+- `03_sociedade_e_geopolitica.csv:611` **king** — vence 02_interface_geral.csv:1167 — "Rei"
+- `03_sociedade_e_geopolitica.csv:612` **KING** — vence 02_interface_geral.csv:1168 — "Rei"
+- `03_sociedade_e_geopolitica.csv:614` **CH_BORN** — vence 02_interface_geral.csv:1697 — "Nascimento: "
+- `03_sociedade_e_geopolitica.csv:622` **CIW_GOTOLOCATION_DEL** — vence 02_interface_geral.csv:1690 — "Aproxime a visualização para a localização do pers"
+- `04_sistemas_e_mescelanea.csv:2` **setting_technology** — vence 02_interface_geral.csv:318 — "Tecnologia"
+- `04_sistemas_e_mescelanea.csv:3` **TECHNOLOGY_MENU** — vence 02_interface_geral.csv:98 — "§YTecnologia§!"
+- `04_sistemas_e_mescelanea.csv:4` **TECHNOLOGY** — vence 02_interface_geral.csv:1118 — "Tecnologia"
+- `04_sistemas_e_mescelanea.csv:5` **MODIFIER_DEMESNE_SIZE** — vence 02_interface_geral.csv:442 — "Tamanho do Domínio"
+- `04_sistemas_e_mescelanea.csv:6` **STAT_DEMESNE_SIZE** — vence 02_interface_geral.csv:18 — "Tamanho do Domínio"
+- `04_sistemas_e_mescelanea.csv:9` **STAT_DEMESNE_SIZE_MENU** — vence 02_interface_geral.csv:6 — "§YTamanho do Domínio§!"
+- `04_sistemas_e_mescelanea.csv:13` **MAX_SIZE_FORMULA** — vence 02_interface_geral.csv:474 — "Fórmula de tamanho máximo de Domínio"
+- `04_sistemas_e_mescelanea.csv:14` **SUPPLY_LIMIT** — vence 02_interface_geral.csv:466 — "Limite de Suprimentos"
+- `04_sistemas_e_mescelanea.csv:16` **LEDGER_SUPPLY_LIMIT** — vence 02_interface_geral.csv:467 — "Limite de Suprimentos"
+- `04_sistemas_e_mescelanea.csv:18` **opinion_realm_foreign_culture** — vence 02_interface_geral.csv:532 — "Foreigner"
+- `04_sistemas_e_mescelanea.csv:19` **opinion_realm_related_culture** — vence 02_interface_geral.csv:533 — "Foreigner"
+- `04_sistemas_e_mescelanea.csv:22` **faction_succ_gavelkind_short** — vence 02_interface_geral.csv:520 — "Sucessão por Partilha"
+- `04_sistemas_e_mescelanea.csv:23` **GAVELKIND_DEMESNE_BONUS** — vence 02_interface_geral.csv:479 — "Herança Dividida: +$BONUS$ ($PERC$%)"
+- `04_sistemas_e_mescelanea.csv:24` **CHAR_BOTH** — vence 02_interface_geral.csv:528 — "Ambos"
+- `04_sistemas_e_mescelanea.csv:26` **envious** — vence 03_sociedade_e_geopolitica.csv:376 — "Invejoso"
+- `04_sistemas_e_mescelanea.csv:29` **humble** — vence 03_sociedade_e_geopolitica.csv:234 — "Humilde"
+- `04_sistemas_e_mescelanea.csv:33` **proud** — vence 03_sociedade_e_geopolitica.csv:232 — "Orgulhoso"
+- `04_sistemas_e_mescelanea.csv:34` **LAWS** — vence 02_interface_geral.csv:476 — "Leis"
+- `04_sistemas_e_mescelanea.csv:85` **temperate** — vence 03_sociedade_e_geopolitica.csv:366 — "Temperado"
+- `04_sistemas_e_mescelanea.csv:203` **e_byzantium** — vence 03_sociedade_e_geopolitica.csv:684 — "Império Bizantino"
+- `04_sistemas_e_mescelanea.csv:1275` **b_liege** — vence 02_interface_geral.csv:582 — "Senhor"
+- `04_sistemas_e_mescelanea.csv:8807` **k_almohad** — vence 03_sociedade_e_geopolitica.csv:623 — "Almóada"
+- `04_sistemas_e_mescelanea.csv:8808` **k_almohad_adj** — vence 03_sociedade_e_geopolitica.csv:624 — "Almóada"
+- `04_sistemas_e_mescelanea.csv:8809` **k_al-murabitids** — vence 03_sociedade_e_geopolitica.csv:625 — "Almorávida"
+- `04_sistemas_e_mescelanea.csv:8810` **k_al-murabitids_adj** — vence 03_sociedade_e_geopolitica.csv:626 — "Almorávida"
+- `04_sistemas_e_mescelanea.csv:8811` **k_aydin** — vence 03_sociedade_e_geopolitica.csv:627 — "Aydin"
+- `04_sistemas_e_mescelanea.csv:8812` **k_cyprus** — vence 03_sociedade_e_geopolitica.csv:628 — "Chipre"
+- `04_sistemas_e_mescelanea.csv:8813` **k_cyprus_adj** — vence 03_sociedade_e_geopolitica.csv:629 — "Cipriota"
+- `04_sistemas_e_mescelanea.csv:8814` **k_beni_helal** — vence 03_sociedade_e_geopolitica.csv:630 — "Beni Helal"
+- `04_sistemas_e_mescelanea.csv:8815` **k_beni_helal_adj** — vence 03_sociedade_e_geopolitica.csv:631 — "Beni Helali"
+- `04_sistemas_e_mescelanea.csv:8816` **k_candar** — vence 03_sociedade_e_geopolitica.csv:632 — "Candar"
+- `04_sistemas_e_mescelanea.csv:8817` **k_candar_adj** — vence 03_sociedade_e_geopolitica.csv:633 — "Candari"
+- `04_sistemas_e_mescelanea.csv:8818` **k_cuman** — vence 03_sociedade_e_geopolitica.csv:634 — "Cumânia"
+- `04_sistemas_e_mescelanea.csv:8819` **k_cuman_adj** — vence 03_sociedade_e_geopolitica.csv:635 — "Cumano"
+- `04_sistemas_e_mescelanea.csv:8820` **k_eretnid** — vence 03_sociedade_e_geopolitica.csv:636 — "Eretnídeo"
+- `04_sistemas_e_mescelanea.csv:8821` **k_fatimids** — vence 03_sociedade_e_geopolitica.csv:637 — "Fatimidas"
+- `04_sistemas_e_mescelanea.csv:8822` **k_fatimids_adj** — vence 03_sociedade_e_geopolitica.csv:638 — "Fatímida"
+- `04_sistemas_e_mescelanea.csv:8823` **k_germiyan** — vence 03_sociedade_e_geopolitica.csv:639 — "Germiyan"
+- `04_sistemas_e_mescelanea.csv:8824` **e_golden_horde** — vence 03_sociedade_e_geopolitica.csv:640 — "Horda de Ouro"
+- `04_sistemas_e_mescelanea.csv:8825` **e_golden_horde_adj** — vence 03_sociedade_e_geopolitica.csv:641 — "Mongol"
+- `04_sistemas_e_mescelanea.csv:8826` **k_hammadid** — vence 03_sociedade_e_geopolitica.csv:642 — "Hamádida"
+- `04_sistemas_e_mescelanea.csv:8827` **e_il-khanate** — vence 03_sociedade_e_geopolitica.csv:643 — "Ilcanato"
+- `04_sistemas_e_mescelanea.csv:8828` **k_kafsid** — vence 03_sociedade_e_geopolitica.csv:644 — "Kafsid"
+- `04_sistemas_e_mescelanea.csv:8829` **k_karaman** — vence 03_sociedade_e_geopolitica.csv:645 — "Karaman"
+- `04_sistemas_e_mescelanea.csv:8830` **k_karaman_adj** — vence 03_sociedade_e_geopolitica.csv:646 — "Karamani"
+- `04_sistemas_e_mescelanea.csv:8831` **k_marinid** — vence 03_sociedade_e_geopolitica.csv:647 — "Merínida"
+- `04_sistemas_e_mescelanea.csv:8832` **k_mentese** — vence 03_sociedade_e_geopolitica.csv:648 — "Mentese"
+- `04_sistemas_e_mescelanea.csv:8833` **k_naples** — vence 03_sociedade_e_geopolitica.csv:649 — "Nápoles"
+- `04_sistemas_e_mescelanea.csv:8834` **k_naples_adj** — vence 03_sociedade_e_geopolitica.csv:650 — "Napolitano"
+- `04_sistemas_e_mescelanea.csv:8835` **k_navarra** — vence 03_sociedade_e_geopolitica.csv:651 — "Navarra"
+- `04_sistemas_e_mescelanea.csv:8836` **k_navarra_adj** — vence 03_sociedade_e_geopolitica.csv:652 — "Navarro"
+- `04_sistemas_e_mescelanea.csv:8837` **k_bosnia** — vence 03_sociedade_e_geopolitica.csv:653 — "Bósnia"
+- `04_sistemas_e_mescelanea.csv:8838` **k_bosnia_adj** — vence 03_sociedade_e_geopolitica.csv:654 — "Bósnio"
+- `04_sistemas_e_mescelanea.csv:8839` **k_nubia** — vence 03_sociedade_e_geopolitica.csv:655 — "Núbio"
+- `04_sistemas_e_mescelanea.csv:8840` **k_nubia_adj** — vence 03_sociedade_e_geopolitica.csv:656 — "Núbio"
+- `04_sistemas_e_mescelanea.csv:8841` **k_ottoman** — vence 03_sociedade_e_geopolitica.csv:657 — "Turcos Otomanos"
+- `04_sistemas_e_mescelanea.csv:8842` **k_ottoman_adj** — vence 03_sociedade_e_geopolitica.csv:658 — "Otomano"
+- `04_sistemas_e_mescelanea.csv:8843` **k_rum** — vence 03_sociedade_e_geopolitica.csv:659 — "Rum"
+- `04_sistemas_e_mescelanea.csv:8844` **k_rum_adj** — vence 03_sociedade_e_geopolitica.csv:660 — "Rumita"
+- `04_sistemas_e_mescelanea.csv:8845` **k_saruhan** — vence 03_sociedade_e_geopolitica.csv:661 — "Saruhan"
+- `04_sistemas_e_mescelanea.csv:8846` **k_saruhan_adj** — vence 03_sociedade_e_geopolitica.csv:662 — "Saruhani"
+- `04_sistemas_e_mescelanea.csv:8847` **k_spanish_galicia** — vence 03_sociedade_e_geopolitica.csv:663 — "Galícia"
+- `04_sistemas_e_mescelanea.csv:8848` **k_spanish_galicia_adj** — vence 03_sociedade_e_geopolitica.csv:664 — "Galego"
+- `04_sistemas_e_mescelanea.csv:8849` **k_tekke** — vence 03_sociedade_e_geopolitica.csv:665 — "Tekke"
+- `04_sistemas_e_mescelanea.csv:8850` **k_trebizond** — vence 03_sociedade_e_geopolitica.csv:666 — "Trebizonda"
+- `04_sistemas_e_mescelanea.csv:8851` **k_trebizond_adj** — vence 03_sociedade_e_geopolitica.csv:667 — "Trebizondino"
+- `04_sistemas_e_mescelanea.csv:8852` **k_trinacria** — vence 03_sociedade_e_geopolitica.csv:668 — "Trinacria"
+- `04_sistemas_e_mescelanea.csv:8853` **k_trinacria_adj** — vence 03_sociedade_e_geopolitica.csv:669 — "Trinacriano"
+- `04_sistemas_e_mescelanea.csv:8854` **k_venice** — vence 03_sociedade_e_geopolitica.csv:670 — "Veneza"
+- `04_sistemas_e_mescelanea.csv:8855` **k_venice_adj** — vence 03_sociedade_e_geopolitica.csv:671 — "Veneziano"
+- `04_sistemas_e_mescelanea.csv:8856` **k_zenata** — vence 03_sociedade_e_geopolitica.csv:672 — "Zenata"
+- `04_sistemas_e_mescelanea.csv:8857` **k_zenata_adj** — vence 03_sociedade_e_geopolitica.csv:673 — "Zenata"
+- `04_sistemas_e_mescelanea.csv:8858` **k_zirid** — vence 03_sociedade_e_geopolitica.csv:674 — "Zírida"
+- `04_sistemas_e_mescelanea.csv:8859` **k_ziyanids** — vence 03_sociedade_e_geopolitica.csv:675 — "Zianidas"
+- `04_sistemas_e_mescelanea.csv:8860` **k_ziyanids_adj** — vence 03_sociedade_e_geopolitica.csv:676 — "Ziânida"
+- `04_sistemas_e_mescelanea.csv:8861` **k_seljuk_turks_adj** — vence 03_sociedade_e_geopolitica.csv:677 — "Turco"
+- `04_sistemas_e_mescelanea.csv:8862` **k_papal_state** — vence 03_sociedade_e_geopolitica.csv:678 — "O Papado"
+- `04_sistemas_e_mescelanea.csv:8863` **k_papal_state_adj** — vence 03_sociedade_e_geopolitica.csv:679 — "Papal"
+- `04_sistemas_e_mescelanea.csv:8864` **k_orthodox** — vence 03_sociedade_e_geopolitica.csv:680 — "O Patriarcado Ecumênico"
+- `04_sistemas_e_mescelanea.csv:8865` **k_orthodox_adj** — vence 03_sociedade_e_geopolitica.csv:681 — "Patriarcal"
+- `04_sistemas_e_mescelanea.csv:8990` **nick_the_ironside** — vence 00_traducao_lotes.csv:3040 — "Braço de Ferro"
+
+## [AVISO] Texto idêntico ao inglês (não traduzido) — 125
+
+- `01_menus_e_configs.csv:6` **FE_TUTORIAL** — Tutorial
+- `01_menus_e_configs.csv:20` **FE_BOOKEDMARKED** — Bookmarked dates:
+- `01_menus_e_configs.csv:21` **FE_INTERESTING_CHARACTERS** — Interesting Characters
+- `01_menus_e_configs.csv:109` **SM_GAMMA** — Gamma
+- `01_menus_e_configs.csv:159` **vsync** — VSync
+- `01_menus_e_configs.csv:426` **MATCHMAKING_SERVER_TAGS** — Tags
+- `01_menus_e_configs.csv:427` **MATCHMAKING_SERVER_MOD** — Mod
+- `01_menus_e_configs.csv:428` **MATCHMAKING_SERVER_STATUS** — Status
+- `01_menus_e_configs.csv:442` **CLICK_DLC_ICON_TO_VIEW_DLC** — §GClick DLC icon to read more§!
+- `01_menus_e_configs.csv:443` **CLICK_TO_VIEW_DLC** — §GClick to read more§!
+- `01_menus_e_configs.csv:444` **HAVE_NO_OWNER** — Not owned by anyone
+- `01_menus_e_configs.csv:445` **REPUBLICS_DISABLED** — To play Republics you require §YThe Republic§! expansion
+- `02_interface_geral.csv:168` **city_contract_1_option** — Normal
+- `02_interface_geral.csv:171` **city_contract_3** — Maximum City Levies
+- `02_interface_geral.csv:179` **city_tax_1_option** — Normal
+- `02_interface_geral.csv:196` **feudal_contract_2_option** — Normal
+- `02_interface_geral.csv:252` **investiture_law_0_option** — Papal
+- `02_interface_geral.csv:297` **temple_contract_1_option** — Normal
+- `02_interface_geral.csv:425` **MODIFIER_CASTLE_OPINION_EXPLANATION** —  (feudal)
+- `02_interface_geral.csv:427` **MODIFIER_TRIBAL_OPINION_EXPLANATION** —  (tribal)
+- `02_interface_geral.csv:531` **claimant_vs_holder** — Title Claimant
+- `02_interface_geral.csv:532` **opinion_realm_foreign_culture** — Foreigner
+- `02_interface_geral.csv:533` **opinion_realm_related_culture** — Foreigner
+- `02_interface_geral.csv:642` **emperor_female_roman** — Augusta
+- `02_interface_geral.csv:646` **king_roman** — Rex
+- `02_interface_geral.csv:647` **king_female_roman** — Regina
+- `02_interface_geral.csv:988` **fraticelli** — Fraticelli
+- `02_interface_geral.csv:995` **zikri** — Zikri
+- `02_interface_geral.csv:996` **yazidi** — Yazidi
+- `02_interface_geral.csv:998` **bektashi** — Bektashi
+- `02_interface_geral.csv:1000` **hurufi** — Hurufi
+- `02_interface_geral.csv:1001` **tengri_pagan** — Tengri
+- `02_interface_geral.csv:1002` **baltic_pagan** — Romuva
+- `02_interface_geral.csv:1007` **GOD_JESUS** — Jesus
+- `02_interface_geral.csv:1013` **GOD_THOR** — Thor
+- `02_interface_geral.csv:1016` **GOD_ODIN** — Odin
+- `02_interface_geral.csv:1017` **GOD_TENGRI** — Tengri
+- `02_interface_geral.csv:1018` **GOD_ERLIK_KHAN** — Erlik Khan
+- `02_interface_geral.csv:1019` **GOD_TUNG-AK** — Tung-ak
+- `02_interface_geral.csv:1020` **GOD_GABIJA** — Gabija
+- `02_interface_geral.csv:1021` **GOD_PERKUNAS** — Perkunas
+- `02_interface_geral.csv:1023` **GOD_UKKO** — Ukko
+- `02_interface_geral.csv:1024` **GOD_PERKELE** — Perkele
+- `02_interface_geral.csv:1025` **GOD_JUMI** — Jumi
+- `02_interface_geral.csv:1026` **GOD_AHURA_MAZDA** — Ahura Mazda
+- `02_interface_geral.csv:1092` **IBLIS** — Iblis
+- `02_interface_geral.csv:1093` **SHAYTAN** — Shaytan
+- `02_interface_geral.csv:1095` **LOKI** — Loki
+- `02_interface_geral.csv:1096` **HEL** — Hel
+- `02_interface_geral.csv:1097` **FENRIR** — Fenrir
+- `02_interface_geral.csv:1099` **ERLIK** — Erlik
+- `02_interface_geral.csv:1100` **KOMUR_HAN** — Komur Han
+- `02_interface_geral.csv:1101` **VELNIAS** — Velnias
+- `02_interface_geral.csv:1102` **TUONI** — Tuoni
+- `02_interface_geral.csv:1103` **TUONETAR** — Tuonetar
+- `02_interface_geral.csv:1104` **TLAZOLTEOTL** — Tlazolteotl
+- `02_interface_geral.csv:1105` **XOLOTL** — Xolotl
+- `02_interface_geral.csv:1106` **CHERNOBOG** — Chernobog
+- `02_interface_geral.csv:1108` **AHRIMAN** — Ahriman
+- `02_interface_geral.csv:1109` **ANGRA_MAINYU** — Angra Mainyu
+- `02_interface_geral.csv:1110` **ADONAI** — Adonai
+- `02_interface_geral.csv:1125` **employ_stewardess** — Invite Noble to Court
+- `02_interface_geral.csv:1126` **employ_stewardess_desc** — Invite a promising noblewoman to court, to aid with matters of adminis
+- `02_interface_geral.csv:1128` **PLOT_BACKERS** — Backers
+- `02_interface_geral.csv:1129` **PLOTS_BACKERS** — Backers
+- `02_interface_geral.csv:1130` **PLOT** — Plot
+- `02_interface_geral.csv:1131` **PLOTS_PLOT** — Plot
+- `02_interface_geral.csv:1132` **PLOTS_TARGET** — Target
+- `02_interface_geral.csv:1133` **PLOT_TARGET** — Target
+- `02_interface_geral.csv:1301` **GetRelation_Rival** — rival
+- `02_interface_geral.csv:1318` **GetRelation_Rival_Male** — rival
+- `02_interface_geral.csv:1319` **GetRelation_Rival_Female** — rival
+- `02_interface_geral.csv:1373` **REL_RIVAL** — rival
+- `02_interface_geral.csv:1378` **REL_WARD** — ward
+- `02_interface_geral.csv:1607` **MATRILINEAL** — Matrilineal
+- `02_interface_geral.csv:1624` **title_regent** — Regent
+- `02_interface_geral.csv:1629` **title_prince_iranian** — Shahzada
+- `02_interface_geral.csv:1631` **title_prince_female_iranian** — Shahdokht
+- `02_interface_geral.csv:1654` **title_anthypatos** — Anthypatos
+- `02_interface_geral.csv:1795` **DYNATREE_EXPAND** — Expand/Collapse children
+- `02_interface_geral.csv:1796` **TOPLIEGE_TROOPS_TOTAL** — Total Levy of Top liege: §Y$TROOPS$§!
+- `02_interface_geral.csv:1797` **OWN_TROOPS_TOTAL** — Total Levy of $CHAR$: §Y$TROOPS$§!
+- `02_interface_geral.csv:1798` **RELATIVE_STRENGTH** — Relative Strength: §Y$STRENGTH$§!
+- `02_interface_geral.csv:1799` **CURRENT_RELATIVE_STRENGTH** — Current Relative Strength: §Y$STRENGTH$§!
+- `02_interface_geral.csv:1800` **TOPLIEGE_TROOPS_CURRENT** — Current Levy of Top liege: §Y$TROOPS$§!
+- `02_interface_geral.csv:1801` **OWN_TROOPS_TOTAL** — Total Levy of $CHAR$: §Y$TROOPS$§!
+- `02_interface_geral.csv:1802` **OWN_TROOPS_CURRENT** — Current Levy of $CHAR$: §Y$TROOPS$§!
+- `02_interface_geral.csv:1803` **CURRENT_RELATIVE_STRENGTH** — Current Relative Strength: §Y$STRENGTH$§!
+- `02_interface_geral.csv:1804` **CHAR_SETTLEMENTS** — Demesne Holdings
+- `02_interface_geral.csv:1805` **VASSAL_HOLDINGS** — Vassal Holdings: §Y$HOLDINGS$§!
+- `02_interface_geral.csv:1806` **DYNATREE_BACK_BUTTON** — Back to previous dynasty
+- `03_sociedade_e_geopolitica.csv:1` **era_char_name_1282** — Otto I
+- `03_sociedade_e_geopolitica.csv:4` **era_char_name_260976** — Abu Tahir al-Jannabi
+- `03_sociedade_e_geopolitica.csv:11` **ERA_CHAR_NAME_247224** — Khon Sherab Tsultrim
+- `03_sociedade_e_geopolitica.csv:24` **ERA_CHAR_NAME_188912** — Kara-Khitai Yelü-Zhilugu
+- `03_sociedade_e_geopolitica.csv:28` **ERA_CHAR_NAME_189029** — Thakur Vijayabahu
+- `03_sociedade_e_geopolitica.csv:30` **ERA_CHAR_NAME_247204** — Purgyal Lha II Taramu
+- `03_sociedade_e_geopolitica.csv:31` **ERA_CHAR_NAME_205523** — Emperor Baudouin
+- `03_sociedade_e_geopolitica.csv:33` **ERA_CHAR_NAME_71157** — Doge Oberto
+- `03_sociedade_e_geopolitica.csv:45` **ERA_CHAR_NAME_3504** — Khagan Akhad Moshka
+- `03_sociedade_e_geopolitica.csv:70` **ERA_CHAR_NAME_480000** — Özbeg Khan
+- `03_sociedade_e_geopolitica.csv:71` **ERA_CHAR_NAME_170258** — Muhammad bin Tughluq
+- `03_sociedade_e_geopolitica.csv:100` **manden** — Mandé
+- `03_sociedade_e_geopolitica.csv:142` **temple_baron_sunni** — Mufti
+- `03_sociedade_e_geopolitica.csv:152` **city_king_muslim** — Wali-Malik
+- `03_sociedade_e_geopolitica.csv:153` **city_duke_latin** — Doge
+- `03_sociedade_e_geopolitica.csv:154` **city_duke_byzantine** — Doge
+- `03_sociedade_e_geopolitica.csv:155` **city_duke_muslim** — Wali-Emir
+- `03_sociedade_e_geopolitica.csv:157` **city_count_muslim** — Wali
+- `03_sociedade_e_geopolitica.csv:254` **ugly** — Ugly
+- `03_sociedade_e_geopolitica.csv:311` **ill** — Ill
+- `03_sociedade_e_geopolitica.csv:343` **homosexual** — Homosexual
+- `03_sociedade_e_geopolitica.csv:407` **cruel** — Cruel
+- `03_sociedade_e_geopolitica.csv:564` **alan** — Alan
+- `03_sociedade_e_geopolitica.csv:572` **komi** — Komi
+- `03_sociedade_e_geopolitica.csv:577` **mongol** — Mongol
+- `03_sociedade_e_geopolitica.csv:579` **pecheneg** — Pecheneg
+- `03_sociedade_e_geopolitica.csv:620` **feudal_government** — Feudal
+- `03_sociedade_e_geopolitica.csv:622` **CIW_GOTOLOCATION_DEL** — Zoom to the character's location on the map.
+- `04_sistemas_e_mescelanea.csv:17` **FILTER_FOREIGN** — Foreigner
+- `04_sistemas_e_mescelanea.csv:22` **faction_succ_gavelkind_short** — Gavelkind Succession
+- `04_sistemas_e_mescelanea.csv:64` **String_November** — November
+- `04_sistemas_e_mescelanea.csv:70` **tropical** — Tropical
+- `04_sistemas_e_mescelanea.csv:84` **tropical** — Tropical
+- `04_sistemas_e_mescelanea.csv:8990` **nick_the_ironside** — Ironside
+
+## [AVISO] Chave não existe no jogo (sem efeito, a menos que seja chave nova do mod) — 76
+
+- `01_menus_e_configs.csv:10` **FE_RESIGN**
+- `02_interface_geral.csv:1155` **of**
+- `02_interface_geral.csv:1525` **HINT_SPLASH_2_INTRO_FEMALE**
+- `04_sistemas_e_mescelanea.csv:60` **String_July**
+- `04_sistemas_e_mescelanea.csv:9028` **nick_the_old_female**
+- `04_sistemas_e_mescelanea.csv:9029` **nick_the_conqueror_female**
+- `04_sistemas_e_mescelanea.csv:9030` **nick_the_lawgiver_female**
+- `04_sistemas_e_mescelanea.csv:9031` **nick_the_usurper_female**
+- `04_sistemas_e_mescelanea.csv:9032` **nick_the_hammer_female**
+- `04_sistemas_e_mescelanea.csv:9033` **nick_the_victorious_female**
+- `04_sistemas_e_mescelanea.csv:9034` **nick_the_crusader_female**
+- `04_sistemas_e_mescelanea.csv:9035` **nick_the_holy_female**
+- `04_sistemas_e_mescelanea.csv:9036` **nick_the_avenger_female**
+- `04_sistemas_e_mescelanea.csv:9037` **nick_the_brave_female**
+- `04_sistemas_e_mescelanea.csv:9038` **nick_the_fearless_female**
+- `04_sistemas_e_mescelanea.csv:9039` **nick_the_martyr_female**
+- `04_sistemas_e_mescelanea.csv:9040` **nick_the_unlucky_female**
+- `04_sistemas_e_mescelanea.csv:9041` **nick_the_lucky_female**
+- `04_sistemas_e_mescelanea.csv:9042` **nick_the_restorer_female**
+- `04_sistemas_e_mescelanea.csv:9043` **nick_the_accursed_female**
+- `04_sistemas_e_mescelanea.csv:9044` **nick_the_wicked_female**
+- `04_sistemas_e_mescelanea.csv:9045` **nick_the_bewitched_female**
+- `04_sistemas_e_mescelanea.csv:9046` **nick_priest_hater_female**
+- `04_sistemas_e_mescelanea.csv:9047` **nick_the_pious_female**
+- `04_sistemas_e_mescelanea.csv:9048` **nick_the_apostle_female**
+- `04_sistemas_e_mescelanea.csv:9049` **nick_the_blessed_female**
+- `04_sistemas_e_mescelanea.csv:9050` **nick_the_monk_female**
+- `04_sistemas_e_mescelanea.csv:9051` **nick_the_chaste_female**
+- `04_sistemas_e_mescelanea.csv:9052` **nick_the_hunter_female**
+- `04_sistemas_e_mescelanea.csv:9053` **nick_the_fowler_female**
+- `04_sistemas_e_mescelanea.csv:9054` **nick_the_just_female**
+- `04_sistemas_e_mescelanea.csv:9055` **nick_the_lame_female**
+- `04_sistemas_e_mescelanea.csv:9056` **nick_the_handsome_female**
+- `04_sistemas_e_mescelanea.csv:9057` **nick_the_fair_female**
+- `04_sistemas_e_mescelanea.csv:9058` **nick_the_mad_female**
+- `04_sistemas_e_mescelanea.csv:9059` **nick_the_fat_female**
+- `04_sistemas_e_mescelanea.csv:9060` **nick_the_drunkard_female**
+- `04_sistemas_e_mescelanea.csv:9061` **nick_the_cruel_female**
+- `04_sistemas_e_mescelanea.csv:9062` **nick_the_wise_female**
+- `04_sistemas_e_mescelanea.csv:9063` **nick_the_bastard_female**
+- `04_sistemas_e_mescelanea.csv:9064` **nick_the_blind_female**
+- `04_sistemas_e_mescelanea.csv:9065` **nick_half_hand_female**
+- `04_sistemas_e_mescelanea.csv:9066` **nick_the_gouty_female**
+- `04_sistemas_e_mescelanea.csv:9067` **nick_the_ironside_female**
+- `04_sistemas_e_mescelanea.csv:9068` **nick_the_lion_female**
+- `04_sistemas_e_mescelanea.csv:9069` **nick_the_lionheart_female**
+- `04_sistemas_e_mescelanea.csv:9070` **nick_the_bold_female**
+- `04_sistemas_e_mescelanea.csv:9071` **nick_the_unready_female**
+- `04_sistemas_e_mescelanea.csv:9072` **nick_the_ill_ruler_female**
+- `04_sistemas_e_mescelanea.csv:9073` **nick_the_terrible_female**
+- `04_sistemas_e_mescelanea.csv:9075` **nick_the_quarreller_female**
+- `04_sistemas_e_mescelanea.csv:9076` **nick_the_builder_female**
+- `04_sistemas_e_mescelanea.csv:9077` **nick_the_devil_female**
+- `04_sistemas_e_mescelanea.csv:9078` **nick_the_dragon_female**
+- `04_sistemas_e_mescelanea.csv:9079` **nick_the_careless_female**
+- `04_sistemas_e_mescelanea.csv:9080` **nick_the_peaceable_female**
+- `04_sistemas_e_mescelanea.csv:9081` **nick_the_prudent_female**
+- `04_sistemas_e_mescelanea.csv:9082` **nick_the_unwilling_female**
+- `04_sistemas_e_mescelanea.csv:9083` **nick_the_lackland_female**
+- `04_sistemas_e_mescelanea.csv:9084` **nick_the_able_female**
+- `04_sistemas_e_mescelanea.csv:9085` **nick_the_kind_female**
+- `04_sistemas_e_mescelanea.csv:9086` **nick_the_good_female**
+- `04_sistemas_e_mescelanea.csv:9087` **nick_the_troubadour_female**
+- `04_sistemas_e_mescelanea.csv:9088` **nick_the_strong_female**
+- `04_sistemas_e_mescelanea.csv:9090` **nick_the_simple_female**
+- `04_sistemas_e_mescelanea.csv:9091` **nick_the_merry_female**
+- `04_sistemas_e_mescelanea.csv:9092` **nick_the_noble_female**
+- `04_sistemas_e_mescelanea.csv:9093` **nick_the_gentle_female**
+- `04_sistemas_e_mescelanea.csv:9094` **nick_the_proud_female**
+- `04_sistemas_e_mescelanea.csv:9095` **nick_the_silent_female**
+- `04_sistemas_e_mescelanea.csv:9096` **nick_the_warlike_female**
+- `04_sistemas_e_mescelanea.csv:9098` **nick_the_effeminate_female**
+- `04_sistemas_e_mescelanea.csv:9099` **nick_the_clueless_female**
+- `04_sistemas_e_mescelanea.csv:9101` **nick_the_affable_female**
+- `04_sistemas_e_mescelanea.csv:9102` **nick_the_heathen_female**
+- `04_sistemas_e_mescelanea.csv:9103` **nick_the_liberator_female**
+
+## [AVISO] Só pronomes do inglês diferentes (normal em PT se a frase ficou correta) — 73
+
+- `00_traducao_lotes.csv:78` **EVTDESC65130** — faltam ['[Root.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:99` **EVTDESC61100** — faltam ['[Root.Liege.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:103` **EVTDESC61101** — faltam ['[Root.Regent.GetHerHim]', '[Root.Regent.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:106` **EVTDESC61105** — faltam ['[Root.Liege.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:110` **EVTDESC61106** — faltam ['[Root.Regent.GetHerHis]', '[Root.Regent.GetSheHe]'] · sobram []
+- `00_traducao_lotes.csv:112` **EVTDESC61110** — faltam ['[Root.Regent.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:114` **EVTDESC61120** — faltam ['[Root.Liege.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:115` **EVTOPTA61120** — faltam ['[Root.Liege.GetHerHim]'] · sobram []
+- `00_traducao_lotes.csv:117` **EVTTOOLTIP61121** — faltam ['[Root.Liege.GetHerHim]'] · sobram []
+- `00_traducao_lotes.csv:118` **EVTDESC61121** — faltam ['[Root.Regent.GetHerHis]', '[Root.Regent.GetSheHe]'] · sobram []
+- `00_traducao_lotes.csv:121` **EVTDESC61122** — faltam ['[Root.Liege.GetHerHim]', '[Root.Liege.GetSheHe]'] · sobram []
+- `00_traducao_lotes.csv:122` **EVTOPTA61122** — faltam ['[Root.Liege.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:125` **EVTDESC61123** — faltam ['[From.GetHerHis]', '[From.GetSheHe]'] · sobram []
+- `00_traducao_lotes.csv:129` **EVTDESC61124** — faltam ['[Root.Liege.GetHerHis]', '[Root.Liege.GetHerselfHimself]', '[Root.Liege.GetSheHe]'] · sobram []
+- `00_traducao_lotes.csv:134` **EVTDESC61125** — faltam ['[Root.Liege.Regent.GetHerHim]'] · sobram []
+- `00_traducao_lotes.csv:135` **EVTOPTA61125** — faltam ['[Root.Liege.Regent.GetHerHim]'] · sobram []
+- `00_traducao_lotes.csv:139` **EVTDESC61128** — faltam ['[From.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:140` **EVTOPTA61128** — faltam ['[From.GetHerHim]'] · sobram []
+- `00_traducao_lotes.csv:147` **EVTDESC61131** — faltam ['[Root.Regent.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:150` **EVTDESC61135** — faltam ['[Root.Regent.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:156` **EVTDESC61141** — faltam ['[Root.Liege.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:159` **EVTDESC61142** — faltam ['[Root.Liege.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:162` **EVTDESC61145** — faltam ['[Root.Liege.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:165` **EVTOPTA61146** — faltam ['[Root.Liege.GetSheHe]'] · sobram []
+- `00_traducao_lotes.csv:167` **EVTDESC61150** — faltam ['[Root.Regent.GetHerHim]', '[Root.Regent.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:168` **EVTOPTA61150** — faltam ['[Root.Regent.GetSheHe]'] · sobram []
+- `00_traducao_lotes.csv:173` **EVTDESC61155** — faltam ['[Root.Liege.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:180` **EVTDESC61157** — faltam ['[Root.Liege.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:183` **EVTDESC61160** — faltam ['[Root.Regent.GetHerHis]', '[Root.Regent.GetSheHe]'] · sobram []
+- `00_traducao_lotes.csv:198` **EVTDESC61190** — faltam ['[Root.Liege.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:201` **EVTDESC61191** — faltam ['[Root.Regent.GetSheHe]'] · sobram []
+- `00_traducao_lotes.csv:228` **EVTDESC61207** — faltam ['[Root.Regent.GetSheHe]'] · sobram []
+- `00_traducao_lotes.csv:231` **EVTDESC61210** — faltam ['[Root.Liege.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:234` **EVTDESC61211** — faltam ['[Root.Regent.GetHerHis]', '[Root.Regent.GetSheHe]'] · sobram []
+- `00_traducao_lotes.csv:239` **EVTDESC61213** — faltam ['[Root.Liege.GetHerHis]', '[Root.Liege.GetSheHe]'] · sobram []
+- `00_traducao_lotes.csv:240` **EVTOPTA61213** — faltam ['[Root.Liege.GetHerHim]'] · sobram []
+- `00_traducao_lotes.csv:241` **EVTDESC61215** — faltam ['[Root.Liege.Regent.GetHerHis]'] · sobram []
+- `00_traducao_lotes.csv:245` **EVTDESC61216** — faltam ['[From.GetSheHe]'] · sobram []
+- `00_traducao_lotes.csv:873` **INTERACTION_CANNOT_DISQUALIFY_HEIR** — faltam ['[Recipient.GetObjectPronoun]'] · sobram []
+- `00_traducao_lotes.csv:891` **IMPRISON_INTERACTION_DESC** — faltam ['[Recipient.GetSubjectPronoun]'] · sobram []
+- `00_traducao_lotes.csv:893` **IMPRISON_INTERACTION_0** — faltam ['[Recipient.GetSubjectPronoun]'] · sobram []
+- `00_traducao_lotes.csv:935` **INVITE_TO_COURT_INTERACTION_DECLINE_LOG** — faltam ['[Actor.GetPossPronoun]'] · sobram []
+- `00_traducao_lotes.csv:940` **TRANSFER_VASSAL_INTERACTION_1** — faltam ['[Recipient.GetPossPronoun]'] · sobram []
+- `00_traducao_lotes.csv:956` **REVOKE_TITLE_INTERACTION_3** — faltam ['[Recipient.GetSubjectPronoun]'] · sobram []
+- `00_traducao_lotes.csv:963` **AWARD_HONORARY_TITLE_INTERACTION_1** — faltam ['[Recipient.GetPossPronoun]'] · sobram []
+- `00_traducao_lotes.csv:984` **SEND_GIFT_INTERACTION_0** — faltam ['[Recipient.GetPossPronoun]'] · sobram []
+- `00_traducao_lotes.csv:999` **ASK_FOR_VASSALIZATION_INTERACTION_DESC** — faltam ['[Recipient.GetPossPronoun]'] · sobram []
+- `00_traducao_lotes.csv:1024` **ABANDON_AMBITION_INTERACTION_ACCEPT_LOG** — faltam ['[Recipient.GetPossPronoun]'] · sobram []
+- `00_traducao_lotes.csv:1026` **ABANDON_AMBITION_INTERACTION_DECLINE_LOG** — faltam ['[Recipient.GetPossPronoun]'] · sobram []
+- `00_traducao_lotes.csv:1045` **JOIN_AMBITION_INTERACTION_OFFER** — faltam ['[Actor.GetPossPronoun]'] · sobram []
+- `00_traducao_lotes.csv:1054` **GRANT_LANDED_TITLE_INTERACTION_5** — faltam ['[Recipient.GetObjectPronoun]'] · sobram []
+- `00_traducao_lotes.csv:1070` **RESIGN_FROM_OFFICE_INTERACTION_ACCEPT_LOG** — faltam ['[Actor.GetPossPronoun]'] · sobram []
+- `00_traducao_lotes.csv:1079` **ASK_FOR_DIVORCE_INTERACTION_DESC** — faltam ['[Actor.Spouse.GetPossPronoun]'] · sobram []
+- `00_traducao_lotes.csv:1080` **ASK_FOR_DIVORCE_INTERACTION_LONG_DESC** — faltam ['[Actor.RelHead.GetSheHe]'] · sobram []
+- `00_traducao_lotes.csv:1097` **ASK_FOR_EXCOMMUNICATION_INTERACTION_DESC** — faltam ['[ThirdPartyCharacter.GetPossPronoun]'] · sobram []
+- `00_traducao_lotes.csv:1098` **ASK_FOR_EXCOMMUNICATION_INTERACTION_0** — faltam ['[ThirdPartyCharacter.GetPossPronoun]'] · sobram []
+- `00_traducao_lotes.csv:1104` **ASK_FOR_EXCOMMUNICATION_INTERACTION_LETTER** — faltam ['[ThirdPartyCharacter.GetSubjectPronoun]'] · sobram []
+- `00_traducao_lotes.csv:1116` **ASK_TO_LIFT_EXCOMMUNICATION_INTERACTION_LETTER** — faltam ['[ThirdPartyCharacter.GetPossPronoun]'] · sobram []
+- `00_traducao_lotes.csv:1127` **EVOPTA20330** — faltam ['[From.GetHerHim]'] · sobram []
+- `00_traducao_lotes.csv:1128` **EVOPTB20330** — faltam ['[From.GetHerHim]'] · sobram []
+- `00_traducao_lotes.csv:2859` **obj_become_chancellor_desc** — faltam ['[This.GetPossPronoun]'] · sobram []
+- `00_traducao_lotes.csv:2860` **obj_become_marshal_desc** — faltam ['[This.GetPossPronoun]'] · sobram []
+- `00_traducao_lotes.csv:2861` **obj_become_treasurer_desc** — faltam ['[This.GetSubjectPronoun]'] · sobram []
+- `00_traducao_lotes.csv:2862` **obj_become_spymaster_desc** — faltam ['[This.GetPossPronoun]'] · sobram []
+- `00_traducao_lotes.csv:2863` **obj_become_spiritual_desc** — faltam ['[This.GetPossPronoun]'] · sobram []
+- `02_interface_geral.csv:1408` **obj_improve_martial_desc** — faltam ['[This.GetHerHis]'] · sobram []
+- `02_interface_geral.csv:1409` **obj_improve_stewardship_desc** — faltam ['[This.GetHerHis]'] · sobram []
+- `02_interface_geral.csv:1410` **obj_improve_learning_desc** — faltam ['[This.GetHerHis]'] · sobram []
+- `02_interface_geral.csv:1411` **obj_improve_diplomacy_desc** — faltam ['[This.GetHerHis]'] · sobram []
+- `02_interface_geral.csv:1412` **obj_improve_intrigue_desc** — faltam ['[This.GetHerHis]'] · sobram []
+- `02_interface_geral.csv:1597` **plot_kill_spouse_desc** — faltam ['[From.GetPossPronoun]'] · sobram []
+- `02_interface_geral.csv:1598` **plot_kill_character_desc** — faltam ['[From.GetPossPronoun]'] · sobram []
+- `03_sociedade_e_geopolitica.csv:478` **obj_wants_landed_title_desc** — faltam ['[This.GetPossPronoun]'] · sobram []
+
+## [AVISO] Quantidade de códigos de cor § diferente do inglês — 46
+
+- `01_menus_e_configs.csv:319` **LOADING_TIP_15** — PT=1 EN=0
+- `02_interface_geral.csv:479` **GAVELKIND_DEMESNE_BONUS** — PT=0 EN=4
+- `02_interface_geral.csv:497` **APPOINT_A_NEW** — PT=0 EN=2
+- `02_interface_geral.csv:564` **duel_tooltip_excommunicated** — PT=4 EN=8
+- `02_interface_geral.csv:796` **CANNOT_AFFORD_THE_COST** — PT=0 EN=2
+- `02_interface_geral.csv:816` **MAX_TRADE_POSTS** — PT=0 EN=2
+- `02_interface_geral.csv:817` **MIN_TRADE_POSTS** — PT=0 EN=2
+- `02_interface_geral.csv:940` **NAMED_CHARACTER_CREATED** — PT=6 EN=4
+- `02_interface_geral.csv:1531` **OFFER_MARRIGE_INTERACTION_2A** — PT=0 EN=8
+- `02_interface_geral.csv:1532` **OFFER_MARRIGE_INTERACTION_2B** — PT=0 EN=8
+- `02_interface_geral.csv:1533` **OFFER_MARRIGE_INTERACTION_2C** — PT=0 EN=8
+- `02_interface_geral.csv:1534` **OFFER_MARRIGE_INTERACTION_2D** — PT=0 EN=8
+- `02_interface_geral.csv:1535` **OFFER_MARRIGE_INTERACTION_2E** — PT=0 EN=8
+- `02_interface_geral.csv:1536` **OFFER_MARRIGE_INTERACTION_2F** — PT=0 EN=8
+- `02_interface_geral.csv:1537` **OFFER_MARRIGE_INTERACTION_2G** — PT=0 EN=8
+- `02_interface_geral.csv:1538` **OFFER_MARRIGE_INTERACTION_2H** — PT=0 EN=8
+- `02_interface_geral.csv:1539` **OFFER_SUCCESSION_MARRIGE_INTERACTION_2A** — PT=0 EN=8
+- `02_interface_geral.csv:1540` **OFFER_SUCCESSION_MARRIGE_INTERACTION_2B** — PT=0 EN=8
+- `02_interface_geral.csv:1541` **OFFER_SUCCESSION_MARRIGE_INTERACTION_2C** — PT=0 EN=8
+- `02_interface_geral.csv:1542` **OFFER_SUCCESSION_MARRIGE_INTERACTION_2D** — PT=0 EN=8
+- `02_interface_geral.csv:1543` **OFFER_SUCCESSION_MARRIGE_INTERACTION_2E** — PT=0 EN=8
+- `02_interface_geral.csv:1544` **OFFER_SUCCESSION_MARRIGE_INTERACTION_2F** — PT=0 EN=8
+- `02_interface_geral.csv:1545` **OFFER_SUCCESSION_MARRIGE_INTERACTION_2G** — PT=0 EN=8
+- `02_interface_geral.csv:1546` **OFFER_SUCCESSION_MARRIGE_INTERACTION_2H** — PT=0 EN=8
+- `02_interface_geral.csv:1547` **ARRANGE_BETROTHAL_INTERACTION_2A** — PT=0 EN=8
+- `02_interface_geral.csv:1548` **ARRANGE_BETROTHAL_INTERACTION_2B** — PT=0 EN=8
+- `02_interface_geral.csv:1549` **ARRANGE_BETROTHAL_INTERACTION_2C** — PT=0 EN=8
+- `02_interface_geral.csv:1550` **ARRANGE_BETROTHAL_INTERACTION_2D** — PT=0 EN=8
+- `02_interface_geral.csv:1551` **ARRANGE_BETROTHAL_INTERACTION_2E** — PT=0 EN=8
+- `02_interface_geral.csv:1552` **ARRANGE_BETROTHAL_INTERACTION_2F** — PT=0 EN=8
+- `02_interface_geral.csv:1553` **ARRANGE_BETROTHAL_INTERACTION_2G** — PT=0 EN=8
+- `02_interface_geral.csv:1554` **ARRANGE_BETROTHAL_INTERACTION_2H** — PT=0 EN=8
+- `02_interface_geral.csv:1555` **ARRANGE_SUCC_BETROTHAL_INTERACTION_2A** — PT=0 EN=8
+- `02_interface_geral.csv:1556` **ARRANGE_SUCC_BETROTHAL_INTERACTION_2B** — PT=0 EN=8
+- `02_interface_geral.csv:1557` **ARRANGE_SUCC_BETROTHAL_INTERACTION_2C** — PT=0 EN=8
+- `02_interface_geral.csv:1558` **ARRANGE_SUCC_BETROTHAL_INTERACTION_2D** — PT=0 EN=8
+- `02_interface_geral.csv:1559` **ARRANGE_SUCC_BETROTHAL_INTERACTION_2E** — PT=0 EN=8
+- `02_interface_geral.csv:1560` **ARRANGE_SUCC_BETROTHAL_INTERACTION_2F** — PT=0 EN=8
+- `02_interface_geral.csv:1561` **ARRANGE_SUCC_BETROTHAL_INTERACTION_2G** — PT=0 EN=8
+- `02_interface_geral.csv:1562` **ARRANGE_SUCC_BETROTHAL_INTERACTION_2H** — PT=0 EN=8
+- `02_interface_geral.csv:1683` **EDUCATE_CHARACTER_INTERACTION_1** — PT=0 EN=2
+- `02_interface_geral.csv:1687` **CIW_MESSAGES** — PT=0 EN=2
+- `03_sociedade_e_geopolitica.csv:453` **WIKIPEDIA_LINK** — PT=0 EN=2
+- `03_sociedade_e_geopolitica.csv:455` **WIKIPEDIA_LINK_MISSING** — PT=0 EN=2
+- `03_sociedade_e_geopolitica.csv:527` **OPEN_TREASURY_EMPTY** — PT=1 EN=2
+- `04_sistemas_e_mescelanea.csv:23` **GAVELKIND_DEMESNE_BONUS** — PT=0 EN=4
+
+## [AVISO] Linha não termina em "x" — 10
+
+- `01_menus_e_configs.csv:183` **VIKING_AGE_TOOLTIP_UNLOCKED** — 'Desbloqueado por la '
+- `01_menus_e_configs.csv:212` **EVTDESC107000** — '¡Mirad! El mundo tal'
+- `02_interface_geral.csv:213` **tribal_contract_desc** — ''
+- `02_interface_geral.csv:1744` **SUB_MESSAGES_CLOSE** — ''
+- `02_interface_geral.csv:1745` **DISCOUNT_DISMISS** — ''
+- `02_interface_geral.csv:1746` **GIFT_SCREEN1_DISMISS** — ''
+- `02_interface_geral.csv:1747` **GIFT_SCREEN2_DISMISS** — ''
+- `02_interface_geral.csv:1748` **DLC_ATTENTION_SCREEN_DISMISS** — ''
+- `03_sociedade_e_geopolitica.csv:53` **ERA_CHAR_INFO_1282** — 'Otto wurde nach dem '
+- `04_sistemas_e_mescelanea.csv:10042` **PROV1855** — ''
+
+## [AVISO] Quantidade de \n diferente do inglês — 7
+
+- `01_menus_e_configs.csv:83` **DLC_dlc030_RECOMMENDATION_EU4** — PT=0 EN=1
+- `02_interface_geral.csv:535` **VASSAL_OPINION_CHANGE** — PT=1 EN=0
+- `02_interface_geral.csv:787` **ARMY_EXPL_DEL** — PT=0 EN=1
+- `02_interface_geral.csv:788` **NAVY_EXPL_DEL** — PT=0 EN=1
+- `02_interface_geral.csv:966` **AUTO_STOP_PLOT_START_LETTER** — PT=2 EN=3
+- `02_interface_geral.csv:1054` **ASK_FOR_INVASION_TT_DESC** — PT=0 EN=1
+- `03_sociedade_e_geopolitica.csv:421` **COURT_LIMITED_TAB_DRO** — PT=0 EN=2
+
+## [AVISO] Código de cor desconhecido — 2
+
+- `02_interface_geral.csv:1033` **ASK_FOR_EXCOMMUNICATION_DISABLED** — §N
+- `02_interface_geral.csv:1115` **ANTI_POPE_CREATION_DESC** — §.
+
+## [INFO] Nome igual ao inglês (normal para nomes próprios; confira se há forma em PT) — 9550
+
+- `03_sociedade_e_geopolitica.csv:627` **k_aydin** — Aydin
+- `03_sociedade_e_geopolitica.csv:630` **k_beni_helal** — Beni Helal
+- `03_sociedade_e_geopolitica.csv:631` **k_beni_helal_adj** — Beni Helali
+- `03_sociedade_e_geopolitica.csv:632` **k_candar** — Candar
+- `03_sociedade_e_geopolitica.csv:633` **k_candar_adj** — Candari
+- `03_sociedade_e_geopolitica.csv:639` **k_germiyan** — Germiyan
+- `03_sociedade_e_geopolitica.csv:641` **e_golden_horde_adj** — Mongol
+- `03_sociedade_e_geopolitica.csv:644` **k_kafsid** — Kafsid
+- `03_sociedade_e_geopolitica.csv:645` **k_karaman** — Karaman
+- `03_sociedade_e_geopolitica.csv:646` **k_karaman_adj** — Karamani
+- `03_sociedade_e_geopolitica.csv:648` **k_mentese** — Mentese
+- `03_sociedade_e_geopolitica.csv:651` **k_navarra** — Navarra
+- `03_sociedade_e_geopolitica.csv:659` **k_rum** — Rum
+- `03_sociedade_e_geopolitica.csv:661` **k_saruhan** — Saruhan
+- `03_sociedade_e_geopolitica.csv:662` **k_saruhan_adj** — Saruhani
+- `03_sociedade_e_geopolitica.csv:665` **k_tekke** — Tekke
+- `03_sociedade_e_geopolitica.csv:668` **k_trinacria** — Trinacria
+- `03_sociedade_e_geopolitica.csv:672` **k_zenata** — Zenata
+- `03_sociedade_e_geopolitica.csv:679` **k_papal_state_adj** — Papal
+- `04_sistemas_e_mescelanea.csv:134` **k_sweden** — Sweden
+- `04_sistemas_e_mescelanea.csv:136` **d_uppland** — Uppland
+- `04_sistemas_e_mescelanea.csv:137` **d_uppland_adj** — Upplander
+- `04_sistemas_e_mescelanea.csv:138` **c_uppland_adj** — Upplander
+- `04_sistemas_e_mescelanea.csv:139` **b_sigtuna** — Sigtuna
+- `04_sistemas_e_mescelanea.csv:140` **b_uppsala** — Uppsala
+- `04_sistemas_e_mescelanea.csv:141` **b_osteras** — Österås
+- `04_sistemas_e_mescelanea.csv:142` **b_hatuna** — Håtuna
+- `04_sistemas_e_mescelanea.csv:144` **b_enkoping** — Enköping
+- `04_sistemas_e_mescelanea.csv:145` **b_alsno** — Alsnö
+- `04_sistemas_e_mescelanea.csv:146` **b_vaksala** — Vaksala
+- `04_sistemas_e_mescelanea.csv:148` **b_galakvist** — Gälakvist
+- `04_sistemas_e_mescelanea.csv:149` **b_lodose** — Lödöse
+- `04_sistemas_e_mescelanea.csv:150` **b_skara** — Skara
+- `04_sistemas_e_mescelanea.csv:151` **b_falkoping** — Falköping
+- `04_sistemas_e_mescelanea.csv:152` **b_ymseborg** — Ymseborg
+- `04_sistemas_e_mescelanea.csv:153` **b_husaby** — Husaby
+- `04_sistemas_e_mescelanea.csv:154` **b_varnhem** — Varnhem
+- `04_sistemas_e_mescelanea.csv:155` **b_lacko** — Läckö
+- `04_sistemas_e_mescelanea.csv:156` **b_lena** — Lena
+- `04_sistemas_e_mescelanea.csv:157` **b_skalunda** — Skalunda
+- `04_sistemas_e_mescelanea.csv:158` **b_lindholmen** — Lindholmen
+- `04_sistemas_e_mescelanea.csv:159` **b_alvsborg** — Älvsborg
+- `04_sistemas_e_mescelanea.csv:160` **c_ostergotland_adj** — East Geatish
+- `04_sistemas_e_mescelanea.csv:161` **b_stegeborg** — Stegeborg
+- `04_sistemas_e_mescelanea.csv:162` **b_skanninge** — Skänninge
+- `04_sistemas_e_mescelanea.csv:163` **b_vadstena** — Vadstena
+- `04_sistemas_e_mescelanea.csv:164` **b_linkoping** — Linköping
+- `04_sistemas_e_mescelanea.csv:165` **b_norrkoping** — Norrköping
+- `04_sistemas_e_mescelanea.csv:166` **b_soderkoping** — Söderköping
+- `04_sistemas_e_mescelanea.csv:167` **b_alvastra** — Alvastra
+- `04_sistemas_e_mescelanea.csv:168` **b_vreta** — Vreta
+- `04_sistemas_e_mescelanea.csv:169` **c_sodermanland_adj** — Södermannian
+- `04_sistemas_e_mescelanea.csv:170` **b_nykoping** — Nyköping
+- `04_sistemas_e_mescelanea.csv:171` **b_telge** — Telge
+- `04_sistemas_e_mescelanea.csv:172` **b_gripsholm** — Gripsholm
+- `04_sistemas_e_mescelanea.csv:173` **b_strangnas** — Strängnäs
+- `04_sistemas_e_mescelanea.csv:174` **b_torshalla** — Torshälla
+- `04_sistemas_e_mescelanea.csv:175` **b_eskilstuna** — Eskilstuna
+- `04_sistemas_e_mescelanea.csv:176` **b_vaderbrunn** — Väderbrunn
+- `04_sistemas_e_mescelanea.csv:177` **b_hundhamra** — Hundhamra
+- `04_sistemas_e_mescelanea.csv:178` **c_gotland_adj** — Gotlander
+- `04_sistemas_e_mescelanea.csv:179` **b_visby** — Visby
+- `04_sistemas_e_mescelanea.csv:180` **b_visborg** — Visborg
+- `04_sistemas_e_mescelanea.csv:181` **b_geatish_roma** — Roma
+- `04_sistemas_e_mescelanea.csv:182` **b_slite** — Slite
+- `04_sistemas_e_mescelanea.csv:183` **b_hejde** — Hejde
+- `04_sistemas_e_mescelanea.csv:184` **b_othem** — Othem
+- `04_sistemas_e_mescelanea.csv:185` **b_alva** — Alva
+- `04_sistemas_e_mescelanea.csv:186` **b_hemse** — Hemse
+- `04_sistemas_e_mescelanea.csv:187` **c_smaland_adj** — Värender
+- `04_sistemas_e_mescelanea.csv:188` **b_piksborg** — Piksborg
+- `04_sistemas_e_mescelanea.csv:189` **b_aringsas** — Aringsås
+- `04_sistemas_e_mescelanea.csv:190` **b_nasborg** — Näsborg
+- `04_sistemas_e_mescelanea.csv:191` **b_kronoberg** — Kronoberg
+- `04_sistemas_e_mescelanea.csv:192` **b_jonkoping** — Jönköping
+- `04_sistemas_e_mescelanea.csv:193` **b_vaxjo** — Växjö
+- `04_sistemas_e_mescelanea.csv:194` **b_vimmerby** — Vimmerby
+- `04_sistemas_e_mescelanea.csv:195` **b_eksjo** — Eksjö
+- `04_sistemas_e_mescelanea.csv:196` **b_hagelsrum** — Hagelsrum
+- `04_sistemas_e_mescelanea.csv:197` **b_vetlanda** — Vetlanda
+- `04_sistemas_e_mescelanea.csv:207` **d_charsianon** — Charsianon
+- `04_sistemas_e_mescelanea.csv:208` **d_charsianon_adj** — Charsianine
+- `04_sistemas_e_mescelanea.csv:209` **c_kaisereia_adj** — Kaisereian
+- `04_sistemas_e_mescelanea.csv:211` **b_misti** — Misti
+- `04_sistemas_e_mescelanea.csv:212` **b_talas** — Talas
+- `04_sistemas_e_mescelanea.csv:213` **b_sariz** — Sariz
+- `04_sistemas_e_mescelanea.csv:214` **b_masaka** — Masaka
+- `04_sistemas_e_mescelanea.csv:215` **b_dobada** — Dobada
+- `04_sistemas_e_mescelanea.csv:216` **b_venessa** — Venessa
+- `04_sistemas_e_mescelanea.csv:217` **b_zoropassos** — Zoropassos
+- `04_sistemas_e_mescelanea.csv:218` **c_galatia_adj** — Galatian
+- `04_sistemas_e_mescelanea.csv:219` **b_mikissos** — Mikissos
+- `04_sistemas_e_mescelanea.csv:220` **b_tavia** — Tavia
+- `04_sistemas_e_mescelanea.csv:221` **b_asponia** — Asponia
+- `04_sistemas_e_mescelanea.csv:222` **b_nyssa** — Nyssa
+- `04_sistemas_e_mescelanea.csv:223` **b_carissa** — Carissa
+- `04_sistemas_e_mescelanea.csv:224` **b_kochisar** — Kochisar
+- `04_sistemas_e_mescelanea.csv:225` **b_karacaviran** — Karacaviran
+- `04_sistemas_e_mescelanea.csv:226` **b_garsaura** — Garsaura
+- `04_sistemas_e_mescelanea.csv:227` **c_tyana_adj** — Tyanan
+- `04_sistemas_e_mescelanea.csv:228` **b_tyana** — Tyana
+- `04_sistemas_e_mescelanea.csv:229` **b_archelais** — Archelais
+- `04_sistemas_e_mescelanea.csv:230` **b_anatoliaheraklea** — Heraklea
+- `04_sistemas_e_mescelanea.csv:231` **b_nazianus** — Nazianus
+- `04_sistemas_e_mescelanea.csv:232` **b_cybistra** — Cybistra
+- `04_sistemas_e_mescelanea.csv:233` **b_gamar** — Gamar
+- `04_sistemas_e_mescelanea.csv:234` **b_tomarza** — Tomarza
+- `04_sistemas_e_mescelanea.csv:235` **b_faustinopolis** — Faustionopolis
+- `04_sistemas_e_mescelanea.csv:236` **d_armeniacon** — Armeniacon
+- `04_sistemas_e_mescelanea.csv:237` **d_armeniacon_adj** — Armeniaconian
+- `04_sistemas_e_mescelanea.csv:238` **c_amisos_adj** — Amisosian
+- `04_sistemas_e_mescelanea.csv:239` **b_amisos** — Amisos
+- `04_sistemas_e_mescelanea.csv:240` **b_amasia** — Amasia
+- `04_sistemas_e_mescelanea.csv:241` **b_thermodon** — Thermodon
+- `04_sistemas_e_mescelanea.csv:242` **b_eupatoria** — Eupatoria
+- `04_sistemas_e_mescelanea.csv:243` **b_zela** — Zela
+- `04_sistemas_e_mescelanea.csv:244` **b_dazimon** — Dazimon
+- `04_sistemas_e_mescelanea.csv:245` **b_neokaisarea** — Neokaisarea
+- `04_sistemas_e_mescelanea.csv:246` **b_phadisane** — Phadisane
+- `04_sistemas_e_mescelanea.csv:247` **c_sinope_adj** — Sinopean
+- `04_sistemas_e_mescelanea.csv:248` **b_sinope** — Sinope
+- `04_sistemas_e_mescelanea.csv:249` **b_pompeiopolis** — Pompeiopolis
+- `04_sistemas_e_mescelanea.csv:250` **b_germanicopolis** — Germanicopolis
+- `04_sistemas_e_mescelanea.csv:251` **b_aboniteichos** — Aboniteichos
+- `04_sistemas_e_mescelanea.csv:252` **b_amastris** — Amastris
+- `04_sistemas_e_mescelanea.csv:253` **b_comana** — Comana
+- `04_sistemas_e_mescelanea.csv:254` **b_talaura** — Talaura
+- `04_sistemas_e_mescelanea.csv:255` **b_themiscyra** — Themiscyra
+- `04_sistemas_e_mescelanea.csv:256` **d_paphlagonia** — Paphlagonia
+- `04_sistemas_e_mescelanea.csv:257` **d_paphlagonia_adj** — Paphlagonian
+- `04_sistemas_e_mescelanea.csv:258` **c_paphlagonia_adj** — Paphlagonian
+- `04_sistemas_e_mescelanea.csv:259` **b_kastamonu** — Castra Comnenus
+- `04_sistemas_e_mescelanea.csv:260` **b_anastasiopolis** — Anastasiopolis
+- `04_sistemas_e_mescelanea.csv:261` **b_gangra** — Gangra
+- `04_sistemas_e_mescelanea.csv:262` **b_safranbolu** — Safranbolu
+- `04_sistemas_e_mescelanea.csv:263` **b_cabira** — Cabira
+- `04_sistemas_e_mescelanea.csv:264` **b_bolu** — Bolu
+- `04_sistemas_e_mescelanea.csv:265` **b_zaliscus** — Zaliscus
+- `04_sistemas_e_mescelanea.csv:266` **b_leontopolis** — Leontopolis
+- `04_sistemas_e_mescelanea.csv:267` **c_herakleia_adj** — Herakleian
+- `04_sistemas_e_mescelanea.csv:268` **b_herakleia** — Herakleia
+- `04_sistemas_e_mescelanea.csv:269` **b_claudiopolis** — Claudiopolis
+- `04_sistemas_e_mescelanea.csv:270` **b_flaviopolis** — Flaviopolis
+- `04_sistemas_e_mescelanea.csv:271` **b_polis** — Polis
+- `04_sistemas_e_mescelanea.csv:272` **b_bithynium** — Bithynium
+- `04_sistemas_e_mescelanea.csv:273` **b_zephyropoli** — Zephyropoli
+- `04_sistemas_e_mescelanea.csv:274` **b_amastrine** — Amastrine
+- `04_sistemas_e_mescelanea.csv:275` **b_tium** — Tium
+- `04_sistemas_e_mescelanea.csv:276` **c_ankyra_adj** — Ancyran
+- `04_sistemas_e_mescelanea.csv:277` **b_ankyra** — Ancyra
+- `04_sistemas_e_mescelanea.csv:278` **b_germa** — Germa
+- `04_sistemas_e_mescelanea.csv:279` **b_akroynon** — Akroynon
+- `04_sistemas_e_mescelanea.csv:280` **b_gordium** — Gordium
+- `04_sistemas_e_mescelanea.csv:281` **b_amorion** — Amorion
+- `04_sistemas_e_mescelanea.csv:282` **b_gordoservon** — Gordoservon
+- `04_sistemas_e_mescelanea.csv:283` **b_nakoleia** — Nakoleia
+- `04_sistemas_e_mescelanea.csv:284` **b_haymana** — Haymana
+- `04_sistemas_e_mescelanea.csv:285` **c_nikaea_adj** — Nikaean
+- `04_sistemas_e_mescelanea.csv:286` **b_nikaea** — Nikaea
+- `04_sistemas_e_mescelanea.csv:287` **b_kios** — Kios
+- `04_sistemas_e_mescelanea.csv:288` **b_optimatum** — Optimatum
+- `04_sistemas_e_mescelanea.csv:289` **b_petobriga** — Petobriga
+- `04_sistemas_e_mescelanea.csv:290` **b_kotyaion** — Kotyaion
+- `04_sistemas_e_mescelanea.csv:291` **b_palaeokastron** — Palaeokastron
+- `04_sistemas_e_mescelanea.csv:292` **b_yalova** — Yalova
+- `04_sistemas_e_mescelanea.csv:293` **b_modrene** — Modrene
+- `04_sistemas_e_mescelanea.csv:294` **c_nikomedeia_adj** — Nikomedeian
+- `04_sistemas_e_mescelanea.csv:295` **b_nikomedeia** — Nikomedeia
+- `04_sistemas_e_mescelanea.csv:296` **b_chalkedon** — Chalkedon
+- `04_sistemas_e_mescelanea.csv:297` **b_chrysopolis** — Chrysopolis
+- `04_sistemas_e_mescelanea.csv:298` **b_praenetos** — Prae
+- `04_sistemas_e_mescelanea.csv:299` **b_calpe** — Calpe
+- `04_sistemas_e_mescelanea.csv:300` **b_palodes** — Palodes
+- `04_sistemas_e_mescelanea.csv:301` **b_adapazari** — Adapazari
+- `04_sistemas_e_mescelanea.csv:302` **b_malagina** — Malaginan
+- `04_sistemas_e_mescelanea.csv:303` **c_prusa_adj** — Prusanian
+- `04_sistemas_e_mescelanea.csv:304` **b_prusa** — Prusa
+- `04_sistemas_e_mescelanea.csv:305` **b_darieium** — Darieium
+- `04_sistemas_e_mescelanea.csv:306` **b_apamea** — Apamea
+- `04_sistemas_e_mescelanea.csv:307` **b_docimium** — Docimium
+- `04_sistemas_e_mescelanea.csv:308` **b_adrastea** — Adrastea
+- `04_sistemas_e_mescelanea.csv:309` **b_thyatira** — Thyatira
+- `04_sistemas_e_mescelanea.csv:310` **b_pelopia** — Pelopia
+- `04_sistemas_e_mescelanea.csv:311` **b_miletopolis** — Miletopolis
+- `04_sistemas_e_mescelanea.csv:312` **c_kyzikos_adj** — Kyzikosian
+- `04_sistemas_e_mescelanea.csv:313` **b_kyzikos** — Kyzikos
+- `04_sistemas_e_mescelanea.csv:314` **b_artake** — Artake
+- `04_sistemas_e_mescelanea.csv:315` **b_militopolis** — Militopolis
+- `04_sistemas_e_mescelanea.csv:316` **b_kremasti** — Kremasti
+- `04_sistemas_e_mescelanea.csv:317` **b_adrianutherai** — Adrianutherai
+- `04_sistemas_e_mescelanea.csv:318` **b_myrina** — Myrina
+- `04_sistemas_e_mescelanea.csv:319` **b_percote** — Percote
+- `04_sistemas_e_mescelanea.csv:320` **b_arisbe** — Arisbe
+- `04_sistemas_e_mescelanea.csv:321` **d_anatolia** — Anatolia
+- `04_sistemas_e_mescelanea.csv:322` **d_anatolia_adj** — Anatolian
+- `04_sistemas_e_mescelanea.csv:323` **c_dorylaion_adj** — Dorylaionian
+- `04_sistemas_e_mescelanea.csv:324` **b_dorylaion** — Dorylaion
+- `04_sistemas_e_mescelanea.csv:325` **b_pessinus** — Pessinus
+- `04_sistemas_e_mescelanea.csv:326` **b_kotiaion** — Kotiaion
+- `04_sistemas_e_mescelanea.csv:327` **b_orkistos** — Orkistos
+- `04_sistemas_e_mescelanea.csv:328` **b_polybotos** — Polybotos
+- `04_sistemas_e_mescelanea.csv:329` **b_iustinianopolis** — Iustinianopolis
+- `04_sistemas_e_mescelanea.csv:330` **b_carura** — Carura
+- `04_sistemas_e_mescelanea.csv:331` **b_germia** — Germia
+- `04_sistemas_e_mescelanea.csv:332` **c_ikonion_adj** — Ikonionian
+- `04_sistemas_e_mescelanea.csv:333` **b_ikonion** — Ikonion
+- `04_sistemas_e_mescelanea.csv:334` **b_lisdra** — Lisdra
+- `04_sistemas_e_mescelanea.csv:335` **b_gaspadale** — Gaspadale
+- `04_sistemas_e_mescelanea.csv:336` **b_isauria** — Isauria
+- `04_sistemas_e_mescelanea.csv:337` **b_laranda** — Laranda
+- `04_sistemas_e_mescelanea.csv:338` **b_terpe** — Terpe
+- `04_sistemas_e_mescelanea.csv:339` **b_amblada** — Amblada
+- `04_sistemas_e_mescelanea.csv:340` **b_sauatra** — Sauatra
+- `04_sistemas_e_mescelanea.csv:341` **d_thracesia** — Thracesia
+- `04_sistemas_e_mescelanea.csv:342` **d_thracesia_adj** — Thracesian
+- `04_sistemas_e_mescelanea.csv:343` **c_sozopolis_adj** — Sozopolisian
+- `04_sistemas_e_mescelanea.csv:344` **b_souzopolis** — Sozopolis
+- `04_sistemas_e_mescelanea.csv:345` **b_synnada** — Synnada
+- `04_sistemas_e_mescelanea.csv:346` **b_aezani** — Aezani
+- `04_sistemas_e_mescelanea.csv:347` **b_cadi** — Cado
+- `04_sistemas_e_mescelanea.csv:348` **b_polidorion** — Polidorion
+- `04_sistemas_e_mescelanea.csv:349` **b_kelainai** — Kelainai
+- `04_sistemas_e_mescelanea.csv:350` **b_dinar** — Dinar
+- `04_sistemas_e_mescelanea.csv:351` **b_isparta** — Isparta
+- `04_sistemas_e_mescelanea.csv:352` **c_laodikeia_adj** — Laodikeian
+- `04_sistemas_e_mescelanea.csv:353` **b_laodikeia** — Laodikeia
+- `04_sistemas_e_mescelanea.csv:354` **b_philadelphia** — Philadelphia
+- `04_sistemas_e_mescelanea.csv:355` **b_rhoas** — Rhoas
+- `04_sistemas_e_mescelanea.csv:356` **b_sardes** — Sardes
+- `04_sistemas_e_mescelanea.csv:357` **b_hieropolis** — Hieropolis
+- `04_sistemas_e_mescelanea.csv:358` **b_kona** — Kona
+- `04_sistemas_e_mescelanea.csv:359` **b_gordes** — Gordes
+- `04_sistemas_e_mescelanea.csv:360` **b_flaviupolis** — Flaviupolis
+- `04_sistemas_e_mescelanea.csv:361` **d_samos** — Samos
+- `04_sistemas_e_mescelanea.csv:362` **d_samos_adj** — Samosian
+- `04_sistemas_e_mescelanea.csv:363` **c_ephesos_adj** — Ephesosian
+- `04_sistemas_e_mescelanea.csv:364` **b_ephesos** — Ephesos
+- `04_sistemas_e_mescelanea.csv:365` **b_lebedos** — Lebedos
+- `04_sistemas_e_mescelanea.csv:366` **b_miletos** — Miletos
+- `04_sistemas_e_mescelanea.csv:367` **b_magnesia** — Magnesia
+- `04_sistemas_e_mescelanea.csv:368` **b_tralles** — Tralles
+- `04_sistemas_e_mescelanea.csv:369` **b_iassos** — Iassos
+- `04_sistemas_e_mescelanea.csv:370` **b_palation** — Palation
+- `04_sistemas_e_mescelanea.csv:371` **b_petron** — Petron
+- `04_sistemas_e_mescelanea.csv:372` **c_smyrna_adj** — Smyrnan
+- `04_sistemas_e_mescelanea.csv:373` **b_smyrna** — Smyrna
+- `04_sistemas_e_mescelanea.csv:374` **b_pergamon** — Pergamon
+- `04_sistemas_e_mescelanea.csv:375` **b_phokaia** — Pholaia
+- `04_sistemas_e_mescelanea.csv:376` **b_adramyttion** — Adramyttion
+- `04_sistemas_e_mescelanea.csv:377` **b_chio** — Chio
+- `04_sistemas_e_mescelanea.csv:378` **b_klazomeanai** — Klazomeanai
+- `04_sistemas_e_mescelanea.csv:379` **b_kydonia** — Kydonia
+- `04_sistemas_e_mescelanea.csv:380` **b_erythrai** — Erythrai
+- `04_sistemas_e_mescelanea.csv:381` **c_samos_adj** — Samosian
+- `04_sistemas_e_mescelanea.csv:382` **b_samos** — Samos
+- `04_sistemas_e_mescelanea.csv:383` **b_chios** — Chios
+- `04_sistemas_e_mescelanea.csv:384` **b_tigani** — Tigani
+- `04_sistemas_e_mescelanea.csv:385` **b_marathokampos** — Marathokampos
+- `04_sistemas_e_mescelanea.csv:386` **b_ikaria** — Ikaria
+- `04_sistemas_e_mescelanea.csv:387` **b_fourni** — Fourni
+- `04_sistemas_e_mescelanea.csv:388` **b_chrysostomos** — Chrysostomos
+- `04_sistemas_e_mescelanea.csv:389` **b_pagondas** — Pagondas
+- `04_sistemas_e_mescelanea.csv:390` **d_aegean_islands** — Aegean Islands
+- `04_sistemas_e_mescelanea.csv:391` **d_aegean_islands_adj** — Aegean
+- `04_sistemas_e_mescelanea.csv:392` **c_abydos_adj** — Abydosian
+- `04_sistemas_e_mescelanea.csv:393` **b_abydos** — Abydos
+- `04_sistemas_e_mescelanea.csv:394` **b_lampsakos** — Lampsakos
+- `04_sistemas_e_mescelanea.csv:395` **b_alexandriatroas** — Alexandria Troas
+- `04_sistemas_e_mescelanea.csv:396` **b_pigai** — Pigai
+- `04_sistemas_e_mescelanea.csv:397` **b_aegae** — Aegae
+- `04_sistemas_e_mescelanea.csv:398` **b_allianoi** — Allianoi
+- `04_sistemas_e_mescelanea.csv:399` **b_cebrene** — Cebrene
+- `04_sistemas_e_mescelanea.csv:400` **b_elaia** — Elaia
+- `04_sistemas_e_mescelanea.csv:401` **c_naxos_adj** — Naxosian
+- `04_sistemas_e_mescelanea.csv:402` **b_naxos** — Naxos
+- `04_sistemas_e_mescelanea.csv:403` **b_hermoupolis** — Hermoupolis
+- `04_sistemas_e_mescelanea.csv:404` **b_santorini** — Santorini
+- `04_sistemas_e_mescelanea.csv:405` **b_andros** — Andros
+- `04_sistemas_e_mescelanea.csv:406` **b_tinos** — Tinos
+- `04_sistemas_e_mescelanea.csv:407` **b_mykonos** — Mykonos
+- `04_sistemas_e_mescelanea.csv:408` **b_kastraki** — Kastraki
+- `04_sistemas_e_mescelanea.csv:409` **b_filoti** — Filoti
+- `04_sistemas_e_mescelanea.csv:410` **c_euboia_adj** — Euboian
+- `04_sistemas_e_mescelanea.csv:411` **b_chalkis** — Chalkis
+- `04_sistemas_e_mescelanea.csv:412` **b_kymi** — Kými
+- `04_sistemas_e_mescelanea.csv:413` **b_karystos** — Karystos
+- `04_sistemas_e_mescelanea.csv:414` **b_oreoi** — Oreoi
+- `04_sistemas_e_mescelanea.csv:415` **b_artemisio** — Artemisio
+- `04_sistemas_e_mescelanea.csv:416` **b_istiaia** — Istiaia
+- `04_sistemas_e_mescelanea.csv:417` **b_lilantia** — Lilantia
+- `04_sistemas_e_mescelanea.csv:418` **b_messapia** — Messapia
+- `04_sistemas_e_mescelanea.csv:419` **c_lesbos_adj** — Lesbosian
+- `04_sistemas_e_mescelanea.csv:420` **b_mytilene** — Mytilene
+- `04_sistemas_e_mescelanea.csv:421` **b_mithymna** — Mithymna
+- `04_sistemas_e_mescelanea.csv:422` **b_plomari** — Plomari
+- `04_sistemas_e_mescelanea.csv:423` **b_agiasos** — Agiasos
+- `04_sistemas_e_mescelanea.csv:424` **b_eresos** — Eresos
+- `04_sistemas_e_mescelanea.csv:425` **b_kalloni** — Kalloni
+- `04_sistemas_e_mescelanea.csv:426` **b_thasos** — Thasos
+- `04_sistemas_e_mescelanea.csv:427` **b_moudros** — Moudros
+- `04_sistemas_e_mescelanea.csv:428` **d_thrace** — Thrace
+- `04_sistemas_e_mescelanea.csv:429` **d_thrace_adj** — Thracian
+- `04_sistemas_e_mescelanea.csv:430` **c_kaliopolis_adj** — Kaliopolisian
+- `04_sistemas_e_mescelanea.csv:431` **b_gallipoli** — Gallipoli
+- `04_sistemas_e_mescelanea.csv:432` **b_heraclea** — Heraclea
+- `04_sistemas_e_mescelanea.csv:433` **b_madyta** — Madyta
+- `04_sistemas_e_mescelanea.csv:434` **b_rhaidestos** — Rhaidestos
+- `04_sistemas_e_mescelanea.csv:435` **b_panidos** — Panidos
+- `04_sistemas_e_mescelanea.csv:436` **b_selymbria** — Selymbria
+- `04_sistemas_e_mescelanea.csv:437` **b_lysimachia** — Lysimachia
+- `04_sistemas_e_mescelanea.csv:438` **b_sestus** — Sestus
+- `04_sistemas_e_mescelanea.csv:439` **b_constantinople** — Constantinople
+- `04_sistemas_e_mescelanea.csv:440` **b_hagiasophia** — Constantinople
+- `04_sistemas_e_mescelanea.csv:441` **b_galata** — Galata
+- `04_sistemas_e_mescelanea.csv:442` **b_blachernae** — Blachernae
+- `04_sistemas_e_mescelanea.csv:443` **b_hieron** — Hieron
+- `04_sistemas_e_mescelanea.csv:444` **b_deuteron** — Deuteron
+- `04_sistemas_e_mescelanea.csv:445` **b_pempton** — Pempton
+- `04_sistemas_e_mescelanea.csv:446` **b_vlanga** — Vlanga
+- `04_sistemas_e_mescelanea.csv:447` **c_thrake_adj** — Thrakeian
+- `04_sistemas_e_mescelanea.csv:448` **b_verissa** — Verissa
+- `04_sistemas_e_mescelanea.csv:449` **b_syrallum** — Syrallum
+- `04_sistemas_e_mescelanea.csv:450` **b_salmydessus** — Salmydessus
+- `04_sistemas_e_mescelanea.csv:451` **b_deleus** — Deleus
+- `04_sistemas_e_mescelanea.csv:452` **b_aulaeitichus** — Aulaeitichus
+- `04_sistemas_e_mescelanea.csv:453` **b_phinopolis** — Phinopolis
+- `04_sistemas_e_mescelanea.csv:454` **b_sestos** — Sestos
+- `04_sistemas_e_mescelanea.csv:455` **b_chariopolis** — Chariopolis
+- `04_sistemas_e_mescelanea.csv:456` **d_adrianopolis** — Adrianopolis
+- `04_sistemas_e_mescelanea.csv:457` **d_adrianopolis_adj** — Adrianopolitan
+- `04_sistemas_e_mescelanea.csv:458` **c_adrianopolis_adj** — Adrianopolitan
+- `04_sistemas_e_mescelanea.csv:459` **b_adrianopolis** — Adrianopolis
+- `04_sistemas_e_mescelanea.csv:460` **b_didymoteichon** — Didymoteichon
+- `04_sistemas_e_mescelanea.csv:461` **b_traianopolis** — Traianopolis
+- `04_sistemas_e_mescelanea.csv:462` **b_skalothe** — Skalothe
+- `04_sistemas_e_mescelanea.csv:463` **b_berat** — Berat
+- `04_sistemas_e_mescelanea.csv:464` **b_kypsela** — Kypsela
+- `04_sistemas_e_mescelanea.csv:465` **b_demotika** — Demotika
+- `04_sistemas_e_mescelanea.csv:466` **b_ainos** — Ainos
+- `04_sistemas_e_mescelanea.csv:467` **c_philippopolis_adj** — Philippopolisian
+- `04_sistemas_e_mescelanea.csv:468` **b_philippopolis** — Philippopolis
+- `04_sistemas_e_mescelanea.csv:469` **b_xantheia** — Xantheia
+- `04_sistemas_e_mescelanea.csv:470` **b_klokoknitsa** — Klokoknitsa
+- `04_sistemas_e_mescelanea.csv:471` **b_prodromos** — Prodromos
+- `04_sistemas_e_mescelanea.csv:472` **b_peritheorion** — Peritheorion
+- `04_sistemas_e_mescelanea.csv:473` **b_anaktoropolis** — Anaktoropolis
+- `04_sistemas_e_mescelanea.csv:474` **b_polystylon** — Polystylon
+- `04_sistemas_e_mescelanea.csv:475` **b_mosynopolis** — Mosynopolis
+- `04_sistemas_e_mescelanea.csv:476` **d_thessalonika** — Thessalonika
+- `04_sistemas_e_mescelanea.csv:477` **d_thessalonika_adj** — Thessalonian
+- `04_sistemas_e_mescelanea.csv:478` **c_chalkidike_adj** — Chalkidikian
+- `04_sistemas_e_mescelanea.csv:479` **b_serres** — Serres
+- `04_sistemas_e_mescelanea.csv:480` **b_mntathos** — Mount Athos
+- `04_sistemas_e_mescelanea.csv:481` **b_philippi** — Philippi
+- `04_sistemas_e_mescelanea.csv:482` **b_chrysiopolis** — Chrysiopolis
+- `04_sistemas_e_mescelanea.csv:483` **b_siderokastron** — Siderokastron
+- `04_sistemas_e_mescelanea.csv:484` **b_zicna** — Zicna
+- `04_sistemas_e_mescelanea.csv:485` **b_melnik** — Melnik
+- `04_sistemas_e_mescelanea.csv:486` **b_drama** — Drama
+- `04_sistemas_e_mescelanea.csv:487` **c_thessalonike_adj** — Thessalonikian
+- `04_sistemas_e_mescelanea.csv:488` **b_thessaloniki** — Thessaloniki
+- `04_sistemas_e_mescelanea.csv:489` **b_thesedessa** — Edessa
+- `04_sistemas_e_mescelanea.csv:490` **b_voden** — Voden
+- `04_sistemas_e_mescelanea.csv:491` **b_hlerin** — Hlerin
+- `04_sistemas_e_mescelanea.csv:492` **b_cemren** — Cemren
+- `04_sistemas_e_mescelanea.csv:493` **b_veria** — Veria
+- `04_sistemas_e_mescelanea.csv:494` **b_elasson** — Elasson
+- `04_sistemas_e_mescelanea.csv:495` **b_servia** — Servia
+- `04_sistemas_e_mescelanea.csv:496` **c_thessalia_adj** — Thessalian
+- `04_sistemas_e_mescelanea.csv:497` **b_larissa** — Larissa
+- `04_sistemas_e_mescelanea.csv:498` **b_volos** — Volos
+- `04_sistemas_e_mescelanea.csv:499` **b_neopetra** — Neopetra
+- `04_sistemas_e_mescelanea.csv:500` **b_damasis** — Damasis
+- `04_sistemas_e_mescelanea.csv:501` **b_kastri** — Kastri
+- `04_sistemas_e_mescelanea.csv:502` **b_pharsalos** — Pharsalos
+- `04_sistemas_e_mescelanea.csv:503` **b_trikkala** — Trikkala
+- `04_sistemas_e_mescelanea.csv:504` **b_stagi** — Stagi
+- `04_sistemas_e_mescelanea.csv:505` **d_dyrrachion** — Dyrrachion
+- `04_sistemas_e_mescelanea.csv:506` **d_dyrrachion_adj** — Dyrrachian
+- `04_sistemas_e_mescelanea.csv:507` **c_strymon_adj** — Strymonian
+- `04_sistemas_e_mescelanea.csv:508` **b_skopje** — Skopje
+- `04_sistemas_e_mescelanea.csv:509` **b_strumica** — Strumica
+- `04_sistemas_e_mescelanea.csv:510` **b_veles** — Veles
+- `04_sistemas_e_mescelanea.csv:511` **b_prilep** — Prilep
+- `04_sistemas_e_mescelanea.csv:512` **b_prosek** — Prosek
+- `04_sistemas_e_mescelanea.csv:513` **b_trikves** — Trikves
+- `04_sistemas_e_mescelanea.csv:514` **b_kocane** — Kocane
+- `04_sistemas_e_mescelanea.csv:515` **b_kratovo** — Kratovo
+- `04_sistemas_e_mescelanea.csv:516` **b_ohrid** — Ohrid
+- `04_sistemas_e_mescelanea.csv:517` **b_debar** — Debar
+- `04_sistemas_e_mescelanea.csv:518` **b_kastoria** — Kastoria
+- `04_sistemas_e_mescelanea.csv:519` **b_kicevo** — Kicevo
+- `04_sistemas_e_mescelanea.csv:520` **b_svetigrad** — Svetigrad
+- `04_sistemas_e_mescelanea.csv:521` **b_bitola** — Bitola
+- `04_sistemas_e_mescelanea.csv:522` **b_tomot** — Tomot
+- `04_sistemas_e_mescelanea.csv:523` **b_krusevo** — Krusevo
+- `04_sistemas_e_mescelanea.csv:524` **c_dyrrachion_adj** — Dyrrachian
+- `04_sistemas_e_mescelanea.csv:525` **b_durazzo** — Durrës
+- `04_sistemas_e_mescelanea.csv:526` **b_chounavia** — Chounavia
+- `04_sistemas_e_mescelanea.csv:527` **b_valona** — Valona
+- `04_sistemas_e_mescelanea.csv:528` **b_kruje** — Krujë
+- `04_sistemas_e_mescelanea.csv:529` **b_elbasan** — Elbasan
+- `04_sistemas_e_mescelanea.csv:530` **b_geziq** — Gëziq
+- `04_sistemas_e_mescelanea.csv:531` **b_spinarizza** — Spinarizza
+- `04_sistemas_e_mescelanea.csv:532` **b_beat** — Beat
+- `04_sistemas_e_mescelanea.csv:533` **d_epirus** — Epirus
+- `04_sistemas_e_mescelanea.csv:534` **d_epirus_adj** — Epirotian
+- `04_sistemas_e_mescelanea.csv:535` **c_epeiros_adj** — Epirotian
+- `04_sistemas_e_mescelanea.csv:536` **b_butrint** — Butrint
+- `04_sistemas_e_mescelanea.csv:537` **b_paramythia** — Paramythia
+- `04_sistemas_e_mescelanea.csv:538` **b_ioannina** — Ioannina
+- `04_sistemas_e_mescelanea.csv:539` **b_sopot** — Sopot
+- `04_sistemas_e_mescelanea.csv:540` **b_pogonia** — Pogonia
+- `04_sistemas_e_mescelanea.csv:541` **b_gjirokaster** — Gjirokastër
+- `04_sistemas_e_mescelanea.csv:542` **b_igoumenitsa** — Igoumenitsa
+- `04_sistemas_e_mescelanea.csv:543` **b_sagiada** — Sagiada
+- `04_sistemas_e_mescelanea.csv:544` **c_arta_adj** — Artan
+- `04_sistemas_e_mescelanea.csv:545` **b_preveza** — Preveza
+- `04_sistemas_e_mescelanea.csv:546` **b_angelokastron** — Angelokastron
+- `04_sistemas_e_mescelanea.csv:547` **b_arta** — Arta
+- `04_sistemas_e_mescelanea.csv:548` **b_agnanta** — Agnanta
+- `04_sistemas_e_mescelanea.csv:549` **b_thomokastron** — Thomokastron
+- `04_sistemas_e_mescelanea.csv:550` **b_vonitsza** — Vonitsza
+- `04_sistemas_e_mescelanea.csv:551` **b_vlacherna** — Vlacherna
+- `04_sistemas_e_mescelanea.csv:552` **b_rogoi** — Rogoi
+- `04_sistemas_e_mescelanea.csv:553` **c_cephalonia_adj** — Phaeacians
+- `04_sistemas_e_mescelanea.csv:554` **b_corfu** — Corfu
+- `04_sistemas_e_mescelanea.csv:555` **b_lefkas** — Lefkas
+- `04_sistemas_e_mescelanea.csv:556` **b_palaiofrourio** — Palaio Frourio
+- `04_sistemas_e_mescelanea.csv:557` **b_kefalonia** — Kefalonia
+- `04_sistemas_e_mescelanea.csv:558` **b_zante** — Zante
+- `04_sistemas_e_mescelanea.csv:559` **b_paxos** — Paxos
+- `04_sistemas_e_mescelanea.csv:560` **b_ithaca** — Ithaca
+- `04_sistemas_e_mescelanea.csv:561` **b_cerigo** — Cerigo
+- `04_sistemas_e_mescelanea.csv:562` **c_demetrias_adj** — Demetrian
+- `04_sistemas_e_mescelanea.csv:563` **b_thebes** — Thebes
+- `04_sistemas_e_mescelanea.csv:564` **b_lebadea** — Lebadea
+- `04_sistemas_e_mescelanea.csv:565` **b_neopatras** — Neopatras
+- `04_sistemas_e_mescelanea.csv:566` **b_boudonitza** — Boudonitza
+- `04_sistemas_e_mescelanea.csv:567` **b_levadhia** — Levadhia
+- `04_sistemas_e_mescelanea.csv:568` **b_demetrias** — Demetrias
+- `04_sistemas_e_mescelanea.csv:569` **b_ravennika** — Ravennika
+- `04_sistemas_e_mescelanea.csv:570` **b_gravia** — Gravia
+- `04_sistemas_e_mescelanea.csv:571` **b_naupaktos** — Naupaktos
+- `04_sistemas_e_mescelanea.csv:572` **b_amphissa** — Amphissa
+- `04_sistemas_e_mescelanea.csv:573` **b_lidoriki** — Lidoriki
+- `04_sistemas_e_mescelanea.csv:574` **b_kastrinitsi** — Kastrinitsi
+- `04_sistemas_e_mescelanea.csv:575` **b_markrynia** — Markrynia
+- `04_sistemas_e_mescelanea.csv:576` **b_paravola** — Paravola
+- `04_sistemas_e_mescelanea.csv:577` **b_amfissa** — Amfissa
+- `04_sistemas_e_mescelanea.csv:578` **b_itea** — Itéa
+- `04_sistemas_e_mescelanea.csv:579` **c_atheniai_adj** — Athenian
+- `04_sistemas_e_mescelanea.csv:580` **b_athens** — Athens
+- `04_sistemas_e_mescelanea.csv:581` **b_piraeaus** — Piraeaus
+- `04_sistemas_e_mescelanea.csv:582` **b_megara** — Megara
+- `04_sistemas_e_mescelanea.csv:583` **b_soula** — Soula
+- `04_sistemas_e_mescelanea.csv:584` **b_daphni** — Daphni
+- `04_sistemas_e_mescelanea.csv:585` **b_karydi** — Karydi
+- `04_sistemas_e_mescelanea.csv:586` **b_salamis** — Salamis
+- `04_sistemas_e_mescelanea.csv:587` **b_marathon** — Marathon
+- `04_sistemas_e_mescelanea.csv:588` **d_achaia** — Achaia
+- `04_sistemas_e_mescelanea.csv:589` **d_achaia_adj** — Achaian
+- `04_sistemas_e_mescelanea.csv:590` **c_achaia_adj** — Achaian
+- `04_sistemas_e_mescelanea.csv:591` **b_patras** — Patras
+- `04_sistemas_e_mescelanea.csv:592` **b_pyrgos** — Pyrgos
+- `04_sistemas_e_mescelanea.csv:593` **b_andravida** — Andravida
+- `04_sistemas_e_mescelanea.csv:594` **b_kalavryta** — Kalavryta
+- `04_sistemas_e_mescelanea.csv:595` **b_akova** — Akova
+- `04_sistemas_e_mescelanea.csv:596` **b_chalandritza** — Chalandritza
+- `04_sistemas_e_mescelanea.csv:597` **b_karditza** — Karditza
+- `04_sistemas_e_mescelanea.csv:598` **b_geraki** — Geraki
+- `04_sistemas_e_mescelanea.csv:599` **c_korinthos_adj** — Korinthian
+- `04_sistemas_e_mescelanea.csv:600` **b_corinth** — Corinth
+- `04_sistemas_e_mescelanea.csv:601` **b_nauplion** — Nauplion
+- `04_sistemas_e_mescelanea.csv:602` **b_argos** — Argos
+- `04_sistemas_e_mescelanea.csv:603` **b_passava** — Passava
+- `04_sistemas_e_mescelanea.csv:604` **b_vostitza** — Vostitza
+- `04_sistemas_e_mescelanea.csv:605` **b_zemenos** — Zemenos
+- `04_sistemas_e_mescelanea.csv:606` **b_veligosti** — Veligosti
+- `04_sistemas_e_mescelanea.csv:607` **b_megapoli** — Megapoli
+- `04_sistemas_e_mescelanea.csv:608` **c_methone_adj** — Methonian
+- `04_sistemas_e_mescelanea.csv:609` **b_modon** — Modon
+- `04_sistemas_e_mescelanea.csv:610` **b_kiparissia** — Kiparissia
+- `04_sistemas_e_mescelanea.csv:611` **b_kalamata** — Kalamata
+- `04_sistemas_e_mescelanea.csv:612` **b_coron** — Coron
+- `04_sistemas_e_mescelanea.csv:613` **b_karytaina** — Karytaina
+- `04_sistemas_e_mescelanea.csv:614` **b_gritzena** — Gritzena
+- `04_sistemas_e_mescelanea.csv:615` **b_pilos** — Pilos
+- `04_sistemas_e_mescelanea.csv:616` **b_androusa** — Androusa
+- `04_sistemas_e_mescelanea.csv:617` **c_monemvasia_adj** — Monemvasian
+- `04_sistemas_e_mescelanea.csv:618` **b_monemvasia** — Monemvasia
+- `04_sistemas_e_mescelanea.csv:619` **b_mistra** — Mistra
+- `04_sistemas_e_mescelanea.csv:620` **b_arkadia** — Arkadia
+- `04_sistemas_e_mescelanea.csv:621` **b_nikli** — Nikli
+- `04_sistemas_e_mescelanea.csv:622` **b_sparta** — Sparta
+- `04_sistemas_e_mescelanea.csv:623` **b_lacedaemonia** — Lacedaemonia
+- `04_sistemas_e_mescelanea.csv:624` **b_gythio** — Gythio
+- `04_sistemas_e_mescelanea.csv:625` **b_elos** — Elos
+- `04_sistemas_e_mescelanea.csv:626` **d_krete** — Krete
+- `04_sistemas_e_mescelanea.csv:627` **d_krete_adj** — Cretan
+- `04_sistemas_e_mescelanea.csv:628` **c_kaneia_adj** — Kaneian
+- `04_sistemas_e_mescelanea.csv:629` **b_kandia** — Kandia
+- `04_sistemas_e_mescelanea.csv:630` **b_rethymno** — Rethymno
+- `04_sistemas_e_mescelanea.csv:631` **b_matala** — Matala
+- `04_sistemas_e_mescelanea.csv:632` **b_kastellikissamos** — Kastelli-Kissamos
+- `04_sistemas_e_mescelanea.csv:633` **b_paleohora** — Paleohora
+- `04_sistemas_e_mescelanea.csv:634` **b_akrotin** — Akrotin
+- `04_sistemas_e_mescelanea.csv:635` **b_nikiforosfokas** — Nikiforos Fokas
+- `04_sistemas_e_mescelanea.csv:636` **b_arkadi** — Arkadi
+- `04_sistemas_e_mescelanea.csv:637` **c_chandax_adj** — Chandaxian
+- `04_sistemas_e_mescelanea.csv:638` **b_iraklio** — Iraklio
+- `04_sistemas_e_mescelanea.csv:639` **b_agiosnikolaos** — Agios Nikolaos
+- `04_sistemas_e_mescelanea.csv:640` **b_lassithi** — Lassithi
+- `04_sistemas_e_mescelanea.csv:641` **b_malia** — Malia
+- `04_sistemas_e_mescelanea.csv:642` **b_kastelli** — Kastelli
+- `04_sistemas_e_mescelanea.csv:643` **b_sitia** — Sitia
+- `04_sistemas_e_mescelanea.csv:644` **b_ierapetra** — Ierapetra
+- `04_sistemas_e_mescelanea.csv:645` **b_knossos** — Knossos
+- `04_sistemas_e_mescelanea.csv:646` **d_cyprus** — Cyprus
+- `04_sistemas_e_mescelanea.csv:647` **d_cyprus_adj** — Cypriot
+- `04_sistemas_e_mescelanea.csv:648` **c_famagusta_adj** — Famagustian
+- `04_sistemas_e_mescelanea.csv:649` **b_famagusta** — Famagusta
+- `04_sistemas_e_mescelanea.csv:650` **b_cithium** — Cithium
+- `04_sistemas_e_mescelanea.csv:651` **b_nikosia** — Nikosia
+- `04_sistemas_e_mescelanea.csv:652` **b_sthilarion** — Saint Hilarion
+- `04_sistemas_e_mescelanea.csv:653` **b_kyrenia** — Kyrenia
+- `04_sistemas_e_mescelanea.csv:654` **b_buffavento** — Buffavento
+- `04_sistemas_e_mescelanea.csv:655` **b_kantara** — Kantara
+- `04_sistemas_e_mescelanea.csv:656` **b_peristerona** — Peristerona
+- `04_sistemas_e_mescelanea.csv:657` **c_limisol_adj** — Limisolian
+- `04_sistemas_e_mescelanea.csv:658` **b_limmassol** — Limmassol
+- `04_sistemas_e_mescelanea.csv:659` **b_paphos** — Paphos
+- `04_sistemas_e_mescelanea.csv:660` **b_arsinoe** — Arsinoë
+- `04_sistemas_e_mescelanea.csv:661` **b_kolossi** — Kolossi
+- `04_sistemas_e_mescelanea.csv:662` **b_morphou** — Morphou
+- `04_sistemas_e_mescelanea.csv:663` **b_agridi** — Agridi
+- `04_sistemas_e_mescelanea.csv:664` **b_dieudamour** — Dieudamour
+- `04_sistemas_e_mescelanea.csv:665` **b_khirokitia** — Khirokitia
+- `04_sistemas_e_mescelanea.csv:666` **d_cherson** — Cherson
+- `04_sistemas_e_mescelanea.csv:667` **d_cherson_adj** — Chersonian
+- `04_sistemas_e_mescelanea.csv:668` **c_theodosia_adj** — Theodosian
+- `04_sistemas_e_mescelanea.csv:669` **b_theodosia** — Theodosia
+- `04_sistemas_e_mescelanea.csv:670` **b_soldaia** — Soldaia
+- `04_sistemas_e_mescelanea.csv:671` **b_kimmerikon** — Kimmerikon
+- `04_sistemas_e_mescelanea.csv:672` **b_caffa** — Caffa
+- `04_sistemas_e_mescelanea.csv:673` **b_caulita** — Caulita
+- `04_sistemas_e_mescelanea.csv:674` **b_olyva** — Olyva
+- `04_sistemas_e_mescelanea.csv:675` **b_lusta** — Lusta
+- `04_sistemas_e_mescelanea.csv:676` **b_funan** — Funan
+- `04_sistemas_e_mescelanea.csv:677` **c_korchev_adj** — Korchevian
+- `04_sistemas_e_mescelanea.csv:678` **b_bosphoros** — Bosphoros
+- `04_sistemas_e_mescelanea.csv:679` **b_panticapea** — Panticapea
+- `04_sistemas_e_mescelanea.csv:680` **b_cherco** — Cherco
+- `04_sistemas_e_mescelanea.csv:681` **b_nymphaion** — Nymphaion
+- `04_sistemas_e_mescelanea.csv:682` **b_chystopillia** — Chystopillia
+- `04_sistemas_e_mescelanea.csv:683` **b_vosporo** — Vosporo
+- `04_sistemas_e_mescelanea.csv:684` **b_baherove** — Baherove
+- `04_sistemas_e_mescelanea.csv:685` **b_zavitne** — Zavitne
+- `04_sistemas_e_mescelanea.csv:686` **c_cherson_adj** — Chersonian
+- `04_sistemas_e_mescelanea.csv:687` **b_kherson** — Kherson
+- `04_sistemas_e_mescelanea.csv:688` **b_doros** — Doros
+- `04_sistemas_e_mescelanea.csv:689` **b_neapol** — Neapol
+- `04_sistemas_e_mescelanea.csv:690` **b_kerkinitis** — Kerkinitis
+- `04_sistemas_e_mescelanea.csv:691` **b_cembalo** — Cembalo
+- `04_sistemas_e_mescelanea.csv:692` **b_charax** — Charax
+- `04_sistemas_e_mescelanea.csv:693` **b_sevastoupolis** — Sevastoupolis
+- `04_sistemas_e_mescelanea.csv:694` **b_kalamita** — Kalamita
+- `04_sistemas_e_mescelanea.csv:695` **c_tmutarakan_adj** — Tmutarakanian
+- `04_sistemas_e_mescelanea.csv:696` **b_tmutarakan** — Tmutarakan
+- `04_sistemas_e_mescelanea.csv:697` **b_mapa** — Mapa
+- `04_sistemas_e_mescelanea.csv:698` **b_taman** — Taman
+- `04_sistemas_e_mescelanea.csv:699` **b_tumnev** — Tumnev
+- `04_sistemas_e_mescelanea.csv:700` **b_jevlisia** — Jevlisia
+- `04_sistemas_e_mescelanea.csv:701` **b_sujukqale** — Sujuk-Qale
+- `04_sistemas_e_mescelanea.csv:702` **b_bata** — Bata
+- `04_sistemas_e_mescelanea.csv:703` **b_tsemes** — Tsemes
+- `04_sistemas_e_mescelanea.csv:704` **d_cibyrrhaeot** — Cibyrrhaeot
+- `04_sistemas_e_mescelanea.csv:705` **d_cibyrrhaeot_adj** — Cibyrrhaeotian
+- `04_sistemas_e_mescelanea.csv:706` **c_attaleia_adj** — Attaleian
+- `04_sistemas_e_mescelanea.csv:707` **b_attaleia** — Attaleia
+- `04_sistemas_e_mescelanea.csv:708` **b_cibyra** — Cibyra
+- `04_sistemas_e_mescelanea.csv:709` **b_side** — Side
+- `04_sistemas_e_mescelanea.csv:710` **b_slege** — Slege
+- `04_sistemas_e_mescelanea.csv:711` **b_sagalassos** — Sagalassos
+- `04_sistemas_e_mescelanea.csv:712` **b_galanauros** — Galanauros
+- `04_sistemas_e_mescelanea.csv:713` **b_panemotichus** — Panemotichus
+- `04_sistemas_e_mescelanea.csv:714` **b_sillyon** — Sillyon
+- `04_sistemas_e_mescelanea.csv:715` **c_rhodos_adj** — Rhodian
+- `04_sistemas_e_mescelanea.csv:716` **b_rhodos** — Rhodos
+- `04_sistemas_e_mescelanea.csv:717` **b_lindos** — Lindos
+- `04_sistemas_e_mescelanea.csv:718` **b_kos** — Kos
+- `04_sistemas_e_mescelanea.csv:719` **b_karpathos** — Karpathos
+- `04_sistemas_e_mescelanea.csv:720` **b_pefkos** — Pefkos
+- `04_sistemas_e_mescelanea.csv:721` **b_ialysos** — Ialysos
+- `04_sistemas_e_mescelanea.csv:722` **b_haraki** — Haraki
+- `04_sistemas_e_mescelanea.csv:723` **b_koskinou** — Koskinou
+- `04_sistemas_e_mescelanea.csv:724` **c_lykia_adj** — Lykian
+- `04_sistemas_e_mescelanea.csv:725` **b_halikarnassos** — Halikarnassos
+- `04_sistemas_e_mescelanea.csv:726` **b_myra** — Myra
+- `04_sistemas_e_mescelanea.csv:727` **b_telmissos** — Telmissos
+- `04_sistemas_e_mescelanea.csv:728` **b_kibyra** — Kibyra
+- `04_sistemas_e_mescelanea.csv:729` **b_patara** — Patara
+- `04_sistemas_e_mescelanea.csv:730` **b_mylasa** — Mylasa
+- `04_sistemas_e_mescelanea.csv:731` **b_limyra** — Limyra
+- `04_sistemas_e_mescelanea.csv:732` **b_phaselis** — Phaselis
+- `04_sistemas_e_mescelanea.csv:733` **c_gastrikland_adj** — Gästriklander
+- `04_sistemas_e_mescelanea.csv:734` **b_valbo** — Valbo
+- `04_sistemas_e_mescelanea.csv:735` **b_hille** — Hille
+- `04_sistemas_e_mescelanea.csv:736` **b_farnebo** — Färnebo
+- `04_sistemas_e_mescelanea.csv:737` **b_hedesunda** — Hedesunda
+- `04_sistemas_e_mescelanea.csv:738` **b_ockelbo** — Ockelbo
+- `04_sistemas_e_mescelanea.csv:739` **b_torsaker** — Torsåker
+- `04_sistemas_e_mescelanea.csv:740` **b_hamrange** — Hamrånge
+- `04_sistemas_e_mescelanea.csv:741` **b_arsunda** — Årsunda
+- `04_sistemas_e_mescelanea.csv:742` **c_aland_adj** — Ålander
+- `04_sistemas_e_mescelanea.csv:743` **b_kastelholm** — Kastelholm
+- `04_sistemas_e_mescelanea.csv:744` **b_sund** — Sund
+- `04_sistemas_e_mescelanea.csv:745` **b_geta** — Geta
+- `04_sistemas_e_mescelanea.csv:746` **b_saltvik** — Saltvik
+- `04_sistemas_e_mescelanea.csv:747` **b_godby** — Godby
+- `04_sistemas_e_mescelanea.csv:748` **b_finstrom** — Finström
+- `04_sistemas_e_mescelanea.csv:749` **b_eckero** — Eckerö
+- `04_sistemas_e_mescelanea.csv:750` **b_kumlinge** — Kumlinge
+- `04_sistemas_e_mescelanea.csv:751` **d_ostergotland** — Ostrogothia
+- `04_sistemas_e_mescelanea.csv:752` **d_ostergotland_adj** — East Geatish
+- `04_sistemas_e_mescelanea.csv:753` **c_narke_adj** — Närkian
+- `04_sistemas_e_mescelanea.csv:754` **b_orebro** — Örebro
+- `04_sistemas_e_mescelanea.csv:755` **b_mosas** — Mosås
+- `04_sistemas_e_mescelanea.csv:756` **b_kumla** — Kumla
+- `04_sistemas_e_mescelanea.csv:757` **b_riseberga** — Riseberga
+- `04_sistemas_e_mescelanea.csv:758` **b_nora** — Nora
+- `04_sistemas_e_mescelanea.csv:759` **b_askersund** — Askersund
+- `04_sistemas_e_mescelanea.csv:760` **b_hallsberg** — Hallsberg
+- `04_sistemas_e_mescelanea.csv:761` **b_goksholm** — Göksholm
+- `04_sistemas_e_mescelanea.csv:762` **d_vastergotland** — Westrogothia
+- `04_sistemas_e_mescelanea.csv:763` **d_vastergotland_adj** — West Geatish
+- `04_sistemas_e_mescelanea.csv:764` **c_dal_adj** — Dalabo
+- `04_sistemas_e_mescelanea.csv:765` **b_dalaborg** — Dalaborg
+- `04_sistemas_e_mescelanea.csv:766` **b_bolstad** — Bolstad
+- `04_sistemas_e_mescelanea.csv:767` **b_sundal** — Sundal
+- `04_sistemas_e_mescelanea.csv:768` **b_nordal** — Nordal
+- `04_sistemas_e_mescelanea.csv:769` **b_vedbo** — Vedbo
+- `04_sistemas_e_mescelanea.csv:770` **b_tossbo** — Tössbo
+- `04_sistemas_e_mescelanea.csv:771` **b_amordh** — Amordh
+- `04_sistemas_e_mescelanea.csv:772` **b_mellerud** — Mellerud
+- `04_sistemas_e_mescelanea.csv:773` **c_viken_adj** — Vikish
+- `04_sistemas_e_mescelanea.csv:774` **b_bagahus** — Bagahus
+- `04_sistemas_e_mescelanea.csv:775` **b_kungahalla** — Kungahälla
+- `04_sistemas_e_mescelanea.csv:776` **b_svarteborg** — Svarteborg
+- `04_sistemas_e_mescelanea.csv:777` **b_svenneby** — Svenneby
+- `04_sistemas_e_mescelanea.csv:778` **b_ockero** — Öckerö
+- `04_sistemas_e_mescelanea.csv:779` **b_hede** — Hede
+- `04_sistemas_e_mescelanea.csv:780` **b_marstrand** — Marstrand
+- `04_sistemas_e_mescelanea.csv:781` **b_kungsviken** — Kungsviken
+- `04_sistemas_e_mescelanea.csv:782` **b_lycksele** — Lycksele
+- `04_sistemas_e_mescelanea.csv:783` **b_sorsele** — Sorsele
+- `04_sistemas_e_mescelanea.csv:784` **b_asele** — Åsele
+- `04_sistemas_e_mescelanea.csv:785` **b_arvidsjaur** — Arvidsjaur
+- `04_sistemas_e_mescelanea.csv:786` **b_bergvattnet** — Bergvattnet
+- `04_sistemas_e_mescelanea.csv:787` **b_arjeplog** — Arjeplog
+- `04_sistemas_e_mescelanea.csv:788` **b_gallivare** — Gällivare
+- `04_sistemas_e_mescelanea.csv:789` **b_kiruna** — Kiruna
+- `04_sistemas_e_mescelanea.csv:790` **c_vasterbotten_adj** — Västerbottnian
+- `04_sistemas_e_mescelanea.csv:791` **b_umea** — Umeå
+- `04_sistemas_e_mescelanea.csv:792` **b_bygdea** — Bygdeå
+- `04_sistemas_e_mescelanea.csv:793` **b_skelleftea** — Skellefteå
+- `04_sistemas_e_mescelanea.csv:794` **b_lovanger** — Lövanger
+- `04_sistemas_e_mescelanea.csv:795` **b_pitea** — Piteå
+- `04_sistemas_e_mescelanea.csv:796` **b_lulea** — Luleå
+- `04_sistemas_e_mescelanea.csv:797` **b_kalix** — Kalix
+- `04_sistemas_e_mescelanea.csv:798` **b_tornea** — Torneå
+- `04_sistemas_e_mescelanea.csv:799` **c_angermanland_adj** — Ångermanlander
+- `04_sistemas_e_mescelanea.csv:800` **b_bjartra** — Bjärtrå
+- `04_sistemas_e_mescelanea.csv:801` **b_ulvo** — Ulvö
+- `04_sistemas_e_mescelanea.csv:802` **b_natra** — Nätra
+- `04_sistemas_e_mescelanea.csv:803` **b_skulnas** — Skulnäs
+- `04_sistemas_e_mescelanea.csv:804` **b_solleftea** — Sollefteå
+- `04_sistemas_e_mescelanea.csv:805` **b_harnosand** — Härnösand
+- `04_sistemas_e_mescelanea.csv:806` **b_ornskoldsvik** — Örnsköldsvik
+- `04_sistemas_e_mescelanea.csv:807` **b_biedsta** — Biedsta
+- `04_sistemas_e_mescelanea.csv:808` **c_medelpad_adj** — Medelpadian
+- `04_sistemas_e_mescelanea.csv:809` **b_selanger** — Selånger
+- `04_sistemas_e_mescelanea.csv:810` **b_alno** — Alnö
+- `04_sistemas_e_mescelanea.csv:811` **b_njurunda** — Njurunda
+- `04_sistemas_e_mescelanea.csv:812` **b_skon** — Skön
+- `04_sistemas_e_mescelanea.csv:813` **b_liden** — Liden
+- `04_sistemas_e_mescelanea.csv:814` **b_otman** — Otman
+- `04_sistemas_e_mescelanea.csv:815` **b_torp** — Torp
+- `04_sistemas_e_mescelanea.csv:816` **b_sundsvall** — Sundsvall
+- `04_sistemas_e_mescelanea.csv:817` **c_halsingland_adj** — Hälsinglander
+- `04_sistemas_e_mescelanea.csv:818` **b_norrala** — Norrala
+- `04_sistemas_e_mescelanea.csv:820` **b_jattendal** — Jättendal
+- `04_sistemas_e_mescelanea.csv:821` **b_forsa** — Forsa
+- `04_sistemas_e_mescelanea.csv:822` **b_tasta** — Tåsta
+- `04_sistemas_e_mescelanea.csv:823` **b_nordanstig** — Nordanstig
+- `04_sistemas_e_mescelanea.csv:824` **b_alir** — Alir
+- `04_sistemas_e_mescelanea.csv:825` **b_sundhed** — Sundhed
+- `04_sistemas_e_mescelanea.csv:826` **d_bergslagen** — Bergslagen
+- `04_sistemas_e_mescelanea.csv:827` **d_bergslagen_adj** — Bergslags
+- `04_sistemas_e_mescelanea.csv:828` **c_dalarna_adj** — Dalish
+- `04_sistemas_e_mescelanea.csv:829` **b_borganas** — Borganäs
+- `04_sistemas_e_mescelanea.csv:830` **b_kopparberg** — Kopparberg
+- `04_sistemas_e_mescelanea.csv:831` **b_hedemora** — Hedemora
+- `04_sistemas_e_mescelanea.csv:832` **b_husby** — Husby
+- `04_sistemas_e_mescelanea.csv:833` **b_sater** — Säter
+- `04_sistemas_e_mescelanea.csv:834` **b_mora** — Mora
+- `04_sistemas_e_mescelanea.csv:835` **b_tuna** — Tuna
+- `04_sistemas_e_mescelanea.csv:836` **b_idre** — Idre
+- `04_sistemas_e_mescelanea.csv:837` **c_varmland_adj** — Wermelandian
+- `04_sistemas_e_mescelanea.csv:838` **b_saxholm** — Saxholm
+- `04_sistemas_e_mescelanea.csv:839` **b_arvika** — Arvika
+- `04_sistemas_e_mescelanea.csv:840` **b_josse** — Jösse
+- `04_sistemas_e_mescelanea.csv:841` **b_nordmark** — Nordmark
+- `04_sistemas_e_mescelanea.csv:842` **b_fryksdal** — Fryksdal
+- `04_sistemas_e_mescelanea.csv:843` **b_kil** — Kil
+- `04_sistemas_e_mescelanea.csv:844` **b_vase** — Väse
+- `04_sistemas_e_mescelanea.csv:845` **b_gillberg** — Gillberg
+- `04_sistemas_e_mescelanea.csv:846` **c_vastmanland_adj** — Västmanlander
+- `04_sistemas_e_mescelanea.csv:847` **b_vasteras** — Västerås
+- `04_sistemas_e_mescelanea.csv:848` **b_vastervik** — Västervik
+- `04_sistemas_e_mescelanea.csv:849` **b_arboga** — Arboga
+- `04_sistemas_e_mescelanea.csv:850` **b_kopingshus** — Köpingshus
+- `04_sistemas_e_mescelanea.csv:851` **b_koping** — Köping
+- `04_sistemas_e_mescelanea.csv:852` **b_norberg** — Norberg
+- `04_sistemas_e_mescelanea.csv:853` **b_skinnskatteberg** — Skinnskatteberg
+- `04_sistemas_e_mescelanea.csv:854` **b_badelunda** — Badelunda
+- `04_sistemas_e_mescelanea.csv:855` **b_munktorp** — Munktorp
+- `04_sistemas_e_mescelanea.csv:856` **d_smaland** — Småland
+- `04_sistemas_e_mescelanea.csv:857` **d_smaland_adj** — Smålander
+- `04_sistemas_e_mescelanea.csv:858` **c_oland_adj** — Ölander
+- `04_sistemas_e_mescelanea.csv:859` **b_borgholm** — Borgholm
+- `04_sistemas_e_mescelanea.csv:860` **b_ottenby** — Ottenby
+- `04_sistemas_e_mescelanea.csv:861` **b_mykleby** — Mykleby
+- `04_sistemas_e_mescelanea.csv:862` **b_algutsrum** — Algutsrum
+- `04_sistemas_e_mescelanea.csv:863` **b_glomminge** — Glömminge
+- `04_sistemas_e_mescelanea.csv:864` **b_hulterstad** — Hulterstad
+- `04_sistemas_e_mescelanea.csv:865` **b_gardby** — Gårdby
+- `04_sistemas_e_mescelanea.csv:866` **b_gronhogen** — Grönhögen
+- `04_sistemas_e_mescelanea.csv:867` **k_denmark** — Denmark
+- `04_sistemas_e_mescelanea.csv:868` **k_denmark_adj** — Danish
+- `04_sistemas_e_mescelanea.csv:869` **d_skane** — Scania
+- `04_sistemas_e_mescelanea.csv:870` **d_skane_adj** — Scanian
+- `04_sistemas_e_mescelanea.csv:871` **c_skane_adj** — Scanian
+- `04_sistemas_e_mescelanea.csv:872` **b_lund** — Lund
+- `04_sistemas_e_mescelanea.csv:873` **b_dalby** — Dalby
+- `04_sistemas_e_mescelanea.csv:874` **b_uppakra** — Uppåkra
+- `04_sistemas_e_mescelanea.csv:875` **b_herrevad** — Herrevad
+- `04_sistemas_e_mescelanea.csv:876` **b_lillohus** — Lillöhus
+- `04_sistemas_e_mescelanea.csv:877` **b_helsingborg** — Helsingborg
+- `04_sistemas_e_mescelanea.csv:878` **b_malmo** — Malmö
+- `04_sistemas_e_mescelanea.csv:879` **b_ystad** — Ystad
+- `04_sistemas_e_mescelanea.csv:880` **b_trelleborg** — Trelleborg
+- `04_sistemas_e_mescelanea.csv:881` **c_halland_adj** — Hallander
+- `04_sistemas_e_mescelanea.csv:882` **b_varberg** — Varberg
+- `04_sistemas_e_mescelanea.csv:883` **b_falkenberg** — Falkenberg
+- `04_sistemas_e_mescelanea.csv:884` **b_halmstad** — Halmstad
+- `04_sistemas_e_mescelanea.csv:885` **b_laholm** — Laholm
+- `04_sistemas_e_mescelanea.csv:886` **b_kungsbacka** — Kungsbacka
+- `04_sistemas_e_mescelanea.csv:887` **b_aranaes** — Aranäs
+- `04_sistemas_e_mescelanea.csv:888` **b_baastad** — Båstad
+- `04_sistemas_e_mescelanea.csv:889` **b_getinge** — Getinge
+- `04_sistemas_e_mescelanea.csv:890` **c_bornholm_adj** — Bornholmian
+- `04_sistemas_e_mescelanea.csv:891` **b_ronne** — Rønne
+- `04_sistemas_e_mescelanea.csv:892` **b_knudsker** — Knudsker
+- `04_sistemas_e_mescelanea.csv:893` **b_hammershus** — Hammershus
+- `04_sistemas_e_mescelanea.csv:894` **b_nexo** — Nexø
+- `04_sistemas_e_mescelanea.csv:895` **b_aakirkeby** — Åkirkeby
+- `04_sistemas_e_mescelanea.csv:896` **b_hasle** — Hasle
+- `04_sistemas_e_mescelanea.csv:897` **b_svaneke** — Svaneke
+- `04_sistemas_e_mescelanea.csv:898` **b_gudhjem** — Gudhjem
+- `04_sistemas_e_mescelanea.csv:899` **c_blekinge_adj** — Blekinger
+- `04_sistemas_e_mescelanea.csv:900` **b_solvesborg_slott** — Sölvesborg Slott
+- `04_sistemas_e_mescelanea.csv:901` **b_solvesborg** — Sölvesborg
+- `04_sistemas_e_mescelanea.csv:902` **b_avaskar** — Avaskär
+- `04_sistemas_e_mescelanea.csv:903` **b_elleholm** — Elleholm
+- `04_sistemas_e_mescelanea.csv:904` **b_lycka** — Lyckå
+- `04_sistemas_e_mescelanea.csv:905` **b_ronneby** — Ronneby
+- `04_sistemas_e_mescelanea.csv:906` **b_lyckeby** — Lyckeby
+- `04_sistemas_e_mescelanea.csv:907` **b_lister** — Lister
+- `04_sistemas_e_mescelanea.csv:908` **d_sjaelland** — Sjælland
+- `04_sistemas_e_mescelanea.csv:909` **d_sjaelland_adj** — Sjællander
+- `04_sistemas_e_mescelanea.csv:910` **c_sjaelland_adj** — Sjællander
+- `04_sistemas_e_mescelanea.csv:911` **b_kobenhavn** — København
+- `04_sistemas_e_mescelanea.csv:912` **b_roskilde** — Roskilde
+- `04_sistemas_e_mescelanea.csv:913` **b_helsingor** — Helsingør
+- `04_sistemas_e_mescelanea.csv:914` **b_kalundborg** — Kalundborg
+- `04_sistemas_e_mescelanea.csv:915` **b_naestved** — Næstved
+- `04_sistemas_e_mescelanea.csv:916` **b_slagelse** — Slagelse
+- `04_sistemas_e_mescelanea.csv:917` **b_vordingborg** — Vordingborg
+- `04_sistemas_e_mescelanea.csv:918` **b_ringsted** — Ringsted
+- `04_sistemas_e_mescelanea.csv:919` **c_fyn_adj** — Fynian
+- `04_sistemas_e_mescelanea.csv:920` **b_svendborg** — Svendborg
+- `04_sistemas_e_mescelanea.csv:921` **b_odense** — Odense
+- `04_sistemas_e_mescelanea.csv:922` **b_faaborg** — Faaborg
+- `04_sistemas_e_mescelanea.csv:923` **b_assens** — Assens
+- `04_sistemas_e_mescelanea.csv:924` **b_middelfart** — Middelfart
+- `04_sistemas_e_mescelanea.csv:925` **b_nyborg** — Nyborg
+- `04_sistemas_e_mescelanea.csv:926` **b_kerteminde** — Kerteminde
+- `04_sistemas_e_mescelanea.csv:927` **b_bogense** — Bogense
+- `04_sistemas_e_mescelanea.csv:928` **d_slesvig** — Jylland
+- `04_sistemas_e_mescelanea.csv:929` **d_slesvig_adj** — Jyllander
+- `04_sistemas_e_mescelanea.csv:930` **c_slesvig_adj** — Slesvigian
+- `04_sistemas_e_mescelanea.csv:931` **b_flensborg** — Flensborg
+- `04_sistemas_e_mescelanea.csv:932` **b_ribe** — Ribe
+- `04_sistemas_e_mescelanea.csv:933` **b_slesvig** — Slesvig
+- `04_sistemas_e_mescelanea.csv:934` **b_sonderborg** — Sønderborg
+- `04_sistemas_e_mescelanea.csv:935` **b_tonder** — Tønder
+- `04_sistemas_e_mescelanea.csv:936` **b_aabenraa** — Abenrå
+- `04_sistemas_e_mescelanea.csv:937` **b_haderslev** — Haderslev
+- `04_sistemas_e_mescelanea.csv:938` **b_kolding** — Kolding
+- `04_sistemas_e_mescelanea.csv:939` **b_aarhus** — Aarhus
+- `04_sistemas_e_mescelanea.csv:940` **b_viborg** — Viborg
+- `04_sistemas_e_mescelanea.csv:941` **b_aalborg** — Aalborg
+- `04_sistemas_e_mescelanea.csv:942` **b_ringkobing** — Ringkøbing
+- `04_sistemas_e_mescelanea.csv:943` **b_randers** — Randers
+- `04_sistemas_e_mescelanea.csv:944` **b_horsens** — Horsens
+- `04_sistemas_e_mescelanea.csv:945` **b_skive** — Skive
+- `04_sistemas_e_mescelanea.csv:946` **b_skagen** — Skagen
+- `04_sistemas_e_mescelanea.csv:947` **k_germany** — Germany
+- `04_sistemas_e_mescelanea.csv:948` **k_germany_adj** — German
+- `04_sistemas_e_mescelanea.csv:949` **d_holstein** — Holstein
+- `04_sistemas_e_mescelanea.csv:950` **d_holstein_adj** — Holsteiner
+- `04_sistemas_e_mescelanea.csv:951` **c_hamburg_adj** — Hamburgian
+- `04_sistemas_e_mescelanea.csv:952` **b_hamburg** — Hamburg
+- `04_sistemas_e_mescelanea.csv:953` **b_altona** — Altona
+- `04_sistemas_e_mescelanea.csv:954` **b_harburg** — Harburg
+- `04_sistemas_e_mescelanea.csv:955` **b_brunsbuttel** — Brunsbüttel
+- `04_sistemas_e_mescelanea.csv:956` **b_buxtehude** — Buxtehude
+- `04_sistemas_e_mescelanea.csv:957` **b_dithmarschen** — Dithmarschen
+- `04_sistemas_e_mescelanea.csv:958` **b_niendorf** — Niendorf
+- `04_sistemas_e_mescelanea.csv:959` **b_lokstedt** — Lokstedt
+- `04_sistemas_e_mescelanea.csv:960` **c_lubeck_adj** — Lübecker
+- `04_sistemas_e_mescelanea.csv:961` **b_lubeck** — Lübeck
+- `04_sistemas_e_mescelanea.csv:962` **b_ratzeburg** — Ratzeburg
+- `04_sistemas_e_mescelanea.csv:963` **b_travemunde** — Travemünde
+- `04_sistemas_e_mescelanea.csv:964` **b_wulfsdorf** — Wulfsdorf
+- `04_sistemas_e_mescelanea.csv:965` **b_schlutup** — Schlutup
+- `04_sistemas_e_mescelanea.csv:966` **b_starigard** — Starigard
+- `04_sistemas_e_mescelanea.csv:967` **b_weslo** — Weslo
+- `04_sistemas_e_mescelanea.csv:968` **b_bucu** — Bucu
+- `04_sistemas_e_mescelanea.csv:969` **c_holstein_adj** — Holsteinian
+- `04_sistemas_e_mescelanea.csv:970` **b_kiel** — Kiel
+- `04_sistemas_e_mescelanea.csv:971` **b_gottorp** — Gottorp
+- `04_sistemas_e_mescelanea.csv:972` **b_itzehoe** — Itzehoe
+- `04_sistemas_e_mescelanea.csv:973` **b_reinholdsburg** — Reinholdsburg
+- `04_sistemas_e_mescelanea.csv:974` **b_elmshorn** — Elmshorn
+- `04_sistemas_e_mescelanea.csv:975` **b_gluckstadt** — Glückstadt
+- `04_sistemas_e_mescelanea.csv:976` **b_lauenburg** — Lauenburg
+- `04_sistemas_e_mescelanea.csv:977` **b_segeberg** — Segeberg
+- `04_sistemas_e_mescelanea.csv:978` **d_saxony** — Saxony
+- `04_sistemas_e_mescelanea.csv:979` **d_saxony_adj** — Saxon
+- `04_sistemas_e_mescelanea.csv:980` **k_saxony_adj** — Saxon
+- `04_sistemas_e_mescelanea.csv:981` **b_bremen** — Bremen
+- `04_sistemas_e_mescelanea.csv:982` **b_hoya** — Hoya
+- `04_sistemas_e_mescelanea.csv:983` **b_verden** — Verden
+- `04_sistemas_e_mescelanea.csv:984` **b_stade** — Stade
+- `04_sistemas_e_mescelanea.csv:985` **b_blumenthal** — Blumenthal
+- `04_sistemas_e_mescelanea.csv:986` **b_ritzebuttel** — Ritzebüttel
+- `04_sistemas_e_mescelanea.csv:987` **b_achim** — Achim
+- `04_sistemas_e_mescelanea.csv:988` **b_beverstedt** — Beverstedt
+- `04_sistemas_e_mescelanea.csv:989` **c_oldenburg_adj** — Oldenburgian
+- `04_sistemas_e_mescelanea.csv:990` **b_oldenburg** — Oldenburg
+- `04_sistemas_e_mescelanea.csv:991` **b_cloppenburg** — Cloppenburg
+- `04_sistemas_e_mescelanea.csv:992` **b_jever** — Jever
+- `04_sistemas_e_mescelanea.csv:993` **b_delmenhorst** — Delmenhorst
+- `04_sistemas_e_mescelanea.csv:994` **b_loningen** — Löningen
+- `04_sistemas_e_mescelanea.csv:995` **b_nordenham** — Nordenham
+- `04_sistemas_e_mescelanea.csv:996` **b_kniphausen** — Kniphausen
+- `04_sistemas_e_mescelanea.csv:997` **b_varel** — Varel
+- `04_sistemas_e_mescelanea.csv:998` **c_osnabruck_adj** — Osnabrückian
+- `04_sistemas_e_mescelanea.csv:999` **b_osnabruck** — Osnabrück
+- `04_sistemas_e_mescelanea.csv:1000` **b_lingen** — Lingen
+- `04_sistemas_e_mescelanea.csv:1001` **b_bentheim** — Bentheim
+- `04_sistemas_e_mescelanea.csv:1002` **b_wildeshausen** — Wildeshausen
+- `04_sistemas_e_mescelanea.csv:1003` **b_tecklenburg** — Tecklenburg
+- `04_sistemas_e_mescelanea.csv:1004` **b_quackenbruck** — Quackenbrück
+- `04_sistemas_e_mescelanea.csv:1005` **b_meppen** — Meppen
+- `04_sistemas_e_mescelanea.csv:1006` **c_munster_adj** — Munsterian
+- `04_sistemas_e_mescelanea.csv:1007` **b_gottingen** — Göttingen
+- `04_sistemas_e_mescelanea.csv:1008` **b_corvey** — Corvey
+- `04_sistemas_e_mescelanea.csv:1009` **b_lippe** — Lippe
+- `04_sistemas_e_mescelanea.csv:1010` **b_kassel** — Kassel
+- `04_sistemas_e_mescelanea.csv:1011` **b_goslar** — Goslar
+- `04_sistemas_e_mescelanea.csv:1012` **b_northeim** — Northeim
+- `04_sistemas_e_mescelanea.csv:1013` **b_eisenach** — Eisenach
+- `04_sistemas_e_mescelanea.csv:1014` **b_detmold** — Detmold
+- `04_sistemas_e_mescelanea.csv:1015` **b_wismar** — Wismar
+- `04_sistemas_e_mescelanea.csv:1016` **b_gevezin** — Gevezin
+- `04_sistemas_e_mescelanea.csv:1017` **b_schwerin** — Schwerin
+- `04_sistemas_e_mescelanea.csv:1018` **b_lutzow** — Lützow
+- `04_sistemas_e_mescelanea.csv:1019` **b_grevesmuhlen** — Grevesmühlen
+- `04_sistemas_e_mescelanea.csv:1020` **b_parchim** — Parchim
+- `04_sistemas_e_mescelanea.csv:1021` **b_hagenow** — Hagenow
+- `04_sistemas_e_mescelanea.csv:1022` **c_rostock_adj** — Rostocker
+- `04_sistemas_e_mescelanea.csv:1023` **b_rostock** — Rostock
+- `04_sistemas_e_mescelanea.csv:1024` **b_penzlin** — Penzlin
+- `04_sistemas_e_mescelanea.csv:1025` **b_gustrow** — Güstrow
+- `04_sistemas_e_mescelanea.csv:1026` **b_malchin** — Malchin
+- `04_sistemas_e_mescelanea.csv:1027` **b_damgarten** — Damgarten
+- `04_sistemas_e_mescelanea.csv:1028` **b_strelitz** — Strelitz
+- `04_sistemas_e_mescelanea.csv:1029` **b_stargard** — Stargard
+- `04_sistemas_e_mescelanea.csv:1030` **b_ahrensberg** — Ahrensberg
+- `04_sistemas_e_mescelanea.csv:1031` **c_werle_adj** — Werlian
+- `04_sistemas_e_mescelanea.csv:1032` **b_waren** — Waren
+- `04_sistemas_e_mescelanea.csv:1033` **b_greifswald** — Greifswald
+- `04_sistemas_e_mescelanea.csv:1034` **b_stralsund** — Stralsund
+- `04_sistemas_e_mescelanea.csv:1035` **b_tribsees** — Tribsees
+- `04_sistemas_e_mescelanea.csv:1036` **b_demmin** — Demmin
+- `04_sistemas_e_mescelanea.csv:1037` **b_treptow** — Treptow
+- `04_sistemas_e_mescelanea.csv:1038` **b_friedland** — Friedland
+- `04_sistemas_e_mescelanea.csv:1039` **b_templin** — Templin
+- `04_sistemas_e_mescelanea.csv:1040` **c_rugen_adj** — Rügenian
+- `04_sistemas_e_mescelanea.csv:1041` **b_charenza** — Charenza
+- `04_sistemas_e_mescelanea.csv:1042` **b_arkona** — Arkona
+- `04_sistemas_e_mescelanea.csv:1043` **b_rugard** — Rugard
+- `04_sistemas_e_mescelanea.csv:1044` **b_putbus** — Putbus
+- `04_sistemas_e_mescelanea.csv:1045` **b_barth** — Barth
+- `04_sistemas_e_mescelanea.csv:1046` **b_ralswiek** — Ralswiek
+- `04_sistemas_e_mescelanea.csv:1047` **b_hiddensee** — Hiddensee
+- `04_sistemas_e_mescelanea.csv:1048` **b_tribuzin** — Tribuzin
+- `04_sistemas_e_mescelanea.csv:1049` **d_brunswick** — Brunswick
+- `04_sistemas_e_mescelanea.csv:1050` **b_celle** — Celle
+- `04_sistemas_e_mescelanea.csv:1051` **b_hannover** — Hannover
+- `04_sistemas_e_mescelanea.csv:1052` **b_herford** — Herford
+- `04_sistemas_e_mescelanea.csv:1053` **b_hermannsburg** — Hermannsburg
+- `04_sistemas_e_mescelanea.csv:1054` **b_ravensberg** — Ravensberg
+- `04_sistemas_e_mescelanea.csv:1055` **b_nienburg** — Nienburg
+- `04_sistemas_e_mescelanea.csv:1056` **b_wedemark** — Wedemark
+- `04_sistemas_e_mescelanea.csv:1057` **b_wittingen** — Wittingen
+- `04_sistemas_e_mescelanea.csv:1058` **c_luneburg_adj** — Lüneburgian
+- `04_sistemas_e_mescelanea.csv:1059` **b_luneburg** — Lüneburg
+- `04_sistemas_e_mescelanea.csv:1060` **b_bardowick** — Bardowick
+- `04_sistemas_e_mescelanea.csv:1061` **b_gifhorn** — Gifhorn
+- `04_sistemas_e_mescelanea.csv:1062` **b_evern** — Evern
+- `04_sistemas_e_mescelanea.csv:1063` **b_reppenstedt** — Reppenstedt
+- `04_sistemas_e_mescelanea.csv:1064` **b_ludersburg** — Lüdersburg
+- `04_sistemas_e_mescelanea.csv:1065` **b_thomasburg** — Thomasburg
+- `04_sistemas_e_mescelanea.csv:1066` **b_uelzen** — Uelzen
+- `04_sistemas_e_mescelanea.csv:1067` **c_braunschweig_adj** — Braunschweigian
+- `04_sistemas_e_mescelanea.csv:1068` **b_braunschweig** — Braunschweig
+- `04_sistemas_e_mescelanea.csv:1069` **b_bielefeld** — Bielefeld
+- `04_sistemas_e_mescelanea.csv:1070` **b_paderborn** — Paderborn
+- `04_sistemas_e_mescelanea.csv:1071` **b_hildesheim** — Hildesheim
+- `04_sistemas_e_mescelanea.csv:1072` **b_waldeck** — Waldeck
+- `04_sistemas_e_mescelanea.csv:1073` **b_wolfenbuttel** — Wolfenbüttel
+- `04_sistemas_e_mescelanea.csv:1074` **b_helmstedt** — Helmstedt
+- `04_sistemas_e_mescelanea.csv:1075` **b_gandersheim** — Gandersheim
+- `04_sistemas_e_mescelanea.csv:1076` **d_brandenburg** — Brandenburg
+- `04_sistemas_e_mescelanea.csv:1077` **d_brandenburg_adj** — Brandenburger
+- `04_sistemas_e_mescelanea.csv:1078` **b_werben** — Weben
+- `04_sistemas_e_mescelanea.csv:1079` **b_halberstedt** — Halberstedt
+- `04_sistemas_e_mescelanea.csv:1080` **b_walbeck** — Walbeck
+- `04_sistemas_e_mescelanea.csv:1081` **b_luchow** — Lüchow
+- `04_sistemas_e_mescelanea.csv:1082` **b_salzwedel** — Salzwedel
+- `04_sistemas_e_mescelanea.csv:1083` **b_stendal** — Stendal
+- `04_sistemas_e_mescelanea.csv:1084` **b_osterburg** — Osterburg
+- `04_sistemas_e_mescelanea.csv:1085` **b_tangermunde** — Tängermunde
+- `04_sistemas_e_mescelanea.csv:1086` **b_zerbst** — Zerbst
+- `04_sistemas_e_mescelanea.csv:1087` **b_magdeburg** — Magdeburg
+- `04_sistemas_e_mescelanea.csv:1088` **b_haldensleben** — Haldensleben
+- `04_sistemas_e_mescelanea.csv:1089` **b_mansfeld** — Mansfeld
+- `04_sistemas_e_mescelanea.csv:1090` **b_dessau** — Dessau
+- `04_sistemas_e_mescelanea.csv:1091` **b_arnstein** — Arnstein
+- `04_sistemas_e_mescelanea.csv:1092` **b_querfurt** — Querfurt
+- `04_sistemas_e_mescelanea.csv:1093` **b_bernburg** — Bernburg
+- `04_sistemas_e_mescelanea.csv:1094` **b_brandenburg_adj** — Brandenburgian
+- `04_sistemas_e_mescelanea.csv:1095` **b_brandenburg** — Brandenburg
+- `04_sistemas_e_mescelanea.csv:1096` **b_havelberg** — Havelberg
+- `04_sistemas_e_mescelanea.csv:1097` **b_berlin** — Berlin
+- `04_sistemas_e_mescelanea.csv:1098` **b_juterborg** — Jüterbog
+- `04_sistemas_e_mescelanea.csv:1099` **b_belzig** — Belzig
+- `04_sistemas_e_mescelanea.csv:1100` **b_ruppin** — Ruppin
+- `04_sistemas_e_mescelanea.csv:1101` **b_oranienburg** — Oranienburg
+- `04_sistemas_e_mescelanea.csv:1102` **b_muncheberg** — Müncheberg
+- `04_sistemas_e_mescelanea.csv:1103` **d_meissen** — Meissen
+- `04_sistemas_e_mescelanea.csv:1104` **d_meissen_adj** — Meissian
+- `04_sistemas_e_mescelanea.csv:1105` **c_meissen_adj** — Meissian
+- `04_sistemas_e_mescelanea.csv:1106` **b_dresden** — Dresden
+- `04_sistemas_e_mescelanea.csv:1107` **b_meissen** — Meissen
+- `04_sistemas_e_mescelanea.csv:1108` **b_dohna** — Dohna
+- `04_sistemas_e_mescelanea.csv:1109` **b_belgern** — Altenburg
+- `04_sistemas_e_mescelanea.csv:1110` **b_strehla** — Strehla
+- `04_sistemas_e_mescelanea.csv:1111` **b_rabenau** — Rabenau
+- `04_sistemas_e_mescelanea.csv:1112` **b_wettin** — Wettin
+- `04_sistemas_e_mescelanea.csv:1113` **b_radeburg** — Radeburg
+- `04_sistemas_e_mescelanea.csv:1114` **c_weimar_adj** — Weimarian
+- `04_sistemas_e_mescelanea.csv:1115` **b_weimar** — Weimar
+- `04_sistemas_e_mescelanea.csv:1116` **b_jena** — Jena
+- `04_sistemas_e_mescelanea.csv:1117` **b_walkenried** — Walkenried
+- `04_sistemas_e_mescelanea.csv:1118` **b_nordhausen** — Nordhausen
+- `04_sistemas_e_mescelanea.csv:1119` **b_memelsen** — Memelsen
+- `04_sistemas_e_mescelanea.csv:1120` **b_gotha** — Gotha
+- `04_sistemas_e_mescelanea.csv:1121` **b_apoldoa** — Apoldoa
+- `04_sistemas_e_mescelanea.csv:1122` **b_gera** — Gera
+- `04_sistemas_e_mescelanea.csv:1123` **b_plauen** — Plauen
+- `04_sistemas_e_mescelanea.csv:1124` **b_leipzig** — Leipzig
+- `04_sistemas_e_mescelanea.csv:1125` **b_merseburg** — Merseburg
+- `04_sistemas_e_mescelanea.csv:1126` **b_halle** — Halle
+- `04_sistemas_e_mescelanea.csv:1127` **b_knobelsdorf** — Knobelsdorf
+- `04_sistemas_e_mescelanea.csv:1128` **b_zeitz** — Zeitz
+- `04_sistemas_e_mescelanea.csv:1129` **b_zwickau** — Zwickau
+- `04_sistemas_e_mescelanea.csv:1130` **b_naumburg** — Naumburg
+- `04_sistemas_e_mescelanea.csv:1131` **c_lausitz_adj** — Lausitzian
+- `04_sistemas_e_mescelanea.csv:1132` **b_gorlitz** — Görlitz
+- `04_sistemas_e_mescelanea.csv:1133` **b_bautzen** — Bautzen
+- `04_sistemas_e_mescelanea.csv:1134` **b_lebus** — Lebus
+- `04_sistemas_e_mescelanea.csv:1135` **b_cottbus** — Cottbus
+- `04_sistemas_e_mescelanea.csv:1136` **b_rothenburg** — Rothenburg
+- `04_sistemas_e_mescelanea.csv:1137` **b_forst** — Forst
+- `04_sistemas_e_mescelanea.csv:1138` **b_zittau** — Zittau
+- `04_sistemas_e_mescelanea.csv:1139` **b_luckau** — Lukau
+- `04_sistemas_e_mescelanea.csv:1140` **d_thuringia** — Thüringia
+- `04_sistemas_e_mescelanea.csv:1141` **d_thuringia_adj** — Thüringian
+- `04_sistemas_e_mescelanea.csv:1142` **c_thuringen_adj** — Thüringian
+- `04_sistemas_e_mescelanea.csv:1143` **b_erfurt** — Erfurt
+- `04_sistemas_e_mescelanea.csv:1144` **b_muhlhausen** — Mulhausen
+- `04_sistemas_e_mescelanea.csv:1145` **b_arnstadt** — Arnstadt
+- `04_sistemas_e_mescelanea.csv:1146` **b_eichsfeld** — Eichsfeld
+- `04_sistemas_e_mescelanea.csv:1147` **b_reuss** — Reuss
+- `04_sistemas_e_mescelanea.csv:1148` **b_salzungen** — Salzungen
+- `04_sistemas_e_mescelanea.csv:1149` **b_schmalkalden** — Schmalkalden
+- `04_sistemas_e_mescelanea.csv:1150` **b_henneberg** — Henneberg
+- `04_sistemas_e_mescelanea.csv:1151` **b_nassau** — Nassau
+- `04_sistemas_e_mescelanea.csv:1152` **b_fulda** — Fulda
+- `04_sistemas_e_mescelanea.csv:1153` **b_wetzlar** — Wetzlar
+- `04_sistemas_e_mescelanea.csv:1154` **b_marburg** — Marburg
+- `04_sistemas_e_mescelanea.csv:1155` **b_katzenelnbogen** — Katzenelnbogen
+- `04_sistemas_e_mescelanea.csv:1156` **b_hersfeld** — Hersfeld
+- `04_sistemas_e_mescelanea.csv:1157` **b_falkenstein** — Falkenstein
+- `04_sistemas_e_mescelanea.csv:1158` **b_isenburg** — Isenburg
+- `04_sistemas_e_mescelanea.csv:1159` **d_holland** — Holland
+- `04_sistemas_e_mescelanea.csv:1160` **d_holland_adj** — Hollander
+- `04_sistemas_e_mescelanea.csv:1161` **c_frisia_adj** — Frisian
+- `04_sistemas_e_mescelanea.csv:1162` **b_groningen** — Groningen
+- `04_sistemas_e_mescelanea.csv:1163` **b_leeuwarden** — Leeuwarden
+- `04_sistemas_e_mescelanea.csv:1164` **b_stavoren** — Stavoren
+- `04_sistemas_e_mescelanea.csv:1165` **b_bolsward** — Bolsward
+- `04_sistemas_e_mescelanea.csv:1166` **b_franeker** — Franeker
+- `04_sistemas_e_mescelanea.csv:1167` **b_dokkum** — Dokkum
+- `04_sistemas_e_mescelanea.csv:1168` **b_assen** — Assen
+- `04_sistemas_e_mescelanea.csv:1169` **b_harlingen** — Harlingen
+- `04_sistemas_e_mescelanea.csv:1170` **c_holland_adj** — Hollander
+- `04_sistemas_e_mescelanea.csv:1171` **b_haarlem** — Haarlem
+- `04_sistemas_e_mescelanea.csv:1172` **b_amsterdam** — Amsterdam
+- `04_sistemas_e_mescelanea.csv:1173` **b_vlaardingen** — Vlaardingen
+- `04_sistemas_e_mescelanea.csv:1174` **b_sgravenhage** — s-Gravenhage
+- `04_sistemas_e_mescelanea.csv:1175` **b_dordrecht** — Dordrecht
+- `04_sistemas_e_mescelanea.csv:1176` **b_gouda** — Gouda
+- `04_sistemas_e_mescelanea.csv:1177` **b_leiden** — Leiden
+- `04_sistemas_e_mescelanea.csv:1178` **b_muiden** — Muiden
+- `04_sistemas_e_mescelanea.csv:1179` **c_westfriesland_adj** — Westfrieslander
+- `04_sistemas_e_mescelanea.csv:1180` **b_alkmaar** — Alkmaar
+- `04_sistemas_e_mescelanea.csv:1181` **b_hoorn** — Hoorn
+- `04_sistemas_e_mescelanea.csv:1182` **b_medemblik** — Medemblik
+- `04_sistemas_e_mescelanea.csv:1183` **b_enkhuizen** — Enkhuizen
+- `04_sistemas_e_mescelanea.csv:1184` **b_heerhugowaard** — Heerhugowaard
+- `04_sistemas_e_mescelanea.csv:1185` **b_texel** — Texel
+- `04_sistemas_e_mescelanea.csv:1186` **b_egmond** — Egmond
+- `04_sistemas_e_mescelanea.csv:1187` **b_schagen** — Schagen
+- `04_sistemas_e_mescelanea.csv:1188` **c_zeeland_adj** — Zeelander
+- `04_sistemas_e_mescelanea.csv:1189` **b_middelburg** — Middelburg
+- `04_sistemas_e_mescelanea.csv:1190` **b_tholen** — Tholen
+- `04_sistemas_e_mescelanea.csv:1191` **b_veere** — Veere
+- `04_sistemas_e_mescelanea.csv:1192` **b_cadzand** — Cadzand
+- `04_sistemas_e_mescelanea.csv:1193` **b_vlissingen** — Vlissingen
+- `04_sistemas_e_mescelanea.csv:1194` **b_renesse** — Renesse
+- `04_sistemas_e_mescelanea.csv:1195` **b_borsele** — Borsele
+- `04_sistemas_e_mescelanea.csv:1196` **b_zierikzee** — Zierikzee
+- `04_sistemas_e_mescelanea.csv:1197` **d_gelre** — Gelre
+- `04_sistemas_e_mescelanea.csv:1198` **c_ostfriesland_adj** — Ostfrieslander
+- `04_sistemas_e_mescelanea.csv:1199` **b_emden** — Emden
+- `04_sistemas_e_mescelanea.csv:1200` **b_aurich** — Aurich
+- `04_sistemas_e_mescelanea.csv:1201` **b_borkum** — Borkum
+- `04_sistemas_e_mescelanea.csv:1202` **b_norden** — Norden
+- `04_sistemas_e_mescelanea.csv:1203` **b_norderney** — Norderney
+- `04_sistemas_e_mescelanea.csv:1204` **b_leer** — Leer
+- `04_sistemas_e_mescelanea.csv:1205` **b_wittmund** — Wittmund
+- `04_sistemas_e_mescelanea.csv:1206` **b_esens** — Esens
+- `04_sistemas_e_mescelanea.csv:1207` **c_gelre_adj** — Gelrian
+- `04_sistemas_e_mescelanea.csv:1208` **b_nijmegen** — Nijmegen
+- `04_sistemas_e_mescelanea.csv:1209` **b_zutphen** — Zutphen
+- `04_sistemas_e_mescelanea.csv:1210` **b_deventer** — Deventer
+- `04_sistemas_e_mescelanea.csv:1211` **b_arnhem** — Arnhem
+- `04_sistemas_e_mescelanea.csv:1212` **b_zwolle** — Zwolle
+- `04_sistemas_e_mescelanea.csv:1213` **b_kampen** — Kampen
+- `04_sistemas_e_mescelanea.csv:1214` **b_bergh** — Bergh
+- `04_sistemas_e_mescelanea.csv:1215` **b_bronckhorst** — Bronckhorst
+- `04_sistemas_e_mescelanea.csv:1216` **c_sticht_adj** — Stichtian
+- `04_sistemas_e_mescelanea.csv:1217` **b_woerden** — Woerden
+- `04_sistemas_e_mescelanea.csv:1218` **b_utrecht** — Utrecht
+- `04_sistemas_e_mescelanea.csv:1219` **b_dorestad** — Dorestad
+- `04_sistemas_e_mescelanea.csv:1220` **b_gorinchem** — Gorinchem
+- `04_sistemas_e_mescelanea.csv:1221` **b_zeist** — Zeist
+- `04_sistemas_e_mescelanea.csv:1222` **b_buren** — Buren
+- `04_sistemas_e_mescelanea.csv:1223` **b_ijsselstein** — IJsselstein
+- `04_sistemas_e_mescelanea.csv:1224` **b_oudewater** — Oudewater
+- `04_sistemas_e_mescelanea.csv:1225` **d_brabant** — Brabant
+- `04_sistemas_e_mescelanea.csv:1226` **d_brabant_adj** — Brabantian
+- `04_sistemas_e_mescelanea.csv:1227` **c_brabant_adj** — Brabantian
+- `04_sistemas_e_mescelanea.csv:1228` **b_leuven** — Leuven
+- `04_sistemas_e_mescelanea.csv:1229` **b_mechelen** — Mechelen
+- `04_sistemas_e_mescelanea.csv:1230` **b_brussel** — Brussel
+- `04_sistemas_e_mescelanea.csv:1231` **b_antwerpen** — Antwerpen
+- `04_sistemas_e_mescelanea.csv:1232` **b_aarschot** — Aarschot
+- `04_sistemas_e_mescelanea.csv:1233` **b_grimbergen** — Grimbergen
+- `04_sistemas_e_mescelanea.csv:1234` **b_herstal** — Herstal
+- `04_sistemas_e_mescelanea.csv:1235` **b_lier** — Lier
+- `04_sistemas_e_mescelanea.csv:1236` **c_hainaut_adj** — Hainautian
+- `04_sistemas_e_mescelanea.csv:1237` **b_valenciennes** — Valenciennes
+- `04_sistemas_e_mescelanea.csv:1238` **b_cambrai** — Cambrai
+- `04_sistemas_e_mescelanea.csv:1239` **b_avesnes** — Avesnes
+- `04_sistemas_e_mescelanea.csv:1240` **b_mons** — Mons
+- `04_sistemas_e_mescelanea.csv:1241` **b_chievres** — Chievres
+- `04_sistemas_e_mescelanea.csv:1242` **b_enghien** — Enghien
+- `04_sistemas_e_mescelanea.csv:1243` **b_charleroi** — Charleroi
+- `04_sistemas_e_mescelanea.csv:1244` **b_ath** — Ath
+- `04_sistemas_e_mescelanea.csv:1245` **c_breda_adj** — Bredian
+- `04_sistemas_e_mescelanea.csv:1246` **b_breda** — Breda
+- `04_sistemas_e_mescelanea.csv:1247` **b_shertogenbosch** — s-Hertogenbosch
+- `04_sistemas_e_mescelanea.csv:1248` **b_tilburg** — Tilburg
+- `04_sistemas_e_mescelanea.csv:1249` **b_willemstad** — Willemstad
+- `04_sistemas_e_mescelanea.csv:1250` **b_bergenopzoom** — Bergenopzoom
+- `04_sistemas_e_mescelanea.csv:1251` **b_cuijck** — Cuijck
+- `04_sistemas_e_mescelanea.csv:1252` **b_ravenstein** — Ravenstein
+- `04_sistemas_e_mescelanea.csv:1253` **b_horn** — Horn
+- `04_sistemas_e_mescelanea.csv:1254` **d_luxembourg** — Luxembourg
+- `04_sistemas_e_mescelanea.csv:1255` **d_luxembourg_adj** — Luxembourgian
+- `04_sistemas_e_mescelanea.csv:1256` **c_luxembourg_adj** — Luxembourgian
+- `04_sistemas_e_mescelanea.csv:1257` **b_luxembourg** — Luxembourg
+- `04_sistemas_e_mescelanea.csv:1258` **b_bouillon** — Bouillon
+- `04_sistemas_e_mescelanea.csv:1259` **b_saintvith** — Saint-Vith
+- `04_sistemas_e_mescelanea.csv:1260` **b_arlon** — Arlon
+- `04_sistemas_e_mescelanea.csv:1261` **b_neufchateau** — Neufchateau
+- `04_sistemas_e_mescelanea.csv:1262` **b_longwy** — Longwy
+- `04_sistemas_e_mescelanea.csv:1263` **b_differdange** — Differdange
+- `04_sistemas_e_mescelanea.csv:1264` **b_ettelbruck** — Ettelbruck
+- `04_sistemas_e_mescelanea.csv:1265` **c_loon_adj** — Loonian
+- `04_sistemas_e_mescelanea.csv:1266` **b_loon** — Loon
+- `04_sistemas_e_mescelanea.csv:1267` **b_maastricht** — Maastricht
+- `04_sistemas_e_mescelanea.csv:1268` **b_hasselt** — Hasselt
+- `04_sistemas_e_mescelanea.csv:1269` **b_valkenburg** — Valkenburg
+- `04_sistemas_e_mescelanea.csv:1270` **b_heinsberg** — Heinsberg
+- `04_sistemas_e_mescelanea.csv:1271` **b_hesbaie** — Hesbaie
+- `04_sistemas_e_mescelanea.csv:1272` **b_wassenberg** — Wassenberg
+- `04_sistemas_e_mescelanea.csv:1273` **b_tongeren** — Tongeren
+- `04_sistemas_e_mescelanea.csv:1274` **c_liege_adj** — Liegian
+- `04_sistemas_e_mescelanea.csv:1275` **b_liege** — Liege
+- `04_sistemas_e_mescelanea.csv:1276` **b_bastogne** — Bastogne
+- `04_sistemas_e_mescelanea.csv:1277` **b_namur** — Namur
+- `04_sistemas_e_mescelanea.csv:1278` **b_huy** — Huy
+- `04_sistemas_e_mescelanea.csv:1279` **b_laroche** — Laroche
+- `04_sistemas_e_mescelanea.csv:1281` **b_salm** — Salm
+- `04_sistemas_e_mescelanea.csv:1282` **b_stavelot** — Stavelot
+- `04_sistemas_e_mescelanea.csv:1283` **d_lower_lorraine** — Lower Lorraine
+- `04_sistemas_e_mescelanea.csv:1284` **d_lower_lorraine_adj** — Lower Lorrainian
+- `04_sistemas_e_mescelanea.csv:1285` **c_koln_adj** — Colognian
+- `04_sistemas_e_mescelanea.csv:1286` **b_koln** — Cologne
+- `04_sistemas_e_mescelanea.csv:1287` **b_berg** — Berg
+- `04_sistemas_e_mescelanea.csv:1288` **b_mark** — Mark
+- `04_sistemas_e_mescelanea.csv:1289` **b_bonn** — Bonn
+- `04_sistemas_e_mescelanea.csv:1290` **b_dietz** — Dietz
+- `04_sistemas_e_mescelanea.csv:1291` **b_saffenburg** — Saffenburg
+- `04_sistemas_e_mescelanea.csv:1292` **b_hochstaden** — Hochstaden
+- `04_sistemas_e_mescelanea.csv:1293` **b_brauweiler** — Brauweiler
+- `04_sistemas_e_mescelanea.csv:1294` **c_julich_adj** — Jülichian
+- `04_sistemas_e_mescelanea.csv:1295` **b_julich** — Jülich
+- `04_sistemas_e_mescelanea.csv:1296` **b_aachen** — Aachen
+- `04_sistemas_e_mescelanea.csv:1297` **b_prum** — Prüm
+- `04_sistemas_e_mescelanea.csv:1298` **b_geldern** — Geldern
+- `04_sistemas_e_mescelanea.csv:1299` **b_roermond** — Roermond
+- `04_sistemas_e_mescelanea.csv:1300` **b_duren** — Düren
+- `04_sistemas_e_mescelanea.csv:1301` **b_moers** — Moers
+- `04_sistemas_e_mescelanea.csv:1302` **b_monschau** — Monschau
+- `04_sistemas_e_mescelanea.csv:1303` **c_trier_adj** — Trierian
+- `04_sistemas_e_mescelanea.csv:1304` **b_andernach** — Andernach
+- `04_sistemas_e_mescelanea.csv:1305` **b_trier** — Trier
+- `04_sistemas_e_mescelanea.csv:1306` **b_coblenz** — Coblenz
+- `04_sistemas_e_mescelanea.csv:1307` **b_sponheim** — Sponheim
+- `04_sistemas_e_mescelanea.csv:1308` **b_wittlich** — Wittlich
+- `04_sistemas_e_mescelanea.csv:1309` **b_gerolstein** — Gerolstein
+- `04_sistemas_e_mescelanea.csv:1310` **b_laach** — Laach
+- `04_sistemas_e_mescelanea.csv:1311` **b_bitburg** — Bitburg
+- `04_sistemas_e_mescelanea.csv:1312` **c_kleve_adj** — Klevian
+- `04_sistemas_e_mescelanea.csv:1313` **b_kleve** — Kleve
+- `04_sistemas_e_mescelanea.csv:1314` **b_goch** — Goch
+- `04_sistemas_e_mescelanea.csv:1315` **b_rees** — Rees
+- `04_sistemas_e_mescelanea.csv:1316` **b_anholt** — Anholt
+- `04_sistemas_e_mescelanea.csv:1317` **b_Xanten** — Xanten
+- `04_sistemas_e_mescelanea.csv:1318` **b_wesel** — Wesel
+- `04_sistemas_e_mescelanea.csv:1319` **b_emmerich** — Emmerich
+- `04_sistemas_e_mescelanea.csv:1320` **b_isselburg** — Isselburg
+- `04_sistemas_e_mescelanea.csv:1321` **d_franconia** — Franconia
+- `04_sistemas_e_mescelanea.csv:1322` **d_franconia_adj** — Franconian
+- `04_sistemas_e_mescelanea.csv:1323` **c_mainz_adj** — Mainzian
+- `04_sistemas_e_mescelanea.csv:1324` **b_mainz** — Mainz
+- `04_sistemas_e_mescelanea.csv:1325` **b_frankfurt** — Frankfurt
+- `04_sistemas_e_mescelanea.csv:1326` **b_eppstein** — Eppstein
+- `04_sistemas_e_mescelanea.csv:1327` **b_ingelheim** — Ingelheim
+- `04_sistemas_e_mescelanea.csv:1328` **b_mannheim** — Mannheim
+- `04_sistemas_e_mescelanea.csv:1329` **b_weilburg** — Weilburg
+- `04_sistemas_e_mescelanea.csv:1330` **b_dornburg** — Dornburg
+- `04_sistemas_e_mescelanea.csv:1331` **b_hanau** — Hanau
+- `04_sistemas_e_mescelanea.csv:1332` **b_leiningen** — Leiningen
+- `04_sistemas_e_mescelanea.csv:1333` **b_heidelberg** — Heidelberg
+- `04_sistemas_e_mescelanea.csv:1334` **b_lorsch** — Lorsch
+- `04_sistemas_e_mescelanea.csv:1335` **b_durkheim** — Dürkheim
+- `04_sistemas_e_mescelanea.csv:1336` **b_battenberg** — Battenberg
+- `04_sistemas_e_mescelanea.csv:1337` **b_hardenburg** — Hardenburg
+- `04_sistemas_e_mescelanea.csv:1338` **b_ungstein** — Ungstein
+- `04_sistemas_e_mescelanea.csv:1339` **b_pfeffingen** — Pfeffingen
+- `04_sistemas_e_mescelanea.csv:1340` **c_wurzburg** — Würzburgian
+- `04_sistemas_e_mescelanea.csv:1341` **b_wurzburg** — Würzburg
+- `04_sistemas_e_mescelanea.csv:1342` **b_aschaffenburg** — Aschaffenburg
+- `04_sistemas_e_mescelanea.csv:1343` **b_schweinfurt** — Schweinfurt
+- `04_sistemas_e_mescelanea.csv:1344` **b_marienberg** — Marienberg
+- `04_sistemas_e_mescelanea.csv:1345` **b_hammelburg** — Hammelburg
+- `04_sistemas_e_mescelanea.csv:1346` **b_schwarzenberg** — Schwarzenberg
+- `04_sistemas_e_mescelanea.csv:1347` **b_theiheim** — Theiheim
+- `04_sistemas_e_mescelanea.csv:1348` **b_mainderheim** — Mainderheim
+- `04_sistemas_e_mescelanea.csv:1349` **c_bamberg_adj** — Bambergian
+- `04_sistemas_e_mescelanea.csv:1350` **b_ansbach** — Ansbach
+- `04_sistemas_e_mescelanea.csv:1351` **b_bamberg** — Bamberg
+- `04_sistemas_e_mescelanea.csv:1352` **b_babenberg** — Babenberg
+- `04_sistemas_e_mescelanea.csv:1353` **b_cadolzburg** — Cadolzburg
+- `04_sistemas_e_mescelanea.csv:1354` **b_colmberg** — Colmberg
+- `04_sistemas_e_mescelanea.csv:1355` **b_roth** — Roth
+- `04_sistemas_e_mescelanea.csv:1356` **b_crailsheim** — Crailsheim
+- `04_sistemas_e_mescelanea.csv:1357` **d_upper_lorraine** — Upper Lorraine
+- `04_sistemas_e_mescelanea.csv:1358` **d_upper_lorraine_adj** — Upper Lorrainian
+- `04_sistemas_e_mescelanea.csv:1359` **b_kaiserslautern** — Kaiserslautern
+- `04_sistemas_e_mescelanea.csv:1360` **b_worms** — Worms
+- `04_sistemas_e_mescelanea.csv:1361` **b_hagenau** — Hagenau
+- `04_sistemas_e_mescelanea.csv:1362` **b_stahleck** — Stahleck
+- `04_sistemas_e_mescelanea.csv:1363` **b_trifels** — Trifels
+- `04_sistemas_e_mescelanea.csv:1364` **b_speyer** — Speyer
+- `04_sistemas_e_mescelanea.csv:1365` **b_zweibrucken** — Zweibrücken
+- `04_sistemas_e_mescelanea.csv:1366` **b_saarbrucken** — Saarbrücken
+- `04_sistemas_e_mescelanea.csv:1367` **c_metz_adj** — Metzian
+- `04_sistemas_e_mescelanea.csv:1368` **b_metz** — Metz
+- `04_sistemas_e_mescelanea.csv:1369` **b_thionville** — Thionville
+- `04_sistemas_e_mescelanea.csv:1370` **b_saintjulien** — Saint-Julién
+- `04_sistemas_e_mescelanea.csv:1371` **b_marslatour** — Mars-la-Tour
+- `04_sistemas_e_mescelanea.csv:1372` **b_bouzonville** — Bouzonville
+- `04_sistemas_e_mescelanea.csv:1373` **b_briey** — Briey
+- `04_sistemas_e_mescelanea.csv:1374` **b_joudreville** — Joudreville
+- `04_sistemas_e_mescelanea.csv:1375` **b_audunleroman** — Audun-le-Roman
+- `04_sistemas_e_mescelanea.csv:1376` **c_verdun_adj** — Verdunian
+- `04_sistemas_e_mescelanea.csv:1377` **b_verdun** — Verdun
+- `04_sistemas_e_mescelanea.csv:1378` **b_grandpre** — Grandpré
+- `04_sistemas_e_mescelanea.csv:1379` **b_barleduc** — Bar-le-Duc
+- `04_sistemas_e_mescelanea.csv:1380` **b_vaucouleurs** — Vaucouleurs
+- `04_sistemas_e_mescelanea.csv:1381` **b_barlecomte** — Bar-le-Comte
+- `04_sistemas_e_mescelanea.csv:1382` **b_saintmihel** — Saint-Mihiel
+- `04_sistemas_e_mescelanea.csv:1383` **b_longuyon** — Longuyon
+- `04_sistemas_e_mescelanea.csv:1384` **b_doaumont** — Doaumont
+- `04_sistemas_e_mescelanea.csv:1385` **c_lorraine_adj** — Lorrainian
+- `04_sistemas_e_mescelanea.csv:1386` **b_nancy** — Nancy
+- `04_sistemas_e_mescelanea.csv:1387` **b_toul** — Toul
+- `04_sistemas_e_mescelanea.csv:1388` **b_sarrebourg** — Sarrebourg
+- `04_sistemas_e_mescelanea.csv:1389` **b_epinal** — Epinal
+- `04_sistemas_e_mescelanea.csv:1390` **b_luneville** — Lunéville
+- `04_sistemas_e_mescelanea.csv:1391` **b_charpeigne** — Charpeigne
+- `04_sistemas_e_mescelanea.csv:1392` **b_mortagnedevosges** — Mortagne
+- `04_sistemas_e_mescelanea.csv:1393` **b_saintavoid** — Saint-Avoid
+- `04_sistemas_e_mescelanea.csv:1394` **c_saintois_adj** — Saintoisian
+- `04_sistemas_e_mescelanea.csv:1395` **b_saintois** — Saintois
+- `04_sistemas_e_mescelanea.csv:1396` **b_vaudemont** — Vaudemont
+- `04_sistemas_e_mescelanea.csv:1397` **b_brixey** — Brixey
+- `04_sistemas_e_mescelanea.csv:1398` **b_sorcystmartin** — Sorcy-St-Martin
+- `04_sistemas_e_mescelanea.csv:1399` **b_ivios** — Ivios
+- `04_sistemas_e_mescelanea.csv:1400` **b_ornois** — Ornois
+- `04_sistemas_e_mescelanea.csv:1401` **b_saulnois** — Saulnois
+- `04_sistemas_e_mescelanea.csv:1402` **b_dompaire** — Dompaire
+- `04_sistemas_e_mescelanea.csv:1403` **d_baden** — Baden
+- `04_sistemas_e_mescelanea.csv:1404` **d_baden_adj** — Badenian
+- `04_sistemas_e_mescelanea.csv:1405` **c_baden_adj** — Badenian
+- `04_sistemas_e_mescelanea.csv:1406` **b_baden** — Baden
+- `04_sistemas_e_mescelanea.csv:1407` **b_karlsruhe** — Karlsruhe
+- `04_sistemas_e_mescelanea.csv:1408` **b_wimpfen** — Wimpfen
+- `04_sistemas_e_mescelanea.csv:1409` **b_calw** — Calw
+- `04_sistemas_e_mescelanea.csv:1410` **b_pforzheim** — Pforzheim
+- `04_sistemas_e_mescelanea.csv:1411` **b_durlach** — Durlach
+- `04_sistemas_e_mescelanea.csv:1412` **b_rastatt** — Rastatt
+- `04_sistemas_e_mescelanea.csv:1413` **b_neuhausen** — Neuhausen
+- `04_sistemas_e_mescelanea.csv:1414` **c_breisgau_adj** — Breisgauer
+- `04_sistemas_e_mescelanea.csv:1415` **b_freiburg** — Freiburg
+- `04_sistemas_e_mescelanea.csv:1416` **b_stblasien** — Sankt Blasien
+- `04_sistemas_e_mescelanea.csv:1417` **b_offenburg** — Offenburg
+- `04_sistemas_e_mescelanea.csv:1418` **b_zahringen** — Zähringen
+- `04_sistemas_e_mescelanea.csv:1419` **b_lahr** — Lahr
+- `04_sistemas_e_mescelanea.csv:1420` **b_lohrrach** — Löhrrach
+- `04_sistemas_e_mescelanea.csv:1421` **b_breisach** — Breisach
+- `04_sistemas_e_mescelanea.csv:1422` **b_rottweil** — Rottweil
+- `04_sistemas_e_mescelanea.csv:1423` **d_alsace** — Alsace
+- `04_sistemas_e_mescelanea.csv:1424` **d_alsace_adj** — Alsatian
+- `04_sistemas_e_mescelanea.csv:1425` **c_nordgau_adj** — Nordgauer
+- `04_sistemas_e_mescelanea.csv:1426` **b_egisheim** — Egisheim
+- `04_sistemas_e_mescelanea.csv:1427` **b_strassburg** — Strassburg
+- `04_sistemas_e_mescelanea.csv:1428` **b_lauterburg** — Lauterburg
+- `04_sistemas_e_mescelanea.csv:1429` **b_selz** — Selz
+- `04_sistemas_e_mescelanea.csv:1430` **b_erstein** — Erstein
+- `04_sistemas_e_mescelanea.csv:1431` **b_molsheim** — Molsheim
+- `04_sistemas_e_mescelanea.csv:1432` **b_brumath** — Brumath
+- `04_sistemas_e_mescelanea.csv:1433` **b_schlettstadt** — Schlettstadt
+- `04_sistemas_e_mescelanea.csv:1434` **c_sundgau_adj** — Sundgauer
+- `04_sistemas_e_mescelanea.csv:1435` **b_ensisheim** — Ensisheim
+- `04_sistemas_e_mescelanea.csv:1436` **b_kolmar** — Kolmar
+- `04_sistemas_e_mescelanea.csv:1437` **b_murbach** — Murbach
+- `04_sistemas_e_mescelanea.csv:1438` **b_mulhouse** — Mulhouse
+- `04_sistemas_e_mescelanea.csv:1439` **b_landser** — Landser
+- `04_sistemas_e_mescelanea.csv:1440` **b_thann** — Thann
+- `04_sistemas_e_mescelanea.csv:1441` **b_altkirch** — Altkirch
+- `04_sistemas_e_mescelanea.csv:1442` **b_ferette** — Ferette
+- `04_sistemas_e_mescelanea.csv:1443` **d_tyrol** — Tyrol
+- `04_sistemas_e_mescelanea.csv:1444` **d_tirol_adj** — Tyrolian
+- `04_sistemas_e_mescelanea.csv:1445` **b_bregenz** — Bregenz
+- `04_sistemas_e_mescelanea.csv:1446` **b_landeck** — Landeck
+- `04_sistemas_e_mescelanea.csv:1447` **b_stanton** — Sankt Anton
+- `04_sistemas_e_mescelanea.csv:1448` **b_dornbirn** — Dornbirn
+- `04_sistemas_e_mescelanea.csv:1449` **b_sterzing** — Sterzing
+- `04_sistemas_e_mescelanea.csv:1450` **b_ried** — Ried
+- `04_sistemas_e_mescelanea.csv:1451` **b_imst** — Imst
+- `04_sistemas_e_mescelanea.csv:1452` **b_nenzing** — Nenzing
+- `04_sistemas_e_mescelanea.csv:1453` **c_trent_adj** — Trentian
+- `04_sistemas_e_mescelanea.csv:1454` **b_trento** — Trento
+- `04_sistemas_e_mescelanea.csv:1455` **b_brixen** — Brixen
+- `04_sistemas_e_mescelanea.csv:1456` **b_schlanders** — Schlanders
+- `04_sistemas_e_mescelanea.csv:1457` **b_bruneck** — Bruneck
+- `04_sistemas_e_mescelanea.csv:1458` **b_riva** — Riva
+- `04_sistemas_e_mescelanea.csv:1459` **b_rovereto** — Rovereto
+- `04_sistemas_e_mescelanea.csv:1460` **b_rheineck** — Rheineck
+- `04_sistemas_e_mescelanea.csv:1461` **b_stgallen** — Sankt Gallen
+- `04_sistemas_e_mescelanea.csv:1462` **b_appenzell** — Appenzell
+- `04_sistemas_e_mescelanea.csv:1463` **b_frauenfeld** — Frauenfeld
+- `04_sistemas_e_mescelanea.csv:1464` **b_altstatten** — Ältstatten
+- `04_sistemas_e_mescelanea.csv:1465` **b_lichtensteig** — Lichtensteig
+- `04_sistemas_e_mescelanea.csv:1466` **b_vaduz** — Vaduz
+- `04_sistemas_e_mescelanea.csv:1467` **b_herisau** — Herisau
+- `04_sistemas_e_mescelanea.csv:1468` **c_innsbruck_adj** — Innsbruckian
+- `04_sistemas_e_mescelanea.csv:1469` **b_innsbruck** — Innsbruck
+- `04_sistemas_e_mescelanea.csv:1470` **b_kufstein** — Kufstein
+- `04_sistemas_e_mescelanea.csv:1471` **b_stams** — Stams
+- `04_sistemas_e_mescelanea.csv:1472` **b_schwaz** — Schwaz
+- `04_sistemas_e_mescelanea.csv:1473` **b_kitzbuhel** — Kitzbühel
+- `04_sistemas_e_mescelanea.csv:1474` **b_jenbach** — Jenbach
+- `04_sistemas_e_mescelanea.csv:1475` **b_fugen** — Fügen
+- `04_sistemas_e_mescelanea.csv:1476` **d_swabia** — Swabia
+- `04_sistemas_e_mescelanea.csv:1477` **d_swabia_adj** — Swabian
+- `04_sistemas_e_mescelanea.csv:1478` **c_schwaben_adj** — Swabian
+- `04_sistemas_e_mescelanea.csv:1479` **b_tubingen** — Tübingen
+- `04_sistemas_e_mescelanea.csv:1480` **b_konstanz** — Konstanz
+- `04_sistemas_e_mescelanea.csv:1481` **b_heiligenberg** — Heiligenberg
+- `04_sistemas_e_mescelanea.csv:1482` **b_uberlingen** — Überlingen
+- `04_sistemas_e_mescelanea.csv:1483` **b_hohenberg** — Hohenberg
+- `04_sistemas_e_mescelanea.csv:1484` **b_friedrichshafen** — Friedrichshafen
+- `04_sistemas_e_mescelanea.csv:1485` **b_wangen** — Wangen
+- `04_sistemas_e_mescelanea.csv:1486` **b_lindau** — Lindau
+- `04_sistemas_e_mescelanea.csv:1487` **c_ulm_adj** — Ulmian
+- `04_sistemas_e_mescelanea.csv:1488` **b_ulm** — Ulm
+- `04_sistemas_e_mescelanea.csv:1489` **b_zwiefalten** — Zweifalten
+- `04_sistemas_e_mescelanea.csv:1490` **b_teck** — Teck
+- `04_sistemas_e_mescelanea.csv:1491` **b_biberach** — Biberach
+- `04_sistemas_e_mescelanea.csv:1492` **b_memmingen** — Memmingen
+- `04_sistemas_e_mescelanea.csv:1493` **b_isny** — Isny
+- `04_sistemas_e_mescelanea.csv:1494` **b_goppingen** — Göppingen
+- `04_sistemas_e_mescelanea.csv:1495` **b_erbach** — Erbach
+- `04_sistemas_e_mescelanea.csv:1496` **c_furstenberg_adj** — Fürstenbergian
+- `04_sistemas_e_mescelanea.csv:1497` **b_furstenberg** — Fürstenberg
+- `04_sistemas_e_mescelanea.csv:1498` **b_villingen** — Villingen
+- `04_sistemas_e_mescelanea.csv:1499` **b_hirsau** — Hirsau
+- `04_sistemas_e_mescelanea.csv:1500` **b_baar** — Baar
+- `04_sistemas_e_mescelanea.csv:1501` **b_haslach** — Haslach
+- `04_sistemas_e_mescelanea.csv:1502` **b_zollern** — Zollern
+- `04_sistemas_e_mescelanea.csv:1503` **b_wolfach** — Wolfach
+- `04_sistemas_e_mescelanea.csv:1504` **b_donaueschingen** — Donaueschingen
+- `04_sistemas_e_mescelanea.csv:1505` **c_wurttemberg_adj** — Württembergian
+- `04_sistemas_e_mescelanea.csv:1506` **b_stuttgart** — Stuttgart
+- `04_sistemas_e_mescelanea.csv:1507` **b_heilbronn** — Heilbronn
+- `04_sistemas_e_mescelanea.csv:1508` **b_reutlingen** — Reutlingen
+- `04_sistemas_e_mescelanea.csv:1509` **b_waiblingen** — Waiblingen
+- `04_sistemas_e_mescelanea.csv:1510` **b_esslingen** — Esslingen
+- `04_sistemas_e_mescelanea.csv:1511` **b_gmund** — Gmünd
+- `04_sistemas_e_mescelanea.csv:1512` **b_staufen** — Staufen
+- `04_sistemas_e_mescelanea.csv:1513` **d_bavaria** — Bavaria
+- `04_sistemas_e_mescelanea.csv:1514` **d_bavaria_adj** — Bavarian
+- `04_sistemas_e_mescelanea.csv:1515` **b_kempten** — Kempten
+- `04_sistemas_e_mescelanea.csv:1516` **b_zumarshausen** — Zumarshausen
+- `04_sistemas_e_mescelanea.csv:1517` **b_donauworth** — Donauwörth
+- `04_sistemas_e_mescelanea.csv:1518` **b_friedberg** — Friedberg
+- `04_sistemas_e_mescelanea.csv:1519` **b_hochstadt** — Höchstadt
+- `04_sistemas_e_mescelanea.csv:1520` **b_rain** — Rain
+- `04_sistemas_e_mescelanea.csv:1521` **b_munchen** — München
+- `04_sistemas_e_mescelanea.csv:1522` **b_dachau** — Dachau
+- `04_sistemas_e_mescelanea.csv:1523` **b_freising** — Freising
+- `04_sistemas_e_mescelanea.csv:1524` **b_andechs** — Andechs
+- `04_sistemas_e_mescelanea.csv:1525` **b_diessen** — Diessen
+- `04_sistemas_e_mescelanea.csv:1526` **b_dingolfing** — Dingolfing
+- `04_sistemas_e_mescelanea.csv:1527` **b_pfaffenberg** — Pfaffenberg
+- `04_sistemas_e_mescelanea.csv:1528` **b_ebersberg** — Ebersberg
+- `04_sistemas_e_mescelanea.csv:1529` **c_salzburg_adj** — Salzburgian
+- `04_sistemas_e_mescelanea.csv:1530` **b_salzburg** — Salzburg
+- `04_sistemas_e_mescelanea.csv:1531` **b_durmberg** — Dürmberg
+- `04_sistemas_e_mescelanea.csv:1532` **b_waging** — Waging
+- `04_sistemas_e_mescelanea.csv:1533` **b_berchtesgaden** — Berchtesgaden
+- `04_sistemas_e_mescelanea.csv:1534` **b_tittmoning** — Tittmoning
+- `04_sistemas_e_mescelanea.csv:1535` **b_laufen** — Laufen
+- `04_sistemas_e_mescelanea.csv:1536` **b_muhldorf** — Mühldorf
+- `04_sistemas_e_mescelanea.csv:1537` **b_gastein** — Gastein
+- `04_sistemas_e_mescelanea.csv:1538` **b_straubing** — Straubing
+- `04_sistemas_e_mescelanea.csv:1539` **b_regensburg** — Regensburg
+- `04_sistemas_e_mescelanea.csv:1540` **b_landshut** — Landshut
+- `04_sistemas_e_mescelanea.csv:1541` **b_ingolstadt** — Ingolstadt
+- `04_sistemas_e_mescelanea.csv:1542` **b_wittelsbach** — Wittelsbach
+- `04_sistemas_e_mescelanea.csv:1543` **b_cham** — Cham
+- `04_sistemas_e_mescelanea.csv:1544` **b_rohrbach** — Rohrbach
+- `04_sistemas_e_mescelanea.csv:1545` **b_kirchroth** — Kirchroth
+- `04_sistemas_e_mescelanea.csv:1546` **c_nurnberg_adj** — Nürnbergian
+- `04_sistemas_e_mescelanea.csv:1547` **b_nurnberg** — Nürnberg
+- `04_sistemas_e_mescelanea.csv:1548` **b_ellwangen** — Ellwangen
+- `04_sistemas_e_mescelanea.csv:1549` **b_furth** — Fürth
+- `04_sistemas_e_mescelanea.csv:1550` **b_kulmbach** — Kulmbach
+- `04_sistemas_e_mescelanea.csv:1551` **b_hohenburg** — Hohenburg
+- `04_sistemas_e_mescelanea.csv:1552` **b_nordlingen** — Nordlingen
+- `04_sistemas_e_mescelanea.csv:1553` **b_eichstatt** — Eichstatt
+- `04_sistemas_e_mescelanea.csv:1554` **b_erlangen** — Erlangen
+- `04_sistemas_e_mescelanea.csv:1555` **c_passau_adj** — Passauian
+- `04_sistemas_e_mescelanea.csv:1556` **b_passau** — Passau
+- `04_sistemas_e_mescelanea.csv:1557` **b_ortenburg** — Ortenburg
+- `04_sistemas_e_mescelanea.csv:1558` **b_schaumberg** — Schaumberg
+- `04_sistemas_e_mescelanea.csv:1559` **b_formbach** — Formbach
+- `04_sistemas_e_mescelanea.csv:1560` **b_ulrichsberg** — Ulrichsberg
+- `04_sistemas_e_mescelanea.csv:1561` **b_raab** — Raab
+- `04_sistemas_e_mescelanea.csv:1562` **b_freyung** — Freyung
+- `04_sistemas_e_mescelanea.csv:1563` **c_znojmo_adj** — Znojmo
+- `04_sistemas_e_mescelanea.csv:1564` **b_mikulov** — Mikulov
+- `04_sistemas_e_mescelanea.csv:1565` **b_iglau** — Iglau
+- `04_sistemas_e_mescelanea.csv:1566` **b_lundenburg** — Lundenburg
+- `04_sistemas_e_mescelanea.csv:1567` **b_skalitz** — Skalitz
+- `04_sistemas_e_mescelanea.csv:1568` **b_trebic** — Trebic
+- `04_sistemas_e_mescelanea.csv:1569` **b_eibenshitz** — Eibenshitz
+- `04_sistemas_e_mescelanea.csv:1570` **b_znojmo** — Znojmo
+- `04_sistemas_e_mescelanea.csv:1571` **b_ivancice** — Ivancice
+- `04_sistemas_e_mescelanea.csv:1572` **b_wien** — Vienna
+- `04_sistemas_e_mescelanea.csv:1573` **b_melk** — Melk
+- `04_sistemas_e_mescelanea.csv:1574` **b_stpolten** — Sankt Pölten
+- `04_sistemas_e_mescelanea.csv:1575` **b_hohenwarth** — Hohenwarth
+- `04_sistemas_e_mescelanea.csv:1576` **b_wagram** — Wagram
+- `04_sistemas_e_mescelanea.csv:1577` **b_eppenstein** — Eppenstein
+- `04_sistemas_e_mescelanea.csv:1578` **b_graz** — Graz
+- `04_sistemas_e_mescelanea.csv:1579` **b_lavant** — Lavant
+- `04_sistemas_e_mescelanea.csv:1580` **b_cilli** — Cilli
+- `04_sistemas_e_mescelanea.csv:1581` **b_seckau** — Seckau
+- `04_sistemas_e_mescelanea.csv:1582` **b_leibnitz** — Leibnitz
+- `04_sistemas_e_mescelanea.csv:1583` **b_radkersburg** — Radkersburg
+- `04_sistemas_e_mescelanea.csv:1584` **b_stubing** — Stübing
+- `04_sistemas_e_mescelanea.csv:1585` **k_poland** — Poland
+- `04_sistemas_e_mescelanea.csv:1586` **k_poland_adj** — Polish
+- `04_sistemas_e_mescelanea.csv:1587` **c_wolgast_adj** — Wolgastian
+- `04_sistemas_e_mescelanea.csv:1588` **b_wolgast** — Wolgast
+- `04_sistemas_e_mescelanea.csv:1589` **b_usedom** — Usedom
+- `04_sistemas_e_mescelanea.csv:1590` **b_anklam** — Anklam
+- `04_sistemas_e_mescelanea.csv:1591` **b_ueckermunde** — Uckermunde
+- `04_sistemas_e_mescelanea.csv:1592` **b_zinnowitz** — Zinnowitz
+- `04_sistemas_e_mescelanea.csv:1593` **b_zussow** — Züssow
+- `04_sistemas_e_mescelanea.csv:1594` **b_kemnitz** — Kemnitz
+- `04_sistemas_e_mescelanea.csv:1595` **b_eggesin** — Eggesin
+- `04_sistemas_e_mescelanea.csv:1596` **c_stettin_adj** — Stettiner
+- `04_sistemas_e_mescelanea.csv:1597` **b_soldin** — Soldin
+- `04_sistemas_e_mescelanea.csv:1598` **b_stettin** — Stettin
+- `04_sistemas_e_mescelanea.csv:1599` **b_wollin** — Wollin
+- `04_sistemas_e_mescelanea.csv:1600` **b_kammin** — Kammin
+- `04_sistemas_e_mescelanea.csv:1601` **b_kolbatz** — Kolbatz
+- `04_sistemas_e_mescelanea.csv:1602` **b_cedene** — Cedene
+- `04_sistemas_e_mescelanea.csv:1603` **b_pyritz** — Pyritz
+- `04_sistemas_e_mescelanea.csv:1604` **d_pomeralia** — Pomeralia
+- `04_sistemas_e_mescelanea.csv:1605` **d_pomeralia_adj** — Pomeralian
+- `04_sistemas_e_mescelanea.csv:1606` **c_danzig_adj** — Danziger
+- `04_sistemas_e_mescelanea.csv:1607` **b_bytow** — Bytöw
+- `04_sistemas_e_mescelanea.csv:1608` **b_danzig** — Danzig
+- `04_sistemas_e_mescelanea.csv:1609` **b_oliva** — Oliva
+- `04_sistemas_e_mescelanea.csv:1610` **b_tuchel** — Tuchel
+- `04_sistemas_e_mescelanea.csv:1611` **b_schwetz** — Schwetz
+- `04_sistemas_e_mescelanea.csv:1612` **b_danlauenburg** — Lauenburg
+- `04_sistemas_e_mescelanea.csv:1613` **b_mewe** — Mewe
+- `04_sistemas_e_mescelanea.csv:1614` **b_schlochau** — Schlochau
+- `04_sistemas_e_mescelanea.csv:1615` **c_chelminskie_adj** — Chelminskian
+- `04_sistemas_e_mescelanea.csv:1616` **b_chelmno** — Chelmno
+- `04_sistemas_e_mescelanea.csv:1617` **b_kulm** — Loza
+- `04_sistemas_e_mescelanea.csv:1618` **b_thorn** — Thorn
+- `04_sistemas_e_mescelanea.csv:1619` **b_niedenburg** — Niedenburg
+- `04_sistemas_e_mescelanea.csv:1620` **b_rehden** — Rehden
+- `04_sistemas_e_mescelanea.csv:1621` **b_lobau** — Lobau
+- `04_sistemas_e_mescelanea.csv:1622` **b_eylau** — Eylau
+- `04_sistemas_e_mescelanea.csv:1623` **b_briesen** — Briesen
+- `04_sistemas_e_mescelanea.csv:1624` **c_slupsk_adj** — Slupskian
+- `04_sistemas_e_mescelanea.csv:1625` **b_rugenwalde** — Rügenwalde
+- `04_sistemas_e_mescelanea.csv:1626` **b_slupsk** — Slupsk
+- `04_sistemas_e_mescelanea.csv:1627` **b_colberg** — Colberg
+- `04_sistemas_e_mescelanea.csv:1628` **b_schlawe** — Schlawe
+- `04_sistemas_e_mescelanea.csv:1629` **b_dramburg** — Dramburg
+- `04_sistemas_e_mescelanea.csv:1630` **b_ustka** — Utska
+- `04_sistemas_e_mescelanea.csv:1631` **b_belgard** — Belgard
+- `04_sistemas_e_mescelanea.csv:1632` **d_greater_poland** — Greater Poland
+- `04_sistemas_e_mescelanea.csv:1633` **d_greater_poland_adj** — Greater Polish
+- `04_sistemas_e_mescelanea.csv:1634` **c_lubusz_adj** — Lubuszian
+- `04_sistemas_e_mescelanea.csv:1635` **b_lubusz** — Lubusz
+- `04_sistemas_e_mescelanea.csv:1636` **b_mysliborz** — Mysliborz
+- `04_sistemas_e_mescelanea.csv:1637` **b_kostrzyn** — Kostrzyn
+- `04_sistemas_e_mescelanea.csv:1638` **b_cedynia** — Cedynia
+- `04_sistemas_e_mescelanea.csv:1639` **b_pryzyce** — Pryzyce
+- `04_sistemas_e_mescelanea.csv:1640` **b_sulecin** — Sulecin
+- `04_sistemas_e_mescelanea.csv:1641` **b_zielonagora** — Zielona Góra
+- `04_sistemas_e_mescelanea.csv:1642` **b_gniezno** — Gniezno
+- `04_sistemas_e_mescelanea.csv:1643` **b_lekno** — Lekno
+- `04_sistemas_e_mescelanea.csv:1644` **b_znin** — Znin
+- `04_sistemas_e_mescelanea.csv:1645` **b_giecz** — Giecz
+- `04_sistemas_e_mescelanea.csv:1646` **b_wagrowiec** — Wagrowiec
+- `04_sistemas_e_mescelanea.csv:1647` **b_naklo** — Naklo
+- `04_sistemas_e_mescelanea.csv:1648` **b_wyszo** — Wyszo
+- `04_sistemas_e_mescelanea.csv:1649` **b_pyzdry** — Pyzdry
+- `04_sistemas_e_mescelanea.csv:1650` **c_poznanskie_adj** — Poznanskian
+- `04_sistemas_e_mescelanea.csv:1651` **b_poznan** — Poznan
+- `04_sistemas_e_mescelanea.csv:1652` **b_obrzycko** — Obrzycko
+- `04_sistemas_e_mescelanea.csv:1653` **b_czarkow** — Czarkow
+- `04_sistemas_e_mescelanea.csv:1654` **b_miedryrzecz** — Miedryrzecz
+- `04_sistemas_e_mescelanea.csv:1655` **b_drzen** — Drzen
+- `04_sistemas_e_mescelanea.csv:1656` **b_zbaszyn** — Zbaszyn
+- `04_sistemas_e_mescelanea.csv:1657` **b_strarygrode** — Strarygrode
+- `04_sistemas_e_mescelanea.csv:1658` **b_srem** — Srem
+- `04_sistemas_e_mescelanea.csv:1659` **c_kaliskie_adj** — Kaliskian
+- `04_sistemas_e_mescelanea.csv:1660` **b_kalisz** — Kalisz
+- `04_sistemas_e_mescelanea.csv:1661` **b_krotoszyn** — Krotoszyn
+- `04_sistemas_e_mescelanea.csv:1662` **b_jarocin** — Jarocin
+- `04_sistemas_e_mescelanea.csv:1663` **b_ostrowielkopolski** — Ostrów Wielkopolski
+- `04_sistemas_e_mescelanea.csv:1664` **b_konin** — Konin
+- `04_sistemas_e_mescelanea.csv:1665` **b_pieszew** — Pieszew
+- `04_sistemas_e_mescelanea.csv:1666` **b_rawick** — Rawick
+- `04_sistemas_e_mescelanea.csv:1667` **b_tureck** — Tureck
+- `04_sistemas_e_mescelanea.csv:1668` **d_silesia** — Silesia
+- `04_sistemas_e_mescelanea.csv:1669` **d_silesia_adj** — Silesian
+- `04_sistemas_e_mescelanea.csv:1670` **c_lower_silesia_adj** — Lower Silesian
+- `04_sistemas_e_mescelanea.csv:1671` **b_glogow** — Glogow
+- `04_sistemas_e_mescelanea.csv:1672` **b_legnica** — Legnica
+- `04_sistemas_e_mescelanea.csv:1673` **b_krosno** — Krosno
+- `04_sistemas_e_mescelanea.csv:1674` **b_jawor** — Jawor
+- `04_sistemas_e_mescelanea.csv:1675` **b_lwowek** — Lwowek
+- `04_sistemas_e_mescelanea.csv:1676` **b_swidnica** — Swidnica
+- `04_sistemas_e_mescelanea.csv:1677` **b_boleslawiec** — Boleslawiec
+- `04_sistemas_e_mescelanea.csv:1678` **b_zagan** — Zagan
+- `04_sistemas_e_mescelanea.csv:1679` **b_wroclaw** — Wroclaw
+- `04_sistemas_e_mescelanea.csv:1680` **b_brzeg** — Brzeg
+- `04_sistemas_e_mescelanea.csv:1681` **b_zmigrod** — Zmigrod
+- `04_sistemas_e_mescelanea.csv:1682` **b_milicz** — Milicz
+- `04_sistemas_e_mescelanea.csv:1683` **b_olesnica** — Olesnica
+- `04_sistemas_e_mescelanea.csv:1684` **b_nysa** — Nysa
+- `04_sistemas_e_mescelanea.csv:1685` **b_niemcza** — Niemcza
+- `04_sistemas_e_mescelanea.csv:1686` **b_henrykow** — Henrykow
+- `04_sistemas_e_mescelanea.csv:1687` **b_opole** — Opole
+- `04_sistemas_e_mescelanea.csv:1688` **b_czestochowa** — Czestochowa
+- `04_sistemas_e_mescelanea.csv:1689` **b_kozle** — Kozle
+- `04_sistemas_e_mescelanea.csv:1690` **b_strzelce** — Strzelce
+- `04_sistemas_e_mescelanea.csv:1691` **b_lelow** — Lelow
+- `04_sistemas_e_mescelanea.csv:1692` **b_olezno** — Olezno
+- `04_sistemas_e_mescelanea.csv:1693` **b_raciborz** — Raciborz
+- `04_sistemas_e_mescelanea.csv:1694` **b_namyslow** — Namyslów
+- `04_sistemas_e_mescelanea.csv:1695` **d_lesser_poland** — Lesser Poland
+- `04_sistemas_e_mescelanea.csv:1696` **d_lesser_poland_adj** — Lesser Polish
+- `04_sistemas_e_mescelanea.csv:1697` **c_cieszyn_adj** — Cieszyan
+- `04_sistemas_e_mescelanea.csv:1698` **b_cieszyn** — Cieszyn
+- `04_sistemas_e_mescelanea.csv:1699` **b_oswiecim** — Oswiecim
+- `04_sistemas_e_mescelanea.csv:1700` **b_jabloskow** — Jabloskow
+- `04_sistemas_e_mescelanea.csv:1701` **b_skoczow** — Skoczow
+- `04_sistemas_e_mescelanea.csv:1702` **b_goleszow** — Goleszow
+- `04_sistemas_e_mescelanea.csv:1703` **b_ustron** — Ustron
+- `04_sistemas_e_mescelanea.csv:1704` **b_bielskobiala** — Bielsko-Biala
+- `04_sistemas_e_mescelanea.csv:1705` **b_zebrydowice** — Zebrydowice
+- `04_sistemas_e_mescelanea.csv:1706` **c_krakowskie_adj** — Krakowskian
+- `04_sistemas_e_mescelanea.csv:1707` **b_krakow** — Krakow
+- `04_sistemas_e_mescelanea.csv:1708` **b_jedrzejow** — Jedrzejow
+- `04_sistemas_e_mescelanea.csv:1709` **b_tarnow** — Tarnów
+- `04_sistemas_e_mescelanea.csv:1710` **b_kielce** — Kielce
+- `04_sistemas_e_mescelanea.csv:1711` **b_brzesko** — Brzesko
+- `04_sistemas_e_mescelanea.csv:1712` **b_chrzanow** — Chrzanów
+- `04_sistemas_e_mescelanea.csv:1713` **b_olkusz** — Olkusz
+- `04_sistemas_e_mescelanea.csv:1714` **b_skawina** — Skawina
+- `04_sistemas_e_mescelanea.csv:1715` **c_sacz_adj** — Saczian
+- `04_sistemas_e_mescelanea.csv:1716` **b_nowysacz** — Nowy Sacz
+- `04_sistemas_e_mescelanea.csv:1717` **b_gorlice** — Gorlice
+- `04_sistemas_e_mescelanea.csv:1718` **b_zakopane** — Zakopane
+- `04_sistemas_e_mescelanea.csv:1719` **b_grybow** — Grybow
+- `04_sistemas_e_mescelanea.csv:1720` **b_brzozow** — Brzozow
+- `04_sistemas_e_mescelanea.csv:1721` **b_limanowa** — Limanowa
+- `04_sistemas_e_mescelanea.csv:1722` **b_jasto** — Jasto
+- `04_sistemas_e_mescelanea.csv:1723` **c_sandomierskie_adj** — Sandomierskian
+- `04_sistemas_e_mescelanea.csv:1724` **b_sandomierz** — Sandomierz
+- `04_sistemas_e_mescelanea.csv:1725` **b_koprzywnica** — Koprzywnica
+- `04_sistemas_e_mescelanea.csv:1726` **b_zawichost** — Zawichost
+- `04_sistemas_e_mescelanea.csv:1727` **b_dwikozy** — Dwikozy
+- `04_sistemas_e_mescelanea.csv:1728` **b_klimontow** — Klimontow
+- `04_sistemas_e_mescelanea.csv:1729` **b_loniow** — Loniow
+- `04_sistemas_e_mescelanea.csv:1730` **b_samborzec** — Samborzec
+- `04_sistemas_e_mescelanea.csv:1731` **b_wilczyce** — Wilczyce
+- `04_sistemas_e_mescelanea.csv:1732` **d_kuyavia** — Kuyavia
+- `04_sistemas_e_mescelanea.csv:1733` **d_kuyavia_adj** — Kuyavian
+- `04_sistemas_e_mescelanea.csv:1734` **b_sieradz** — Sieradz
+- `04_sistemas_e_mescelanea.csv:1735` **b_radomsko** — Radomsko
+- `04_sistemas_e_mescelanea.csv:1736` **b_leczyka** — Leczyka
+- `04_sistemas_e_mescelanea.csv:1737` **b_warta** — Warta
+- `04_sistemas_e_mescelanea.csv:1738` **b_sochaczew** — Sochaczew
+- `04_sistemas_e_mescelanea.csv:1739` **b_piotrkow** — Piotrkow
+- `04_sistemas_e_mescelanea.csv:1740` **b_wachock** — Wachock
+- `04_sistemas_e_mescelanea.csv:1741` **b_blaski** — Blaski
+- `04_sistemas_e_mescelanea.csv:1742` **c_kujawy_adj** — Kujawian
+- `04_sistemas_e_mescelanea.csv:1743` **b_inowroclaw** — Inowroclaw
+- `04_sistemas_e_mescelanea.csv:1744` **b_kruszwica** — Kruszwica
+- `04_sistemas_e_mescelanea.csv:1745` **b_radziejow** — Radziejów
+- `04_sistemas_e_mescelanea.csv:1746` **b_brzesckujawskie** — Bresz Kujawski
+- `04_sistemas_e_mescelanea.csv:1747` **b_bydgoszcz** — Bydgoszcz
+- `04_sistemas_e_mescelanea.csv:1748` **b_topolka** — Topólka
+- `04_sistemas_e_mescelanea.csv:1749` **b_wlocawek** — Wlocawek
+- `04_sistemas_e_mescelanea.csv:1750` **b_lubanie** — Lubanie
+- `04_sistemas_e_mescelanea.csv:1751` **k_lithuania** — Lithuania
+- `04_sistemas_e_mescelanea.csv:1752` **k_lithuania_adj** — Lithuanian
+- `04_sistemas_e_mescelanea.csv:1753` **d_prussia** — Prussia
+- `04_sistemas_e_mescelanea.csv:1754` **d_prussia_adj** — Prussian
+- `04_sistemas_e_mescelanea.csv:1755` **c_marienburg_adj** — Marienburgian
+- `04_sistemas_e_mescelanea.csv:1756` **b_marienburg** — Marienburg
+- `04_sistemas_e_mescelanea.csv:1757` **b_braunsberg** — Braunsberg
+- `04_sistemas_e_mescelanea.csv:1758` **b_elbing** — Elbing
+- `04_sistemas_e_mescelanea.csv:1759` **b_christburg** — Christburg
+- `04_sistemas_e_mescelanea.csv:1760` **b_heilsberg** — Heilsberg
+- `04_sistemas_e_mescelanea.csv:1761` **b_bartenstein** — Bartenstein
+- `04_sistemas_e_mescelanea.csv:1762` **b_marienwerder** — Marienwerder
+- `04_sistemas_e_mescelanea.csv:1763` **b_balga** — Balga
+- `04_sistemas_e_mescelanea.csv:1764` **c_galindia_adj** — Galindian
+- `04_sistemas_e_mescelanea.csv:1765` **b_angerburg** — Angerburg
+- `04_sistemas_e_mescelanea.csv:1766` **b_osterode** — Osterode
+- `04_sistemas_e_mescelanea.csv:1767` **b_nikelshagen** — Nikelshagen
+- `04_sistemas_e_mescelanea.csv:1768` **b_gilgenburg** — Gilgenburg
+- `04_sistemas_e_mescelanea.csv:1769` **b_treuburg** — Treuburg
+- `04_sistemas_e_mescelanea.csv:1770` **b_hohenstein** — Hohenstein
+- `04_sistemas_e_mescelanea.csv:1771` **b_neidenburg** — Neidenburg
+- `04_sistemas_e_mescelanea.csv:1772` **b_wielbark** — Wielbark
+- `04_sistemas_e_mescelanea.csv:1773` **c_scalovia_adj** — Scalovian
+- `04_sistemas_e_mescelanea.csv:1774` **b_ragnit** — Ragnit
+- `04_sistemas_e_mescelanea.csv:1775` **b_russ** — Russ
+- `04_sistemas_e_mescelanea.csv:1776` **b_jurgaiten** — Jurgaiten
+- `04_sistemas_e_mescelanea.csv:1777` **b_jomsberg** — Jomsberg
+- `04_sistemas_e_mescelanea.csv:1778` **b_tilgit** — Tilgit
+- `04_sistemas_e_mescelanea.csv:1779` **b_splitter** — Splitter
+- `04_sistemas_e_mescelanea.csv:1780` **b_strewa** — Strewa
+- `04_sistemas_e_mescelanea.csv:1781` **b_skomanten** — Skomanten
+- `04_sistemas_e_mescelanea.csv:1782` **c_sambia_adj** — Sambian
+- `04_sistemas_e_mescelanea.csv:1783` **b_konigsberg** — Königsberg
+- `04_sistemas_e_mescelanea.csv:1784` **b_fischhausen** — Fischhausen
+- `04_sistemas_e_mescelanea.csv:1785` **b_sambrandenburg** — Brandenburg
+- `04_sistemas_e_mescelanea.csv:1786` **b_tapiau** — Tapiau
+- `04_sistemas_e_mescelanea.csv:1787` **b_labiau** — Labiau
+- `04_sistemas_e_mescelanea.csv:1788` **b_frombork** — Frombork
+- `04_sistemas_e_mescelanea.csv:1789` **b_wiskiauten** — Wisikiauten
+- `04_sistemas_e_mescelanea.csv:1790` **b_cranz** — Cranz
+- `04_sistemas_e_mescelanea.csv:1791` **d_mazovia** — Mazovia
+- `04_sistemas_e_mescelanea.csv:1792` **d_mazovia_adj** — Mazovian
+- `04_sistemas_e_mescelanea.csv:1793` **c_plock_adj** — Plockian
+- `04_sistemas_e_mescelanea.csv:1794` **b_plock** — Plock
+- `04_sistemas_e_mescelanea.csv:1795` **b_pruszkow** — Pruszkow
+- `04_sistemas_e_mescelanea.csv:1796` **b_warszawa** — Warszawa
+- `04_sistemas_e_mescelanea.csv:1797` **b_ostroleka** — Ostroleka
+- `04_sistemas_e_mescelanea.csv:1798` **b_pultusk** — Pultusk
+- `04_sistemas_e_mescelanea.csv:1799` **b_plonsk** — Plonsk
+- `04_sistemas_e_mescelanea.csv:1800` **b_ciechanow** — Ciechanow
+- `04_sistemas_e_mescelanea.csv:1801` **b_wyszkow** — Wyszkow
+- `04_sistemas_e_mescelanea.csv:1802` **b_czersk** — Czersk
+- `04_sistemas_e_mescelanea.csv:1803` **b_radom** — Radom
+- `04_sistemas_e_mescelanea.csv:1804` **b_garwolin** — Garwolin
+- `04_sistemas_e_mescelanea.csv:1805` **b_siedlce** — Siedlce
+- `04_sistemas_e_mescelanea.csv:1806` **b_losice** — Losice
+- `04_sistemas_e_mescelanea.csv:1807` **b_gorzno** — Gorzno
+- `04_sistemas_e_mescelanea.csv:1808` **b_borowie** — Borowie
+- `04_sistemas_e_mescelanea.csv:1809` **b_grojec** — Grodziec
+- `04_sistemas_e_mescelanea.csv:1810` **b_lyck** — Lyck
+- `04_sistemas_e_mescelanea.csv:1811` **b_johannisburg** — Johannisburg
+- `04_sistemas_e_mescelanea.csv:1812` **b_eckersberg** — Eckersberg
+- `04_sistemas_e_mescelanea.csv:1813` **b_druskininkai** — Druskininkai
+- `04_sistemas_e_mescelanea.csv:1814` **b_yatvarena** — Varena
+- `04_sistemas_e_mescelanea.csv:1815` **b_valkininkai** — Valkininkai
+- `04_sistemas_e_mescelanea.csv:1816` **b_lotzen** — Lötzen
+- `04_sistemas_e_mescelanea.csv:1817` **b_gailen** — Gailen
+- `04_sistemas_e_mescelanea.csv:1818` **c_podlasie_adj** — Podlasian
+- `04_sistemas_e_mescelanea.csv:1819` **b_drohiczyn** — Drohiczyn
+- `04_sistemas_e_mescelanea.csv:1820` **b_kolno** — Kolno
+- `04_sistemas_e_mescelanea.csv:1821` **b_sejny** — Sejny
+- `04_sistemas_e_mescelanea.csv:1822` **b_lomza** — Lomza
+- `04_sistemas_e_mescelanea.csv:1823` **b_tykocin** — Tykocin
+- `04_sistemas_e_mescelanea.csv:1824` **b_zambrow** — Zambrów
+- `04_sistemas_e_mescelanea.csv:1825` **b_lapy** — Lapy
+- `04_sistemas_e_mescelanea.csv:1826` **b_krynki** — Krynki
+- `04_sistemas_e_mescelanea.csv:1827` **d_polotsk** — Polotsk
+- `04_sistemas_e_mescelanea.csv:1828` **d_polotsk_adj** — Polotskian
+- `04_sistemas_e_mescelanea.csv:1829` **b_jacwiez** — Jacwiez
+- `04_sistemas_e_mescelanea.csv:1830` **b_novogrudok** — Novogrudok
+- `04_sistemas_e_mescelanea.csv:1831` **b_grodno** — Grodno
+- `04_sistemas_e_mescelanea.csv:1832` **b_iuje** — Iuje
+- `04_sistemas_e_mescelanea.csv:1833` **b_slonim** — Slonim
+- `04_sistemas_e_mescelanea.csv:1834` **b_mir** — Mir
+- `04_sistemas_e_mescelanea.csv:1835` **b_niasvizh** — Niasvizh
+- `04_sistemas_e_mescelanea.csv:1836` **b_zirmuny** — Zirmuny
+- `04_sistemas_e_mescelanea.csv:1837` **c_polotsk_adj** — Polotskian
+- `04_sistemas_e_mescelanea.csv:1838` **b_polotsk** — Polotsk
+- `04_sistemas_e_mescelanea.csv:1839` **b_braslaw** — Braslaw
+- `04_sistemas_e_mescelanea.csv:1840` **b_lepiel** — Lepiel
+- `04_sistemas_e_mescelanea.csv:1841` **b_dzisna** — Dzisna
+- `04_sistemas_e_mescelanea.csv:1842` **b_miory** — Miory
+- `04_sistemas_e_mescelanea.csv:1843` **b_rasony** — Rasony
+- `04_sistemas_e_mescelanea.csv:1844` **b_pastavy** — Pastavy
+- `04_sistemas_e_mescelanea.csv:1845` **b_myadzel** — Myadzel
+- `04_sistemas_e_mescelanea.csv:1846` **c_west_dvina_adj** — West Dvinian
+- `04_sistemas_e_mescelanea.csv:1847` **b_daugavpils** — Daugavpils
+- `04_sistemas_e_mescelanea.csv:1848` **b_balvi** — Balvi
+- `04_sistemas_e_mescelanea.csv:1849` **b_rezekne** — Rezekne
+- `04_sistemas_e_mescelanea.csv:1850` **b_kraslava** — Kraslava
+- `04_sistemas_e_mescelanea.csv:1851` **b_vilaka** — Vilaka
+- `04_sistemas_e_mescelanea.csv:1852` **b_varakjani** — Varakjani
+- `04_sistemas_e_mescelanea.csv:1853` **b_ludza** — Ludza
+- `04_sistemas_e_mescelanea.csv:1854` **b_vilani** — Vilani
+- `04_sistemas_e_mescelanea.csv:1855` **d_lithuanians** — Lithuania
+- `04_sistemas_e_mescelanea.csv:1856` **d_lithuanians_adj** — Lithuanian
+- `04_sistemas_e_mescelanea.csv:1857` **b_kaunas** — Kaunas
+- `04_sistemas_e_mescelanea.csv:1858` **b_vilnius** — Vilnius
+- `04_sistemas_e_mescelanea.csv:1859` **b_lida** — Lida
+- `04_sistemas_e_mescelanea.csv:1860` **b_utena** — Utena
+- `04_sistemas_e_mescelanea.csv:1861` **b_kernave** — Kernave
+- `04_sistemas_e_mescelanea.csv:1862` **b_bralaus** — Bralaus
+- `04_sistemas_e_mescelanea.csv:1863` **b_kreva** — Kreva
+- `04_sistemas_e_mescelanea.csv:1864` **b_zirmunai** — Žirmunai
+- `04_sistemas_e_mescelanea.csv:1865` **c_sudovia_adj** — Sudovian
+- `04_sistemas_e_mescelanea.csv:1866` **b_vilkaviskis** — Vilkaviskis
+- `04_sistemas_e_mescelanea.csv:1867` **b_suvalkai** — Suvalkai
+- `04_sistemas_e_mescelanea.csv:1868` **b_trakai** — Trakai
+- `04_sistemas_e_mescelanea.csv:1869` **b_hrodna** — Hrodna
+- `04_sistemas_e_mescelanea.csv:1870` **b_raiziai** — Raiziai
+- `04_sistemas_e_mescelanea.csv:1871` **b_augustavas** — Augustavas
+- `04_sistemas_e_mescelanea.csv:1872` **b_seiniai** — Seiniai
+- `04_sistemas_e_mescelanea.csv:1873` **b_merkine** — Merkine
+- `04_sistemas_e_mescelanea.csv:1874` **d_turov** — Turov
+- `04_sistemas_e_mescelanea.csv:1875` **d_turov_adj** — Turovian
+- `04_sistemas_e_mescelanea.csv:1876` **c_turov_adj** — Turovian
+- `04_sistemas_e_mescelanea.csv:1877` **b_turov** — Turov
+- `04_sistemas_e_mescelanea.csv:1878` **b_dubrovitsya** — Dubrovitsya
+- `04_sistemas_e_mescelanea.csv:1879` **b_mazyr** — Mazyr
+- `04_sistemas_e_mescelanea.csv:1880` **b_slutsk** — Slutsk
+- `04_sistemas_e_mescelanea.csv:1881` **b_zhytkavichy** — Zhytkavichy
+- `04_sistemas_e_mescelanea.csv:1882` **b_bobruisk** — Bobruisk
+- `04_sistemas_e_mescelanea.csv:1883` **b_petrykaw** — Petrykaw
+- `04_sistemas_e_mescelanea.csv:1884` **b_yelsk** — Yelsk
+- `04_sistemas_e_mescelanea.csv:1885` **c_pinsk_adj** — Pinskian
+- `04_sistemas_e_mescelanea.csv:1886` **b_pinsk** — Pinsk
+- `04_sistemas_e_mescelanea.csv:1887` **b_lutsk** — Lutsk
+- `04_sistemas_e_mescelanea.csv:1888` **b_porkhovo** — Porkhovo
+- `04_sistemas_e_mescelanea.csv:1889` **b_biaroza** — Biaroza
+- `04_sistemas_e_mescelanea.csv:1890` **b_stepan** — Stepan
+- `04_sistemas_e_mescelanea.csv:1891` **b_kosava** — Kosava
+- `04_sistemas_e_mescelanea.csv:1892` **b_luninets** — Luninets
+- `04_sistemas_e_mescelanea.csv:1893` **b_dabuchin** — Dabuchin
+- `04_sistemas_e_mescelanea.csv:1894` **d_volhynia** — Volhynia
+- `04_sistemas_e_mescelanea.csv:1895` **d_volhynia_adj** — Volhynian
+- `04_sistemas_e_mescelanea.csv:1896` **c_beresty_adj** — Berestian
+- `04_sistemas_e_mescelanea.csv:1897` **b_beresty** — Beresty
+- `04_sistemas_e_mescelanea.csv:1898` **b_bielsk** — Bielsk
+- `04_sistemas_e_mescelanea.csv:1899` **b_kobryn** — Kobryn
+- `04_sistemas_e_mescelanea.csv:1900` **b_kamyanyets** — Kamyanyets
+- `04_sistemas_e_mescelanea.csv:1901` **b_mielnik** — Mielnik
+- `04_sistemas_e_mescelanea.csv:1902` **b_lublin** — Lublin
+- `04_sistemas_e_mescelanea.csv:1903` **b_wlodawa** — Wlodawa
+- `04_sistemas_e_mescelanea.csv:1904` **b_parczew** — Parczew
+- `04_sistemas_e_mescelanea.csv:1905` **d_vitebsk** — Vitebsk
+- `04_sistemas_e_mescelanea.csv:1906` **d_vitebsk_adj** — Vitebskian
+- `04_sistemas_e_mescelanea.csv:1907` **c_minsk_adj** — Minskian
+- `04_sistemas_e_mescelanea.csv:1908` **b_minsk** — Minsk
+- `04_sistemas_e_mescelanea.csv:1909` **b_maladzyechna** — Maladzyechna
+- `04_sistemas_e_mescelanea.csv:1910` **b_borisow** — Borisow
+- `04_sistemas_e_mescelanea.csv:1911` **b_kletsk** — Kletsk
+- `04_sistemas_e_mescelanea.csv:1912` **b_berezino** — Berezino
+- `04_sistemas_e_mescelanea.csv:1913` **b_nesvizh** — Nesvizh
+- `04_sistemas_e_mescelanea.csv:1914` **b_valozhyn** — Valozhyn
+- `04_sistemas_e_mescelanea.csv:1915` **b_kapyl** — Kapyl
+- `04_sistemas_e_mescelanea.csv:1916` **c_orsha_adj** — Orshian
+- `04_sistemas_e_mescelanea.csv:1917` **b_orsha** — Orsha
+- `04_sistemas_e_mescelanea.csv:1918` **b_novolukomi** — Novolukomi
+- `04_sistemas_e_mescelanea.csv:1919` **b_talachyn** — Talachyn
+- `04_sistemas_e_mescelanea.csv:1920` **b_sianno** — Sianno
+- `04_sistemas_e_mescelanea.csv:1921` **b_shklou** — Shklou
+- `04_sistemas_e_mescelanea.csv:1922` **b_kopys** — Kopys
+- `04_sistemas_e_mescelanea.csv:1923` **b_horki** — Horki
+- `04_sistemas_e_mescelanea.csv:1924` **b_larynouka** — Larynouka
+- `04_sistemas_e_mescelanea.csv:1925` **c_vitebsk_adj** — Vitebskian
+- `04_sistemas_e_mescelanea.csv:1926` **b_vitebsk** — Vitebsk
+- `04_sistemas_e_mescelanea.csv:1927` **b_sakolniki** — Sakolniki
+- `04_sistemas_e_mescelanea.csv:1928` **b_haradok** — Haradok
+- `04_sistemas_e_mescelanea.csv:1929` **b_drazdy** — Drazdy
+- `04_sistemas_e_mescelanea.csv:1930` **b_ruba** — Ruba
+- `04_sistemas_e_mescelanea.csv:1931` **b_liozno** — Liozno
+- `04_sistemas_e_mescelanea.csv:1932` **b_stryzhava** — Stryzhava
+- `04_sistemas_e_mescelanea.csv:1933` **b_baroniki** — Baroniki
+- `04_sistemas_e_mescelanea.csv:1934` **d_courland** — Courland
+- `04_sistemas_e_mescelanea.csv:1935` **d_courland_adj** — Courlander
+- `04_sistemas_e_mescelanea.csv:1936` **c_zemigalians_adj** — Zemigallian
+- `04_sistemas_e_mescelanea.csv:1937` **b_riga** — Riga
+- `04_sistemas_e_mescelanea.csv:1938` **b_bauska** — Bauska
+- `04_sistemas_e_mescelanea.csv:1939` **b_skaistkalne** — Skaistkalne
+- `04_sistemas_e_mescelanea.csv:1940` **b_mezotne** — Mežotne
+- `04_sistemas_e_mescelanea.csv:1941` **b_cruczeborch** — Cruczeborch
+- `04_sistemas_e_mescelanea.csv:1942` **b_selpils** — Selpils
+- `04_sistemas_e_mescelanea.csv:1943` **b_remigala** — Remigala
+- `04_sistemas_e_mescelanea.csv:1944` **b_jelgava** — Jelgava
+- `04_sistemas_e_mescelanea.csv:1945` **c_kurs_adj** — Kursian
+- `04_sistemas_e_mescelanea.csv:1946` **b_grobin** — Grobin
+- `04_sistemas_e_mescelanea.csv:1947` **b_piltene** — Piltene
+- `04_sistemas_e_mescelanea.csv:1948` **b_ventava** — Ventava
+- `04_sistemas_e_mescelanea.csv:1949` **b_vanemane** — Vanemane
+- `04_sistemas_e_mescelanea.csv:1950` **b_duvzare** — Duvzare
+- `04_sistemas_e_mescelanea.csv:1951` **b_megava** — Megava
+- `04_sistemas_e_mescelanea.csv:1952` **b_bandava** — Bandava
+- `04_sistemas_e_mescelanea.csv:1953` **b_ceklis** — Ceklis
+- `04_sistemas_e_mescelanea.csv:1954` **c_zhmud_adj** — Lithuanian
+- `04_sistemas_e_mescelanea.csv:1955` **b_jurbarkas** — Jurbarkas
+- `04_sistemas_e_mescelanea.csv:1956` **b_raseiniai** — Raseiniai
+- `04_sistemas_e_mescelanea.csv:1957` **b_varviai** — Varviai
+- `04_sistemas_e_mescelanea.csv:1958` **b_taurage** — Taurage
+- `04_sistemas_e_mescelanea.csv:1959` **b_kraziai** — Kraziai
+- `04_sistemas_e_mescelanea.csv:1960` **b_upyte** — Upyte
+- `04_sistemas_e_mescelanea.csv:1961` **b_panemune** — Panemüne
+- `04_sistemas_e_mescelanea.csv:1962` **b_joniskis** — Joniskis
+- `04_sistemas_e_mescelanea.csv:1963` **c_memel_adj** — Memelian
+- `04_sistemas_e_mescelanea.csv:1964` **b_memel** — Memel
+- `04_sistemas_e_mescelanea.csv:1965` **b_kretingale** — Kretingale
+- `04_sistemas_e_mescelanea.csv:1966` **b_gargzdai** — Gargzdai
+- `04_sistemas_e_mescelanea.csv:1967` **b_kaup** — Kaup
+- `04_sistemas_e_mescelanea.csv:1968` **b_juodkrante** — Juodkrante
+- `04_sistemas_e_mescelanea.csv:1969` **b_nida** — Nida
+- `04_sistemas_e_mescelanea.csv:1970` **b_dreverna** — Dreverna
+- `04_sistemas_e_mescelanea.csv:1971` **b_palanga** — Palanga
+- `04_sistemas_e_mescelanea.csv:1972` **k_finland** — Finland
+- `04_sistemas_e_mescelanea.csv:1973` **k_finland_adj** — Finnish
+- `04_sistemas_e_mescelanea.csv:1974` **d_livonia** — Livonia
+- `04_sistemas_e_mescelanea.csv:1975` **d_livonia_adj** — Livonian
+- `04_sistemas_e_mescelanea.csv:1976` **c_lettigalians_adj** — Lettigallian
+- `04_sistemas_e_mescelanea.csv:1977` **b_jersika** — Jersika
+- `04_sistemas_e_mescelanea.csv:1978` **b_erle** — Erle
+- `04_sistemas_e_mescelanea.csv:1979` **b_kreuzburg** — Kreuzburg
+- `04_sistemas_e_mescelanea.csv:1980` **b_kokenhusen** — Kokenhus
+- `04_sistemas_e_mescelanea.csv:1981` **b_dungada** — Dungada
+- `04_sistemas_e_mescelanea.csv:1982` **b_dignaja** — Dignaja
+- `04_sistemas_e_mescelanea.csv:1983` **b_linewerd** — Linewerd
+- `04_sistemas_e_mescelanea.csv:1984` **b_landau** — Landau
+- `04_sistemas_e_mescelanea.csv:1985` **c_livs_adj** — Livonian
+- `04_sistemas_e_mescelanea.csv:1986` **b_wenden** — Wenden
+- `04_sistemas_e_mescelanea.csv:1987` **b_lemisele** — Lemisele
+- `04_sistemas_e_mescelanea.csv:1988` **b_uxkull** — Ikskila
+- `04_sistemas_e_mescelanea.csv:1989` **b_cesis** — Cesis
+- `04_sistemas_e_mescelanea.csv:1990` **b_salaspils** — Salaspils
+- `04_sistemas_e_mescelanea.csv:1991` **b_kokenois** — Kokenois
+- `04_sistemas_e_mescelanea.csv:1992` **b_seswegen** — Seswegen
+- `04_sistemas_e_mescelanea.csv:1993` **b_wolmer** — Wolmer
+- `04_sistemas_e_mescelanea.csv:1994` **c_dorpat_adj** — Dorpatian
+- `04_sistemas_e_mescelanea.csv:1995` **b_tartu** — Tartu
+- `04_sistemas_e_mescelanea.csv:1996` **b_jarva** — Järva
+- `04_sistemas_e_mescelanea.csv:1997` **b_fellin** — Fellin
+- `04_sistemas_e_mescelanea.csv:1998` **b_odenpah** — Odenpäh
+- `04_sistemas_e_mescelanea.csv:1999` **b_lais** — Lais
+- `04_sistemas_e_mescelanea.csv:2000` **b_vastseliina** — Vastseliina
+- `04_sistemas_e_mescelanea.csv:2001` **b_kirrumpa** — Kirrumpä
+- `04_sistemas_e_mescelanea.csv:2002` **b_vanakastre** — Vana-Kastre
+- `04_sistemas_e_mescelanea.csv:2003` **c_osel_adj** — Öselian
+- `04_sistemas_e_mescelanea.csv:2004` **b_kuressare** — Kuressaare
+- `04_sistemas_e_mescelanea.csv:2005` **b_hiiumaa** — Hiiumaa
+- `04_sistemas_e_mescelanea.csv:2006` **b_muhu** — Muhu
+- `04_sistemas_e_mescelanea.csv:2007` **b_valjala** — Valjala
+- `04_sistemas_e_mescelanea.csv:2008` **b_poide** — Pöide
+- `04_sistemas_e_mescelanea.csv:2009` **b_leisi** — Leisi
+- `04_sistemas_e_mescelanea.csv:2010` **b_orisaare** — Orisaare
+- `04_sistemas_e_mescelanea.csv:2011` **b_kaarma** — Kaarma
+- `04_sistemas_e_mescelanea.csv:2012` **d_esthonia** — Estonia
+- `04_sistemas_e_mescelanea.csv:2013` **d_esthonia_adj** — Estonian
+- `04_sistemas_e_mescelanea.csv:2014` **c_reval_adj** — Kalevanian
+- `04_sistemas_e_mescelanea.csv:2015` **c_reval_adj_swedish** — Revalian
+- `04_sistemas_e_mescelanea.csv:2016` **c_reval_adj_danish** — Revalian
+- `04_sistemas_e_mescelanea.csv:2017` **c_reval_adj_norwegian** — Revalian
+- `04_sistemas_e_mescelanea.csv:2018` **c_reval_adj_german** — Revalian
+- `04_sistemas_e_mescelanea.csv:2019` **b_reval** — Kalevan
+- `04_sistemas_e_mescelanea.csv:2020` **b_hapsal** — Haapsalu
+- `04_sistemas_e_mescelanea.csv:2021` **b_toompea** — Toompea
+- `04_sistemas_e_mescelanea.csv:2022` **b_leal** — Lihula
+- `04_sistemas_e_mescelanea.csv:2023` **b_borpeal** — Borpeal
+- `04_sistemas_e_mescelanea.csv:2024` **b_laane** — Lääne
+- `04_sistemas_e_mescelanea.csv:2025` **b_pades** — Pades
+- `04_sistemas_e_mescelanea.csv:2026` **b_parnaw** — Parnaw
+- `04_sistemas_e_mescelanea.csv:2027` **c_narva_adj** — Narvaian
+- `04_sistemas_e_mescelanea.csv:2028` **b_narva** — Narva
+- `04_sistemas_e_mescelanea.csv:2029` **b_agelinde** — Agelinde
+- `04_sistemas_e_mescelanea.csv:2030` **b_wesenberg** — Wesenber
+- `04_sistemas_e_mescelanea.csv:2031` **b_telsborg** — Telsborg
+- `04_sistemas_e_mescelanea.csv:2032` **b_pudiviru** — Pudiviru
+- `04_sistemas_e_mescelanea.csv:2033` **b_askala** — Äskälä
+- `04_sistemas_e_mescelanea.csv:2034` **b_repel** — Repel
+- `04_sistemas_e_mescelanea.csv:2035` **b_alentagh** — Alentagh
+- `04_sistemas_e_mescelanea.csv:2036` **c_torzhok_adj** — Torzhokian
+- `04_sistemas_e_mescelanea.csv:2037` **b_yamskygorodok** — Yamsky Gorodok
+- `04_sistemas_e_mescelanea.csv:2038` **b_shcheremenski** — Scheremenski
+- `04_sistemas_e_mescelanea.csv:2039` **b_kingisepp** — Yama
+- `04_sistemas_e_mescelanea.csv:2040` **b_volosovo** — Volosovo
+- `04_sistemas_e_mescelanea.csv:2041` **b_konnovo** — Konnovo
+- `04_sistemas_e_mescelanea.csv:2042` **b_vistino** — Vistino
+- `04_sistemas_e_mescelanea.csv:2043` **b_komarovka** — Komarovka
+- `04_sistemas_e_mescelanea.csv:2044` **b_vassakara** — Vassakara
+- `04_sistemas_e_mescelanea.csv:2045` **c_vodi_adj** — Ingrian
+- `04_sistemas_e_mescelanea.csv:2046` **b_nyen** — Nyen
+- `04_sistemas_e_mescelanea.csv:2047` **b_noteborg** — Pähkinälinna
+- `04_sistemas_e_mescelanea.csv:2048` **b_valaam** — Valaam
+- `04_sistemas_e_mescelanea.csv:2049` **b_jogopera** — Jõgõperä
+- `04_sistemas_e_mescelanea.csv:2050` **b_ivanovskaya** — Täysinä
+- `04_sistemas_e_mescelanea.csv:2051` **b_nosok** — Nosok
+- `04_sistemas_e_mescelanea.csv:2052` **b_liivtsula** — Liivtšülä
+- `04_sistemas_e_mescelanea.csv:2053` **b_khotchino** — Khotchino
+- `04_sistemas_e_mescelanea.csv:2054` **d_karelia** — Karelia
+- `04_sistemas_e_mescelanea.csv:2055` **d_karelia_adj** — Karelian
+- `04_sistemas_e_mescelanea.csv:2056` **b_ust-onega** — Ust-Onega
+- `04_sistemas_e_mescelanea.csv:2057` **b_aunus** — Aunus
+- `04_sistemas_e_mescelanea.csv:2058` **b_kondopoga** — Kondopoga
+- `04_sistemas_e_mescelanea.csv:2059` **b_pudoga** — Pudoga
+- `04_sistemas_e_mescelanea.csv:2060` **b_petrozavodsk** — Petroskoi
+- `04_sistemas_e_mescelanea.csv:2061` **b_segezha** — Segezha
+- `04_sistemas_e_mescelanea.csv:2062` **b_medvezhyegorsk** — Karhumäki
+- `04_sistemas_e_mescelanea.csv:2063` **b_pryazha** — Pryazha
+- `04_sistemas_e_mescelanea.csv:2064` **c_karelenv_adj** — Karelenvian
+- `04_sistemas_e_mescelanea.csv:2065` **b_kem** — Kem
+- `04_sistemas_e_mescelanea.csv:2066` **b_sordavala** — Sordavala
+- `04_sistemas_e_mescelanea.csv:2067` **b_kalevala** — Kalevala
+- `04_sistemas_e_mescelanea.csv:2068` **b_soroka** — Soroka
+- `04_sistemas_e_mescelanea.csv:2069` **b_loukhi** — Loukhi
+- `04_sistemas_e_mescelanea.csv:2070` **b_kostomuksha** — Kostomuksha
+- `04_sistemas_e_mescelanea.csv:2071` **b_muezersky** — Muezersky
+- `04_sistemas_e_mescelanea.csv:2072` **b_pitkyaranta** — Pitkyaranta
+- `04_sistemas_e_mescelanea.csv:2073` **c_kexholm_adj** — Kexholmian
+- `04_sistemas_e_mescelanea.csv:2074` **b_antrea** — Antrea
+- `04_sistemas_e_mescelanea.csv:2075` **b_raivola** — Raivola
+- `04_sistemas_e_mescelanea.csv:2076` **b_kakisalmi** — Kakisalmi
+- `04_sistemas_e_mescelanea.csv:2077` **b_jekaborg** — Jekaborg
+- `04_sistemas_e_mescelanea.csv:2078` **b_koivisto** — Koivisto
+- `04_sistemas_e_mescelanea.csv:2079` **b_toksovo** — Toksovo
+- `04_sistemas_e_mescelanea.csv:2080` **b_terijoki** — Terijoki
+- `04_sistemas_e_mescelanea.csv:2081` **b_taipale** — Taipale
+- `04_sistemas_e_mescelanea.csv:2082` **c_savolaks_adj** — Savolaksian
+- `04_sistemas_e_mescelanea.csv:2083` **b_olavinlinna** — Olavinlinna
+- `04_sistemas_e_mescelanea.csv:2084` **b_mikkeli** — Mikkeli
+- `04_sistemas_e_mescelanea.csv:2085` **b_savitaipale** — Savitaipale
+- `04_sistemas_e_mescelanea.csv:2086` **b_sotkamo** — Sotkamo
+- `04_sistemas_e_mescelanea.csv:2087` **b_brahelinna** — Brahelinna
+- `04_sistemas_e_mescelanea.csv:2088` **b_iisalmi** — Iisalmi
+- `04_sistemas_e_mescelanea.csv:2089` **b_kuopio** — Kuopio
+- `04_sistemas_e_mescelanea.csv:2090` **b_sysma** — Sysmä
+- `04_sistemas_e_mescelanea.csv:2091` **c_kemi_adj** — Kemian
+- `04_sistemas_e_mescelanea.csv:2092` **b_kemi** — Kemi
+- `04_sistemas_e_mescelanea.csv:2093` **b_neiden** — Neiden
+- `04_sistemas_e_mescelanea.csv:2094` **b_rovaniemi** — Rovaniemi
+- `04_sistemas_e_mescelanea.csv:2095` **b_inari** — Inari
+- `04_sistemas_e_mescelanea.csv:2096` **b_tornio** — Tornio
+- `04_sistemas_e_mescelanea.csv:2097` **b_kemijarvi** — Kemijärvi
+- `04_sistemas_e_mescelanea.csv:2098` **b_utsjoki** — Utsjoki
+- `04_sistemas_e_mescelanea.csv:2099` **b_savukoski** — Savukoski
+- `04_sistemas_e_mescelanea.csv:2100` **c_kola_adj** — Kolaian
+- `04_sistemas_e_mescelanea.csv:2101` **b_kola** — Kola
+- `04_sistemas_e_mescelanea.csv:2102` **b_mafelskoi** — Mafelskoi
+- `04_sistemas_e_mescelanea.csv:2103` **b_pechenga** — Pechenga
+- `04_sistemas_e_mescelanea.csv:2104` **b_waranger** — Waranger
+- `04_sistemas_e_mescelanea.csv:2105` **b_tre** — Tre
+- `04_sistemas_e_mescelanea.csv:2106` **b_lovozero** — Lovozero
+- `04_sistemas_e_mescelanea.csv:2107` **b_molovskoi** — Molovskoi
+- `04_sistemas_e_mescelanea.csv:2108` **b_jekanskoi** — Jekanskoi
+- `04_sistemas_e_mescelanea.csv:2109` **c_kandalax_adj** — Kandalaxian
+- `04_sistemas_e_mescelanea.csv:2110` **b_kantalahti** — Kantalahti
+- `04_sistemas_e_mescelanea.csv:2111` **b_umba** — Umba
+- `04_sistemas_e_mescelanea.csv:2112` **b_varzuga** — Varzuga
+- `04_sistemas_e_mescelanea.csv:2113` **b_lekastrom** — Lekastrom
+- `04_sistemas_e_mescelanea.csv:2114` **b_sarapo** — Sarapo
+- `04_sistemas_e_mescelanea.csv:2115` **b_kolsky** — Kolsky
+- `04_sistemas_e_mescelanea.csv:2116` **b_ponoy** — Ponoy
+- `04_sistemas_e_mescelanea.csv:2117` **b_pyaozero** — Pyaozero
+- `04_sistemas_e_mescelanea.csv:2118` **d_finland** — Finland
+- `04_sistemas_e_mescelanea.csv:2119` **d_finland_adj** — Finnish
+- `04_sistemas_e_mescelanea.csv:2120` **c_viborg_adj** — Viborgian
+- `04_sistemas_e_mescelanea.csv:2121` **b_vyborg** — Vyborg
+- `04_sistemas_e_mescelanea.csv:2122` **b_vehkalahti** — Vehkalahti
+- `04_sistemas_e_mescelanea.csv:2123` **b_lappeenranta** — Lappeenranta
+- `04_sistemas_e_mescelanea.csv:2124` **b_ruskeala** — Ruskeala
+- `04_sistemas_e_mescelanea.csv:2125` **b_uuras** — Uuras
+- `04_sistemas_e_mescelanea.csv:2126` **b_hamina** — Hamina
+- `04_sistemas_e_mescelanea.csv:2127` **b_lahdenpohja** — Lahdenpohja
+- `04_sistemas_e_mescelanea.csv:2128` **b_virolahti** — Virolahti
+- `04_sistemas_e_mescelanea.csv:2129` **c_nyland_adj** — Nylander
+- `04_sistemas_e_mescelanea.csv:2130` **b_porvoo** — Porvoo
+- `04_sistemas_e_mescelanea.csv:2131` **b_raseborg** — Raasepori
+- `04_sistemas_e_mescelanea.csv:2132` **b_espoo** — Espoo
+- `04_sistemas_e_mescelanea.csv:2133` **b_siuntio** — Siuntio
+- `04_sistemas_e_mescelanea.csv:2134` **b_svartholm** — Svartholm
+- `04_sistemas_e_mescelanea.csv:2135` **b_hanko** — Hanko
+- `04_sistemas_e_mescelanea.csv:2136` **b_lohja** — Lohja
+- `04_sistemas_e_mescelanea.csv:2137` **b_helsinge** — Helsinge
+- `04_sistemas_e_mescelanea.csv:2138` **c_finland_adj** — Finlander
+- `04_sistemas_e_mescelanea.csv:2139` **b_kuusisto** — Kuusisto
+- `04_sistemas_e_mescelanea.csv:2140` **b_turku** — Turku
+- `04_sistemas_e_mescelanea.csv:2141` **b_naantali** — Naantali
+- `04_sistemas_e_mescelanea.csv:2142` **b_rikala** — Rikala
+- `04_sistemas_e_mescelanea.csv:2143` **b_rauma** — Rauma
+- `04_sistemas_e_mescelanea.csv:2144` **b_jukarsborg** — Jukarsborg
+- `04_sistemas_e_mescelanea.csv:2145` **b_lieto** — Lieto
+- `04_sistemas_e_mescelanea.csv:2146` **b_stenberga** — Stenberga
+- `04_sistemas_e_mescelanea.csv:2147` **c_tavasts_adj** — Tavastian
+- `04_sistemas_e_mescelanea.csv:2148` **b_hameenlinna** — Hämeenlinna
+- `04_sistemas_e_mescelanea.csv:2149` **b_lahti** — Lahti
+- `04_sistemas_e_mescelanea.csv:2150` **b_vanaja** — Vanaja
+- `04_sistemas_e_mescelanea.csv:2151` **b_mattila** — Mattila
+- `04_sistemas_e_mescelanea.csv:2152` **b_harviala** — Harviala
+- `04_sistemas_e_mescelanea.csv:2153` **b_vesilahti** — Vesilahti
+- `04_sistemas_e_mescelanea.csv:2154` **b_hattula** — Hattula
+- `04_sistemas_e_mescelanea.csv:2155` **b_haikonen** — Haikonen
+- `04_sistemas_e_mescelanea.csv:2156` **c_satakunta_adj** — Satakuntan
+- `04_sistemas_e_mescelanea.csv:2157` **b_ulvila** — Ulvila
+- `04_sistemas_e_mescelanea.csv:2158` **b_liinmaa** — Liinmaa
+- `04_sistemas_e_mescelanea.csv:2159` **b_kiukainen** — Kiukainen
+- `04_sistemas_e_mescelanea.csv:2160` **b_pori** — Pori
+- `04_sistemas_e_mescelanea.csv:2161` **b_telja** — Teljä
+- `04_sistemas_e_mescelanea.csv:2162` **b_hahlo** — Hahlo
+- `04_sistemas_e_mescelanea.csv:2163` **b_kankaanpaa** — Kankaanpää
+- `04_sistemas_e_mescelanea.csv:2164` **b_hiittenharju** — Hiittenharju
+- `04_sistemas_e_mescelanea.csv:2165` **c_osterbotten_adj** — Ostrobothnian
+- `04_sistemas_e_mescelanea.csv:2166` **b_oulu** — Oulu
+- `04_sistemas_e_mescelanea.csv:2167` **b_nykarleby** — Uusikaarlepyy
+- `04_sistemas_e_mescelanea.csv:2168` **b_kristinestad** — Kristiinankaupunki
+- `04_sistemas_e_mescelanea.csv:2169` **b_korsholm** — Mustasaari
+- `04_sistemas_e_mescelanea.csv:2170` **b_liminka** — Liminka
+- `04_sistemas_e_mescelanea.csv:2171` **b_kalajoki** — Kalajoki
+- `04_sistemas_e_mescelanea.csv:2172` **b_jakobstad** — Pietarsaari
+- `04_sistemas_e_mescelanea.csv:2173` **b_veteli** — Veteli
+- `04_sistemas_e_mescelanea.csv:2174` **d_bjarmia** — Bjarmia
+- `04_sistemas_e_mescelanea.csv:2175` **d_bjarmia_adj** — Bjarmian
+- `04_sistemas_e_mescelanea.csv:2176` **b_kargopol** — Kargopol
+- `04_sistemas_e_mescelanea.csv:2177` **b_solovetsky** — Solovetsky
+- `04_sistemas_e_mescelanea.csv:2178` **b_shenkursk** — Shenkursk
+- `04_sistemas_e_mescelanea.csv:2179` **b_konosha** — Konosha
+- `04_sistemas_e_mescelanea.csv:2180` **b_nyandoma** — Nyandoma
+- `04_sistemas_e_mescelanea.csv:2181` **b_plesetsk** — Plesetsk
+- `04_sistemas_e_mescelanea.csv:2182` **b_samoded** — Samoded
+- `04_sistemas_e_mescelanea.csv:2183` **b_obozerskiy** — Obozerskiy
+- `04_sistemas_e_mescelanea.csv:2184` **c_north_dvina_adj** — North Dvinian
+- `04_sistemas_e_mescelanea.csv:2185` **b_kholmogory** — Kholmogory
+- `04_sistemas_e_mescelanea.csv:2186` **b_nikolokorelski** — Nikolo-Korelski
+- `04_sistemas_e_mescelanea.csv:2187` **b_solvychegodsk** — Solvychegodsk
+- `04_sistemas_e_mescelanea.csv:2188` **b_novokholmogory** — Novokholmogory
+- `04_sistemas_e_mescelanea.csv:2189` **b_antonievosiysky** — Antonievo-Siysky
+- `04_sistemas_e_mescelanea.csv:2190` **b_koryazhma** — Koryazhma
+- `04_sistemas_e_mescelanea.csv:2191` **b_usolsk** — Usolsk
+- `04_sistemas_e_mescelanea.csv:2192` **b_archangelsk** — Archangelsk
+- `04_sistemas_e_mescelanea.csv:2193` **c_bjarmia_adj** — Bjarmian
+- `04_sistemas_e_mescelanea.csv:2194` **b_okladnikowa** — Okladnikowa
+- `04_sistemas_e_mescelanea.csv:2195` **b_okulovsky** — Okulovsky
+- `04_sistemas_e_mescelanea.csv:2196` **b_kusnezowa** — Kusnezowa
+- `04_sistemas_e_mescelanea.csv:2197` **b_kamenka** — Kamenka
+- `04_sistemas_e_mescelanea.csv:2198` **b_pinega** — Pinega
+- `04_sistemas_e_mescelanea.csv:2201` **b_lampozhnya** — Lampozhnya
+- `04_sistemas_e_mescelanea.csv:2202` **b_verkhmgla** — Verkh Mgla
+- `04_sistemas_e_mescelanea.csv:2203` **b_yazhma** — Yazhma
+- `04_sistemas_e_mescelanea.csv:2204` **b_sukhanikha** — Sukhanikha
+- `04_sistemas_e_mescelanea.csv:2205` **b_arkhipovo** — Arkhipovo
+- `04_sistemas_e_mescelanea.csv:2206` **b_vizhas** — Vizhas
+- `04_sistemas_e_mescelanea.csv:2207` **b_tarasova** — Tarasova
+- `04_sistemas_e_mescelanea.csv:2209` **b_kiya** — Kiya
+- `04_sistemas_e_mescelanea.csv:2210` **c_hlynov_adj** — Hlynovan
+- `04_sistemas_e_mescelanea.csv:2211` **b_hlynov** — Hlynov
+- `04_sistemas_e_mescelanea.csv:2212` **b_egra** — Egra
+- `04_sistemas_e_mescelanea.csv:2213` **b_glazkar** — Glazkar
+- `04_sistemas_e_mescelanea.csv:2214` **b_izkar** — Ižkar
+- `04_sistemas_e_mescelanea.csv:2215` **b_kambarka** — Kambarka
+- `04_sistemas_e_mescelanea.csv:2216` **b_sarapul** — Sarapul
+- `04_sistemas_e_mescelanea.csv:2217` **b_mozjga** — Mozjga
+- `04_sistemas_e_mescelanea.csv:2218` **b_wotka** — Wotka
+- `04_sistemas_e_mescelanea.csv:2219` **c_ugra_adj** — Ugraian
+- `04_sistemas_e_mescelanea.csv:2220` **b_ukhta** — Ukhta
+- `04_sistemas_e_mescelanea.csv:2221` **b_sosnogorsk** — Sosnogorsk
+- `04_sistemas_e_mescelanea.csv:2222` **b_yarega** — Yarega
+- `04_sistemas_e_mescelanea.csv:2223` **b_vodnyy** — Vodnyy
+- `04_sistemas_e_mescelanea.csv:2224` **b_nizhodes** — Nizh Odes
+- `04_sistemas_e_mescelanea.csv:2225` **b_vuktyl** — Vuktyl
+- `04_sistemas_e_mescelanea.csv:2226` **b_kadzherom** — Kadzherom
+- `04_sistemas_e_mescelanea.csv:2227` **b_voyvozh** — Voyvozh
+- `04_sistemas_e_mescelanea.csv:2228` **c_syrj_adj** — Syrjian
+- `04_sistemas_e_mescelanea.csv:2229` **b_syktyvkar** — Syktyvar
+- `04_sistemas_e_mescelanea.csv:2230` **b_pyras** — Pyras
+- `04_sistemas_e_mescelanea.csv:2231` **b_yugydyag** — Yugyd'yag
+- `04_sistemas_e_mescelanea.csv:2232` **b_mikun** — Mikun'
+- `04_sistemas_e_mescelanea.csv:2233` **b_emva** — Emva
+- `04_sistemas_e_mescelanea.csv:2234` **b_ezhva** — Ezhva
+- `04_sistemas_e_mescelanea.csv:2235` **b_sindor** — Sindor
+- `04_sistemas_e_mescelanea.csv:2236` **b_zheshart** — Zheshart
+- `04_sistemas_e_mescelanea.csv:2237` **c_veliky_ustug_adj** — Veliky Ustugian
+- `04_sistemas_e_mescelanea.csv:2238` **b_velikyustug** — Veliky Ustug
+- `04_sistemas_e_mescelanea.csv:2239` **b_gleden** — Gleden
+- `04_sistemas_e_mescelanea.csv:2240` **b_krasavino** — Krasavino
+- `04_sistemas_e_mescelanea.csv:2241` **b_luza** — Luza
+- `04_sistemas_e_mescelanea.csv:2242` **b_pinyug** — Pinyug
+- `04_sistemas_e_mescelanea.csv:2243` **b_podosinovets** — Podosinovets
+- `04_sistemas_e_mescelanea.csv:2244` **b_maromitsa** — Maromitsa
+- `04_sistemas_e_mescelanea.csv:2245` **b_oparino** — Oparino
+- `04_sistemas_e_mescelanea.csv:2246` **c_romny_adj** — Romnyian
+- `04_sistemas_e_mescelanea.csv:2247` **b_romny** — Romny
+- `04_sistemas_e_mescelanea.csv:2248` **b_ugol** — Ugol
+- `04_sistemas_e_mescelanea.csv:2249` **b_vozhega** — Vozhega
+- `04_sistemas_e_mescelanea.csv:2250` **b_marinskaya** — Marinskaya
+- `04_sistemas_e_mescelanea.csv:2251` **b_yuchka** — Yuchka
+- `04_sistemas_e_mescelanea.csv:2252` **b_bykovskaya** — Bykovskaya
+- `04_sistemas_e_mescelanea.csv:2253` **b_kholuy** — Kholuy
+- `04_sistemas_e_mescelanea.csv:2254` **b_vysokaya** — Vysokaya
+- `04_sistemas_e_mescelanea.csv:2255` **c_beloozero_adj** — Belo Ozerian
+- `04_sistemas_e_mescelanea.csv:2256` **b_belozersk** — Belo Ozero
+- `04_sistemas_e_mescelanea.csv:2257` **b_kirillobelozersky** — Kirillo-Belozersky
+- `04_sistemas_e_mescelanea.csv:2258` **b_fedosyevo** — Fedosyevo
+- `04_sistemas_e_mescelanea.csv:2259` **b_babayevo** — Babayevo
+- `04_sistemas_e_mescelanea.csv:2260` **b_kinilov** — Kinilov
+- `04_sistemas_e_mescelanea.csv:2261` **b_kaduy** — Kaduy
+- `04_sistemas_e_mescelanea.csv:2262` **b_khoklovo** — Khoklovo
+- `04_sistemas_e_mescelanea.csv:2263` **b_glushkovo** — Glushkovo
+- `04_sistemas_e_mescelanea.csv:2264` **c_zaozerye_adj** — Zaozeryian
+- `04_sistemas_e_mescelanea.csv:2265` **b_zarechnaya** — Zarechnaya
+- `04_sistemas_e_mescelanea.csv:2266` **b_nazankha** — Nazankha
+- `04_sistemas_e_mescelanea.csv:2267` **b_kharovsk** — Kharovsk
+- `04_sistemas_e_mescelanea.csv:2268` **b_afoninskaya** — Afoninskaya
+- `04_sistemas_e_mescelanea.csv:2269` **b_borisovskaya** — Borisovskaya
+- `04_sistemas_e_mescelanea.csv:2270` **b_konechnaya** — Konechnaya
+- `04_sistemas_e_mescelanea.csv:2271` **b_pashuchikha** — Pashuchikha
+- `04_sistemas_e_mescelanea.csv:2272` **b_bolshaya** — Bol'shaya
+- `04_sistemas_e_mescelanea.csv:2273` **c_chud_adj** — Chudian
+- `04_sistemas_e_mescelanea.csv:2274` **b_totma** — Tot'ma
+- `04_sistemas_e_mescelanea.csv:2275` **b_krbor** — Kr'Bor
+- `04_sistemas_e_mescelanea.csv:2276` **b_kamchuga** — Kamchuga
+- `04_sistemas_e_mescelanea.csv:2277` **b_chunlovka** — Chunlovka
+- `04_sistemas_e_mescelanea.csv:2278` **b_zalese** — Zales'e
+- `04_sistemas_e_mescelanea.csv:2279` **b_krutayaosyp** — Krutaya Osyp
+- `04_sistemas_e_mescelanea.csv:2280` **b_veldvor** — Vel'Dvor
+- `04_sistemas_e_mescelanea.csv:2281` **b_zaytsevo** — Zaytsevo
+- `04_sistemas_e_mescelanea.csv:2282` **c_vologda_adj** — Vologdan
+- `04_sistemas_e_mescelanea.csv:2283` **b_vologda** — Vologda
+- `04_sistemas_e_mescelanea.csv:2284` **b_kadnikovskaya** — Kadnikovskaya
+- `04_sistemas_e_mescelanea.csv:2285` **b_sokol** — Sokol
+- `04_sistemas_e_mescelanea.csv:2286` **b_uste** — Ust'e
+- `04_sistemas_e_mescelanea.csv:2287` **b_bolshayamurga** — Bol'shaya Murga
+- `04_sistemas_e_mescelanea.csv:2288` **b_dvinitsa** — Dvinitsa
+- `04_sistemas_e_mescelanea.csv:2289` **b_motyn** — Motyn
+- `04_sistemas_e_mescelanea.csv:2290` **b_staroye** — Staroye
+- `04_sistemas_e_mescelanea.csv:2291` **c_bezhetsky_verh_adj** — Ladogan
+- `04_sistemas_e_mescelanea.csv:2292` **b_bezhetsk** — Staraya Ladoga
+- `04_sistemas_e_mescelanea.csv:2293` **b_spasnakholmu** — Spas-na-Kholmu
+- `04_sistemas_e_mescelanea.csv:2294` **b_sonkovo** — Gorodishche
+- `04_sistemas_e_mescelanea.csv:2295` **b_kyasovagora** — Duboviki
+- `04_sistemas_e_mescelanea.csv:2296` **b_maksatikha** — Maksatikha
+- `04_sistemas_e_mescelanea.csv:2297` **b_molokovo** — Stolbova
+- `04_sistemas_e_mescelanea.csv:2298` **b_rameshki** — Diderino
+- `04_sistemas_e_mescelanea.csv:2299` **b_obrosovo** — Obrosovo
+- `04_sistemas_e_mescelanea.csv:2300` **d_novgorod** — Novgorod
+- `04_sistemas_e_mescelanea.csv:2301` **d_novgorod_adj** — Novgorodian
+- `04_sistemas_e_mescelanea.csv:2302` **c_novgorod_adj** — Novgorodian
+- `04_sistemas_e_mescelanea.csv:2303` **b_borovichi** — Borovichi
+- `04_sistemas_e_mescelanea.csv:2304` **b_novgorod** — Novgorod
+- `04_sistemas_e_mescelanea.csv:2305` **b_tikhvin** — Tikhvin
+- `04_sistemas_e_mescelanea.csv:2306` **b_chudovo** — Chudovo
+- `04_sistemas_e_mescelanea.csv:2307` **b_okulovka** — Okulovka
+- `04_sistemas_e_mescelanea.csv:2308` **b_boldorki** — Bol Dorki
+- `04_sistemas_e_mescelanea.csv:2309` **b_pestovo** — Pestovo
+- `04_sistemas_e_mescelanea.csv:2310` **b_luga** — Luga
+- `04_sistemas_e_mescelanea.csv:2311` **c_pskov_adj** — Pskovian
+- `04_sistemas_e_mescelanea.csv:2312` **b_ostrov** — Ostrov
+- `04_sistemas_e_mescelanea.csv:2313` **b_pskov** — Pskov
+- `04_sistemas_e_mescelanea.csv:2314` **b_pechory** — Pechory
+- `04_sistemas_e_mescelanea.csv:2315` **b_gdov** — Gdov
+- `04_sistemas_e_mescelanea.csv:2316` **b_porkhov** — Porkhov
+- `04_sistemas_e_mescelanea.csv:2317` **b_dedovichi** — Dedovichi
+- `04_sistemas_e_mescelanea.csv:2318` **b_svyatogorki** — Svyatogorki
+- `04_sistemas_e_mescelanea.csv:2319` **b_soltchi** — Soltchi
+- `04_sistemas_e_mescelanea.csv:2320` **c_velikiye_luki_adj** — Lukian
+- `04_sistemas_e_mescelanea.csv:2321` **b_velikiyeluki** — Luki
+- `04_sistemas_e_mescelanea.csv:2322` **b_sebezh** — Sebezh
+- `04_sistemas_e_mescelanea.csv:2323` **b_nevel** — Nevel
+- `04_sistemas_e_mescelanea.csv:2324` **b_opochka** — Opochka
+- `04_sistemas_e_mescelanea.csv:2325` **b_bely** — Bely
+- `04_sistemas_e_mescelanea.csv:2326` **b_usvyaty** — Usvyaty
+- `04_sistemas_e_mescelanea.csv:2327` **b_loknya** — Lokna
+- `04_sistemas_e_mescelanea.csv:2328` **b_staryatoropa** — Starya Toropa
+- `04_sistemas_e_mescelanea.csv:2329` **c_toropets_adj** — Toropetsian
+- `04_sistemas_e_mescelanea.csv:2330` **b_staryarussa** — Starya Russa
+- `04_sistemas_e_mescelanea.csv:2331` **b_valday** — Valday
+- `04_sistemas_e_mescelanea.csv:2332` **b_toropets** — Toropets
+- `04_sistemas_e_mescelanea.csv:2333` **b_demyansk** — Demyansk
+- `04_sistemas_e_mescelanea.csv:2334` **b_shimsk** — Shimsk
+- `04_sistemas_e_mescelanea.csv:2335` **b_dno** — Dno
+- `04_sistemas_e_mescelanea.csv:2336` **b_lychkovo** — Lychkovo
+- `04_sistemas_e_mescelanea.csv:2337` **b_kresttsy** — Kresttsy
+- `04_sistemas_e_mescelanea.csv:2338` **d_rostov** — Rostov
+- `04_sistemas_e_mescelanea.csv:2339` **d_rostov_adj** — Rostovan
+- `04_sistemas_e_mescelanea.csv:2340` **c_pereyaslavl_zalessky_adj** — Pereyaslavl Zalesskyian
+- `04_sistemas_e_mescelanea.csv:2341` **b_pereyaslavlzalessky** — Pereyaslavl
+- `04_sistemas_e_mescelanea.csv:2342` **b_sergiyevposad** — Sergiyev Posad
+- `04_sistemas_e_mescelanea.csv:2343` **b_aleksandrov** — Aleksandrov
+- `04_sistemas_e_mescelanea.csv:2344` **b_strunino** — Strunino
+- `04_sistemas_e_mescelanea.csv:2345` **b_karabanovo** — Karabanovo
+- `04_sistemas_e_mescelanea.csv:2346` **b_kubrinsk** — Kubrinsk
+- `04_sistemas_e_mescelanea.csv:2347` **b_kupanskoye** — Kupanskoye
+- `04_sistemas_e_mescelanea.csv:2348` **b_khmelniki** — Khmelniki
+- `04_sistemas_e_mescelanea.csv:2349` **c_rostov_adj** — Rostovian
+- `04_sistemas_e_mescelanea.csv:2350` **b_sarskoyegorodishche** — Sarskoye Gorodishche
+- `04_sistemas_e_mescelanea.csv:2351` **b_spasoyakovlevsky** — Spaso-Yakovlevsky
+- `04_sistemas_e_mescelanea.csv:2352` **b_rostov** — Rostov
+- `04_sistemas_e_mescelanea.csv:2353` **b_petrovskoye** — Petrovskoye
+- `04_sistemas_e_mescelanea.csv:2354` **b_gavrilovyam** — Gavrilov-Yam
+- `04_sistemas_e_mescelanea.csv:2355` **b_borisoglebsky** — Borisoglebsky
+- `04_sistemas_e_mescelanea.csv:2356` **b_karash** — Karash
+- `04_sistemas_e_mescelanea.csv:2357` **b_shurskol** — Shurskol
+- `04_sistemas_e_mescelanea.csv:2358` **c_uglich_adj** — Uglichian
+- `04_sistemas_e_mescelanea.csv:2359` **b_uglich** — Uglich
+- `04_sistemas_e_mescelanea.csv:2360` **b_pertoma** — Pertoma
+- `04_sistemas_e_mescelanea.csv:2361` **b_kashin** — Kashin
+- `04_sistemas_e_mescelanea.csv:2362` **b_kalyazin** — Kalyazin
+- `04_sistemas_e_mescelanea.csv:2363` **b_ustscheksna** — Ust-Scheksna
+- `04_sistemas_e_mescelanea.csv:2364` **b_myshkin** — Myshkin
+- `04_sistemas_e_mescelanea.csv:2365` **b_tikhmenevo** — Tikhmenevo
+- `04_sistemas_e_mescelanea.csv:2366` **b_novynekouz** — Novy Nekouz
+- `04_sistemas_e_mescelanea.csv:2367` **d_tver** — Tver
+- `04_sistemas_e_mescelanea.csv:2368` **d_tver_adj** — Tverian
+- `04_sistemas_e_mescelanea.csv:2369` **c_tver_adj** — Tverian
+- `04_sistemas_e_mescelanea.csv:2370` **b_tver** — Tver
+- `04_sistemas_e_mescelanea.csv:2371` **b_torzhok** — Torzhok
+- `04_sistemas_e_mescelanea.csv:2372` **b_ostashkov** — Ostashkov
+- `04_sistemas_e_mescelanea.csv:2373` **b_bezhichi** — Bezhichi
+- `04_sistemas_e_mescelanea.csv:2374` **b_tvergorodok** — Gorodok
+- `04_sistemas_e_mescelanea.csv:2375` **b_vyshnyvolochyok** — Vyshny Volochyok
+- `04_sistemas_e_mescelanea.csv:2376` **b_zubtsov** — Zubtsov
+- `04_sistemas_e_mescelanea.csv:2377` **b_udomelski** — Udomelski
+- `04_sistemas_e_mescelanea.csv:2378` **c_vyazma_adj** — Vyazmian
+- `04_sistemas_e_mescelanea.csv:2379` **b_vyazma** — Vyazma
+- `04_sistemas_e_mescelanea.csv:2380` **b_dukhov** — Dukhov
+- `04_sistemas_e_mescelanea.csv:2381` **b_yelnya** — Yelnya
+- `04_sistemas_e_mescelanea.csv:2382` **b_gzhatsky** — Gzhatsky
+- `04_sistemas_e_mescelanea.csv:2383` **b_dorogobuzh** — Dorogobuzh
+- `04_sistemas_e_mescelanea.csv:2384` **b_vyazkholm** — Kholm
+- `04_sistemas_e_mescelanea.csv:2385` **b_ugra** — Ugra
+- `04_sistemas_e_mescelanea.csv:2386` **b_safonovo** — Safonovo
+- `04_sistemas_e_mescelanea.csv:2387` **b_timerevo** — Timerevo
+- `04_sistemas_e_mescelanea.csv:2388` **b_yaroslavl** — Yaroslavl
+- `04_sistemas_e_mescelanea.csv:2389` **b_tolga** — Tolga
+- `04_sistemas_e_mescelanea.csv:2390` **b_romanov** — Romanov
+- `04_sistemas_e_mescelanea.csv:2391` **b_semibratovo** — Semibratovo
+- `04_sistemas_e_mescelanea.csv:2392` **b_karabikha** — Karabikha
+- `04_sistemas_e_mescelanea.csv:2393` **b_putyatino** — Putyatino
+- `04_sistemas_e_mescelanea.csv:2394` **b_volgostroy** — Volgostroy
+- `04_sistemas_e_mescelanea.csv:2395` **c_kostroma_adj** — Kostromian
+- `04_sistemas_e_mescelanea.csv:2396` **b_kostroma** — Kostroma
+- `04_sistemas_e_mescelanea.csv:2397` **b_sudislavl** — Sudislavl
+- `04_sistemas_e_mescelanea.csv:2398` **b_plyos** — Plyos
+- `04_sistemas_e_mescelanea.csv:2399` **b_nerektha** — Nerektha
+- `04_sistemas_e_mescelanea.csv:2400` **b_apraksino** — Apraksino
+- `04_sistemas_e_mescelanea.csv:2401` **b_kosmynino** — Kosmynino
+- `04_sistemas_e_mescelanea.csv:2402` **b_zavolzhsk** — Zavolzhsk
+- `04_sistemas_e_mescelanea.csv:2403` **b_nekrasoskoye** — Nekrasoskoye
+- `04_sistemas_e_mescelanea.csv:2404` **c_yaroslavl_adj** — Yaroslavlian
+- `04_sistemas_e_mescelanea.csv:2405` **d_vladimir** — Vladimir
+- `04_sistemas_e_mescelanea.csv:2406` **d_vladimir_adj** — Vladimiran
+- `04_sistemas_e_mescelanea.csv:2407` **c_galich_mersky_adj** — Galich Merskyian
+- `04_sistemas_e_mescelanea.csv:2408` **b_galichmersky** — Galich Mersky
+- `04_sistemas_e_mescelanea.csv:2409` **b_levkovo** — Levkovo
+- `04_sistemas_e_mescelanea.csv:2410` **b_gradmersky** — Grad Mersky
+- `04_sistemas_e_mescelanea.csv:2411` **b_buy** — Buy
+- `04_sistemas_e_mescelanea.csv:2412` **b_chistyebory** — Chistye Bory
+- `04_sistemas_e_mescelanea.csv:2413` **b_susanino** — Susanino
+- `04_sistemas_e_mescelanea.csv:2414` **b_kadyy** — Kadyy
+- `04_sistemas_e_mescelanea.csv:2415` **b_isaevo** — Isaevo
+- `04_sistemas_e_mescelanea.csv:2416` **c_gorodez_adj** — Gorodetsian
+- `04_sistemas_e_mescelanea.csv:2417` **b_gorodez** — Gorodez
+- `04_sistemas_e_mescelanea.csv:2418` **b_feodorovsky** — Feodorovsky
+- `04_sistemas_e_mescelanea.csv:2419` **b_kitezh** — Kitezh
+- `04_sistemas_e_mescelanea.csv:2420` **b_puchishche** — Puchishche
+- `04_sistemas_e_mescelanea.csv:2421` **b_pravdinsk** — Pravdinsk
+- `04_sistemas_e_mescelanea.csv:2422` **b_lukh** — Lukh
+- `04_sistemas_e_mescelanea.csv:2423` **b_gorkovskoye** — Gorkovskoye
+- `04_sistemas_e_mescelanea.csv:2424` **b_sokolskoye** — Sokolskoye
+- `04_sistemas_e_mescelanea.csv:2425` **c_nizhny_novgorod_adj** — Nizhny Novgorodian
+- `04_sistemas_e_mescelanea.csv:2426` **b_nizhnynovgorod** — Nizhy Novgorod
+- `04_sistemas_e_mescelanea.csv:2427` **b_sarov** — Sarov
+- `04_sistemas_e_mescelanea.csv:2428` **b_bor** — Bor
+- `04_sistemas_e_mescelanea.csv:2429` **b_kstovo** — Kstovo
+- `04_sistemas_e_mescelanea.csv:2430` **b_knyaginino** — Knyaginino
+- `04_sistemas_e_mescelanea.csv:2431` **b_vasilyeva** — Vasilyeva
+- `04_sistemas_e_mescelanea.csv:2432` **b_balakhna** — Balakhna
+- `04_sistemas_e_mescelanea.csv:2433` **b_bogorodsk** — Bogorodsk
+- `04_sistemas_e_mescelanea.csv:2434` **c_suzdal_adj** — Suzdalian
+- `04_sistemas_e_mescelanea.csv:2435` **b_suzdal** — Suzdal
+- `04_sistemas_e_mescelanea.csv:2436` **b_bogolyubovo** — Bogolyubovo
+- `04_sistemas_e_mescelanea.csv:2437` **b_suzstarodub** — Starodub
+- `04_sistemas_e_mescelanea.csv:2438` **b_suzivanovo** — Ivanovo
+- `04_sistemas_e_mescelanea.csv:2439` **b_kovrov** — Kovrov
+- `04_sistemas_e_mescelanea.csv:2440` **b_seredaupino** — Sereda-Upino 
+- `04_sistemas_e_mescelanea.csv:2441` **b_teykovo** — Teykovo
+- `04_sistemas_e_mescelanea.csv:2442` **b_lezhnevo** — Lezhnevo
+- `04_sistemas_e_mescelanea.csv:2443` **c_vladimir_adj** — Vladimiran
+- `04_sistemas_e_mescelanea.csv:2444` **b_vladimir** — Vladimir
+- `04_sistemas_e_mescelanea.csv:2445` **b_yuryevpolsky** — Yuryev-Polsky
+- `04_sistemas_e_mescelanea.csv:2446` **b_volochok** — Volochok
+- `04_sistemas_e_mescelanea.csv:2447` **b_undol** — Undol
+- `04_sistemas_e_mescelanea.csv:2448` **b_petuschki** — Petuschki
+- `04_sistemas_e_mescelanea.csv:2449` **b_sudogda** — Sudogda
+- `04_sistemas_e_mescelanea.csv:2450` **b_sobinka** — Sobinka
+- `04_sistemas_e_mescelanea.csv:2451` **b_kosterevo** — Kosterevo
+- `04_sistemas_e_mescelanea.csv:2452` **d_ryazan** — Ryazan
+- `04_sistemas_e_mescelanea.csv:2453` **c_murom_adj** — Muromian
+- `04_sistemas_e_mescelanea.csv:2454` **b_murom** — Murom
+- `04_sistemas_e_mescelanea.csv:2455` **b_moramar** — Moramar
+- `04_sistemas_e_mescelanea.csv:2456` **b_melenki** — Melenki
+- `04_sistemas_e_mescelanea.csv:2457` **b_vyksa** — Vyksa
+- `04_sistemas_e_mescelanea.csv:2458` **b_kulebaki** — Kulebaki
+- `04_sistemas_e_mescelanea.csv:2459` **b_vilya** — Vilya
+- `04_sistemas_e_mescelanea.csv:2460` **b_mordovshchikovo** — Mordovshchikovo
+- `04_sistemas_e_mescelanea.csv:2461` **b_lipnya** — Lipnya
+- `04_sistemas_e_mescelanea.csv:2462` **c_ryazan_adj** — Ryazanian
+- `04_sistemas_e_mescelanea.csv:2463` **b_ryazan** — Ryazan
+- `04_sistemas_e_mescelanea.csv:2464` **b_solotcha** — Solotcha
+- `04_sistemas_e_mescelanea.csv:2465` **b_grodets** — Grodets
+- `04_sistemas_e_mescelanea.csv:2466` **b_spassk** — Spassk
+- `04_sistemas_e_mescelanea.csv:2467` **b_korablino** — Korablino
+- `04_sistemas_e_mescelanea.csv:2468` **b_rybnino** — Rybnino
+- `04_sistemas_e_mescelanea.csv:2469` **b_sasovo** — Sasovo
+- `04_sistemas_e_mescelanea.csv:2470` **b_klepiki** — Klepiki
+- `04_sistemas_e_mescelanea.csv:2471` **c_kolomna_adj** — Tula
+- `04_sistemas_e_mescelanea.csv:2472` **b_kolomna** — Kolomna
+- `04_sistemas_e_mescelanea.csv:2473` **b_glukhovichi** — Glukhovichi
+- `04_sistemas_e_mescelanea.csv:2474` **b_zaraysk** — Zaraysk
+- `04_sistemas_e_mescelanea.csv:2475` **b_bronnitsy** — Bronnitsy
+- `04_sistemas_e_mescelanea.csv:2476` **b_ramenskoye** — Ramenskoye
+- `04_sistemas_e_mescelanea.csv:2477` **b_egorevsk** — Egorevsk
+- `04_sistemas_e_mescelanea.csv:2478` **b_peski** — Peski
+- `04_sistemas_e_mescelanea.csv:2479` **b_cherkizovo** — Cherkizovo
+- `04_sistemas_e_mescelanea.csv:2480` **d_moskva** — Moskva
+- `04_sistemas_e_mescelanea.csv:2481` **d_moskva_adj** — Muscovite
+- `04_sistemas_e_mescelanea.csv:2482` **c_moskva_adj** — Muscovite
+- `04_sistemas_e_mescelanea.csv:2483` **b_moskva** — Moskva
+- `04_sistemas_e_mescelanea.csv:2484` **b_rogozhi** — Rogozhi
+- `04_sistemas_e_mescelanea.csv:2485` **b_kaluga** — Kaluga
+- `04_sistemas_e_mescelanea.csv:2486` **b_serpukhov** — Serpukhov
+- `04_sistemas_e_mescelanea.csv:2487` **b_belyov** — Belyov
+- `04_sistemas_e_mescelanea.csv:2488` **b_mozhaysk** — Mozhaysk
+- `04_sistemas_e_mescelanea.csv:2489` **b_rzhev** — Rzhev
+- `04_sistemas_e_mescelanea.csv:2490` **b_klin** — Klin
+- `04_sistemas_e_mescelanea.csv:2491` **c_bryansk_adj** — Bryanskian
+- `04_sistemas_e_mescelanea.csv:2492` **b_bryansk** — Bryansk
+- `04_sistemas_e_mescelanea.csv:2493` **b_pochep** — Pochep
+- `04_sistemas_e_mescelanea.csv:2494` **b_orel** — Orel
+- `04_sistemas_e_mescelanea.csv:2495` **b_karachev** — Karachev
+- `04_sistemas_e_mescelanea.csv:2496` **b_dyatkovo** — Dyatkovo
+- `04_sistemas_e_mescelanea.csv:2497` **b_klynov** — Klynov
+- `04_sistemas_e_mescelanea.csv:2498` **b_belev** — Belev
+- `04_sistemas_e_mescelanea.csv:2499` **b_mtsensk** — Mtsensk
+- `04_sistemas_e_mescelanea.csv:2500` **d_smolensk** — Smolensk
+- `04_sistemas_e_mescelanea.csv:2501` **d_smolensk_adj** — Smolenskian
+- `04_sistemas_e_mescelanea.csv:2502` **c_smolensk_adj** — Smolenskian
+- `04_sistemas_e_mescelanea.csv:2503` **b_smolensk** — Smolensk
+- `04_sistemas_e_mescelanea.csv:2504` **b_roslavl** — Roslavl
+- `04_sistemas_e_mescelanea.csv:2505` **b_velizh** — Velizh
+- `04_sistemas_e_mescelanea.csv:2506` **b_demidov** — Demidov
+- `04_sistemas_e_mescelanea.csv:2507` **b_krasnoi** — Krasnoi
+- `04_sistemas_e_mescelanea.csv:2508` **b_przhevalskoye** — Przhevalskoye
+- `04_sistemas_e_mescelanea.csv:2509` **b_rodnya** — Rodnya
+- `04_sistemas_e_mescelanea.csv:2510` **b_yartsevo** — Yartsevo
+- `04_sistemas_e_mescelanea.csv:2511` **c_mstislavl_adj** — Mstislavlian
+- `04_sistemas_e_mescelanea.csv:2512` **b_mstitslavl** — Mstitslavl
+- `04_sistemas_e_mescelanea.csv:2513` **b_krychaw** — Krychaw
+- `04_sistemas_e_mescelanea.csv:2514` **b_mogilev** — Mogilev
+- `04_sistemas_e_mescelanea.csv:2515` **b_bychaw** — Bychaw
+- `04_sistemas_e_mescelanea.csv:2516` **b_chavusy** — Chavusy
+- `04_sistemas_e_mescelanea.csv:2517` **b_zhlobin** — Zhlobin
+- `04_sistemas_e_mescelanea.csv:2518` **b_chachersk** — Chachersk
+- `04_sistemas_e_mescelanea.csv:2519` **b_rahacou** — Rahachow
+- `04_sistemas_e_mescelanea.csv:2520` **d_chernigov** — Chernigov
+- `04_sistemas_e_mescelanea.csv:2521` **d_chernigov_adj** — Chernigovan
+- `04_sistemas_e_mescelanea.csv:2522` **c_lyubech_adj** — Lyubechian
+- `04_sistemas_e_mescelanea.csv:2523` **b_lyubech** — Lyubech
+- `04_sistemas_e_mescelanea.csv:2524` **b_rechytsa** — Rechtytsa
+- `04_sistemas_e_mescelanea.csv:2525` **b_gomel** — Gomel
+- `04_sistemas_e_mescelanea.csv:2526` **b_brahin** — Brahin
+- `04_sistemas_e_mescelanea.csv:2527` **b_loyew** — Loyew
+- `04_sistemas_e_mescelanea.csv:2528` **b_zlynka** — Zlynka
+- `04_sistemas_e_mescelanea.csv:2529` **b_klimovo** — Klimovo
+- `04_sistemas_e_mescelanea.csv:2530` **b_novozybkov** — Novozybkov
+- `04_sistemas_e_mescelanea.csv:2531` **c_chernigov_adj** — Chernigovian
+- `04_sistemas_e_mescelanea.csv:2532` **b_chernigov** — Chernigov
+- `04_sistemas_e_mescelanea.csv:2533` **b_kozelets** — Kozelets
+- `04_sistemas_e_mescelanea.csv:2534` **b_nizhyn** — Nizhyn
+- `04_sistemas_e_mescelanea.csv:2535` **b_borzna** — Borzna
+- `04_sistemas_e_mescelanea.csv:2536` **b_horodnia** — Horodnia
+- `04_sistemas_e_mescelanea.csv:2537` **b_gorodets** — Gorodets
+- `04_sistemas_e_mescelanea.csv:2538` **b_sosnytsia** — Sosnytsia
+- `04_sistemas_e_mescelanea.csv:2539` **b_mglin** — Mglin
+- `04_sistemas_e_mescelanea.csv:2540` **d_kiev** — Kiev
+- `04_sistemas_e_mescelanea.csv:2541` **d_kiev_adj** — Kievan
+- `04_sistemas_e_mescelanea.csv:2542` **c_korsun_adj** — Korsunian
+- `04_sistemas_e_mescelanea.csv:2543` **b_korsun** — Korsun
+- `04_sistemas_e_mescelanea.csv:2544` **b_kaniv** — Kaniv
+- `04_sistemas_e_mescelanea.csv:2545` **b_cherkassy** — Cherkassy
+- `04_sistemas_e_mescelanea.csv:2546` **b_smila** — Smila
+- `04_sistemas_e_mescelanea.csv:2547` **b_zolotonosha** — Zolotonosha
+- `04_sistemas_e_mescelanea.csv:2548` **b_uman** — Uman
+- `04_sistemas_e_mescelanea.csv:2549` **b_zhuravky** — Zhuravky
+- `04_sistemas_e_mescelanea.csv:2550` **b_mirov** — Mirov
+- `04_sistemas_e_mescelanea.csv:2551` **c_terebovl_adj** — Terebovlian
+- `04_sistemas_e_mescelanea.csv:2552` **b_terebovl** — Terebovl
+- `04_sistemas_e_mescelanea.csv:2553` **b_pochayivlavra** — Pochayiv Lavra
+- `04_sistemas_e_mescelanea.csv:2554` **b_bratslav** — Bratslav
+- `04_sistemas_e_mescelanea.csv:2555` **b_kremenets** — Kremenets
+- `04_sistemas_e_mescelanea.csv:2556` **b_borschiv** — Borschiv
+- `04_sistemas_e_mescelanea.csv:2557` **b_vinnytsia** — Vinnytsia
+- `04_sistemas_e_mescelanea.csv:2558` **b_buchach** — Buchach
+- `04_sistemas_e_mescelanea.csv:2559` **b_zalischyky** — Zalischyky
+- `04_sistemas_e_mescelanea.csv:2560` **c_kiev_adj** — Kievian
+- `04_sistemas_e_mescelanea.csv:2561` **b_kiev** — Kiev
+- `04_sistemas_e_mescelanea.csv:2562` **b_yuriev** — Yuriev
+- `04_sistemas_e_mescelanea.csv:2563` **b_iskorosten** — Iskorosten
+- `04_sistemas_e_mescelanea.csv:2564` **b_vyshhorod** — Vyshhorod
+- `04_sistemas_e_mescelanea.csv:2565` **b_ovruch** — Ovruch
+- `04_sistemas_e_mescelanea.csv:2566` **b_zhitomir** — Zhitomir
+- `04_sistemas_e_mescelanea.csv:2567` **b_malyn** — Malyn
+- `04_sistemas_e_mescelanea.csv:2568` **b_fastiv** — Fastiv
+- `04_sistemas_e_mescelanea.csv:2569` **d_galich** — Galich
+- `04_sistemas_e_mescelanea.csv:2570` **d_galich_adj** — Galichian
+- `04_sistemas_e_mescelanea.csv:2571` **c_galich_adj** — Galichian
+- `04_sistemas_e_mescelanea.csv:2572` **b_galich** — Galich
+- `04_sistemas_e_mescelanea.csv:2573` **b_dubno** — Dubno
+- `04_sistemas_e_mescelanea.csv:2574` **b_vasyliv** — Vasyliv
+- `04_sistemas_e_mescelanea.csv:2575` **b_kolomyia** — Kolomyia
+- `04_sistemas_e_mescelanea.csv:2576` **b_ternopil** — Ternopil
+- `04_sistemas_e_mescelanea.csv:2577` **b_buzhsk** — Buzhsk
+- `04_sistemas_e_mescelanea.csv:2578` **b_brody** — Brody
+- `04_sistemas_e_mescelanea.csv:2579` **c_peremyshl_adj** — Peremyshlian
+- `04_sistemas_e_mescelanea.csv:2580` **b_peremyshl** — Peremyshl
+- `04_sistemas_e_mescelanea.csv:2581` **b_jaroslav** — Jaroslav
+- `04_sistemas_e_mescelanea.csv:2582` **b_sanok** — Sanok
+- `04_sistemas_e_mescelanea.csv:2583` **b_lubaczow** — Lubaczów
+- `04_sistemas_e_mescelanea.csv:2584` **b_grodek** — Gródek
+- `04_sistemas_e_mescelanea.csv:2585` **b_rzeszow** — Rzeszów
+- `04_sistemas_e_mescelanea.csv:2586` **b_volkrosno** — Krosno
+- `04_sistemas_e_mescelanea.csv:2587` **b_jaslo** — Jaslo
+- `04_sistemas_e_mescelanea.csv:2588` **c_vladimir_volynsky_adj** — Vladimir Volynskyan
+- `04_sistemas_e_mescelanea.csv:2589` **b_vladimirvolynsky** — Vladimir Volynsky
+- `04_sistemas_e_mescelanea.csv:2590` **b_kovel** — Kovel
+- `04_sistemas_e_mescelanea.csv:2591` **b_kholm** — Kholm
+- `04_sistemas_e_mescelanea.csv:2592` **b_ivanichy** — Ivanichy
+- `04_sistemas_e_mescelanea.csv:2593` **b_hrubieszow** — Hrubieszów
+- `04_sistemas_e_mescelanea.csv:2594` **b_torchyn** — Torchyn
+- `04_sistemas_e_mescelanea.csv:2595` **b_cherven** — Cherven
+- `04_sistemas_e_mescelanea.csv:2596` **b_luboml** — Luboml
+- `04_sistemas_e_mescelanea.csv:2597` **b_novgorodseversky** — Novgorod-Seversky
+- `04_sistemas_e_mescelanea.csv:2598` **b_starodub** — Starodub
+- `04_sistemas_e_mescelanea.csv:2599` **b_glukhov** — Glukhov
+- `04_sistemas_e_mescelanea.csv:2600` **b_rysk** — Rysk
+- `04_sistemas_e_mescelanea.csv:2601` **b_putivl** — Putivl
+- `04_sistemas_e_mescelanea.csv:2602` **b_trubchevsk** — Trubchevsk
+- `04_sistemas_e_mescelanea.csv:2603` **b_sevsk** — Sevsk
+- `04_sistemas_e_mescelanea.csv:2604` **b_semenivka** — Semenivka
+- `04_sistemas_e_mescelanea.csv:2605` **c_novgorod_seversky_adj** — Novgorod-Severskian
+- `04_sistemas_e_mescelanea.csv:2606` **c_pronsk_adj** — Pronskian
+- `04_sistemas_e_mescelanea.csv:2607` **b_pronsk** — Pronsk
+- `04_sistemas_e_mescelanea.csv:2608` **b_yelets** — Yelets
+- `04_sistemas_e_mescelanea.csv:2609` **b_tula** — Tula
+- `04_sistemas_e_mescelanea.csv:2610` **b_mikhaylov** — Mikhaylov
+- `04_sistemas_e_mescelanea.csv:2611` **b_skopin** — Skopin
+- `04_sistemas_e_mescelanea.csv:2612` **b_ryazhsk** — Ryazhsk
+- `04_sistemas_e_mescelanea.csv:2613` **b_sergijewskoje** — Sergijewskoje
+- `04_sistemas_e_mescelanea.csv:2614` **b_bogoroditsk** — Bogoroditsk
+- `04_sistemas_e_mescelanea.csv:2615` **k_khazaria** — Khazaria
+- `04_sistemas_e_mescelanea.csv:2616` **k_khazaria_adj** — Khazarian
+- `04_sistemas_e_mescelanea.csv:2617` **d_bulgar** — Bolghar
+- `04_sistemas_e_mescelanea.csv:2618` **b_kungur** — Kungur
+- `04_sistemas_e_mescelanea.csv:2619` **b_kordon** — Kordon
+- `04_sistemas_e_mescelanea.csv:2620` **b_suksun** — Suksun
+- `04_sistemas_e_mescelanea.csv:2621` **b_kukushtan** — Kukushtan
+- `04_sistemas_e_mescelanea.csv:2622` **b_gari** — Gari
+- `04_sistemas_e_mescelanea.csv:2623` **b_lek** — Lek
+- `04_sistemas_e_mescelanea.csv:2624` **b_ergach** — Ergach
+- `04_sistemas_e_mescelanea.csv:2625` **b_posad** — Posad
+- `04_sistemas_e_mescelanea.csv:2626` **c_votyaki_adj** — Votyakian
+- `04_sistemas_e_mescelanea.csv:2627` **b_achit** — Achit
+- `04_sistemas_e_mescelanea.csv:2628` **b_sarana** — Sarana
+- `04_sistemas_e_mescelanea.csv:2629` **b_ufimskiy** — Ufimskiy
+- `04_sistemas_e_mescelanea.csv:2630` **b_bisert** — Bisert'
+- `04_sistemas_e_mescelanea.csv:2631` **b_arti** — Arti
+- `04_sistemas_e_mescelanea.csv:2632` **b_atig** — Atig
+- `04_sistemas_e_mescelanea.csv:2633` **b_shalya** — Shalya
+- `04_sistemas_e_mescelanea.csv:2634` **b_shamary** — Shamary
+- `04_sistemas_e_mescelanea.csv:2635` **b_osa** — Osa
+- `04_sistemas_e_mescelanea.csv:2636` **b_chastye** — Chastye
+- `04_sistemas_e_mescelanea.csv:2637` **b_usttuntor** — Ust-Tuntor
+- `04_sistemas_e_mescelanea.csv:2638` **b_krmayak** — Kr Mayak
+- `04_sistemas_e_mescelanea.csv:2639` **b_pal** — Pal'
+- `04_sistemas_e_mescelanea.csv:2640` **b_uymuzh** — Uymuzh
+- `04_sistemas_e_mescelanea.csv:2641` **b_belyaevka** — Belyaevka
+- `04_sistemas_e_mescelanea.csv:2642` **b_pakli** — Pakli
+- `04_sistemas_e_mescelanea.csv:2643` **c_bilyar_adj** — Bilyarian
+- `04_sistemas_e_mescelanea.csv:2644` **b_bilyar** — Bilyar
+- `04_sistemas_e_mescelanea.csv:2645` **b_tukhchin** — Tukchin
+- `04_sistemas_e_mescelanea.csv:2646` **b_cukataw** — Cükätaw
+- `04_sistemas_e_mescelanea.csv:2647` **b_urussu** — Urussu
+- `04_sistemas_e_mescelanea.csv:2648` **b_bogulma** — Bogulma
+- `04_sistemas_e_mescelanea.csv:2649` **b_bryakhimov** — Bryakhimov
+- `04_sistemas_e_mescelanea.csv:2650` **b_nurlat** — Nurlat
+- `04_sistemas_e_mescelanea.csv:2651` **b_dzhalil** — Dzhalil
+- `04_sistemas_e_mescelanea.csv:2652` **c_bulgar_adj** — Bulgarian
+- `04_sistemas_e_mescelanea.csv:2653` **b_bulgar** — Bolghar
+- `04_sistemas_e_mescelanea.csv:2654` **b_ashli** — Ashli
+- `04_sistemas_e_mescelanea.csv:2655` **b_suar** — Suar
+- `04_sistemas_e_mescelanea.csv:2656` **b_balimer** — Balimer
+- `04_sistemas_e_mescelanea.csv:2657` **b_arbuga** — Arbuga
+- `04_sistemas_e_mescelanea.csv:2658` **b_tawille** — Taw Ille
+- `04_sistemas_e_mescelanea.csv:2659` **b_tetyushi** — Tetyushi
+- `04_sistemas_e_mescelanea.csv:2660` **b_koshki** — Koshki
+- `04_sistemas_e_mescelanea.csv:2661` **c_syrt_adj** — Syrtian
+- `04_sistemas_e_mescelanea.csv:2662` **b_samara** — Samara
+- `04_sistemas_e_mescelanea.csv:2663` **b_bandja** — Bandja
+- `04_sistemas_e_mescelanea.csv:2664` **b_kinel** — Kinel'
+- `04_sistemas_e_mescelanea.csv:2665` **b_syzran** — Syzran
+- `04_sistemas_e_mescelanea.csv:2666` **b_tashia** — Tashia
+- `04_sistemas_e_mescelanea.csv:2667` **b_sarbay** — Sarbay
+- `04_sistemas_e_mescelanea.csv:2668` **b_osinki** — Osinki
+- `04_sistemas_e_mescelanea.csv:2669` **b_shungut** — Shungut
+- `04_sistemas_e_mescelanea.csv:2671` **b_durtojle** — Dürtöjle
+- `04_sistemas_e_mescelanea.csv:2673` **b_blagovescen** — Blagovešcen
+- `04_sistemas_e_mescelanea.csv:2674` **b_tuimasy** — Tuimasy
+- `04_sistemas_e_mescelanea.csv:2675` **b_janauyl** — Jañauyl
+- `04_sistemas_e_mescelanea.csv:2676` **b_iq** — Iq
+- `04_sistemas_e_mescelanea.csv:2677` **b_yamantaw** — Yamantaw
+- `04_sistemas_e_mescelanea.csv:2678` **c_bashkirs_adj** — Bashkir
+- `04_sistemas_e_mescelanea.csv:2679` **b_ufa** — Ufa
+- `04_sistemas_e_mescelanea.csv:2680` **b_belebey** — Belebey
+- `04_sistemas_e_mescelanea.csv:2681` **b_chishmy** — Chishmy
+- `04_sistemas_e_mescelanea.csv:2682` **b_bajmaq** — Bajmaq
+- `04_sistemas_e_mescelanea.csv:2683` **b_isembaj** — Isembaj
+- `04_sistemas_e_mescelanea.csv:2684` **b_beloret** — Beloret
+- `04_sistemas_e_mescelanea.csv:2685` **b_meleus** — Meleus
+- `04_sistemas_e_mescelanea.csv:2686` **b_sterlitamak** — Sterlitamak
+- `04_sistemas_e_mescelanea.csv:2687` **d_cheremisa** — Cheremisa
+- `04_sistemas_e_mescelanea.csv:2688` **d_cheremisa_adj** — Cheremisan
+- `04_sistemas_e_mescelanea.csv:2689` **c_mozhaysk_adj** — Mozhayskian
+- `04_sistemas_e_mescelanea.csv:2690` **b_volgamozhaysk** — Mozhaysk
+- `04_sistemas_e_mescelanea.csv:2691` **b_shakhunya** — Shakhunya
+- `04_sistemas_e_mescelanea.csv:2692` **b_yaransk** — Yaransk
+- `04_sistemas_e_mescelanea.csv:2693` **b_vakhtan** — Vakhtan
+- `04_sistemas_e_mescelanea.csv:2694` **b_varnavino** — Varnavino
+- `04_sistemas_e_mescelanea.csv:2695` **b_kiknur** — Kiknur
+- `04_sistemas_e_mescelanea.csv:2696` **b_tonshaevo** — Tonshaevo
+- `04_sistemas_e_mescelanea.csv:2697` **b_uren** — Uren
+- `04_sistemas_e_mescelanea.csv:2698` **b_qazan** — Qazan
+- `04_sistemas_e_mescelanea.csv:2699` **b_yarcalli** — Yar-Calli
+- `04_sistemas_e_mescelanea.csv:2701` **b_cistay** — Cistay
+- `04_sistemas_e_mescelanea.csv:2702` **b_aznaqay** — Aznaqay
+- `04_sistemas_e_mescelanea.csv:2703` **b_bua** — Bua
+- `04_sistemas_e_mescelanea.csv:2704` **b_bawli** — Bawli
+- `04_sistemas_e_mescelanea.csv:2705` **b_alabuga** — Alabuga
+- `04_sistemas_e_mescelanea.csv:2706` **b_yoshkarola** — Yoshkar-Ola
+- `04_sistemas_e_mescelanea.csv:2707` **b_volzhsk** — Volzhsk
+- `04_sistemas_e_mescelanea.csv:2708` **b_lopatino** — Lopatino
+- `04_sistemas_e_mescelanea.csv:2709` **b_tsikma** — Tsikmä
+- `04_sistemas_e_mescelanea.csv:2710` **b_provoi** — Provoi
+- `04_sistemas_e_mescelanea.csv:2711` **b_kilemary** — Kilemary
+- `04_sistemas_e_mescelanea.csv:2712` **b_mariturek** — Mari-Turek
+- `04_sistemas_e_mescelanea.csv:2713` **b_morki** — Morki
+- `04_sistemas_e_mescelanea.csv:2714` **c_chuvash_adj** — Chuvashian
+- `04_sistemas_e_mescelanea.csv:2715` **b_vedasuvar** — Veda Suvar
+- `04_sistemas_e_mescelanea.csv:2716` **b_makaryevo** — Makaryevo
+- `04_sistemas_e_mescelanea.csv:2717` **b_cheboksary** — Cheboksary
+- `04_sistemas_e_mescelanea.csv:2718` **b_alatyr** — Alatyr
+- `04_sistemas_e_mescelanea.csv:2719` **b_kozlovka** — Kozlovka
+- `04_sistemas_e_mescelanea.csv:2720` **b_sundyr** — Sundyr
+- `04_sistemas_e_mescelanea.csv:2721` **b_tsivilsk** — Tsivilsk
+- `04_sistemas_e_mescelanea.csv:2722` **b_yadrin** — Yadrin
+- `04_sistemas_e_mescelanea.csv:2723` **b_simbirsk** — Simbirsk
+- `04_sistemas_e_mescelanea.csv:2724` **b_kanadey** — Kanadey
+- `04_sistemas_e_mescelanea.csv:2725` **b_pokrovskoye** — Pokrovskoye
+- `04_sistemas_e_mescelanea.csv:2726` **b_stanichnaya** — Stanichnaya
+- `04_sistemas_e_mescelanea.csv:2727` **b_melekess** — Melekess
+- `04_sistemas_e_mescelanea.csv:2728` **b_butyrskaya** — Butyrskaya
+- `04_sistemas_e_mescelanea.csv:2729` **b_vybornaya** — Vybornaya
+- `04_sistemas_e_mescelanea.csv:2730` **b_barysh** — Barysh
+- `04_sistemas_e_mescelanea.csv:2731` **c_burtasy_adj** — Burtasyan
+- `04_sistemas_e_mescelanea.csv:2732` **b_saratov** — Saratov
+- `04_sistemas_e_mescelanea.csv:2733` **b_mechetnaya** — Mechetnaya
+- `04_sistemas_e_mescelanea.csv:2734` **b_pokrovsk** — Pokrovsk
+- `04_sistemas_e_mescelanea.csv:2735` **b_atkarsk** — Atkarsk
+- `04_sistemas_e_mescelanea.csv:2736` **b_balakova** — Balakova
+- `04_sistemas_e_mescelanea.csv:2737` **b_sosnovyostrov** — Sosnovy Ostrov
+- `04_sistemas_e_mescelanea.csv:2738` **b_golykaramysh** — Goly Karamysh
+- `04_sistemas_e_mescelanea.csv:2739` **b_rtishchevo** — Rtishchevo
+- `04_sistemas_e_mescelanea.csv:2740` **c_mordva_adj** — Mordvian
+- `04_sistemas_e_mescelanea.csv:2741` **b_saransk** — Saransk
+- `04_sistemas_e_mescelanea.csv:2742` **b_insar** — Insar
+- `04_sistemas_e_mescelanea.csv:2743` **b_temnikow** — Temnikow
+- `04_sistemas_e_mescelanea.csv:2744` **b_ardatovo** — Ardatovo
+- `04_sistemas_e_mescelanea.csv:2745` **b_krasnoslobodsk** — Krasnoslobodsk
+- `04_sistemas_e_mescelanea.csv:2746` **b_yalga** — Yalga
+- `04_sistemas_e_mescelanea.csv:2747` **b_penza** — Penza
+- `04_sistemas_e_mescelanea.csv:2748` **b_yavas** — Yavas
+- `04_sistemas_e_mescelanea.csv:2749` **d_itil** — Itil
+- `04_sistemas_e_mescelanea.csv:2750` **d_itil_adj** — Itilian
+- `04_sistemas_e_mescelanea.csv:2751` **c_itil_adj** — Itilian
+- `04_sistemas_e_mescelanea.csv:2752` **b_itil** — Itil
+- `04_sistemas_e_mescelanea.csv:2753` **b_khaganbaligh** — Khaganbaligh
+- `04_sistemas_e_mescelanea.csv:2754` **b_saqsin** — Saqsin
+- `04_sistemas_e_mescelanea.csv:2755` **b_kamyzyak** — Kamyzyak
+- `04_sistemas_e_mescelanea.csv:2756` **b_kharabali** — Kharabali
+- `04_sistemas_e_mescelanea.csv:2757` **b_xacitarxan** — Xacitarxan
+- `04_sistemas_e_mescelanea.csv:2758` **b_alga** — Alga
+- `04_sistemas_e_mescelanea.csv:2759` **b_tumak** — Tumak
+- `04_sistemas_e_mescelanea.csv:2760` **c_yaik_adj** — Yaikian
+- `04_sistemas_e_mescelanea.csv:2761` **b_kargala** — Kargala
+- `04_sistemas_e_mescelanea.csv:2762` **b_saraktash** — Saraktash
+- `04_sistemas_e_mescelanea.csv:2764` **b_khutorka** — Khutorka
+- `04_sistemas_e_mescelanea.csv:2765` **b_tolkachi** — Tolkachi
+- `04_sistemas_e_mescelanea.csv:2766` **b_sadovy** — Sadovy
+- `04_sistemas_e_mescelanea.csv:2767` **b_kichkas** — Kichkas
+- `04_sistemas_e_mescelanea.csv:2768` **c_uzens_adj** — Uzensian
+- `04_sistemas_e_mescelanea.csv:2769` **b_kaztal** — Kaztal
+- `04_sistemas_e_mescelanea.csv:2770` **b_krykuru** — Kryk-Uru
+- `04_sistemas_e_mescelanea.csv:2771` **b_kyzylasker** — Kyzyl-Asker
+- `04_sistemas_e_mescelanea.csv:2772` **b_khasan** — Khasan
+- `04_sistemas_e_mescelanea.csv:2773` **b_akkus** — Akkus
+- `04_sistemas_e_mescelanea.csv:2774` **b_kosoba** — Kosoba
+- `04_sistemas_e_mescelanea.csv:2775` **b_ushkuduk** — Ushkuduk
+- `04_sistemas_e_mescelanea.csv:2776` **b_aytbay** — Aytbay
+- `04_sistemas_e_mescelanea.csv:2777` **c_lower_volga_adj** — Lower Volgian
+- `04_sistemas_e_mescelanea.csv:2778` **b_sarysu** — Sary Su
+- `04_sistemas_e_mescelanea.csv:2779` **b_tsaritsyn** — Tsaritsyn
+- `04_sistemas_e_mescelanea.csv:2780` **b_kamyshin** — Kamyshin
+- `04_sistemas_e_mescelanea.csv:2781` **b_serebrjakovo** — Serebrjakovo
+- `04_sistemas_e_mescelanea.csv:2782` **b_dubovka** — Dubovka
+- `04_sistemas_e_mescelanea.csv:2783` **b_petrovval** — Petrov Val
+- `04_sistemas_e_mescelanea.csv:2784` **b_kotovo** — Kotovo
+- `04_sistemas_e_mescelanea.csv:2785` **b_prishib** — Prishib
+- `04_sistemas_e_mescelanea.csv:2786` **b_orsk** — Inderbor
+- `04_sistemas_e_mescelanea.csv:2787` **b_karatogay** — Karatogay
+- `04_sistemas_e_mescelanea.csv:2788` **b_bogunbay** — Bogunbay
+- `04_sistemas_e_mescelanea.csv:2789` **b_kaumetey** — Kaumetey
+- `04_sistemas_e_mescelanea.csv:2790` **b_chausay** — Chau-Say
+- `04_sistemas_e_mescelanea.csv:2791` **b_kemer** — Kemer
+- `04_sistemas_e_mescelanea.csv:2792` **b_ebita** — Ebita
+- `04_sistemas_e_mescelanea.csv:2793` **b_dzhanatalap** — Dzhanatalap
+- `04_sistemas_e_mescelanea.csv:2794` **c_saray_adj** — Sarayan
+- `04_sistemas_e_mescelanea.csv:2795` **b_akhtuba** — Akhtuba
+- `04_sistemas_e_mescelanea.csv:2796` **b_saray** — Saray
+- `04_sistemas_e_mescelanea.csv:2797` **b_tsaganaman** — Tsagan-Aman
+- `04_sistemas_e_mescelanea.csv:2798` **b_uspenka** — Uspenka
+- `04_sistemas_e_mescelanea.csv:2799` **b_pokrovka** — Pokrovka
+- `04_sistemas_e_mescelanea.csv:2800` **b_dzhelga** — Dzhelga
+- `04_sistemas_e_mescelanea.csv:2801` **b_bataevka** — Bataevka
+- `04_sistemas_e_mescelanea.csv:2802` **b_chernyyar** — Cherny Yar
+- `04_sistemas_e_mescelanea.csv:2803` **d_sarkel** — Sarkel
+- `04_sistemas_e_mescelanea.csv:2804` **d_sarkel_adj** — Sarkelian
+- `04_sistemas_e_mescelanea.csv:2805` **c_khopyor_adj** — Khopyorian
+- `04_sistemas_e_mescelanea.csv:2806` **b_khopyorsk** — Khopyorsk
+- `04_sistemas_e_mescelanea.csv:2807` **b_borisoglebsk** — Borisoglebsk
+- `04_sistemas_e_mescelanea.csv:2808` **b_tambov** — Tambov
+- `04_sistemas_e_mescelanea.csv:2809` **b_uryupin** — Uryupin
+- `04_sistemas_e_mescelanea.csv:2810` **b_balashov** — Balashov
+- `04_sistemas_e_mescelanea.csv:2811` **b_kirsanov** — Kirsanov
+- `04_sistemas_e_mescelanea.csv:2812` **b_ustmedveditskaya** — Ust-Medveditskaya
+- `04_sistemas_e_mescelanea.csv:2813` **b_uvarovo** — Uvarovo
+- `04_sistemas_e_mescelanea.csv:2814` **c_sugrov_adj** — Sugrovian
+- `04_sistemas_e_mescelanea.csv:2815` **b_sugrov** — Sugrov
+- `04_sistemas_e_mescelanea.csv:2816` **b_yauchy** — Yauchy
+- `04_sistemas_e_mescelanea.csv:2817` **b_khursa** — Khursa
+- `04_sistemas_e_mescelanea.csv:2818` **b_khazar** — Khazar
+- `04_sistemas_e_mescelanea.csv:2819` **b_khratayak** — Khratayak
+- `04_sistemas_e_mescelanea.csv:2820` **b_oboyan** — Oboyan
+- `04_sistemas_e_mescelanea.csv:2821` **b_tim** — Tim
+- `04_sistemas_e_mescelanea.csv:2822` **b_fatezh** — Fatezh
+- `04_sistemas_e_mescelanea.csv:2823` **c_desht-i-kipchak_adj** — Desht-i-Kipchakian
+- `04_sistemas_e_mescelanea.csv:2824` **b_bakhmut** — Bakhmut
+- `04_sistemas_e_mescelanea.csv:2825` **b_sviatohirsk** — Sviatohirsk
+- `04_sistemas_e_mescelanea.csv:2826` **b_krasne** — Krasne
+- `04_sistemas_e_mescelanea.csv:2827` **b_dobropillia** — Dobropillia
+- `04_sistemas_e_mescelanea.csv:2828` **b_druzhkivka** — Druzhkivka
+- `04_sistemas_e_mescelanea.csv:2829` **b_kramatorsk** — Kramatorsk
+- `04_sistemas_e_mescelanea.csv:2830` **b_lyman** — Lyman
+- `04_sistemas_e_mescelanea.csv:2831` **b_mospyne** — Mospyne
+- `04_sistemas_e_mescelanea.csv:2832` **c_sarkel_adj** — Sarkelian
+- `04_sistemas_e_mescelanea.csv:2833` **b_kazarki** — Kazarki
+- `04_sistemas_e_mescelanea.csv:2834` **b_sarkel** — Sarkel
+- `04_sistemas_e_mescelanea.csv:2835` **b_belayavezha** — Belaya Vezha 
+- `04_sistemas_e_mescelanea.csv:2836` **b_semikarakorsk** — Semikarakorsk
+- `04_sistemas_e_mescelanea.csv:2837` **b_ustdonetskiy** — Ust-Donetskiy
+- `04_sistemas_e_mescelanea.csv:2838` **b_kotelnikovo** — Kotelnikovo
+- `04_sistemas_e_mescelanea.csv:2839` **b_tsimlyanskoye** — Tsimlyanskoye
+- `04_sistemas_e_mescelanea.csv:2840` **b_nizhchir** — Nizh Chir
+- `04_sistemas_e_mescelanea.csv:2841` **c_don_portage_adj** — Don Portagian
+- `04_sistemas_e_mescelanea.csv:2842` **b_kalach** — Kalach
+- `04_sistemas_e_mescelanea.csv:2843` **b_illovlya** — Illovlya
+- `04_sistemas_e_mescelanea.csv:2844` **b_ryumino** — Ryumino
+- `04_sistemas_e_mescelanea.csv:2845` **b_loq** — Loq
+- `04_sistemas_e_mescelanea.csv:2846` **b_illevka** — Ill'Evka
+- `04_sistemas_e_mescelanea.csv:2847` **b_donskoy** — Donskoy
+- `04_sistemas_e_mescelanea.csv:2848` **b_tary** — Tary
+- `04_sistemas_e_mescelanea.csv:2849` **b_ozerki** — Ozerki
+- `04_sistemas_e_mescelanea.csv:2850` **d_pereyaslavl** — Pereyaslavl
+- `04_sistemas_e_mescelanea.csv:2851` **d_pereyaslavl_adj** — Pereyaslavian
+- `04_sistemas_e_mescelanea.csv:2852` **c_pereyaslavl_adj** — Pereyaslavian
+- `04_sistemas_e_mescelanea.csv:2853` **b_pereyaslavl** — Pereyaslavl
+- `04_sistemas_e_mescelanea.csv:2854` **b_myrhorod** — Myrhorod
+- `04_sistemas_e_mescelanea.csv:2855` **b_hadyach** — Hadyach
+- `04_sistemas_e_mescelanea.csv:2856` **b_chornukhy** — Chornukhy
+- `04_sistemas_e_mescelanea.csv:2857` **b_hrebinka** — Hrebinka
+- `04_sistemas_e_mescelanea.csv:2858` **b_lokhvytsia** — Lokhvytsia
+- `04_sistemas_e_mescelanea.csv:2859` **b_boryspil** — Boryspil
+- `04_sistemas_e_mescelanea.csv:2860` **b_velykisorochyntsi** — Velyki Sorochyntsi
+- `04_sistemas_e_mescelanea.csv:2861` **c_sharukan_adj** — Sharukanian
+- `04_sistemas_e_mescelanea.csv:2862` **b_kharka** — Kharka
+- `04_sistemas_e_mescelanea.csv:2863` **b_sumy** — Sumy
+- `04_sistemas_e_mescelanea.csv:2864` **b_challykala** — Chally-Kala
+- `04_sistemas_e_mescelanea.csv:2865` **b_khorysdan** — Khorysdan
+- `04_sistemas_e_mescelanea.csv:2866` **b_izyum** — Izyum
+- `04_sistemas_e_mescelanea.csv:2867` **b_balakliia** — Balakliia
+- `04_sistemas_e_mescelanea.csv:2868` **b_kupyansk** — Kupyansk
+- `04_sistemas_e_mescelanea.csv:2869` **b_lyubotin** — Lyubotin
+- `04_sistemas_e_mescelanea.csv:2870` **d_crimea** — Crimea
+- `04_sistemas_e_mescelanea.csv:2871` **d_crimea_adj** — Crimean
+- `04_sistemas_e_mescelanea.csv:2872` **c_lower_don_adj** — Lower Donian
+- `04_sistemas_e_mescelanea.csv:2873` **b_taganrog** — Taganrog
+- `04_sistemas_e_mescelanea.csv:2874` **b_matveevkurgan** — Matveev-Kurgan
+- `04_sistemas_e_mescelanea.csv:2875` **b_skorokhod** — Skorokhod
+- `04_sistemas_e_mescelanea.csv:2876` **b_latonovo** — Latonovo
+- `04_sistemas_e_mescelanea.csv:2877` **b_vesely** — Vesely
+- `04_sistemas_e_mescelanea.csv:2878` **b_marfinka** — Marfinka
+- `04_sistemas_e_mescelanea.csv:2879` **b_ryasnoye** — Ryasnoye
+- `04_sistemas_e_mescelanea.csv:2880` **b_novoazovsk** — Novoazovsk
+- `04_sistemas_e_mescelanea.csv:2881` **c_chortitza_adj** — Chortitzian
+- `04_sistemas_e_mescelanea.csv:2882` **b_chortitza** — Chortitza
+- `04_sistemas_e_mescelanea.csv:2883` **b_baszmacka** — Baszmacka
+- `04_sistemas_e_mescelanea.csv:2884` **b_lubny** — Lubny
+- `04_sistemas_e_mescelanea.csv:2885` **b_alexandrowsk** — Alexandrowsk
+- `04_sistemas_e_mescelanea.csv:2886` **b_rasumowka** — Rasumowka
+- `04_sistemas_e_mescelanea.csv:2887` **b_vosnesjensk** — Vosnesjensk
+- `04_sistemas_e_mescelanea.csv:2888` **b_khorol** — Khorol
+- `04_sistemas_e_mescelanea.csv:2889` **b_ochakiv** — Ochakiv
+- `04_sistemas_e_mescelanea.csv:2890` **b_bohopol** — Bohopol
+- `04_sistemas_e_mescelanea.csv:2891` **b_odessa** — Odessa
+- `04_sistemas_e_mescelanea.csv:2892` **b_kocibey** — Kocibey
+- `04_sistemas_e_mescelanea.csv:2893` **b_balta** — Balta
+- `04_sistemas_e_mescelanea.csv:2894` **b_sokoly** — Sokoly
+- `04_sistemas_e_mescelanea.csv:2895` **b_akkerman** — Akkerman
+- `04_sistemas_e_mescelanea.csv:2896` **b_nikolayev** — Nikolayev
+- `04_sistemas_e_mescelanea.csv:2897` **c_lukomorie_adj** — Lukomorian
+- `04_sistemas_e_mescelanea.csv:2898` **b_zaporzhye** — Zaporzhye
+- `04_sistemas_e_mescelanea.csv:2899` **b_kushunum** — Kushunum
+- `04_sistemas_e_mescelanea.csv:2900` **b_huliaipole** — Huliaipole
+- `04_sistemas_e_mescelanea.csv:2901` **b_kalmius** — Kalmius
+- `04_sistemas_e_mescelanea.csv:2902` **b_kalchik** — Kalchik
+- `04_sistemas_e_mescelanea.csv:2903` **b_onkhiv** — Onkhiv
+- `04_sistemas_e_mescelanea.csv:2904` **b_polohy** — Polohy
+- `04_sistemas_e_mescelanea.csv:2905` **b_chernihivka** — Chernihivka
+- `04_sistemas_e_mescelanea.csv:2906` **b_dnieprkherson** — Kherson
+- `04_sistemas_e_mescelanea.csv:2907` **b_kyzylyar** — Kyzyl-Yar
+- `04_sistemas_e_mescelanea.csv:2908` **b_shagingirei** — Shagin-Girei
+- `04_sistemas_e_mescelanea.csv:2909` **b_kuturogly** — Kutur-Ogly
+- `04_sistemas_e_mescelanea.csv:2910` **b_tokmak** — Tokmak
+- `04_sistemas_e_mescelanea.csv:2911` **b_pryazovske** — Pryazovske
+- `04_sistemas_e_mescelanea.csv:2912` **b_bilozerka** — Bilozerka
+- `04_sistemas_e_mescelanea.csv:2913` **c_crimea_adj** — Crimean
+- `04_sistemas_e_mescelanea.csv:2914` **b_bakhchisaray** — Bakhchisaray
+- `04_sistemas_e_mescelanea.csv:2915` **b_aqmescit** — Aqmescit
+- `04_sistemas_e_mescelanea.csv:2916` **b_dzhankoy** — Dzhankoy
+- `04_sistemas_e_mescelanea.csv:2917` **b_saq** — Saq
+- `04_sistemas_e_mescelanea.csv:2918` **b_perekop** — Perekop
+- `04_sistemas_e_mescelanea.csv:2919` **b_qarasuvbazar** — Qarasuvbazar
+- `04_sistemas_e_mescelanea.csv:2920` **b_kezlev** — Kezlev
+- `04_sistemas_e_mescelanea.csv:2921` **b_qurman** — Qurman
+- `04_sistemas_e_mescelanea.csv:2922` **c_peresechen_adj** — Peresechenian
+- `04_sistemas_e_mescelanea.csv:2923` **b_iasi** — Iasi
+- `04_sistemas_e_mescelanea.csv:2924` **b_varzaresti** — Varzaresti
+- `04_sistemas_e_mescelanea.csv:2925` **b_orhei** — Orhei
+- `04_sistemas_e_mescelanea.csv:2926` **b_chisinau** — Chisinau
+- `04_sistemas_e_mescelanea.csv:2927` **b_harlau** — Hârlau
+- `04_sistemas_e_mescelanea.csv:2928` **b_tuzara** — Tuzara
+- `04_sistemas_e_mescelanea.csv:2929` **b_baltile** — Baltile
+- `04_sistemas_e_mescelanea.csv:2930` **b_tutora** — Tutora
+- `04_sistemas_e_mescelanea.csv:2931` **b_torki** — Torki
+- `04_sistemas_e_mescelanea.csv:2932` **b_bogdana** — Bogdana
+- `04_sistemas_e_mescelanea.csv:2933` **b_suceava** — Suceava
+- `04_sistemas_e_mescelanea.csv:2934` **b_cernauti** — Cernauti
+- `04_sistemas_e_mescelanea.csv:2935` **b_hotin** — Hotin
+- `04_sistemas_e_mescelanea.csv:2936` **b_lipcani** — Lipcani
+- `04_sistemas_e_mescelanea.csv:2937` **b_herta** — Herta
+- `04_sistemas_e_mescelanea.csv:2938` **b_siret** — Siret
+- `04_sistemas_e_mescelanea.csv:2939` **c_olvia_adj** — Olvian
+- `04_sistemas_e_mescelanea.csv:2940` **b_olvia** — Olvia
+- `04_sistemas_e_mescelanea.csv:2941` **b_ophusia** — Ophusia
+- `04_sistemas_e_mescelanea.csv:2942` **b_cetateaalba** — Cetatea Alba
+- `04_sistemas_e_mescelanea.csv:2943` **b_tighina** — Tighina
+- `04_sistemas_e_mescelanea.csv:2944` **b_causeni** — Causeni
+- `04_sistemas_e_mescelanea.csv:2945` **b_cainari** — Cainari
+- `04_sistemas_e_mescelanea.csv:2946` **b_alibei** — Alibei
+- `04_sistemas_e_mescelanea.csv:2947` **b_basarabeasca** — Basarabeasca
+- `04_sistemas_e_mescelanea.csv:2948` **c_belgorod_adj** — Belgorodian
+- `04_sistemas_e_mescelanea.csv:2949` **b_belgorod** — Belgorod
+- `04_sistemas_e_mescelanea.csv:2950` **b_oblucita** — Oblucita
+- `04_sistemas_e_mescelanea.csv:2951` **b_chilia** — Chilia
+- `04_sistemas_e_mescelanea.csv:2952` **b_palada** — Palada
+- `04_sistemas_e_mescelanea.csv:2953` **b_oancea** — Oancea
+- `04_sistemas_e_mescelanea.csv:2954` **b_scheia** — Scheia
+- `04_sistemas_e_mescelanea.csv:2955` **b_tigheci** — Tigheci
+- `04_sistemas_e_mescelanea.csv:2956` **b_falciu** — Falciu
+- `04_sistemas_e_mescelanea.csv:2957` **b_barlad** — Bârlad
+- `04_sistemas_e_mescelanea.csv:2958` **b_husi** — Husi
+- `04_sistemas_e_mescelanea.csv:2959` **b_vaslui** — Vaslui
+- `04_sistemas_e_mescelanea.csv:2960` **b_galati** — Galati
+- `04_sistemas_e_mescelanea.csv:2961` **b_tecuci** — Tecuci
+- `04_sistemas_e_mescelanea.csv:2962` **b_braila** — Braila
+- `04_sistemas_e_mescelanea.csv:2963` **b_buzau** — Buzau
+- `04_sistemas_e_mescelanea.csv:2964` **b_ramnicusarat** — Râmnicu Sarat
+- `04_sistemas_e_mescelanea.csv:2965` **d_perm** — Perm
+- `04_sistemas_e_mescelanea.csv:2966` **d_perm_adj** — Permian
+- `04_sistemas_e_mescelanea.csv:2967` **c_perm_adj** — Permian
+- `04_sistemas_e_mescelanea.csv:2968` **b_perym** — Perym
+- `04_sistemas_e_mescelanea.csv:2969` **b_perm** — Perm
+- `04_sistemas_e_mescelanea.csv:2970` **b_gorodki** — Gorodki
+- `04_sistemas_e_mescelanea.csv:2971` **b_yagoshikha** — Yagoshikha
+- `04_sistemas_e_mescelanea.csv:2972` **b_lysva** — Lysva
+- `04_sistemas_e_mescelanea.csv:2973` **b_cherdyn** — Cherdyn
+- `04_sistemas_e_mescelanea.csv:2974` **b_chemuska** — Chemuska
+- `04_sistemas_e_mescelanea.csv:2975` **b_biser** — Biser
+- `04_sistemas_e_mescelanea.csv:2976` **b_ustkatav** — Ust-Katav
+- `04_sistemas_e_mescelanea.csv:2977` **b_asha** — Asha
+- `04_sistemas_e_mescelanea.csv:2978` **b_chebarkul** — Chebarkul
+- `04_sistemas_e_mescelanea.csv:2979` **b_kaslinsky** — Kaslinsky
+- `04_sistemas_e_mescelanea.csv:2980` **b_kyshtym** — Kyshtym
+- `04_sistemas_e_mescelanea.csv:2982` **c_khantia_adj** — Khantian
+- `04_sistemas_e_mescelanea.csv:2983` **b_chanty** — Chanty
+- `04_sistemas_e_mescelanea.csv:2984` **b_beloyarskiy** — Beloyar
+- `04_sistemas_e_mescelanea.csv:2985` **b_igrim** — Igrim
+- `04_sistemas_e_mescelanea.csv:2986` **b_berezovo** — Berezovo
+- `04_sistemas_e_mescelanea.csv:2987` **b_pnobe** — Pnob'e
+- `04_sistemas_e_mescelanea.csv:2988` **b_nyagyn** — Nyagyn
+- `04_sistemas_e_mescelanea.csv:2989` **b_djinesh** — Djinesh
+- `04_sistemas_e_mescelanea.csv:2990` **b_sherkala** — Sherkala
+- `04_sistemas_e_mescelanea.csv:2991` **b_tyumen** — Tyumen
+- `04_sistemas_e_mescelanea.csv:2992` **b_qashliq** — Qashlig
+- `04_sistemas_e_mescelanea.csv:2993` **b_tobolsk** — Tobolsk
+- `04_sistemas_e_mescelanea.csv:2994` **b_tugulym** — Tugulym
+- `04_sistemas_e_mescelanea.csv:2995` **b_novtap** — Nov'Tap
+- `04_sistemas_e_mescelanea.csv:2996` **b_sumkino** — Sumkino
+- `04_sistemas_e_mescelanea.csv:2997` **b_nizhtavda** — Nizhtavda
+- `04_sistemas_e_mescelanea.csv:2998` **b_borovskiy** — Borovskiy
+- `04_sistemas_e_mescelanea.csv:2999` **c_mansia_adj** — Mansian
+- `04_sistemas_e_mescelanea.csv:3000` **b_mansiysk** — Mansiysk
+- `04_sistemas_e_mescelanea.csv:3001` **b_yabin** — Yabin
+- `04_sistemas_e_mescelanea.csv:3002` **b_yalbak** — Yalbak
+- `04_sistemas_e_mescelanea.csv:3003` **b_pytyakh** — Pyt-Yakh
+- `04_sistemas_e_mescelanea.csv:3004` **b_nefteyugansk** — Nefteyugansk
+- `04_sistemas_e_mescelanea.csv:3005` **b_mamontovo** — Mamontovo
+- `04_sistemas_e_mescelanea.csv:3006` **b_poykovskiy** — Poykovskiy
+- `04_sistemas_e_mescelanea.csv:3007` **b_samza** — Samza
+- `04_sistemas_e_mescelanea.csv:3008` **b_surgut** — Surgut
+- `04_sistemas_e_mescelanea.csv:3009` **b_belyyyar** — Belyy-Yar
+- `04_sistemas_e_mescelanea.csv:3010` **b_iberbolgar** — Iber-Bolgar
+- `04_sistemas_e_mescelanea.csv:3011` **b_baduk** — Baduk
+- `04_sistemas_e_mescelanea.csv:3012` **b_kaik** — Kaik
+- `04_sistemas_e_mescelanea.csv:3013` **b_langepas** — Langepas
+- `04_sistemas_e_mescelanea.csv:3014` **b_pokachi** — Pokachi
+- `04_sistemas_e_mescelanea.csv:3015` **b_vysokiy** — Vysokiy
+- `04_sistemas_e_mescelanea.csv:3016` **c_baluchistan** — Baluchistanian
+- `04_sistemas_e_mescelanea.csv:3017` **b_saravan** — Saravan
+- `04_sistemas_e_mescelanea.csv:3018` **b_pahrah** — Pahrah
+- `04_sistemas_e_mescelanea.csv:3019` **b_khash** — Khash
+- `04_sistemas_e_mescelanea.csv:3020` **b_jaleq** — Jaleq
+- `04_sistemas_e_mescelanea.csv:3021` **b_pishin** — Pishin
+- `04_sistemas_e_mescelanea.csv:3022` **b_sarbaz** — Sarbaz
+- `04_sistemas_e_mescelanea.csv:3023` **b_rasak** — Rasak
+- `04_sistemas_e_mescelanea.csv:3024` **b_sangan** — Sangan
+- `04_sistemas_e_mescelanea.csv:3025` **b_kurgan** — Kurgan
+- `04_sistemas_e_mescelanea.csv:3027` **b_kyzalyar** — Kyzyl-Yar
+- `04_sistemas_e_mescelanea.csv:3028` **b_lebyazhe** — Lebyazh'e
+- `04_sistemas_e_mescelanea.csv:3029` **b_yurgamysh** — Yurgamysh
+- `04_sistemas_e_mescelanea.csv:3030` **b_shumikha** — Shumikha
+- `04_sistemas_e_mescelanea.csv:3031` **b_mishkino** — Mishkino
+- `04_sistemas_e_mescelanea.csv:3032` **b_makushino** — Makushino
+- `04_sistemas_e_mescelanea.csv:3033` **b_atyrau** — Atyrau
+- `04_sistemas_e_mescelanea.csv:3034` **b_sarayjuk** — Saray-Jük
+- `04_sistemas_e_mescelanea.csv:3035` **b_yesmakan** — Yesmakan
+- `04_sistemas_e_mescelanea.csv:3036` **b_zhanakush** — Zhanakush
+- `04_sistemas_e_mescelanea.csv:3037` **b_birlik** — Birlik
+- `04_sistemas_e_mescelanea.csv:3038` **b_karabatyr** — Karabatyr
+- `04_sistemas_e_mescelanea.csv:3039` **b_mantyube** — Manytube
+- `04_sistemas_e_mescelanea.csv:3040` **b_besikty** — Besikty
+- `04_sistemas_e_mescelanea.csv:3041` **c_aqtobe_adj** — Aqtobian
+- `04_sistemas_e_mescelanea.csv:3042` **b_aqtobe** — Aqtöbe
+- `04_sistemas_e_mescelanea.csv:3043` **b_ashchesay** — Ashche-Say
+- `04_sistemas_e_mescelanea.csv:3044` **b_burta** — Burta
+- `04_sistemas_e_mescelanea.csv:3045` **b_sibiryak** — Sibiryak
+- `04_sistemas_e_mescelanea.csv:3046` **b_kunsay** — Kunsay
+- `04_sistemas_e_mescelanea.csv:3047` **b_zharlysay** — Zharly-Say
+- `04_sistemas_e_mescelanea.csv:3048` **b_shilikta** — Shilikta
+- `04_sistemas_e_mescelanea.csv:3049` **b_aulkutyrtas** — Aul-Kutyrtas
+- `04_sistemas_e_mescelanea.csv:3051` **b_isilkul** — Isilkul
+- `04_sistemas_e_mescelanea.csv:3052` **b_kalachinsk** — Kalachinsk
+- `04_sistemas_e_mescelanea.csv:3053` **b_tyukalinsk** — Tykalinsk
+- `04_sistemas_e_mescelanea.csv:3054` **b_cherlak** — Cherlak
+- `04_sistemas_e_mescelanea.csv:3055` **b_sargatka** — Sargatka
+- `04_sistemas_e_mescelanea.csv:3056` **b_krasnyyar** — Krasny-Yar
+- `04_sistemas_e_mescelanea.csv:3057` **b_akmechet** — Ak-Mechet
+- `04_sistemas_e_mescelanea.csv:3058` **b_kyzylorda** — Kyzylorda
+- `04_sistemas_e_mescelanea.csv:3059` **b_kazaly** — Kazaly
+- `04_sistemas_e_mescelanea.csv:3060` **b_terenuzyak** — Teren-Uzyak
+- `04_sistemas_e_mescelanea.csv:3061` **b_dzhanadzhol** — Dzhana-Dzhol
+- `04_sistemas_e_mescelanea.csv:3062` **b_sarytogay** — Sarytogay
+- `04_sistemas_e_mescelanea.csv:3063` **b_zhalagash** — Zhalagash
+- `04_sistemas_e_mescelanea.csv:3064` **b_satka** — Satka
+- `04_sistemas_e_mescelanea.csv:3065` **b_inta** — Inta
+- `04_sistemas_e_mescelanea.csv:3066` **b_vorkuta** — Vorkuta
+- `04_sistemas_e_mescelanea.csv:3067` **b_ustkolom** — Ust-Kolom
+- `04_sistemas_e_mescelanea.csv:3068` **b_usttsilma** — Ust-Tsilma
+- `04_sistemas_e_mescelanea.csv:3069` **b_aykino** — Aykino
+- `04_sistemas_e_mescelanea.csv:3070` **b_vorgashor** — Vorgashor
+- `04_sistemas_e_mescelanea.csv:3071` **b_kharp** — Kharp
+- `04_sistemas_e_mescelanea.csv:3072` **b_khalmeryu** — Khal'mer-Yu
+- `04_sistemas_e_mescelanea.csv:3073` **c_yamalia_adj** — Yamalian
+- `04_sistemas_e_mescelanea.csv:3074` **b_polnovatvozh** — Polnovat-Vozh
+- `04_sistemas_e_mescelanea.csv:3075` **b_obdorsk** — Obdorsk
+- `04_sistemas_e_mescelanea.csv:3076` **b_lapytnangk** — Lapyt Nangk
+- `04_sistemas_e_mescelanea.csv:3077` **b_ituyakha** — Itu-Yakha
+- `04_sistemas_e_mescelanea.csv:3078` **b_urengoi** — Urengoi
+- `04_sistemas_e_mescelanea.csv:3079` **b_nazym** — Nazym
+- `04_sistemas_e_mescelanea.csv:3080` **b_baygul** — Baygul
+- `04_sistemas_e_mescelanea.csv:3081` **b_kaek** — Kaek
+- `04_sistemas_e_mescelanea.csv:3082` **c_turnu_adj** — Turnuian
+- `04_sistemas_e_mescelanea.csv:3083` **b_turnu** — Turnu
+- `04_sistemas_e_mescelanea.csv:3084` **b_giurgiu** — Giurgiu
+- `04_sistemas_e_mescelanea.csv:3085` **b_bucuresti** — Bucuresti
+- `04_sistemas_e_mescelanea.csv:3086` **b_dristra** — Dristra
+- `04_sistemas_e_mescelanea.csv:3087` **b_strehaia** — Strehaia
+- `04_sistemas_e_mescelanea.csv:3088` **b_oltenita** — Oltenita
+- `04_sistemas_e_mescelanea.csv:3089` **b_rosiorriidevede** — Rosiorii de Vede
+- `04_sistemas_e_mescelanea.csv:3090` **b_corabia** — Corabia
+- `04_sistemas_e_mescelanea.csv:3091` **c_tirgoviste_adj** — Tirgovistian
+- `04_sistemas_e_mescelanea.csv:3092` **b_targoviste** — Târgoviste
+- `04_sistemas_e_mescelanea.csv:3093` **b_curteadearges** — Curtea de Arges
+- `04_sistemas_e_mescelanea.csv:3094` **b_pitesti** — Pitesti
+- `04_sistemas_e_mescelanea.csv:3095` **b_campulung** — Câmpulung
+- `04_sistemas_e_mescelanea.csv:3096` **b_calimanesti** — Calimanesti
+- `04_sistemas_e_mescelanea.csv:3097` **b_poenari** — Poenari
+- `04_sistemas_e_mescelanea.csv:3098` **b_cotmeana** — Cotmeana
+- `04_sistemas_e_mescelanea.csv:3099` **b_ploiesti** — Ploiesti
+- `04_sistemas_e_mescelanea.csv:3100` **c_severin_adj** — Severinian
+- `04_sistemas_e_mescelanea.csv:3101` **b_severin** — Severin
+- `04_sistemas_e_mescelanea.csv:3102` **b_ursova** — Ursova
+- `04_sistemas_e_mescelanea.csv:3103` **b_craiova** — Craiova
+- `04_sistemas_e_mescelanea.csv:3104` **b_ramnic** — Ramnic
+- `04_sistemas_e_mescelanea.csv:3105` **b_tirgujiu** — Tirgu Jiu
+- `04_sistemas_e_mescelanea.csv:3106` **b_slatina** — Slatina
+- `04_sistemas_e_mescelanea.csv:3107` **b_caracal** — Caracal
+- `04_sistemas_e_mescelanea.csv:3108` **b_bals** — Bals
+- `04_sistemas_e_mescelanea.csv:3109` **d_azov** — Azov
+- `04_sistemas_e_mescelanea.csv:3110` **d_azov_adj** — Azovian
+- `04_sistemas_e_mescelanea.csv:3111` **c_tana_adj** — Tanan
+- `04_sistemas_e_mescelanea.csv:3112` **b_tana** — Tana
+- `04_sistemas_e_mescelanea.csv:3113` **b_rostovnadonu** — Rostov-na-Donu
+- `04_sistemas_e_mescelanea.csv:3114` **b_monastyrsky** — Monastyrsky
+- `04_sistemas_e_mescelanea.csv:3115` **b_bataysk** — Bataysk
+- `04_sistemas_e_mescelanea.csv:3116` **b_gundorovka** — Gundorovka
+- `04_sistemas_e_mescelanea.csv:3117` **b_cherkassk** — Cherkassk
+- `04_sistemas_e_mescelanea.csv:3118` **b_ustaksayaskaya** — Ust-Aksayaskaya
+- `04_sistemas_e_mescelanea.csv:3119` **b_sulin** — Sulin
+- `04_sistemas_e_mescelanea.csv:3120` **c_azov_adj** — Azovian
+- `04_sistemas_e_mescelanea.csv:3121` **b_azov** — Azov
+- `04_sistemas_e_mescelanea.csv:3122` **b_azaq** — Azaq
+- `04_sistemas_e_mescelanea.csv:3123` **b_sadki** — Sadki
+- `04_sistemas_e_mescelanea.csv:3124` **b_eysk** — Eysk
+- `04_sistemas_e_mescelanea.csv:3125` **b_kagalnik** — Kagalnik
+- `04_sistemas_e_mescelanea.csv:3126` **b_akhtarsk** — Akhtarsk
+- `04_sistemas_e_mescelanea.csv:3127` **b_kugey** — Kugey
+- `04_sistemas_e_mescelanea.csv:3128` **b_katon** — Katon
+- `04_sistemas_e_mescelanea.csv:3129` **c_kuban_adj** — Kuban
+- `04_sistemas_e_mescelanea.csv:3130` **b_khumar** — Khumar
+- `04_sistemas_e_mescelanea.csv:3131` **b_kuban** — Kuban
+- `04_sistemas_e_mescelanea.csv:3132` **b_psekups** — Psekups
+- `04_sistemas_e_mescelanea.csv:3133` **b_khutor** — Khutor
+- `04_sistemas_e_mescelanea.csv:3134` **b_podkumok** — Podkumok
+- `04_sistemas_e_mescelanea.csv:3135` **b_coparia** — Coparia
+- `04_sistemas_e_mescelanea.csv:3136` **b_kirpili** — Kirpili
+- `04_sistemas_e_mescelanea.csv:3137` **b_beshtau** — Beshtau
+- `04_sistemas_e_mescelanea.csv:3138` **d_alania** — Alania
+- `04_sistemas_e_mescelanea.csv:3139` **d_alania_adj** — Alanian
+- `04_sistemas_e_mescelanea.csv:3140` **c_sarpa_adj** — Sarpan
+- `04_sistemas_e_mescelanea.csv:3141` **b_elst** — Elst
+- `04_sistemas_e_mescelanea.csv:3142` **b_bachanta** — Bachanta
+- `04_sistemas_e_mescelanea.csv:3143` **b_ikburul** — Ik Burul
+- `04_sistemas_e_mescelanea.csv:3144` **b_karatchaplak** — Kara Tchaplak
+- `04_sistemas_e_mescelanea.csv:3145` **b_yashkul** — Yashkul
+- `04_sistemas_e_mescelanea.csv:3146` **b_ketchenery** — Ketchenery
+- `04_sistemas_e_mescelanea.csv:3147` **b_yashalta** — Yashalta
+- `04_sistemas_e_mescelanea.csv:3148` **b_ysaganaman** — Tsagan Aman
+- `04_sistemas_e_mescelanea.csv:3149` **c_yegorlyk_adj** — Yegorlykian
+- `04_sistemas_e_mescelanea.csv:3150` **b_piatigorie** — Piatigorié
+- `04_sistemas_e_mescelanea.csv:3151` **b_madjar** — Madjar
+- `04_sistemas_e_mescelanea.csv:3152` **b_stauropolis** — Stauropolis
+- `04_sistemas_e_mescelanea.csv:3153` **b_beshpagir** — Beshpagir
+- `04_sistemas_e_mescelanea.csv:3154` **b_erkenshakhar** — Erken-Shakhar
+- `04_sistemas_e_mescelanea.csv:3155` **b_kuguty** — Kuguty
+- `04_sistemas_e_mescelanea.csv:3156` **b_kiankiz** — Kiankiz
+- `04_sistemas_e_mescelanea.csv:3157` **b_yamki** — Yamki
+- `04_sistemas_e_mescelanea.csv:3158` **c_manych_adj** — Manychian
+- `04_sistemas_e_mescelanea.csv:3159` **b_mozdok** — Mozdok
+- `04_sistemas_e_mescelanea.csv:3161` **b_makhmudmekteb** — Makhmud-Mekteb
+- `04_sistemas_e_mescelanea.csv:3162` **b_nartkala** — Nartkala
+- `04_sistemas_e_mescelanea.csv:3163` **b_malgobekbalka** — Malgobek-Balka
+- `04_sistemas_e_mescelanea.csv:3164` **b_kunay** — Kunay
+- `04_sistemas_e_mescelanea.csv:3165` **b_karabulak** — Karabulak
+- `04_sistemas_e_mescelanea.csv:3166` **b_makhach** — Makhach
+- `04_sistemas_e_mescelanea.csv:3167` **c_alania_adj** — Alanian
+- `04_sistemas_e_mescelanea.csv:3168` **b_vovnushki** — Vovnushki
+- `04_sistemas_e_mescelanea.csv:3169` **b_magas** — Magas
+- `04_sistemas_e_mescelanea.csv:3170` **b_arkhyz** — Arkhyz
+- `04_sistemas_e_mescelanea.csv:3171` **b_zaur** — Zaur
+- `04_sistemas_e_mescelanea.csv:3172` **b_tskhinval** — Tskhinval
+- `04_sistemas_e_mescelanea.csv:3173` **b_tkhabayerdy** — Tkhaba-Yerdy
+- `04_sistemas_e_mescelanea.csv:3174` **b_zadalesk** — Zadalesk
+- `04_sistemas_e_mescelanea.csv:3175` **b_tamarasheni** — Tamarasheni
+- `04_sistemas_e_mescelanea.csv:3176` **c_kuma_adj** — Kuman
+- `04_sistemas_e_mescelanea.csv:3177` **b_kizlyar** — Kizlyar
+- `04_sistemas_e_mescelanea.csv:3178` **b_kuliyurt** — Kuli-Yurt
+- `04_sistemas_e_mescelanea.csv:3179` **b_tereklimekteb** — Terekli-Mekteb
+- `04_sistemas_e_mescelanea.csv:3180` **b_kizilyurt** — Kizilyurt
+- `04_sistemas_e_mescelanea.csv:3181` **b_gums** — Güms
+- `04_sistemas_e_mescelanea.csv:3182` **b_dylym** — Dylym
+- `04_sistemas_e_mescelanea.csv:3183` **b_babayurt** — Babayurt
+- `04_sistemas_e_mescelanea.csv:3184` **b_arslanbek** — Arslanbek
+- `04_sistemas_e_mescelanea.csv:3185` **b_kassarma** — Kassarma
+- `04_sistemas_e_mescelanea.csv:3186` **b_dawletgirei** — Dawlet-Girei
+- `04_sistemas_e_mescelanea.csv:3187` **b_kuljandi** — Kuljandi
+- `04_sistemas_e_mescelanea.csv:3188` **b_kaszkarata** — Kaszkarata
+- `04_sistemas_e_mescelanea.csv:3189` **b_aszczeatrik** — Aszcze-Atrik
+- `04_sistemas_e_mescelanea.csv:3190` **b_kosbulak** — Kos-Bulak
+- `04_sistemas_e_mescelanea.csv:3191` **b_sokyrbulak** — Sokyr-Bulak
+- `04_sistemas_e_mescelanea.csv:3192` **b_karakul** — Kara-Kul'
+- `04_sistemas_e_mescelanea.csv:3194` **b_koshkar** — Koshkar
+- `04_sistemas_e_mescelanea.csv:3195` **b_akkube** — Akkube
+- `04_sistemas_e_mescelanea.csv:3196` **b_akbulak** — Akbulak
+- `04_sistemas_e_mescelanea.csv:3197` **b_makat** — Makat
+- `04_sistemas_e_mescelanea.csv:3198` **b_bakachi** — Bakachi
+- `04_sistemas_e_mescelanea.csv:3199` **b_qulsary** — Qulsary
+- `04_sistemas_e_mescelanea.csv:3200` **b_kizay** — Kizay
+- `04_sistemas_e_mescelanea.csv:3201` **c_mangyshlak_adj** — Mangyshlakian
+- `04_sistemas_e_mescelanea.csv:3202` **b_aqtaw** — Aqtaw
+- `04_sistemas_e_mescelanea.csv:3203` **b_kzyluzen** — Kzyl-Uzen
+- `04_sistemas_e_mescelanea.csv:3204` **b_amankyzylit** — Amankyzylit
+- `04_sistemas_e_mescelanea.csv:3205` **b_uzen** — Uzen'
+- `04_sistemas_e_mescelanea.csv:3206` **b_araldy** — Araldy
+- `04_sistemas_e_mescelanea.csv:3207` **b_ashchimuryn** — Ashchimuryn
+- `04_sistemas_e_mescelanea.csv:3208` **b_tigen** — Tigen
+- `04_sistemas_e_mescelanea.csv:3209` **b_sayutes** — Say-Utes
+- `04_sistemas_e_mescelanea.csv:3210` **b_akdzulpas** — Ak-Dzulpas
+- `04_sistemas_e_mescelanea.csv:3211` **b_aralsk** — Aralsk
+- `04_sistemas_e_mescelanea.csv:3212` **b_sapak** — Sapak
+- `04_sistemas_e_mescelanea.csv:3213` **b_aralkum** — Aralkum
+- `04_sistemas_e_mescelanea.csv:3214` **b_kosskul** — Koss-Kul
+- `04_sistemas_e_mescelanea.csv:3215` **b_akespe** — Akespe
+- `04_sistemas_e_mescelanea.csv:3216` **b_saksaulskiy** — Saksaulskiy
+- `04_sistemas_e_mescelanea.csv:3217` **b_akshelek** — Akshelek
+- `04_sistemas_e_mescelanea.csv:3218` **c_usturt_adj** — Usturtian
+- `04_sistemas_e_mescelanea.csv:3219` **b_bailjar** — Bailjar
+- `04_sistemas_e_mescelanea.csv:3220` **b_barsakelmos** — Barsa-Kelmos
+- `04_sistemas_e_mescelanea.csv:3221` **b_bussaga** — Bussaga
+- `04_sistemas_e_mescelanea.csv:3222` **b_sengirkum** — Sengir-Kum
+- `04_sistemas_e_mescelanea.csv:3223` **b_sumbe** — Sumbe
+- `04_sistemas_e_mescelanea.csv:3224` **b_akkuduk** — Ak-Kuduk
+- `04_sistemas_e_mescelanea.csv:3225` **b_aksu** — Aksu
+- `04_sistemas_e_mescelanea.csv:3226` **b_karamola** — Karamola
+- `04_sistemas_e_mescelanea.csv:3227` **k_persia** — Persia
+- `04_sistemas_e_mescelanea.csv:3228` **k_persia_adj** — Persian
+- `04_sistemas_e_mescelanea.csv:3229` **b_kyzylsu** — Kyzyl Su
+- `04_sistemas_e_mescelanea.csv:3230` **b_gazanjyk** — Gazanjyk
+- `04_sistemas_e_mescelanea.csv:3231` **b_bekdas** — Bekdas
+- `04_sistemas_e_mescelanea.csv:3232` **b_cheleken** — Cheleken
+- `04_sistemas_e_mescelanea.csv:3233` **b_ohk** — Ohk
+- `04_sistemas_e_mescelanea.csv:3234` **b_dzhanga** — Dzhanga
+- `04_sistemas_e_mescelanea.csv:3235` **b_awaza** — Awaza
+- `04_sistemas_e_mescelanea.csv:3236` **b_yangadzha** — Yangadzha
+- `04_sistemas_e_mescelanea.csv:3237` **b_darvaza** — Darvaza
+- `04_sistemas_e_mescelanea.csv:3238` **b_kath** — Kath
+- `04_sistemas_e_mescelanea.csv:3239` **b_kuskupir** — Kuskupir
+- `04_sistemas_e_mescelanea.csv:3240` **b_tahta** — Tahta
+- `04_sistemas_e_mescelanea.csv:3241` **b_kizketken** — Kizketken
+- `04_sistemas_e_mescelanea.csv:3242` **b_atajab** — Atajab
+- `04_sistemas_e_mescelanea.csv:3243` **b_nukus** — Nukus
+- `04_sistemas_e_mescelanea.csv:3244` **b_sumanay** — Sumanay
+- `04_sistemas_e_mescelanea.csv:3245` **c_bukhara_adj** — Bukharan
+- `04_sistemas_e_mescelanea.csv:3246` **b_gizhduvan** — Gizhduvan
+- `04_sistemas_e_mescelanea.csv:3247` **b_bukhara** — Bukhara
+- `04_sistemas_e_mescelanea.csv:3248` **b_vabkent** — Cabkent
+- `04_sistemas_e_mescelanea.csv:3249` **b_karkuh** — Karkuh
+- `04_sistemas_e_mescelanea.csv:3250` **b_chardjul** — Chardjul
+- `04_sistemas_e_mescelanea.csv:3251` **b_kogon** — Kogon
+- `04_sistemas_e_mescelanea.csv:3252` **b_agar** — Agar
+- `04_sistemas_e_mescelanea.csv:3253` **b_ayrybaba** — Aýrybaba
+- `04_sistemas_e_mescelanea.csv:3254` **c_merv_adj** — Mervian
+- `04_sistemas_e_mescelanea.csv:3255` **b_merv** — Merv
+- `04_sistemas_e_mescelanea.csv:3256` **b_bayramaly** — Bayramaly
+- `04_sistemas_e_mescelanea.csv:3257` **b_tagtabazar** — Tagtabazar
+- `04_sistemas_e_mescelanea.csv:3258` **b_yoloten** — Yolöten
+- `04_sistemas_e_mescelanea.csv:3259` **b_gulanly** — Gulanly
+- `04_sistemas_e_mescelanea.csv:3260` **b_kushka** — Kushka
+- `04_sistemas_e_mescelanea.csv:3261` **b_wekilbazar** — Wekilbazar
+- `04_sistemas_e_mescelanea.csv:3262` **b_sakarcage** — Sakarçäge
+- `04_sistemas_e_mescelanea.csv:3263` **b_farava** — Farava
+- `04_sistemas_e_mescelanea.csv:3264` **b_nisa** — Nisa
+- `04_sistemas_e_mescelanea.csv:3265` **b_abiward** — Abiward
+- `04_sistemas_e_mescelanea.csv:3266` **b_gokdepe** — Gökdepe
+- `04_sistemas_e_mescelanea.csv:3267` **b_konjikala** — Konjikala
+- `04_sistemas_e_mescelanea.csv:3268` **b_kyzylarvat** — Kyzyl Arvat
+- `04_sistemas_e_mescelanea.csv:3269` **b_sarahs** — Sarahs
+- `04_sistemas_e_mescelanea.csv:3270` **b_ulugdepe** — Ulug Depe
+- `04_sistemas_e_mescelanea.csv:3271` **c_dihistan_adj** — Dihistian
+- `04_sistemas_e_mescelanea.csv:3272` **b_akhur** — Akhur
+- `04_sistemas_e_mescelanea.csv:3273` **b_gasankuli** — Gasan-Kuli
+- `04_sistemas_e_mescelanea.csv:3274` **b_bayatkhadzi** — Bayat-Khadzi
+- `04_sistemas_e_mescelanea.csv:3275` **b_kumdag** — Kum-Dag
+- `04_sistemas_e_mescelanea.csv:3276` **b_torskhali** — Torskhali
+- `04_sistemas_e_mescelanea.csv:3277` **b_yasydepe** — Yasydepe
+- `04_sistemas_e_mescelanea.csv:3278` **b_yarymtyk** — Yarymtyk
+- `04_sistemas_e_mescelanea.csv:3279` **b_kemir** — Kemir
+- `04_sistemas_e_mescelanea.csv:3280` **d_khorasan** — Khorasan
+- `04_sistemas_e_mescelanea.csv:3281` **d_khorasan_adj** — Khorasian
+- `04_sistemas_e_mescelanea.csv:3282` **b_bojnurd** — Bojnurd
+- `04_sistemas_e_mescelanea.csv:3283` **b_shervan** — Shervan
+- `04_sistemas_e_mescelanea.csv:3284` **b_mashhad** — Mashhad
+- `04_sistemas_e_mescelanea.csv:3285` **b_hasanabad** — Hasanabad
+- `04_sistemas_e_mescelanea.csv:3286` **b_ghaisar** — Ghaisar
+- `04_sistemas_e_mescelanea.csv:3287` **b_isfarayen** — Isfarayen
+- `04_sistemas_e_mescelanea.csv:3288` **b_fagdatdezh** — Fagdatdezh
+- `04_sistemas_e_mescelanea.csv:3289` **b_solak** — Solak
+- `04_sistemas_e_mescelanea.csv:3290` **c_gurgan_adj** — Gurgian
+- `04_sistemas_e_mescelanea.csv:3291` **b_gurgan** — Gurgan
+- `04_sistemas_e_mescelanea.csv:3292` **b_gonbadeqabus** — Gonbad-e Qabus
+- `04_sistemas_e_mescelanea.csv:3293` **b_komishdepa** — Komish Depa
+- `04_sistemas_e_mescelanea.csv:3294` **b_kordkuy** — Kordkuy
+- `04_sistemas_e_mescelanea.csv:3295` **b_aqqala** — Aqqala
+- `04_sistemas_e_mescelanea.csv:3296` **b_ramian** — Ramian
+- `04_sistemas_e_mescelanea.csv:3297` **b_minudasht** — Minudasht
+- `04_sistemas_e_mescelanea.csv:3298` **b_khanbebin** — Khanbebin
+- `04_sistemas_e_mescelanea.csv:3299` **c_nishapur_adj** — Nishapuran
+- `04_sistemas_e_mescelanea.csv:3300` **b_nishapur** — Nishapur
+- `04_sistemas_e_mescelanea.csv:3301` **b_jajarm** — Jajarm
+- `04_sistemas_e_mescelanea.csv:3302` **b_tus** — Tus
+- `04_sistemas_e_mescelanea.csv:3303` **b_akhlamad** — Akhlamad
+- `04_sistemas_e_mescelanea.csv:3304` **b_quchan** — Quchan
+- `04_sistemas_e_mescelanea.csv:3305` **b_daregaz** — Daregaz
+- `04_sistemas_e_mescelanea.csv:3306` **b_chenaran** — Chenaran
+- `04_sistemas_e_mescelanea.csv:3307` **b_sarakhs** — Sarakhs
+- `04_sistemas_e_mescelanea.csv:3308` **c_qohistan_adj** — Qohistian
+- `04_sistemas_e_mescelanea.csv:3309` **b_torshiz** — Torshiz
+- `04_sistemas_e_mescelanea.csv:3310` **b_beyhaq** — Beyhaq
+- `04_sistemas_e_mescelanea.csv:3311` **b_gonabad** — Gonabad
+- `04_sistemas_e_mescelanea.csv:3312` **b_kalat** — Kalat
+- `04_sistemas_e_mescelanea.csv:3313` **b_torbatjam** — Torbat Jam
+- `04_sistemas_e_mescelanea.csv:3314` **b_bardaskan** — Bardaskan
+- `04_sistemas_e_mescelanea.csv:3315` **b_mahvalat** — Mahvalat
+- `04_sistemas_e_mescelanea.csv:3316` **b_fariman** — Fariman
+- `04_sistemas_e_mescelanea.csv:3317` **b_tabas** — Tabas
+- `04_sistemas_e_mescelanea.csv:3318` **b_dayhouk** — Dayhouk
+- `04_sistemas_e_mescelanea.csv:3319` **b_mazanabad** — Mazanabad
+- `04_sistemas_e_mescelanea.csv:3320` **b_aspak** — Aspak
+- `04_sistemas_e_mescelanea.csv:3321` **b_kalateh** — Kalateh
+- `04_sistemas_e_mescelanea.csv:3322` **b_amanieh** — Amanieh
+- `04_sistemas_e_mescelanea.csv:3323` **b_bibaz** — Bibaz
+- `04_sistemas_e_mescelanea.csv:3324` **b_esfandiar** — Esfandiar
+- `04_sistemas_e_mescelanea.csv:3325` **d_mazandaran** — Tabaristan
+- `04_sistemas_e_mescelanea.csv:3326` **c_tabaristan_adj** — Tabaristani
+- `04_sistemas_e_mescelanea.csv:3327` **b_firuzkuh** — Firuzkuh
+- `04_sistemas_e_mescelanea.csv:3328` **b_amol** — Amol
+- `04_sistemas_e_mescelanea.csv:3329` **b_sari** — Sari
+- `04_sistemas_e_mescelanea.csv:3330` **b_rarem** — Rarem
+- `04_sistemas_e_mescelanea.csv:3331` **b_mamatir** — Mamatir
+- `04_sistemas_e_mescelanea.csv:3332` **b_chamnoo** — Chamnoo
+- `04_sistemas_e_mescelanea.csv:3333` **b_farim** — Farim
+- `04_sistemas_e_mescelanea.csv:3334` **b_lavij** — Lavij
+- `04_sistemas_e_mescelanea.csv:3335` **b_kalar** — Kalar
+- `04_sistemas_e_mescelanea.csv:3336` **b_chaloos** — Chaloos
+- `04_sistemas_e_mescelanea.csv:3337` **b_rostamrood** — Rostamrood
+- `04_sistemas_e_mescelanea.csv:3338` **b_kojoor** — Kojoor
+- `04_sistemas_e_mescelanea.csv:3339` **b_sisangan** — Sisangan
+- `04_sistemas_e_mescelanea.csv:3340` **b_damavand** — Damavand
+- `04_sistemas_e_mescelanea.csv:3341` **b_garmsar** — Garmsar
+- `04_sistemas_e_mescelanea.csv:3342` **b_varamin** — Varamin
+- `04_sistemas_e_mescelanea.csv:3343` **c_qwivir_adj** — Qwiviran
+- `04_sistemas_e_mescelanea.csv:3344` **b_semnan** — Semnan
+- `04_sistemas_e_mescelanea.csv:3345` **b_darvar** — Darvar
+- `04_sistemas_e_mescelanea.csv:3346` **b_damqan** — Damqan
+- `04_sistemas_e_mescelanea.csv:3347` **b_dehnamak** — Dehnamak
+- `04_sistemas_e_mescelanea.csv:3348` **b_sangsar** — Sangsar
+- `04_sistemas_e_mescelanea.csv:3349` **b_sharequmis** — Shar-e Qumis
+- `04_sistemas_e_mescelanea.csv:3350` **b_gerdkuh** — Gerdkuh
+- `04_sistemas_e_mescelanea.csv:3351` **b_kohandej** — Kohan Dej
+- `04_sistemas_e_mescelanea.csv:3352` **d_esfahan** — Esfahan
+- `04_sistemas_e_mescelanea.csv:3353` **d_esfahan_adj** — Esfahanian
+- `04_sistemas_e_mescelanea.csv:3354` **c_esfahan_adj** — Esfahanian
+- `04_sistemas_e_mescelanea.csv:3355` **b_esfahan** — Esfahan
+- `04_sistemas_e_mescelanea.csv:3356` **b_zarrinshahr** — Zarrinshahr
+- `04_sistemas_e_mescelanea.csv:3357` **b_khansar** — Khansar
+- `04_sistemas_e_mescelanea.csv:3358` **b_kashan** — Kashan
+- `04_sistemas_e_mescelanea.csv:3359` **b_sedeh** — Sedeh
+- `04_sistemas_e_mescelanea.csv:3360` **b_qomsheh** — Qomsheh
+- `04_sistemas_e_mescelanea.csv:3361` **b_abyaneh** — Abyaneh
+- `04_sistemas_e_mescelanea.csv:3362` **b_ardestan** — Ardestan
+- `04_sistemas_e_mescelanea.csv:3363` **c_yazd_adj** — Yazdian
+- `04_sistemas_e_mescelanea.csv:3364` **b_meybod** — Meybod
+- `04_sistemas_e_mescelanea.csv:3365` **b_yazd** — Yazd
+- `04_sistemas_e_mescelanea.csv:3366` **b_chak_chak** — Chak Chak
+- `04_sistemas_e_mescelanea.csv:3367` **b_ardakan** — Ardakan
+- `04_sistemas_e_mescelanea.csv:3368` **b_zarch** — Zarch
+- `04_sistemas_e_mescelanea.csv:3369` **b_taft** — Taft
+- `04_sistemas_e_mescelanea.csv:3370` **b_nir** — Nir
+- `04_sistemas_e_mescelanea.csv:3371` **b_dar_anjir** — Dar Anjir
+- `04_sistemas_e_mescelanea.csv:3372` **b_dezful** — Dezful
+- `04_sistemas_e_mescelanea.csv:3373` **b_shushtar** — Shushtar
+- `04_sistemas_e_mescelanea.csv:3374` **b_helen** — Helen
+- `04_sistemas_e_mescelanea.csv:3375` **b_idhaj** — Idhaj
+- `04_sistemas_e_mescelanea.csv:3376` **b_masjedsoleyman** — Masjed Soleyman
+- `04_sistemas_e_mescelanea.csv:3377` **b_shahrekord** — Shahrekord
+- `04_sistemas_e_mescelanea.csv:3378` **b_koohrang** — Koohrang
+- `04_sistemas_e_mescelanea.csv:3379` **b_farsan** — Farsan
+- `04_sistemas_e_mescelanea.csv:3380` **c_shiraz_adj** — Shirazian
+- `04_sistemas_e_mescelanea.csv:3381` **b_shiraz** — Shiraz
+- `04_sistemas_e_mescelanea.csv:3382` **b_estakhr** — Estakhr
+- `04_sistemas_e_mescelanea.csv:3383` **b_bishapur** — Bishapur
+- `04_sistemas_e_mescelanea.csv:3384` **b_persepolis** — Persepolis
+- `04_sistemas_e_mescelanea.csv:3385` **b_azargarta** — Azargarta
+- `04_sistemas_e_mescelanea.csv:3386` **b_abadeh** — Abadeh
+- `04_sistemas_e_mescelanea.csv:3387` **b_bavanat** — Bavanat
+- `04_sistemas_e_mescelanea.csv:3388` **b_arsanjan** — Arsanjan
+- `04_sistemas_e_mescelanea.csv:3389` **b_haozdar** — Haozdar
+- `04_sistemas_e_mescelanea.csv:3390` **b_kuh_taftan** — Kuh Taftan
+- `04_sistemas_e_mescelanea.csv:3391` **b_nok_kundi** — Nok Kundi
+- `04_sistemas_e_mescelanea.csv:3392` **b_dozz_aap** — Dozz Aap
+- `04_sistemas_e_mescelanea.csv:3393` **b_zabol** — Zabol
+- `04_sistemas_e_mescelanea.csv:3394` **b_shahresukhteh** — Shahr-e Sukhteh
+- `04_sistemas_e_mescelanea.csv:3395` **b_esfandak** — Esfandak
+- `04_sistemas_e_mescelanea.csv:3396` **b_dehak** — Dehak
+- `04_sistemas_e_mescelanea.csv:3397` **c_hormuz_adj** — Hormuzian
+- `04_sistemas_e_mescelanea.csv:3398` **b_gombroon** — Gombroon
+- `04_sistemas_e_mescelanea.csv:3399` **b_abarkawan** — Abarkawan
+- `04_sistemas_e_mescelanea.csv:3400` **b_jiroth** — Jiroth
+- `04_sistemas_e_mescelanea.csv:3401` **b_abu_musa** — Abu Musa
+- `04_sistemas_e_mescelanea.csv:3402` **b_minab** — Minab
+- `04_sistemas_e_mescelanea.csv:3403` **b_kish** — Kish
+- `04_sistemas_e_mescelanea.csv:3404` **b_bam** — Bam
+- `04_sistemas_e_mescelanea.csv:3405` **b_fin** — Fin
+- `04_sistemas_e_mescelanea.csv:3406` **c_kerman_adj** — Kermian
+- `04_sistemas_e_mescelanea.csv:3407` **b_rayen** — Rayen
+- `04_sistemas_e_mescelanea.csv:3408` **b_behdesir** — Behdesir
+- `04_sistemas_e_mescelanea.csv:3409` **b_kerman** — Kerman
+- `04_sistemas_e_mescelanea.csv:3410` **b_maymand** — Maymand
+- `04_sistemas_e_mescelanea.csv:3411` **b_nough** — Nough
+- `04_sistemas_e_mescelanea.csv:3412` **b_bardsir** — Bardsir
+- `04_sistemas_e_mescelanea.csv:3413` **b_zarand** — Zarand
+- `04_sistemas_e_mescelanea.csv:3414` **b_ghaleganj** — Ghale Ganj
+- `04_sistemas_e_mescelanea.csv:3415` **b_lad** — Lad
+- `04_sistemas_e_mescelanea.csv:3416` **b_khonj** — Khonj
+- `04_sistemas_e_mescelanea.csv:3417` **b_evaz** — Evaz
+- `04_sistemas_e_mescelanea.csv:3418` **b_jask** — Jask
+- `04_sistemas_e_mescelanea.csv:3419` **b_bastak** — Bastak
+- `04_sistemas_e_mescelanea.csv:3420` **b_morbagh** — Morbagh
+- `04_sistemas_e_mescelanea.csv:3421` **b_forg** — Forg
+- `04_sistemas_e_mescelanea.csv:3422` **b_bandarkhamir** — Bandar Khamir
+- `04_sistemas_e_mescelanea.csv:3423` **b_sirjan** — Sirjan
+- `04_sistemas_e_mescelanea.csv:3424` **b_borougheeyeh** — Borougheeyeh
+- `04_sistemas_e_mescelanea.csv:3425` **b_faragheh** — Faragheh
+- `04_sistemas_e_mescelanea.csv:3426` **b_shahrbabak** — Shahrbabak
+- `04_sistemas_e_mescelanea.csv:3427` **b_abarkuh** — Abarkuh
+- `04_sistemas_e_mescelanea.csv:3428` **b_dehbid** — Dehbid
+- `04_sistemas_e_mescelanea.csv:3429` **b_mehrabad** — Mehrabad
+- `04_sistemas_e_mescelanea.csv:3430` **d_fars** — Fars
+- `04_sistemas_e_mescelanea.csv:3431` **d_fars_adj** — Farsi
+- `04_sistemas_e_mescelanea.csv:3432` **b_perozabad** — Perozabad
+- `04_sistemas_e_mescelanea.csv:3433` **b_kakhesasan** — Kakhesasan
+- `04_sistemas_e_mescelanea.csv:3434` **b_darab** — Darab
+- `04_sistemas_e_mescelanea.csv:3435` **b_jahrom** — Jahrom
+- `04_sistemas_e_mescelanea.csv:3436` **b_estahbanat** — Estahbanat
+- `04_sistemas_e_mescelanea.csv:3437` **b_lamerd** — Lamerd
+- `04_sistemas_e_mescelanea.csv:3438` **b_gerash** — Gerash
+- `04_sistemas_e_mescelanea.csv:3439` **b_khafr** — Khafr
+- `04_sistemas_e_mescelanea.csv:3440` **b_argan** — Argan
+- `04_sistemas_e_mescelanea.csv:3441` **b_bandaremashoor** — Bandar-e Ma'shoor
+- `04_sistemas_e_mescelanea.csv:3442` **b_susa** — Susa
+- `04_sistemas_e_mescelanea.csv:3443` **b_ramhormoz** — Ramhormoz
+- `04_sistemas_e_mescelanea.csv:3444` **b_bandarshahpur** — Bandar Shahpur
+- `04_sistemas_e_mescelanea.csv:3445` **b_omidiyeh** — Omidiyeh
+- `04_sistemas_e_mescelanea.csv:3446` **b_behbahan** — Behbahan
+- `04_sistemas_e_mescelanea.csv:3447` **b_jayzan** — Jayzan
+- `04_sistemas_e_mescelanea.csv:3448` **c_khozistan_adj** — Khozistian
+- `04_sistemas_e_mescelanea.csv:3449` **b_abadan** — Abadan
+- `04_sistemas_e_mescelanea.csv:3450` **b_izaj** — Izaj
+- `04_sistemas_e_mescelanea.csv:3451` **b_hoveizeh** — Hoveizeh
+- `04_sistemas_e_mescelanea.csv:3452` **b_ahvaz** — Ahvaz
+- `04_sistemas_e_mescelanea.csv:3453` **b_dora** — Dora
+- `04_sistemas_e_mescelanea.csv:3454` **b_fao** — Fao
+- `04_sistemas_e_mescelanea.csv:3455` **b_khorramshahr** — Khorramshahr
+- `04_sistemas_e_mescelanea.csv:3456` **b_shadegan** — Shadegan
+- `04_sistemas_e_mescelanea.csv:3457` **d_hamadan** — Hamadan
+- `04_sistemas_e_mescelanea.csv:3458` **d_hamadan_adj** — Hamadani
+- `04_sistemas_e_mescelanea.csv:3459` **c_qom_adj** — Qomian
+- `04_sistemas_e_mescelanea.csv:3460` **b_khourabad** — Khourabad
+- `04_sistemas_e_mescelanea.csv:3461` **b_qom** — Qom
+- `04_sistemas_e_mescelanea.csv:3462` **b_jamkaran** — Jamkaran
+- `04_sistemas_e_mescelanea.csv:3463` **b_kahak** — Kahak
+- `04_sistemas_e_mescelanea.csv:3464` **b_dastjerd** — Dastjerd
+- `04_sistemas_e_mescelanea.csv:3465` **b_salafchegan** — Salafchegan
+- `04_sistemas_e_mescelanea.csv:3466` **b_qanavat** — Qanavat
+- `04_sistemas_e_mescelanea.csv:3467` **b_jafariyeh** — Jafariyeh
+- `04_sistemas_e_mescelanea.csv:3468` **c_hamadan_adj** — Hamadian
+- `04_sistemas_e_mescelanea.csv:3469` **b_hamadan** — Hamadan
+- `04_sistemas_e_mescelanea.csv:3470` **b_nahavand** — Nahavand
+- `04_sistemas_e_mescelanea.csv:3471` **b_ganjnameh** — Ganjnameh
+- `04_sistemas_e_mescelanea.csv:3472` **b_malayer** — Malayer
+- `04_sistemas_e_mescelanea.csv:3473` **b_ecbatana** — Ecbatana
+- `04_sistemas_e_mescelanea.csv:3474` **b_asadabad** — Asadabad
+- `04_sistemas_e_mescelanea.csv:3475` **b_kabudrahang** — Kabudrahang
+- `04_sistemas_e_mescelanea.csv:3476` **b_roudavar** — Roud Avar
+- `04_sistemas_e_mescelanea.csv:3477` **c_rayy_adj** — Rayyan
+- `04_sistemas_e_mescelanea.csv:3478` **b_rayy** — Rayy
+- `04_sistemas_e_mescelanea.csv:3479` **b_tehran** — Tehran
+- `04_sistemas_e_mescelanea.csv:3480` **b_roudehen** — Roudehen
+- `04_sistemas_e_mescelanea.csv:3481` **b_hashtgerd** — Hashtgerd
+- `04_sistemas_e_mescelanea.csv:3482` **b_shahriar** — Shahriar
+- `04_sistemas_e_mescelanea.csv:3483` **b_eslamshahr** — Eslamshahr
+- `04_sistemas_e_mescelanea.csv:3484` **b_karaj** — Karaj
+- `04_sistemas_e_mescelanea.csv:3485` **b_pakdasht** — Pakdasht
+- `04_sistemas_e_mescelanea.csv:3486` **d_khiva** — Khiva
+- `04_sistemas_e_mescelanea.csv:3487` **d_khiva_adj** — Khivan
+- `04_sistemas_e_mescelanea.csv:3488` **c_khiva_adj** — Khivan
+- `04_sistemas_e_mescelanea.csv:3489` **b_itchankila** — Itchan Kala
+- `04_sistemas_e_mescelanea.csv:3490` **b_khiva** — Khiva
+- `04_sistemas_e_mescelanea.csv:3491` **b_xazorasp** — Zazorasp
+- `04_sistemas_e_mescelanea.csv:3492` **b_bogot** — Bog'ot
+- `04_sistemas_e_mescelanea.csv:3493` **b_xonqa** — Xonga
+- `04_sistemas_e_mescelanea.csv:3494` **b_qorovul** — Qorovul
+- `04_sistemas_e_mescelanea.csv:3495` **b_yangiariq** — Yangiariq
+- `04_sistemas_e_mescelanea.csv:3496` **b_shovot** — Shovot
+- `04_sistemas_e_mescelanea.csv:3497` **c_dashhowuz_adj** — Dashhowuzian
+- `04_sistemas_e_mescelanea.csv:3498` **b_dashhowuz** — Dashowuz
+- `04_sistemas_e_mescelanea.csv:3499` **b_kunyaurgench** — Kunya Urgench
+- `04_sistemas_e_mescelanea.csv:3500` **b_tagta** — Tagta
+- `04_sistemas_e_mescelanea.csv:3501` **b_akdepe** — Akdepe
+- `04_sistemas_e_mescelanea.csv:3502` **b_gubadag** — Gubadag
+- `04_sistemas_e_mescelanea.csv:3503` **b_boldumsaz** — Boldumsaz
+- `04_sistemas_e_mescelanea.csv:3504` **b_yylanly** — Yylanly
+- `04_sistemas_e_mescelanea.csv:3505` **b_gorogly** — Görogly
+- `04_sistemas_e_mescelanea.csv:3506` **c_samarkand_adj** — Samarkandian
+- `04_sistemas_e_mescelanea.csv:3507` **d_samarkand** — Samarkand
+- `04_sistemas_e_mescelanea.csv:3508` **d_samarkand_adj** — Samarkandian
+- `04_sistemas_e_mescelanea.csv:3509` **b_afrasiyab** — Afrasiyab
+- `04_sistemas_e_mescelanea.csv:3510` **b_samarkand** — Samarkand
+- `04_sistemas_e_mescelanea.csv:3511` **b_khokand** — Khokand
+- `04_sistemas_e_mescelanea.csv:3512` **b_urgut** — Urgut
+- `04_sistemas_e_mescelanea.csv:3513` **b_koshrabot** — Koshrabot
+- `04_sistemas_e_mescelanea.csv:3514` **b_ishtikhon** — Ishtikhon
+- `04_sistemas_e_mescelanea.csv:3515` **b_ziadin** — Ziadin
+- `04_sistemas_e_mescelanea.csv:3516` **b_laish** — Laish
+- `04_sistemas_e_mescelanea.csv:3517` **c_balkh_adj** — Balkhian
+- `04_sistemas_e_mescelanea.csv:3518` **b_balkh** — Balkh
+- `04_sistemas_e_mescelanea.csv:3519` **b_termez** — Termez
+- `04_sistemas_e_mescelanea.csv:3520` **b_tiliatepe** — Tilia Tepe
+- `04_sistemas_e_mescelanea.csv:3521` **b_takhtisangin** — Takht-i-Sangin
+- `04_sistemas_e_mescelanea.csv:3522` **b_alkhanoum** — Ai-Khanoum
+- `04_sistemas_e_mescelanea.csv:3523` **b_kunduz** — Kunduz
+- `04_sistemas_e_mescelanea.csv:3524` **b_surkhkotal** — Surkh Kotal
+- `04_sistemas_e_mescelanea.csv:3525` **b_dalverzintepe** — Dal'verzin Tepe
+- `04_sistemas_e_mescelanea.csv:3526` **c_herat_adj** — Heratian
+- `04_sistemas_e_mescelanea.csv:3527` **b_herat** — Herat
+- `04_sistemas_e_mescelanea.csv:3528` **b_karukh** — Karukh
+- `04_sistemas_e_mescelanea.csv:3529` **b_kushk** — Kushk
+- `04_sistemas_e_mescelanea.csv:3530` **b_gulran** — Gulran
+- `04_sistemas_e_mescelanea.csv:3531` **b_obe** — Obe
+- `04_sistemas_e_mescelanea.csv:3532` **b_zarghun** — Zarghun
+- `04_sistemas_e_mescelanea.csv:3533` **b_farsi** — Farsi
+- `04_sistemas_e_mescelanea.csv:3534` **b_chishti** — Chishti
+- `04_sistemas_e_mescelanea.csv:3535` **c_birjand_adj** — Birjandi
+- `04_sistemas_e_mescelanea.csv:3536` **b_nehbandan** — Nehbandan
+- `04_sistemas_e_mescelanea.csv:3537` **b_birjand** — Birjand
+- `04_sistemas_e_mescelanea.csv:3538` **b_toon** — Toon
+- `04_sistemas_e_mescelanea.csv:3539` **b_furg** — Furg
+- `04_sistemas_e_mescelanea.csv:3540` **b_sarayan** — Sarayan
+- `04_sistemas_e_mescelanea.csv:3541` **b_boshruyeh** — Boshruyeh
+- `04_sistemas_e_mescelanea.csv:3542` **b_qaen** — Qaen
+- `04_sistemas_e_mescelanea.csv:3543` **b_paeenshahr** — Paeen-shahr
+- `04_sistemas_e_mescelanea.csv:3544` **c_farrah_adj** — Farrahian
+- `04_sistemas_e_mescelanea.csv:3545` **b_farrah** — Farrah
+- `04_sistemas_e_mescelanea.csv:3546` **b_bakwa** — Bakwa
+- `04_sistemas_e_mescelanea.csv:3547` **b_baladuluk** — Bala Duluk
+- `04_sistemas_e_mescelanea.csv:3548` **b_anardara** — Anar Dara
+- `04_sistemas_e_mescelanea.csv:3549` **b_khakisafed** — Khaki Safed
+- `04_sistemas_e_mescelanea.csv:3550` **b_qalaikah** — Qala-i-Kah
+- `04_sistemas_e_mescelanea.csv:3551` **b_shibkoh** — Shib Koh
+- `04_sistemas_e_mescelanea.csv:3552` **b_juwayn** — Juwayn
+- `04_sistemas_e_mescelanea.csv:3553` **c_zahedan_adj** — Zahedanian
+- `04_sistemas_e_mescelanea.csv:3554` **b_zahedan** — Zahedan
+- `04_sistemas_e_mescelanea.csv:3555` **b_khajeh** — Khajeh
+- `04_sistemas_e_mescelanea.csv:3556` **b_kuhtaftan** — Kuh Taftan
+- `04_sistemas_e_mescelanea.csv:3557` **b_hamun** — Hamun
+- `04_sistemas_e_mescelanea.csv:3558` **b_jahangir** — Jahangir
+- `04_sistemas_e_mescelanea.csv:3559` **b_golchah** — Golchah
+- `04_sistemas_e_mescelanea.csv:3560` **b_buk** — Buk
+- `04_sistemas_e_mescelanea.csv:3561` **b_kacharud** — Kacharud
+- `04_sistemas_e_mescelanea.csv:3562` **c_bam_adj** — Bamian
+- `04_sistemas_e_mescelanea.csv:3563` **b_bampur** — Bampur
+- `04_sistemas_e_mescelanea.csv:3564` **b_bal_chah** — Bal Chah
+- `04_sistemas_e_mescelanea.csv:3565` **b_kaj** — Kaj
+- `04_sistemas_e_mescelanea.csv:3566` **b_baravat** — Baravat
+- `04_sistemas_e_mescelanea.csv:3567` **b_fahraj** — Fahraj
+- `04_sistemas_e_mescelanea.csv:3568` **b_nukjub** — Nukjub
+- `04_sistemas_e_mescelanea.csv:3569` **b_sol_hasan** — Sol Hasan
+- `04_sistemas_e_mescelanea.csv:3570` **b_abeshkan** — Abeshkan
+- `04_sistemas_e_mescelanea.csv:3571` **b_yeldar** — Yeldar
+- `04_sistemas_e_mescelanea.csv:3572` **b_band_jask** — Band Jask
+- `04_sistemas_e_mescelanea.csv:3573` **b_miski** — Miski
+- `04_sistemas_e_mescelanea.csv:3574` **b_hara_gabrik** — Hara Gabrik
+- `04_sistemas_e_mescelanea.csv:3575` **b_jagin** — Jagin
+- `04_sistemas_e_mescelanea.csv:3576` **b_par_kun** — Par Kun
+- `04_sistemas_e_mescelanea.csv:3577` **b_rabag** — Rabag
+- `04_sistemas_e_mescelanea.csv:3578` **b_zaharai** — Zaharai
+- `04_sistemas_e_mescelanea.csv:3579` **c_tis_adj** — Tisian
+- `04_sistemas_e_mescelanea.csv:3580` **b_parak** — Parak
+- `04_sistemas_e_mescelanea.csv:3581` **b_kursar** — Kursar
+- `04_sistemas_e_mescelanea.csv:3582` **b_tis** — Tis
+- `04_sistemas_e_mescelanea.csv:3583` **b_chabahar** — Chabahar
+- `04_sistemas_e_mescelanea.csv:3584` **b_konarak** — Konarak
+- `04_sistemas_e_mescelanea.csv:3585` **b_pozm_machchan** — Pozm Machchan
+- `04_sistemas_e_mescelanea.csv:3586` **b_regedan** — Regedan
+- `04_sistemas_e_mescelanea.csv:3587` **b_sergen** — Sergen
+- `04_sistemas_e_mescelanea.csv:3588` **b_sabzevar** — Sabzevar
+- `04_sistemas_e_mescelanea.csv:3589` **b_adraskan** — Adraskan
+- `04_sistemas_e_mescelanea.csv:3590` **b_baluci** — Baluci
+- `04_sistemas_e_mescelanea.csv:3591` **b_saghar** — Saghar
+- `04_sistemas_e_mescelanea.csv:3592` **b_kwajaha** — Kwajaha
+- `04_sistemas_e_mescelanea.csv:3593` **b_taywara** — Taywara
+- `04_sistemas_e_mescelanea.csv:3594` **b_gozareh** — Gozareh
+- `04_sistemas_e_mescelanea.csv:3595` **b_chanechahan** — Chan-e Chahan
+- `04_sistemas_e_mescelanea.csv:3596` **d_kermanshah** — Kermanshah
+- `04_sistemas_e_mescelanea.csv:3597` **d_kermanshah_adj** — Kermanshahi
+- `04_sistemas_e_mescelanea.csv:3598` **c_qazwin_adj** — Qazwinian
+- `04_sistemas_e_mescelanea.csv:3599` **b_lambsar** — Lambsar
+- `04_sistemas_e_mescelanea.csv:3600` **b_qazwin** — Qazwin
+- `04_sistemas_e_mescelanea.csv:3601` **b_ahmadabad** — Ahmadabad
+- `04_sistemas_e_mescelanea.csv:3602` **b_avaj** — Avaj
+- `04_sistemas_e_mescelanea.csv:3603` **b_abeyek** — Abeyek
+- `04_sistemas_e_mescelanea.csv:3604` **b_takestan** — Takestan
+- `04_sistemas_e_mescelanea.csv:3605` **b_alvand** — Alvand
+- `04_sistemas_e_mescelanea.csv:3606` **b_buinzahra** — Buin-Zahra
+- `04_sistemas_e_mescelanea.csv:3607` **b_alamut** — Alamut
+- `04_sistemas_e_mescelanea.csv:3608` **b_dailam** — Dailam
+- `04_sistemas_e_mescelanea.csv:3609` **b_soltaniyeh** — Soltaniyeh
+- `04_sistemas_e_mescelanea.csv:3610` **b_gheydar** — Gheydar
+- `04_sistemas_e_mescelanea.csv:3611` **b_zanjan** — Zanjan
+- `04_sistemas_e_mescelanea.csv:3612` **b_abhar** — Abhar
+- `04_sistemas_e_mescelanea.csv:3613` **b_tarom** — Tarom
+- `04_sistemas_e_mescelanea.csv:3614` **b_mahneshan** — Mahneshan
+- `04_sistemas_e_mescelanea.csv:3615` **c_kermanshah_adj** — Kermanshahian
+- `04_sistemas_e_mescelanea.csv:3616` **b_javanroud** — Javanroud
+- `04_sistemas_e_mescelanea.csv:3617` **b_kermanshah** — Kermanshah
+- `04_sistemas_e_mescelanea.csv:3618` **b_hulwan** — Hulwan
+- `04_sistemas_e_mescelanea.csv:3619` **b_paveh** — Paveh
+- `04_sistemas_e_mescelanea.csv:3620` **b_mahalkufa** — Mah al-Kufa
+- `04_sistemas_e_mescelanea.csv:3621` **b_kangavar** — Kangavar
+- `04_sistemas_e_mescelanea.csv:3622` **b_kuzaran** — Kuzaran
+- `04_sistemas_e_mescelanea.csv:3623` **b_ravansar** — Ravansar
+- `04_sistemas_e_mescelanea.csv:3624` **c_luristan_adj** — Luristian
+- `04_sistemas_e_mescelanea.csv:3625` **b_dezbar** — Dezbar
+- `04_sistemas_e_mescelanea.csv:3626` **b_khorramabad** — Khorramabad
+- `04_sistemas_e_mescelanea.csv:3627` **b_borujerd** — Borujerd
+- `04_sistemas_e_mescelanea.csv:3628` **b_dorood** — Dorood
+- `04_sistemas_e_mescelanea.csv:3629` **b_aligoodarz** — Aligoodarz
+- `04_sistemas_e_mescelanea.csv:3630` **b_koohdasht** — Koohdasht
+- `04_sistemas_e_mescelanea.csv:3631` **b_poledokhtar** — Pol-e-Dokhtar
+- `04_sistemas_e_mescelanea.csv:3632` **b_alashtar** — Alashtar
+- `04_sistemas_e_mescelanea.csv:3633` **d_tigris** — Tigris
+- `04_sistemas_e_mescelanea.csv:3634` **d_tigris_adj** — Tigran
+- `04_sistemas_e_mescelanea.csv:3635` **c_ilam_adj** — Ilamian
+- `04_sistemas_e_mescelanea.csv:3636` **b_dehloran** — Dehloran
+- `04_sistemas_e_mescelanea.csv:3637` **b_ilam** — Ilam
+- `04_sistemas_e_mescelanea.csv:3638` **b_chahartaghi** — Chahar Taghi
+- `04_sistemas_e_mescelanea.csv:3639` **b_abdanan** — Abdanan
+- `04_sistemas_e_mescelanea.csv:3640` **b_hezardar** — Hezar Dar
+- `04_sistemas_e_mescelanea.csv:3641` **b_mehran** — Mehran
+- `04_sistemas_e_mescelanea.csv:3642` **b_ghalehghiran** — Ghal'eh Ghiran
+- `04_sistemas_e_mescelanea.csv:3643` **b_towhid** — Towhid
+- `04_sistemas_e_mescelanea.csv:3644` **b_majaralkabir** — Majar Al-Kabir
+- `04_sistemas_e_mescelanea.csv:3645` **b_bismaya** — Bismaya
+- `04_sistemas_e_mescelanea.csv:3646` **b_qalatsjergat** — Qalat Sjergat
+- `04_sistemas_e_mescelanea.csv:3647` **b_nuffar** — Nuffar
+- `04_sistemas_e_mescelanea.csv:3648` **b_ishan** — Ishan
+- `04_sistemas_e_mescelanea.csv:3649` **b_Warka** — Warka
+- `04_sistemas_e_mescelanea.csv:3650` **b_samawah** — Samavah
+- `04_sistemas_e_mescelanea.csv:3651` **b_tellelhiba** — Tell el-Hiba
+- `04_sistemas_e_mescelanea.csv:3652` **c_al_amarah_adj** — Al Amarahian
+- `04_sistemas_e_mescelanea.csv:3653` **b_amarah** — Amarah
+- `04_sistemas_e_mescelanea.csv:3654` **b_kutelamara** — Kut-El-Amara
+- `04_sistemas_e_mescelanea.csv:3655` **b_wasit** — Wasit
+- `04_sistemas_e_mescelanea.csv:3656` **b_badra** — Badra
+- `04_sistemas_e_mescelanea.csv:3657` **b_suwaira** — Suwaira
+- `04_sistemas_e_mescelanea.csv:3658` **b_hai** — Hai
+- `04_sistemas_e_mescelanea.csv:3659` **b_azeeziaya** — Azeeziaya
+- `04_sistemas_e_mescelanea.csv:3660` **b_zurbatiyah** — Zurbayiyah
+- `04_sistemas_e_mescelanea.csv:3661` **c_al_nasiryah_adj** — Al Nasiryahian
+- `04_sistemas_e_mescelanea.csv:3662` **b_nasiryah** — Nasiryah
+- `04_sistemas_e_mescelanea.csv:3663` **b_dhiqar** — Dhi Qar
+- `04_sistemas_e_mescelanea.csv:3664` **b_qalatsukkar** — Qalat Sukkar
+- `04_sistemas_e_mescelanea.csv:3665` **b_mukayyar** — Mukayyar
+- `04_sistemas_e_mescelanea.csv:3666` **b_shahrain** — Shahrain
+- `04_sistemas_e_mescelanea.csv:3667` **b_telloh** — Telloh
+- `04_sistemas_e_mescelanea.csv:3668` **b_muntafiq** — Muntafiq
+- `04_sistemas_e_mescelanea.csv:3669` **b_shatra** — Shatra
+- `04_sistemas_e_mescelanea.csv:3670` **d_basra** — Basra
+- `04_sistemas_e_mescelanea.csv:3671` **d_basra_adj** — Basrite
+- `04_sistemas_e_mescelanea.csv:3672` **c_kufa_adj** — Kufan
+- `04_sistemas_e_mescelanea.csv:3673` **b_kufa** — Kufa
+- `04_sistemas_e_mescelanea.csv:3674` **b_bussayyah** — Bussayyah
+- `04_sistemas_e_mescelanea.csv:3675` **b_suqash** — Suq Ash
+- `04_sistemas_e_mescelanea.csv:3676` **b_hammar** — Hammar
+- `04_sistemas_e_mescelanea.csv:3677` **b_chibayish** — Chibayish
+- `04_sistemas_e_mescelanea.csv:3678` **b_alqurnah** — Al-Qurnah
+- `04_sistemas_e_mescelanea.csv:3679` **b_shuyukh** — Shuyukh
+- `04_sistemas_e_mescelanea.csv:3680` **b_ragai** — Raga'i
+- `04_sistemas_e_mescelanea.csv:3681` **b_hafaralbatin** — Hafar al Batin
+- `04_sistemas_e_mescelanea.csv:3682` **b_alqalt** — Al Qalt
+- `04_sistemas_e_mescelanea.csv:3683` **b_samoudah** — Samoudah
+- `04_sistemas_e_mescelanea.csv:3684` **b_qaisumah** — Qaisumah
+- `04_sistemas_e_mescelanea.csv:3685` **b_altheebiyah** — Al Theebiyah
+- `04_sistemas_e_mescelanea.csv:3686` **b_arraqai** — Ar Raqai
+- `04_sistemas_e_mescelanea.csv:3687` **b_assuayerah** — As Suayerah
+- `04_sistemas_e_mescelanea.csv:3688` **b_assufayri** — As Sufayri
+- `04_sistemas_e_mescelanea.csv:3689` **c_kuwait_adj** — Kuwaitan
+- `04_sistemas_e_mescelanea.csv:3690` **b_kuwait** — Kuwait
+- `04_sistemas_e_mescelanea.csv:3691` **b_ikaros** — Ikaros
+- `04_sistemas_e_mescelanea.csv:3692` **b_alwafra** — Al Wafra
+- `04_sistemas_e_mescelanea.csv:3693` **b_khinan** — Khinan
+- `04_sistemas_e_mescelanea.csv:3694` **b_arrawdatayn** — Ar Rawdatayn
+- `04_sistemas_e_mescelanea.csv:3695` **b_ashshuaybah** — Ash Shuaybah
+- `04_sistemas_e_mescelanea.csv:3696` **b_anthemusias** — Anthemusias
+- `04_sistemas_e_mescelanea.csv:3697` **b_alfalalheel** — Al Falalheel
+- `04_sistemas_e_mescelanea.csv:3698` **c_basra_adj** — Basran
+- `04_sistemas_e_mescelanea.csv:3699` **b_basra** — Basra
+- `04_sistemas_e_mescelanea.csv:3700` **b_ummqasr** — Umm Qasr
+- `04_sistemas_e_mescelanea.csv:3701` **b_azzubayr** — Az Zubayr
+- `04_sistemas_e_mescelanea.csv:3702` **b_arah** — Arah
+- `04_sistemas_e_mescelanea.csv:3703` **b_mohammera** — Mohammera
+- `04_sistemas_e_mescelanea.csv:3704` **b_sukelsheyuhk** — Suk el Sheyuhk
+- `04_sistemas_e_mescelanea.csv:3705` **b_kalaatderat** — Kalaat Derat
+- `04_sistemas_e_mescelanea.csv:3706` **b_qurna** — Qurna
+- `04_sistemas_e_mescelanea.csv:3707` **b_avan** — Avan
+- `04_sistemas_e_mescelanea.csv:3708` **b_najmah** — Najmah
+- `04_sistemas_e_mescelanea.csv:3709` **b_qatif** — Qatif
+- `04_sistemas_e_mescelanea.csv:3710` **b_damman** — Damman
+- `04_sistemas_e_mescelanea.csv:3711` **b_jubail** — Jubail
+- `04_sistemas_e_mescelanea.csv:3712` **b_alaba** — Al Aba
+- `04_sistemas_e_mescelanea.csv:3713` **b_alhinnah** — Al Hinnah
+- `04_sistemas_e_mescelanea.csv:3714` **b_abuhadriya** — Abu Hadriya
+- `04_sistemas_e_mescelanea.csv:3715` **c_al_hasa_adj** — Al Hasan
+- `04_sistemas_e_mescelanea.csv:3716` **b_alhasa** — Al Hasa
+- `04_sistemas_e_mescelanea.csv:3717` **b_holuf** — Holuf
+- `04_sistemas_e_mescelanea.csv:3718` **b_foda** — Foda
+- `04_sistemas_e_mescelanea.csv:3719` **b_khobar** — Khobar
+- `04_sistemas_e_mescelanea.csv:3720` **b_almubarraz** — Al Mubarraz
+- `04_sistemas_e_mescelanea.csv:3721` **b_aloyoon** — Al Oyoon
+- `04_sistemas_e_mescelanea.csv:3722` **b_alomran** — Al Omran
+- `04_sistemas_e_mescelanea.csv:3723` **b_ghunan** — Ghunan
+- `04_sistemas_e_mescelanea.csv:3724` **b_abqaiq** — Abqaoq
+- `04_sistemas_e_mescelanea.csv:3725` **c_bahrein_adj** — Bahreinian
+- `04_sistemas_e_mescelanea.csv:3726` **b_umm_al_nasan** — Umm al Nasan
+- `04_sistemas_e_mescelanea.csv:3727` **b_muharraq** — Muharraq
+- `04_sistemas_e_mescelanea.csv:3728` **b_manama** — Manama
+- `04_sistemas_e_mescelanea.csv:3729` **b_ummalnasan** — Umm al Nasan
+- `04_sistemas_e_mescelanea.csv:3730` **b_sitra** — Sitra
+- `04_sistemas_e_mescelanea.csv:3731` **b_jidda** — Jidda
+- `04_sistemas_e_mescelanea.csv:3732` **b_ummalsabaan** — Umm al Sabaan
+- `04_sistemas_e_mescelanea.csv:3733` **b_hamala** — Hamala
+- `04_sistemas_e_mescelanea.csv:3734` **b_aldur** — Al Dur
+- `04_sistemas_e_mescelanea.csv:3735` **d_nefoud** — Nefoud
+- `04_sistemas_e_mescelanea.csv:3736` **d_nefoud_adj** — Nefoudi
+- `04_sistemas_e_mescelanea.csv:3737` **c_al_nadjaf_adj** — Al Nadjafian
+- `04_sistemas_e_mescelanea.csv:3738` **b_nadjaf** — Nadjaf
+- `04_sistemas_e_mescelanea.csv:3739` **b_kufah** — Kufah
+- `04_sistemas_e_mescelanea.csv:3740` **b_taqtaqanah** — Taqtaqanah
+- `04_sistemas_e_mescelanea.csv:3741` **b_rahbah** — Rahbah
+- `04_sistemas_e_mescelanea.csv:3742` **b_jasim** — Jasim
+- `04_sistemas_e_mescelanea.csv:3743` **b_midhrawi** — Midhrawi
+- `04_sistemas_e_mescelanea.csv:3744` **b_rashid** — Rashid
+- `04_sistemas_e_mescelanea.csv:3745` **b_jaarah** — Ja'arah
+- `04_sistemas_e_mescelanea.csv:3746` **c_al_habbariyah_adj** — Al Habbariyahian
+- `04_sistemas_e_mescelanea.csv:3747` **b_alhabbariyah** — Al Habbariyah
+- `04_sistemas_e_mescelanea.csv:3748` **b_shabakah** — Shabakah
+- `04_sistemas_e_mescelanea.csv:3749` **b_nukhaib** — Nukhaib
+- `04_sistemas_e_mescelanea.csv:3750` **b_qutaysh** — Qutaysh
+- `04_sistemas_e_mescelanea.csv:3751` **b_aljirami** — Al-Jirami
+- `04_sistemas_e_mescelanea.csv:3752` **b_adhaman** — Adhaman
+- `04_sistemas_e_mescelanea.csv:3753` **b_daydab** — Daydab
+- `04_sistemas_e_mescelanea.csv:3754` **b_nuayj** — Nu'ayj
+- `04_sistemas_e_mescelanea.csv:3755` **c_ar_ar_adj** — Shakian
+- `04_sistemas_e_mescelanea.csv:3756` **b_shaka** — Shaka
+- `04_sistemas_e_mescelanea.csv:3757` **b_ammaryah** — Ammaryah
+- `04_sistemas_e_mescelanea.csv:3758` **b_dumat_al_jundal** — Dumat Al Jundat
+- `04_sistemas_e_mescelanea.csv:3759` **b_umm_kunsur** — Umm Kunsur
+- `04_sistemas_e_mescelanea.csv:3760` **b_ruthiyah** — Ruthiyah
+- `04_sistemas_e_mescelanea.csv:3761` **b_qasa** — Qasa
+- `04_sistemas_e_mescelanea.csv:3762` **b_uwayquilah** — Uwayquilah
+- `04_sistemas_e_mescelanea.csv:3763` **b_judaidah** — Judaudah
+- `04_sistemas_e_mescelanea.csv:3764` **c_madaba_adj** — Madaban
+- `04_sistemas_e_mescelanea.csv:3765` **b_amman** — Amman
+- `04_sistemas_e_mescelanea.csv:3766` **b_muwaqqar** — Muwaqqar
+- `04_sistemas_e_mescelanea.csv:3767` **b_qastal** — Qastal
+- `04_sistemas_e_mescelanea.csv:3768` **b_bilal** — Bilal
+- `04_sistemas_e_mescelanea.csv:3769` **b_umm_ar-rasas** — Umm ar-Rasas
+- `04_sistemas_e_mescelanea.csv:3770` **b_sahab** — Sahab
+- `04_sistemas_e_mescelanea.csv:3771` **b_wadi_al_sir** — Wadi Al Sir
+- `04_sistemas_e_mescelanea.csv:3772` **b_samhal** — Samhal
+- `04_sistemas_e_mescelanea.csv:3773` **c_az_zarqa_adj** — Az Zarqan
+- `04_sistemas_e_mescelanea.csv:3774` **b_zarqa** — Zarqa
+- `04_sistemas_e_mescelanea.csv:3775` **b_qasramra** — Qasr Amra
+- `04_sistemas_e_mescelanea.csv:3776` **b_russeifa** — Russeifa
+- `04_sistemas_e_mescelanea.csv:3777` **b_qasralhallabat** — Qasr al Hallabat
+- `04_sistemas_e_mescelanea.csv:3778` **b_shabib** — Shabib
+- `04_sistemas_e_mescelanea.csv:3779` **b_hashemiyya** — Hashemiyya
+- `04_sistemas_e_mescelanea.csv:3780` **b_khurqah** — Khurqah
+- `04_sistemas_e_mescelanea.csv:3781` **b_amratamad** — Amrat Amad
+- `04_sistemas_e_mescelanea.csv:3782` **d_baghdad** — Baghdad
+- `04_sistemas_e_mescelanea.csv:3783` **d_baghdad_adj** — Baghdadian
+- `04_sistemas_e_mescelanea.csv:3784` **c_karbala_adj** — Karbalan
+- `04_sistemas_e_mescelanea.csv:3785` **b_ainaltamur** — Ain Al-Tamur
+- `04_sistemas_e_mescelanea.csv:3786` **b_karbala** — Karbala
+- `04_sistemas_e_mescelanea.csv:3787` **b_hindiya** — Hindiya
+- `04_sistemas_e_mescelanea.csv:3788` **b_ofak** — Ofak
+- `04_sistemas_e_mescelanea.csv:3789` **b_hamzah** — Hamzah
+- `04_sistemas_e_mescelanea.csv:3790` **b_shamiyah** — Shamiyah
+- `04_sistemas_e_mescelanea.csv:3791` **b_qisair** — Qiasir
+- `04_sistemas_e_mescelanea.csv:3792` **b_ukhaidir** — Ukhaidir
+- `04_sistemas_e_mescelanea.csv:3793` **c_baghdad_adj** — Baghdadian
+- `04_sistemas_e_mescelanea.csv:3794` **b_baqubah** — Baqubah
+- `04_sistemas_e_mescelanea.csv:3795` **b_bagdad** — Bagdad
+- `04_sistemas_e_mescelanea.csv:3796` **b_hillah** — Hillah
+- `04_sistemas_e_mescelanea.csv:3797` **b_iskandariya** — Iskandriya
+- `04_sistemas_e_mescelanea.csv:3798` **b_taji** — Taji
+- `04_sistemas_e_mescelanea.csv:3799` **b_babel** — Babel
+- `04_sistemas_e_mescelanea.csv:3800` **b_madain** — Madain
+- `04_sistemas_e_mescelanea.csv:3801` **b_latifiya** — Latifiya
+- `04_sistemas_e_mescelanea.csv:3802` **c_deir_adj** — Deirian
+- `04_sistemas_e_mescelanea.csv:3803` **b_anah** — Anah
+- `04_sistemas_e_mescelanea.csv:3804` **b_anbar** — Anbar
+- `04_sistemas_e_mescelanea.csv:3805` **b_rutbah** — Rutbah
+- `04_sistemas_e_mescelanea.csv:3806` **b_rawa** — Rawa
+- `04_sistemas_e_mescelanea.csv:3807` **b_hit** — Hit
+- `04_sistemas_e_mescelanea.csv:3808` **b_ramadi** — Ramadi
+- `04_sistemas_e_mescelanea.csv:3809` **b_kasra** — Kasra
+- `04_sistemas_e_mescelanea.csv:3810` **b_nehardea** — Nehardea
+- `04_sistemas_e_mescelanea.csv:3811` **b_bayji** — Bayji
+- `04_sistemas_e_mescelanea.csv:3812` **b_tagrit** — Tagrit
+- `04_sistemas_e_mescelanea.csv:3813` **b_samarra** — Samarra
+- `04_sistemas_e_mescelanea.csv:3814` **b_balad** — Balad
+- `04_sistemas_e_mescelanea.csv:3815` **b_dujail** — Dujail
+- `04_sistemas_e_mescelanea.csv:3816` **b_amirli** — Amirli
+- `04_sistemas_e_mescelanea.csv:3817` **b_ishaqi** — Ishaqi
+- `04_sistemas_e_mescelanea.csv:3818` **b_faris** — Faris
+- `04_sistemas_e_mescelanea.csv:3819` **c_kirkuk_adj** — Kirkukian
+- `04_sistemas_e_mescelanea.csv:3820` **b_kirkuk** — Kirkuk
+- `04_sistemas_e_mescelanea.csv:3821` **b_daquq** — Daquq
+- `04_sistemas_e_mescelanea.csv:3822` **b_ranya** — Ranya
+- `04_sistemas_e_mescelanea.csv:3823` **b_halabja** — Halabja
+- `04_sistemas_e_mescelanea.csv:3824` **b_makhmur** — Makhmur
+- `04_sistemas_e_mescelanea.csv:3825` **b_dukan** — Dukan
+- `04_sistemas_e_mescelanea.csv:3826` **b_chuartan** — Chuartan
+- `04_sistemas_e_mescelanea.csv:3827` **b_kifri** — Kifri
+- `04_sistemas_e_mescelanea.csv:3828` **d_mosul** — Mosul
+- `04_sistemas_e_mescelanea.csv:3829` **d_mosul_adj** — Mosulian
+- `04_sistemas_e_mescelanea.csv:3830` **c_mosul_adj** — Mosulian
+- `04_sistemas_e_mescelanea.csv:3831` **b_mosul** — Mosul
+- `04_sistemas_e_mescelanea.csv:3832` **b_bakhdida** — Bakhdida
+- `04_sistemas_e_mescelanea.csv:3833` **b_karamlish** — Karamlish
+- `04_sistemas_e_mescelanea.csv:3834` **b_shekhan** — Shekhan
+- `04_sistemas_e_mescelanea.csv:3835` **b_aqrah** — Aqrah
+- `04_sistemas_e_mescelanea.csv:3836` **b_bartella** — Bartella
+- `04_sistemas_e_mescelanea.csv:3837` **b_arbil** — Arbil
+- `04_sistemas_e_mescelanea.csv:3838` **b_baqofah** — Baqofah
+- `04_sistemas_e_mescelanea.csv:3839` **c_kurdistan_adj** — Kurdistanian
+- `04_sistemas_e_mescelanea.csv:3840` **b_duhok** — Duhok
+- `04_sistemas_e_mescelanea.csv:3841` **b_araden** — Araden
+- `04_sistemas_e_mescelanea.csv:3842` **b_bebadi** — Bebadi
+- `04_sistemas_e_mescelanea.csv:3843` **b_dehi** — Dehi
+- `04_sistemas_e_mescelanea.csv:3844` **b_harmashi** — Harmashi
+- `04_sistemas_e_mescelanea.csv:3845` **b_marqayoma** — Mar Qayoma
+- `04_sistemas_e_mescelanea.csv:3846` **b_dawodiya** — Dawodiya
+- `04_sistemas_e_mescelanea.csv:3847` **b_sarsink** — Sarsink
+- `04_sistemas_e_mescelanea.csv:3848` **b_hasakah** — Hasakah
+- `04_sistemas_e_mescelanea.csv:3849` **b_dayrik** — Dayrik
+- `04_sistemas_e_mescelanea.csv:3850` **b_qamishhlo** — Qamishhlo
+- `04_sistemas_e_mescelanea.csv:3851` **b_darbasiyah** — Darbasiyah
+- `04_sistemas_e_mescelanea.csv:3852` **b_teltamer** — Tel Tamer
+- `04_sistemas_e_mescelanea.csv:3853` **b_hamoukar** — Hamoukar
+- `04_sistemas_e_mescelanea.csv:3854` **b_amuda** — Amuda
+- `04_sistemas_e_mescelanea.csv:3855` **b_dakhiliyah** — Dakhiliyah
+- `04_sistemas_e_mescelanea.csv:3856` **c_al_bichri_adj** — Al Bichrian
+- `04_sistemas_e_mescelanea.csv:3857` **b_bichri** — Bichri
+- `04_sistemas_e_mescelanea.csv:3858` **b_deiralzur** — Deir al-Zur
+- `04_sistemas_e_mescelanea.csv:3859` **b_osrhoene** — Osrhoene
+- `04_sistemas_e_mescelanea.csv:3860` **b_abukamal** — Abu Kamal
+- `04_sistemas_e_mescelanea.csv:3861` **b_shamiyya** — Shamiyya
+- `04_sistemas_e_mescelanea.csv:3862` **b_mayadin** — Mayadin
+- `04_sistemas_e_mescelanea.csv:3863` **b_sirhi** — Sirhi
+- `04_sistemas_e_mescelanea.csv:3864` **b_mhaymidah** — Mhaymidah
+- `04_sistemas_e_mescelanea.csv:3865` **c_sinjar_adj** — Sinjarian
+- `04_sistemas_e_mescelanea.csv:3866` **b_sinjar** — Sinjar
+- `04_sistemas_e_mescelanea.csv:3867` **b_hatra** — Hatra
+- `04_sistemas_e_mescelanea.csv:3868` **b_telassar** — Telassar
+- `04_sistemas_e_mescelanea.csv:3869` **b_nineveh** — Nineveh
+- `04_sistemas_e_mescelanea.csv:3870` **b_talkayf** — Tal Kayf
+- `04_sistemas_e_mescelanea.csv:3871` **b_baaj** — Ba'aj
+- `04_sistemas_e_mescelanea.csv:3872` **b_kouyunik** — Kouyunik
+- `04_sistemas_e_mescelanea.csv:3873` **b_nabiyunus** — Nabi Yunus
+- `04_sistemas_e_mescelanea.csv:3874` **c_bira_adj** — Biranian
+- `04_sistemas_e_mescelanea.csv:3875` **b_bira** — Bira
+- `04_sistemas_e_mescelanea.csv:3876` **b_tella** — Tella
+- `04_sistemas_e_mescelanea.csv:3877` **b_resaina** — Resaina
+- `04_sistemas_e_mescelanea.csv:3878` **b_qalarebete** — Qala-Rebete
+- `04_sistemas_e_mescelanea.csv:3879` **b_derik** — Derik
+- `04_sistemas_e_mescelanea.csv:3880` **b_qoser** — Qoser
+- `04_sistemas_e_mescelanea.csv:3881` **b_samrah** — Samrah
+- `04_sistemas_e_mescelanea.csv:3882` **b_stewr** — Stewr
+- `04_sistemas_e_mescelanea.csv:3883` **d_tabriz** — Tabriz
+- `04_sistemas_e_mescelanea.csv:3884` **d_tabriz_adj** — Tabrizi
+- `04_sistemas_e_mescelanea.csv:3885` **b_oroumieh** — Oromieh
+- `04_sistemas_e_mescelanea.csv:3886` **b_khoy** — Khoy
+- `04_sistemas_e_mescelanea.csv:3887` **b_takhtesoleyman** — Takht-e Soleyman
+- `04_sistemas_e_mescelanea.csv:3888` **b_avajiq** — Avajiq
+- `04_sistemas_e_mescelanea.csv:3889` **b_chaldiran** — Chaldiran
+- `04_sistemas_e_mescelanea.csv:3890` **b_charekelisa** — Chare Kelisa
+- `04_sistemas_e_mescelanea.csv:3891` **b_mahabad** — Mahabad
+- `04_sistemas_e_mescelanea.csv:3892` **b_salmas** — Salmas
+- `04_sistemas_e_mescelanea.csv:3893` **c_gilan_adj** — Gilanian
+- `04_sistemas_e_mescelanea.csv:3894` **b_gilan** — Gilan
+- `04_sistemas_e_mescelanea.csv:3895` **b_rasht** — Rasht
+- `04_sistemas_e_mescelanea.csv:3896` **b_talysh** — Talysh
+- `04_sistemas_e_mescelanea.csv:3897` **b_astara** — Astara
+- `04_sistemas_e_mescelanea.csv:3898` **b_rudkhan** — Rudkhan
+- `04_sistemas_e_mescelanea.csv:3899` **b_lahijan** — Lahijan
+- `04_sistemas_e_mescelanea.csv:3900` **b_masouleh** — Masouleh
+- `04_sistemas_e_mescelanea.csv:3901` **b_rudbar** — Rudbar
+- `04_sistemas_e_mescelanea.csv:3902` **c_tabriz_adj** — Tabrizian
+- `04_sistemas_e_mescelanea.csv:3903` **b_babak** — Babak
+- `04_sistemas_e_mescelanea.csv:3904` **b_tabriz** — Tabriz
+- `04_sistemas_e_mescelanea.csv:3905` **b_maragheh** — Maragheh
+- `04_sistemas_e_mescelanea.csv:3906` **b_ahar** — Ahar
+- `04_sistemas_e_mescelanea.csv:3907` **b_zahhak** — Zahhak
+- `04_sistemas_e_mescelanea.csv:3908` **b_sarab** — Sarab
+- `04_sistemas_e_mescelanea.csv:3909` **b_shabestar** — Shabestar
+- `04_sistemas_e_mescelanea.csv:3910` **b_miyaneh** — Miyaneh
+- `04_sistemas_e_mescelanea.csv:3911` **k_armenia** — Armenia
+- `04_sistemas_e_mescelanea.csv:3912` **k_armenia_adj** — Armenian
+- `04_sistemas_e_mescelanea.csv:3913` **d_azerbaijan** — Azerbaijan
+- `04_sistemas_e_mescelanea.csv:3914` **d_azerbaijan_adj** — Azerbaijani
+- `04_sistemas_e_mescelanea.csv:3915` **c_shirvan_adj** — Shirvanian
+- `04_sistemas_e_mescelanea.csv:3916` **b_baku** — Baku
+- `04_sistemas_e_mescelanea.csv:3917` **b_lankaran** — Lankaran
+- `04_sistemas_e_mescelanea.csv:3918` **b_absheron** — Absheron
+- `04_sistemas_e_mescelanea.csv:3919` **b_shirvan** — Shirvan
+- `04_sistemas_e_mescelanea.csv:3920` **b_shakhriyar** — Shakhriyar
+- `04_sistemas_e_mescelanea.csv:3921` **b_salyan** — Salyan
+- `04_sistemas_e_mescelanea.csv:3922` **b_khizirzinda** — Khizirzinda
+- `04_sistemas_e_mescelanea.csv:3923` **b_altiagay** — Altigay
+- `04_sistemas_e_mescelanea.csv:3924` **c_azerbaijan_adj** — Azerbaijani
+- `04_sistemas_e_mescelanea.csv:3925` **b_urmiah** — Urmiah
+- `04_sistemas_e_mescelanea.csv:3926` **b_kapalak** — Kapalak
+- `04_sistemas_e_mescelanea.csv:3927` **b_takhtesuleiman** — Takht-e Suleiman
+- `04_sistemas_e_mescelanea.csv:3928` **b_bastam** — Bastam
+- `04_sistemas_e_mescelanea.csv:3929` **b_maku** — Maku
+- `04_sistemas_e_mescelanea.csv:3930` **b_kalaberd** — Kalaberd
+- `04_sistemas_e_mescelanea.csv:3931` **b_chaldoran** — Chaldoran
+- `04_sistemas_e_mescelanea.csv:3932` **b_deglane** — Deglane
+- `04_sistemas_e_mescelanea.csv:3933` **c_suenik_adj** — Suenikian
+- `04_sistemas_e_mescelanea.csv:3934` **b_ghapan** — Ghapan
+- `04_sistemas_e_mescelanea.csv:3935` **b_areni** — Areni
+- `04_sistemas_e_mescelanea.csv:3936` **b_noravank** — Noravank
+- `04_sistemas_e_mescelanea.csv:3937` **b_vorotnavank** — Vorotnavank
+- `04_sistemas_e_mescelanea.csv:3938` **b_tatev** — Tatev
+- `04_sistemas_e_mescelanea.csv:3939` **b_prochabert** — Prochabert
+- `04_sistemas_e_mescelanea.csv:3940` **b_gandzassar** — Gandzassar
+- `04_sistemas_e_mescelanea.csv:3941` **b_goris** — Goris
+- `04_sistemas_e_mescelanea.csv:3942` **c_shemakha_adj** — Shemakhan
+- `04_sistemas_e_mescelanea.csv:3943` **b_ahemakha** — Shemakha
+- `04_sistemas_e_mescelanea.csv:3944` **b_quba** — Quba
+- `04_sistemas_e_mescelanea.csv:3945` **b_shikhlar** — Shikhlar
+- `04_sistemas_e_mescelanea.csv:3946` **b_khachmaz** — Khachmaz
+- `04_sistemas_e_mescelanea.csv:3947` **b_chiraggala** — Chirag-Gala
+- `04_sistemas_e_mescelanea.csv:3948` **b_anig** — Anig
+- `04_sistemas_e_mescelanea.csv:3949` **b_maraza** — Maraza
+- `04_sistemas_e_mescelanea.csv:3950` **b_khil** — Khil
+- `04_sistemas_e_mescelanea.csv:3951` **d_armenia** — Armenia
+- `04_sistemas_e_mescelanea.csv:3952` **d_armenia_adj** — Armenian
+- `04_sistemas_e_mescelanea.csv:3953` **c_vaspurakan_adj** — Vaspurakani
+- `04_sistemas_e_mescelanea.csv:3954` **b_haykaberd** — Haykaberd
+- `04_sistemas_e_mescelanea.csv:3955` **b_van** — Van
+- `04_sistemas_e_mescelanea.csv:3956` **b_surbkhach** — Surb Khach
+- `04_sistemas_e_mescelanea.csv:3957` **b_vostan** — Vostan
+- `04_sistemas_e_mescelanea.csv:3958` **b_varagavank** — Varagavank
+- `04_sistemas_e_mescelanea.csv:3959` **b_aghtamar** — Agh'tamar
+- `04_sistemas_e_mescelanea.csv:3960` **b_bakear** — Bakear
+- `04_sistemas_e_mescelanea.csv:3961` **b_hadamakert** — Hadamakert
+- `04_sistemas_e_mescelanea.csv:3962` **c_dwin_adj** — Dwinian
+- `04_sistemas_e_mescelanea.csv:3963` **b_lori** — Lori
+- `04_sistemas_e_mescelanea.csv:3964` **b_dvin** — Dvin
+- `04_sistemas_e_mescelanea.csv:3965` **b_etchmiadzin** — Erchmiadzin
+- `04_sistemas_e_mescelanea.csv:3966` **b_erebuni** — Erebuni
+- `04_sistemas_e_mescelanea.csv:3967` **b_alaverdi** — Alaverdi
+- `04_sistemas_e_mescelanea.csv:3968` **b_khorvirap** — KhorVirap
+- `04_sistemas_e_mescelanea.csv:3969` **b_matsnaberd** — Matsnaberd
+- `04_sistemas_e_mescelanea.csv:3970` **b_sanahin** — Sanahin
+- `04_sistemas_e_mescelanea.csv:3971` **c_ani_adj** — Anian
+- `04_sistemas_e_mescelanea.csv:3972` **b_midjnaberd** — Midjnaberd
+- `04_sistemas_e_mescelanea.csv:3973` **b_ani** — Ani
+- `04_sistemas_e_mescelanea.csv:3974` **b_surpasdvadzadzin** — Surp Asdvadzadzin
+- `04_sistemas_e_mescelanea.csv:3975` **b_karutsberd** — Karuts Berd
+- `04_sistemas_e_mescelanea.csv:3976` **b_karuts** — Karuts
+- `04_sistemas_e_mescelanea.csv:3977` **b_artashat** — Arashat
+- `04_sistemas_e_mescelanea.csv:3978` **b_oshakan** — Oshakan
+- `04_sistemas_e_mescelanea.csv:3979` **b_zvartnots** — Zvartnots
+- `04_sistemas_e_mescelanea.csv:3980` **d_mesopotamia** — Mesopotamia
+- `04_sistemas_e_mescelanea.csv:3981` **d_mesopotamia_adj** — Mesopotamian
+- `04_sistemas_e_mescelanea.csv:3982` **c_karin_adj** — Karinian
+- `04_sistemas_e_mescelanea.csv:3983` **b_daroynk** — Daroynk
+- `04_sistemas_e_mescelanea.csv:3984` **b_karin** — Karin
+- `04_sistemas_e_mescelanea.csv:3985` **b_owshank** — Owshank
+- `04_sistemas_e_mescelanea.csv:3986` **b_mardin** — Mardin
+- `04_sistemas_e_mescelanea.csv:3987` **b_baghesh** — Baghesh
+- `04_sistemas_e_mescelanea.csv:3988` **b_pasen** — Pasen
+- `04_sistemas_e_mescelanea.csv:3989` **b_tercan** — Tercan
+- `04_sistemas_e_mescelanea.csv:3990` **b_kirklarkilisesi** — Kirklar Kilisesi
+- `04_sistemas_e_mescelanea.csv:3991` **b_tzimisca** — Tzimisca
+- `04_sistemas_e_mescelanea.csv:3992` **b_martyropolis** — Martyrpolis
+- `04_sistemas_e_mescelanea.csv:3993` **b_mayafaraqin** — Mayafaraqin
+- `04_sistemas_e_mescelanea.csv:3994` **b_jermuk** — Jermuk
+- `04_sistemas_e_mescelanea.csv:3995` **b_arghana** — Arghana
+- `04_sistemas_e_mescelanea.csv:3996` **b_hani** — Hani
+- `04_sistemas_e_mescelanea.csv:3997` **b_lice** — Lice
+- `04_sistemas_e_mescelanea.csv:3998` **b_tigranakert** — Tigranakert
+- `04_sistemas_e_mescelanea.csv:3999` **c_taron_adj** — Taronian
+- `04_sistemas_e_mescelanea.csv:4000` **b_manzikert** — Manzikert
+- `04_sistemas_e_mescelanea.csv:4001` **b_mush** — Mush
+- `04_sistemas_e_mescelanea.csv:4002` **b_glak** — Glak
+- `04_sistemas_e_mescelanea.csv:4003` **b_ararati** — Ararati
+- `04_sistemas_e_mescelanea.csv:4004` **b_artchesh** — Archesh
+- `04_sistemas_e_mescelanea.csv:4005` **b_arakelots** — Arakelots
+- `04_sistemas_e_mescelanea.csv:4006` **b_akhlat** — Akhlat
+- `04_sistemas_e_mescelanea.csv:4007` **b_sason** — Sason
+- `04_sistemas_e_mescelanea.csv:4008` **c_amida_adj** — Amidan
+- `04_sistemas_e_mescelanea.csv:4009` **b_kiaburc** — Kia Burc
+- `04_sistemas_e_mescelanea.csv:4010` **b_amida** — Amida
+- `04_sistemas_e_mescelanea.csv:4011` **b_ulucamii** — Ulu Camii
+- `04_sistemas_e_mescelanea.csv:4012` **b_suraamede** — Sura Amede
+- `04_sistemas_e_mescelanea.csv:4013` **b_mayyafarikin** — Mayyafarikin
+- `04_sistemas_e_mescelanea.csv:4014` **b_hazretisuleymancamii** — Hazreti Suleyman Cami
+- `04_sistemas_e_mescelanea.csv:4015` **b_egil** — Egil
+- `04_sistemas_e_mescelanea.csv:4016` **b_idtodyolataloho** — Idto d-Yolat Aloh
+- `04_sistemas_e_mescelanea.csv:4017` **c_nisibin_adj** — Nisibinian
+- `04_sistemas_e_mescelanea.csv:4018` **b_nusaybin** — Nusaybin
+- `04_sistemas_e_mescelanea.csv:4019` **b_savur** — Savur
+- `04_sistemas_e_mescelanea.csv:4020` **b_dairodmorhannanyo** — Dairo d-Mor Hannanyo
+- `04_sistemas_e_mescelanea.csv:4021` **b_kerburan** — Kerburan
+- `04_sistemas_e_mescelanea.csv:4022` **b_cizre** — Cizre
+- `04_sistemas_e_mescelanea.csv:4023` **b_sittiradviyyemadrasa** — Sitti Radviyye Madrasa
+- `04_sistemas_e_mescelanea.csv:4024` **b_dayrodmorgabriel** — Dayro d-Mor Gabriel
+- `04_sistemas_e_mescelanea.csv:4025` **b_yaqobnsibnaya** — Yaqob Nsibnaya
+- `04_sistemas_e_mescelanea.csv:4026` **d_edessa** — Edessa
+- `04_sistemas_e_mescelanea.csv:4027` **d_edessa_adj** — Edessan
+- `04_sistemas_e_mescelanea.csv:4028` **c_edessa_adj** — Edessan
+- `04_sistemas_e_mescelanea.csv:4029` **b_edessa** — Edessa
+- `04_sistemas_e_mescelanea.csv:4030` **b_sruk** — Sruk
+- `04_sistemas_e_mescelanea.csv:4031` **b_bile** — Bile
+- `04_sistemas_e_mescelanea.csv:4032` **b_tulupe** — Tulupe
+- `04_sistemas_e_mescelanea.csv:4033` **b_kaisun** — Kaisun
+- `04_sistemas_e_mescelanea.csv:4034` **b_samsat** — Samsat
+- `04_sistemas_e_mescelanea.csv:4035` **b_harran** — Harran
+- `04_sistemas_e_mescelanea.csv:4036` **b_edesurfa** — Urfa
+- `04_sistemas_e_mescelanea.csv:4037` **c_tell_bashir_adj** — Tell Bashirian
+- `04_sistemas_e_mescelanea.csv:4038` **b_turbessel** — Turbessel
+- `04_sistemas_e_mescelanea.csv:4039` **b_buzaa** — Buza'a
+- `04_sistemas_e_mescelanea.csv:4040` **b_manbij** — Manbij
+- `04_sistemas_e_mescelanea.csv:4041` **b_nizip** — Nizip
+- `04_sistemas_e_mescelanea.csv:4042` **b_zeugma** — Zeugma
+- `04_sistemas_e_mescelanea.csv:4043` **b_makedonopolis** — Makedonopolis
+- `04_sistemas_e_mescelanea.csv:4044` **b_birtha** — Birtha
+- `04_sistemas_e_mescelanea.csv:4045` **b_jarabulus** — Jarabulus
+- `04_sistemas_e_mescelanea.csv:4046` **c_aintab_adj** — Aintabian
+- `04_sistemas_e_mescelanea.csv:4047` **b_aintab** — Aintab
+- `04_sistemas_e_mescelanea.csv:4048` **b_marash** — Marash
+- `04_sistemas_e_mescelanea.csv:4049` **b_kyrrhos** — Kyrrhos
+- `04_sistemas_e_mescelanea.csv:4050` **b_ravendan** — Ravendan
+- `04_sistemas_e_mescelanea.csv:4051` **b_duluk** — Duluk
+- `04_sistemas_e_mescelanea.csv:4052` **b_hromgla** — Hromgla
+- `04_sistemas_e_mescelanea.csv:4053` **b_raban** — Raban
+- `04_sistemas_e_mescelanea.csv:4054` **b_amanus** — Amanus
+- `04_sistemas_e_mescelanea.csv:4055` **d_coloneia** — Coloneia
+- `04_sistemas_e_mescelanea.csv:4056` **d_coloneia_adj** — Coloneian
+- `04_sistemas_e_mescelanea.csv:4057` **c_koloneia_adj** — Coloneian
+- `04_sistemas_e_mescelanea.csv:4058` **b_koloneia** — Koloneia
+- `04_sistemas_e_mescelanea.csv:4059` **b_anatolnikopolis** — Nikopolis
+- `04_sistemas_e_mescelanea.csv:4060` **b_tephrice** — Tephrice
+- `04_sistemas_e_mescelanea.csv:4061` **b_mazaka** — Mazaka
+- `04_sistemas_e_mescelanea.csv:4062` **b_celtzene** — Celtzene
+- `04_sistemas_e_mescelanea.csv:4063` **b_akn** — Akn
+- `04_sistemas_e_mescelanea.csv:4064` **b_gerjanis** — Gerjanis
+- `04_sistemas_e_mescelanea.csv:4065` **c_melitene_adj** — Melitenian
+- `04_sistemas_e_mescelanea.csv:4066` **b_melitene** — Melitene
+- `04_sistemas_e_mescelanea.csv:4067` **b_arca** — Arca
+- `04_sistemas_e_mescelanea.csv:4068` **b_samosata** — Samosata
+- `04_sistemas_e_mescelanea.csv:4069` **b_corduene** — Corduene
+- `04_sistemas_e_mescelanea.csv:4070` **b_seneqerim** — Senegerim
+- `04_sistemas_e_mescelanea.csv:4071` **b_arguvan** — Arguvan
+- `04_sistemas_e_mescelanea.csv:4072` **b_kigi** — Kigi
+- `04_sistemas_e_mescelanea.csv:4073` **b_yedisu** — Yedisu
+- `04_sistemas_e_mescelanea.csv:4074` **d_armenia_minor** — Cilicia
+- `04_sistemas_e_mescelanea.csv:4075` **c_lykandos_adj** — Lykandosian
+- `04_sistemas_e_mescelanea.csv:4076` **b_lykandos** — Lykandos
+- `04_sistemas_e_mescelanea.csv:4077` **b_tzamandos** — Tzamandos
+- `04_sistemas_e_mescelanea.csv:4078` **b_comanagene** — Comanagene
+- `04_sistemas_e_mescelanea.csv:4079` **b_symposion** — Symposion
+- `04_sistemas_e_mescelanea.csv:4080` **b_papurius** — Papurius
+- `04_sistemas_e_mescelanea.csv:4081` **b_cocussus** — Cocussus
+- `04_sistemas_e_mescelanea.csv:4082` **b_germanikeia** — Germanikeia
+- `04_sistemas_e_mescelanea.csv:4083` **b_arabissus** — Arabissus
+- `04_sistemas_e_mescelanea.csv:4084` **c_tarsos_adj** — Tarsosian
+- `04_sistemas_e_mescelanea.csv:4085` **b_tarsos** — Tarsos
+- `04_sistemas_e_mescelanea.csv:4086` **b_lamas** — Lamas
+- `04_sistemas_e_mescelanea.csv:4087` **b_castabala** — Castabala
+- `04_sistemas_e_mescelanea.csv:4088` **b_lampron** — Lampron
+- `04_sistemas_e_mescelanea.csv:4089` **b_zephyrium** — Zephyrium
+- `04_sistemas_e_mescelanea.csv:4090` **b_pendosis** — Pendosis
+- `04_sistemas_e_mescelanea.csv:4091` **b_korikos** — Korikos
+- `04_sistemas_e_mescelanea.csv:4092` **b_bardzerben** — Bardzerben
+- `04_sistemas_e_mescelanea.csv:4093` **c_adana_adj** — Adanan
+- `04_sistemas_e_mescelanea.csv:4094` **b_adana** — Adana
+- `04_sistemas_e_mescelanea.csv:4095` **b_sis** — Sis
+- `04_sistemas_e_mescelanea.csv:4096` **b_anazarba** — Anazarba
+- `04_sistemas_e_mescelanea.csv:4097` **b_mamistra** — Mamistra
+- `04_sistemas_e_mescelanea.csv:4098` **b_lajazzo** — Lajazzo
+- `04_sistemas_e_mescelanea.csv:4099` **b_trazak** — Trazak
+- `04_sistemas_e_mescelanea.csv:4100` **b_vahka** — Vahka
+- `04_sistemas_e_mescelanea.csv:4101` **b_mopsuestia** — Mopsuestia
+- `04_sistemas_e_mescelanea.csv:4102` **c_teluch_adj** — Teluchian
+- `04_sistemas_e_mescelanea.csv:4103` **b_teluch** — Teluch
+- `04_sistemas_e_mescelanea.csv:4104` **b_germanias** — Germanias
+- `04_sistemas_e_mescelanea.csv:4105` **b_perre** — Perre
+- `04_sistemas_e_mescelanea.csv:4106` **b_komanal** — Komanal
+- `04_sistemas_e_mescelanea.csv:4107` **b_kapan** — Kapan
+- `04_sistemas_e_mescelanea.csv:4108` **b_tavplur** — Tavplur
+- `04_sistemas_e_mescelanea.csv:4109` **b_koksen** — Koksen
+- `04_sistemas_e_mescelanea.csv:4110` **b_hajin** — Hajin
+- `04_sistemas_e_mescelanea.csv:4111` **c_seleukeia_adj** — Seleukeian
+- `04_sistemas_e_mescelanea.csv:4112` **b_seleukeia** — Seleukeia
+- `04_sistemas_e_mescelanea.csv:4113` **b_germanak** — Germanak
+- `04_sistemas_e_mescelanea.csv:4114` **b_irenopolis** — Irenopolis
+- `04_sistemas_e_mescelanea.csv:4115` **b_corycus** — Corycus
+- `04_sistemas_e_mescelanea.csv:4116` **b_ninica** — Ninica
+- `04_sistemas_e_mescelanea.csv:4117` **b_selinus** — Selinus
+- `04_sistemas_e_mescelanea.csv:4118` **b_anemurium** — Anemurium
+- `04_sistemas_e_mescelanea.csv:4119` **b_dalisandus** — Dalisandus
+- `04_sistemas_e_mescelanea.csv:4120` **d_trebizond** — Trebizond
+- `04_sistemas_e_mescelanea.csv:4121` **d_trebizond_adj** — Trebizondian
+- `04_sistemas_e_mescelanea.csv:4122` **c_theodosiopolis_adj** — Theodosiopolite
+- `04_sistemas_e_mescelanea.csv:4123` **b_theodosiopolis** — Theodosiopolis
+- `04_sistemas_e_mescelanea.csv:4124` **b_argyropolis** — Argyropolis
+- `04_sistemas_e_mescelanea.csv:4125` **b_citharizum** — Citharizum
+- `04_sistemas_e_mescelanea.csv:4126` **b_satala** — Satala
+- `04_sistemas_e_mescelanea.csv:4127` **b_thera** — Thera
+- `04_sistemas_e_mescelanea.csv:4128` **b_oukhiti** — Oukhiti
+- `04_sistemas_e_mescelanea.csv:4129` **b_askale** — Askale
+- `04_sistemas_e_mescelanea.csv:4130` **b_tortum** — Tortum
+- `04_sistemas_e_mescelanea.csv:4131` **c_trapezous_adj** — Trapezousian
+- `04_sistemas_e_mescelanea.csv:4132` **b_trapezous** — Trapezous
+- `04_sistemas_e_mescelanea.csv:4133` **b_koralla** — Koralla
+- `04_sistemas_e_mescelanea.csv:4134` **b_rizaion** — Rizaion
+- `04_sistemas_e_mescelanea.csv:4135` **b_paiperta** — Paiperta
+- `04_sistemas_e_mescelanea.csv:4136` **b_rizini** — Rizini
+- `04_sistemas_e_mescelanea.csv:4137` **b_alucra** — Alucra
+- `04_sistemas_e_mescelanea.csv:4138` **b_kelkit** — Kelkit
+- `04_sistemas_e_mescelanea.csv:4139` **b_dereli** — Dereli
+- `04_sistemas_e_mescelanea.csv:4140` **c_chaldea_adj** — Chaldean
+- `04_sistemas_e_mescelanea.csv:4141` **b_kerasous** — Kerasous
+- `04_sistemas_e_mescelanea.csv:4142` **b_cotyora** — Cotyora
+- `04_sistemas_e_mescelanea.csv:4143` **b_camachus** — Camachus
+- `04_sistemas_e_mescelanea.csv:4144` **b_ibora** — Ibora
+- `04_sistemas_e_mescelanea.csv:4145` **b_podandos** — Podandos
+- `04_sistemas_e_mescelanea.csv:4146` **b_tilgarimo** — Tilgarimo
+- `04_sistemas_e_mescelanea.csv:4147` **b_sebastea** — Sebastea
+- `04_sistemas_e_mescelanea.csv:4148` **b_heracleopolis** — Heracleopolis
+- `04_sistemas_e_mescelanea.csv:4149` **k_georgia** — Georgia
+- `04_sistemas_e_mescelanea.csv:4150` **k_georgia_adj** — Georgian
+- `04_sistemas_e_mescelanea.csv:4151` **d_kartli** — Kartli
+- `04_sistemas_e_mescelanea.csv:4152` **d_kartli_adj** — Kartlian
+- `04_sistemas_e_mescelanea.csv:4153` **b_narikala** — Narikala
+- `04_sistemas_e_mescelanea.csv:4154` **b_tbilisi** — Tbilisi
+- `04_sistemas_e_mescelanea.csv:4155` **b_svetitskhoveli** — Svetitskhoveli
+- `04_sistemas_e_mescelanea.csv:4156` **b_djvari** — Djavri
+- `04_sistemas_e_mescelanea.csv:4157` **b_mtskheta** — Mtskheta
+- `04_sistemas_e_mescelanea.csv:4158` **b_sioni** — Sioni
+- `04_sistemas_e_mescelanea.csv:4159` **b_gori** — Gori
+- `04_sistemas_e_mescelanea.csv:4160` **b_bebristsikhe** — Bebris Tsikhe
+- `04_sistemas_e_mescelanea.csv:4161` **c_tao_adj** — Taoian
+- `04_sistemas_e_mescelanea.csv:4162` **b_panaskerti** — Panaskerti
+- `04_sistemas_e_mescelanea.csv:4163` **b_artanuji** — Artanuji
+- `04_sistemas_e_mescelanea.csv:4164` **b_khakhuli** — Khakhuli
+- `04_sistemas_e_mescelanea.csv:4165` **b_khertvisi** — Khertvisi
+- `04_sistemas_e_mescelanea.csv:4166` **b_akhaltsikhe** — Akhaltsikhe
+- `04_sistemas_e_mescelanea.csv:4167` **b_oshki** — Oshki
+- `04_sistemas_e_mescelanea.csv:4168` **b_vardzia** — Vardzia
+- `04_sistemas_e_mescelanea.csv:4169` **b_ughtik** — Ughtik
+- `04_sistemas_e_mescelanea.csv:4170` **c_guria_adj** — Gurian
+- `04_sistemas_e_mescelanea.csv:4171` **b_bukistsikhe** — Bukistsikhe
+- `04_sistemas_e_mescelanea.csv:4172` **b_batum** — Batum
+- `04_sistemas_e_mescelanea.csv:4173` **b_udabno** — Udabno
+- `04_sistemas_e_mescelanea.csv:4174` **b_gonio** — Gonio
+- `04_sistemas_e_mescelanea.csv:4175` **b_ozurgeti** — Ozurgeti
+- `04_sistemas_e_mescelanea.csv:4176` **b_skhalta** — Skhalta
+- `04_sistemas_e_mescelanea.csv:4177` **b_tsikhisdziri** — Tsikhusdziri
+- `04_sistemas_e_mescelanea.csv:4178` **b_khula** — Khula
+- `04_sistemas_e_mescelanea.csv:4179` **c_kakheti_adj** — Kakhetian
+- `04_sistemas_e_mescelanea.csv:4180` **b_zedazaden** — Zeda-Zaden
+- `04_sistemas_e_mescelanea.csv:4181` **b_telavi** — Telavi
+- `04_sistemas_e_mescelanea.csv:4182` **b_sighnaghi** — Sighnaghi
+- `04_sistemas_e_mescelanea.csv:4183` **b_dzveligalavani** — Dzveli Galavani
+- `04_sistemas_e_mescelanea.csv:4184` **b_bochorma** — Bochorma
+- `04_sistemas_e_mescelanea.csv:4185` **b_davidgareja** — David Gareja
+- `04_sistemas_e_mescelanea.csv:4186` **b_gremi** — Gremi
+- `04_sistemas_e_mescelanea.csv:4187` **b_bodbe** — Bodbe
+- `04_sistemas_e_mescelanea.csv:4188` **d_derbent** — Derbent
+- `04_sistemas_e_mescelanea.csv:4189` **d_derbent_adj** — Derbenti
+- `04_sistemas_e_mescelanea.csv:4190` **c_albania_adj** — Albanian
+- `04_sistemas_e_mescelanea.csv:4191` **b_chukhurkabala** — Chukhur Kabala
+- `04_sistemas_e_mescelanea.csv:4192` **b_ganja** — Ganja
+- `04_sistemas_e_mescelanea.csv:4193` **b_shaki** — Shaki
+- `04_sistemas_e_mescelanea.csv:4194` **b_darussoltan** — Dar-us Soltan
+- `04_sistemas_e_mescelanea.csv:4195` **b_barda** — Barda
+- `04_sistemas_e_mescelanea.csv:4196` **b_emli** — Emli
+- `04_sistemas_e_mescelanea.csv:4197` **b_gelersengorersen** — Gelersen-Görersen
+- `04_sistemas_e_mescelanea.csv:4198` **b_kabala** — Kabala
+- `04_sistemas_e_mescelanea.csv:4199` **c_derbent_adj** — Derbentian
+- `04_sistemas_e_mescelanea.csv:4200` **b_narinkala** — Narin-Kala
+- `04_sistemas_e_mescelanea.csv:4201` **b_derbent** — Derbent
+- `04_sistemas_e_mescelanea.csv:4202` **b_juma** — Juma
+- `04_sistemas_e_mescelanea.csv:4203` **b_chikkulkan** — Chikkul-Kan
+- `04_sistemas_e_mescelanea.csv:4204` **b_kuli** — Kuli
+- `04_sistemas_e_mescelanea.csv:4205` **b_tayus** — Tayus
+- `04_sistemas_e_mescelanea.csv:4206` **b_humraj** — Humraj
+- `04_sistemas_e_mescelanea.csv:4207` **b_datuna** — Datuna
+- `04_sistemas_e_mescelanea.csv:4208` **c_semender_adj** — Semenderian
+- `04_sistemas_e_mescelanea.csv:4209` **b_kumukh** — Kumukh
+- `04_sistemas_e_mescelanea.csv:4210` **b_semender** — Semender
+- `04_sistemas_e_mescelanea.csv:4211` **b_khattibaku** — Khatti-Baku
+- `04_sistemas_e_mescelanea.csv:4212` **b_khannalkala** — Khannal-Kala
+- `04_sistemas_e_mescelanea.csv:4213` **b_balanjar** — Balanjar
+- `04_sistemas_e_mescelanea.csv:4214` **b_urtseki** — Urtseki
+- `04_sistemas_e_mescelanea.csv:4215` **b_burgaikala** — Burgai-Kala 
+- `04_sistemas_e_mescelanea.csv:4216` **b_tarki** — Tarki
+- `04_sistemas_e_mescelanea.csv:4217` **d_abkhazia** — Abkhazia
+- `04_sistemas_e_mescelanea.csv:4218` **d_abkhazia_adj** — Abkhazian
+- `04_sistemas_e_mescelanea.csv:4219` **c_imeretia_adj** — Imeretian
+- `04_sistemas_e_mescelanea.csv:4220` **b_geguti** — Geguti
+- `04_sistemas_e_mescelanea.csv:4221` **b_kutaisi** — Kutaisi
+- `04_sistemas_e_mescelanea.csv:4222` **b_bagrati** — Bagrati
+- `04_sistemas_e_mescelanea.csv:4223` **b_tsikhegoji** — Tsikhegoji
+- `04_sistemas_e_mescelanea.csv:4224` **b_khoni** — Khoni
+- `04_sistemas_e_mescelanea.csv:4225` **b_ghelati** — Ghelati
+- `04_sistemas_e_mescelanea.csv:4226` **b_lentekhi** — Lentekhi
+- `04_sistemas_e_mescelanea.csv:4227` **b_motsameta** — Motsameta
+- `04_sistemas_e_mescelanea.csv:4228` **c_kasogs_adj** — Kasog
+- `04_sistemas_e_mescelanea.csv:4229` **b_myequape** — Myequape
+- `04_sistemas_e_mescelanea.csv:4230` **b_samiran** — Samiran
+- `04_sistemas_e_mescelanea.csv:4231` **b_zikh** — Zikh
+- `04_sistemas_e_mescelanea.csv:4232` **b_bakhtarakhtar** — Bakhtar Akhtar
+- `04_sistemas_e_mescelanea.csv:4233` **b_koshkhab** — Kosh-Khab'
+- `04_sistemas_e_mescelanea.csv:4234` **b_ustdzeghuta** — Ust'-Dzheguta
+- `04_sistemas_e_mescelanea.csv:4235` **b_sarytyuz** — Sary-Tyuz
+- `04_sistemas_e_mescelanea.csv:4236` **b_eltarkan** — El'tarkan
+- `04_sistemas_e_mescelanea.csv:4237` **c_abkhazia_adj** — Abkhazian
+- `04_sistemas_e_mescelanea.csv:4238` **b_abaatha** — Abaatha
+- `04_sistemas_e_mescelanea.csv:4239` **b_tskhoumi** — Tskhoumi
+- `04_sistemas_e_mescelanea.csv:4240` **b_pitsunda** — Pitsunda
+- `04_sistemas_e_mescelanea.csv:4241` **b_anakopia** — Anakopia
+- `04_sistemas_e_mescelanea.csv:4242` **b_gagra** — Gagra
+- `04_sistemas_e_mescelanea.csv:4243` **b_egrisi** — Egrisi
+- `04_sistemas_e_mescelanea.csv:4244` **b_bzyb** — Bzyb
+- `04_sistemas_e_mescelanea.csv:4245` **b_zugdidi** — Zugdidi
+- `04_sistemas_e_mescelanea.csv:4246` **k_bulgaria** — Bulgaria
+- `04_sistemas_e_mescelanea.csv:4247` **k_bulgaria_adj** — Bulgarian
+- `04_sistemas_e_mescelanea.csv:4248` **d_turnovo** — Moesia
+- `04_sistemas_e_mescelanea.csv:4249` **d_turnovo_adj** — Moesian
+- `04_sistemas_e_mescelanea.csv:4250` **c_tyrnovo_adj** — Tyrnovian
+- `04_sistemas_e_mescelanea.csv:4251` **b_tyrnovo** — Tyrnovo
+- `04_sistemas_e_mescelanea.csv:4252` **b_irinopolis** — Irinopolis
+- `04_sistemas_e_mescelanea.csv:4253` **b_kilifarevski** — Kilifarevski
+- `04_sistemas_e_mescelanea.csv:4254` **b_hisarya** — Hisarya
+- `04_sistemas_e_mescelanea.csv:4255` **b_opan** — Opan
+- `04_sistemas_e_mescelanea.csv:4256` **b_chirpan** — Chirpan
+- `04_sistemas_e_mescelanea.csv:4257` **b_maglizh** — Maglizh
+- `04_sistemas_e_mescelanea.csv:4258` **b_kazanlak** — Kazanlak
+- `04_sistemas_e_mescelanea.csv:4259` **c_serdica_adj** — Serdican
+- `04_sistemas_e_mescelanea.csv:4260` **b_serdica** — Serdica
+- `04_sistemas_e_mescelanea.csv:4261` **b_velbazhd** — Velbazhd
+- `04_sistemas_e_mescelanea.csv:4262` **b_rila** — Rila
+- `04_sistemas_e_mescelanea.csv:4263` **b_etropole** — Etropole
+- `04_sistemas_e_mescelanea.csv:4264` **b_pernik** — Pernik
+- `04_sistemas_e_mescelanea.csv:4265` **b_breznik** — Breznik
+- `04_sistemas_e_mescelanea.csv:4266` **b_pravets** — Pravets
+- `04_sistemas_e_mescelanea.csv:4267` **b_samundzhievo** — Samundzhievo
+- `04_sistemas_e_mescelanea.csv:4268` **c_nikopolis_adj** — Nikopolisian
+- `04_sistemas_e_mescelanea.csv:4269` **b_nikopolis** — Nikopolis
+- `04_sistemas_e_mescelanea.csv:4270` **b_pleven** — Pleven
+- `04_sistemas_e_mescelanea.csv:4271` **b_oescus** — Oescus
+- `04_sistemas_e_mescelanea.csv:4272` **b_belene** — Belene
+- `04_sistemas_e_mescelanea.csv:4273` **b_iskar** — Iskar
+- `04_sistemas_e_mescelanea.csv:4274` **b_pordim** — Pordim
+- `04_sistemas_e_mescelanea.csv:4275` **b_knezha** — Knezha
+- `04_sistemas_e_mescelanea.csv:4276` **b_dolnidabknik** — Dolni Dabnik
+- `04_sistemas_e_mescelanea.csv:4277` **c_dorostotum_adj** — Dorostotumian
+- `04_sistemas_e_mescelanea.csv:4278` **b_dorosturum** — Dorostotum
+- `04_sistemas_e_mescelanea.csv:4279` **b_rusi** — Rusi
+- `04_sistemas_e_mescelanea.csv:4280` **b_shumen** — Shumen
+- `04_sistemas_e_mescelanea.csv:4281` **b_borovo** — Borovo
+- `04_sistemas_e_mescelanea.csv:4282` **b_byaladve** — Byala Dve
+- `04_sistemas_e_mescelanea.csv:4283` **b_slivopole** — Slivo Pole
+- `04_sistemas_e_mescelanea.csv:4284` **b_tsenovo** — Tsenovo
+- `04_sistemas_e_mescelanea.csv:4285` **b_samuil** — Samuil
+- `04_sistemas_e_mescelanea.csv:4286` **d_karvuna** — Karvuna
+- `04_sistemas_e_mescelanea.csv:4287` **d_karvuna_adj** — Karvunian
+- `04_sistemas_e_mescelanea.csv:4288` **c_mesembria_adj** — Mesembrian
+- `04_sistemas_e_mescelanea.csv:4289` **b_mesembria** — Mesembria
+- `04_sistemas_e_mescelanea.csv:4290` **b_varna** — Varna
+- `04_sistemas_e_mescelanea.csv:4291` **b_anchilios** — Anchilios
+- `04_sistemas_e_mescelanea.csv:4292` **b_aetos** — Aetos
+- `04_sistemas_e_mescelanea.csv:4293` **b_sozopolis** — Sozopolis
+- `04_sistemas_e_mescelanea.csv:4294` **b_odessos** — Odessos
+- `04_sistemas_e_mescelanea.csv:4295` **b_bourgas** — Bourgas
+- `04_sistemas_e_mescelanea.csv:4296` **b_valchidol** — Valchidol
+- `04_sistemas_e_mescelanea.csv:4297` **c_karvuna_adj** — Karvunan
+- `04_sistemas_e_mescelanea.csv:4298` **b_karvuna** — Karvuna
+- `04_sistemas_e_mescelanea.csv:4299` **b_kaliakra** — Kaliakra
+- `04_sistemas_e_mescelanea.csv:4300` **b_silistria** — Silistria
+- `04_sistemas_e_mescelanea.csv:4301` **b_dobrich** — Balchik
+- `04_sistemas_e_mescelanea.csv:4302` **b_prezlav** — Prezlav
+- `04_sistemas_e_mescelanea.csv:4303` **b_venets** — Venets
+- `04_sistemas_e_mescelanea.csv:4304` **b_varbitsz** — Varbitsz
+- `04_sistemas_e_mescelanea.csv:4305` **b_smyadovo** — Smyadovo
+- `04_sistemas_e_mescelanea.csv:4306` **c_constantia_adj** — Constantian
+- `04_sistemas_e_mescelanea.csv:4307` **b_constantia** — Constantia
+- `04_sistemas_e_mescelanea.csv:4308` **b_carachioi** — Carachioi
+- `04_sistemas_e_mescelanea.csv:4309` **b_adamclisi** — Adamclisi
+- `04_sistemas_e_mescelanea.csv:4310` **b_mesgidia** — Mesgidia
+- `04_sistemas_e_mescelanea.csv:4311` **b_cobadin** — Cobadin
+- `04_sistemas_e_mescelanea.csv:4312` **b_cogealac** — Cogealac
+- `04_sistemas_e_mescelanea.csv:4313` **b_mangalia** — Mangalia
+- `04_sistemas_e_mescelanea.csv:4314` **b_topraisar** — Topraisar
+- `04_sistemas_e_mescelanea.csv:4315` **b_vicina** — Vicina
+- `04_sistemas_e_mescelanea.csv:4316` **b_aegyssus** — Aegyssus
+- `04_sistemas_e_mescelanea.csv:4317` **b_isaccea** — Isaccea
+- `04_sistemas_e_mescelanea.csv:4318` **b_macin** — Macin
+- `04_sistemas_e_mescelanea.csv:4319` **b_sulina** — Sulina
+- `04_sistemas_e_mescelanea.csv:4320` **b_tulcea** — Tulcea
+- `04_sistemas_e_mescelanea.csv:4321` **b_crisan** — Crisan
+- `04_sistemas_e_mescelanea.csv:4322` **k_serbia** — Serbia
+- `04_sistemas_e_mescelanea.csv:4323` **k_serbia_adj** — Serbian
+- `04_sistemas_e_mescelanea.csv:4324` **d_vidin** — Vidin
+- `04_sistemas_e_mescelanea.csv:4325` **d_vidin_adj** — Vidinian
+- `04_sistemas_e_mescelanea.csv:4326` **c_vidin_adj** — Vidinian
+- `04_sistemas_e_mescelanea.csv:4327` **b_vidin** — Vidin
+- `04_sistemas_e_mescelanea.csv:4328` **b_viseslav** — Viseslav
+- `04_sistemas_e_mescelanea.csv:4329` **b_kula** — Kula
+- `04_sistemas_e_mescelanea.csv:4330` **b_srvljig** — Srvljig
+- `04_sistemas_e_mescelanea.csv:4331` **b_pirot** — Pirot
+- `04_sistemas_e_mescelanea.csv:4332` **b_bolvan** — Bolvan
+- `04_sistemas_e_mescelanea.csv:4333` **b_kucevo** — Kucevo
+- `04_sistemas_e_mescelanea.csv:4334` **b_zajecar** — Zajecar
+- `04_sistemas_e_mescelanea.csv:4335` **c_naissus_adj** — Naissosian
+- `04_sistemas_e_mescelanea.csv:4336` **b_nish** — Nish
+- `04_sistemas_e_mescelanea.csv:4337` **b_kumanovo** — Kumanovo
+- `04_sistemas_e_mescelanea.csv:4338` **b_koprijan** — Koprijan
+- `04_sistemas_e_mescelanea.csv:4339` **b_brdo** — Brdo
+- `04_sistemas_e_mescelanea.csv:4340` **b_vranje** — Vranje
+- `04_sistemas_e_mescelanea.csv:4341` **b_lesnovo** — Lesnovo
+- `04_sistemas_e_mescelanea.csv:4342` **b_kambelevac** — Kambelevac
+- `04_sistemas_e_mescelanea.csv:4343` **b_knjazevac** — Knjazevac
+- `04_sistemas_e_mescelanea.csv:4344` **d_temes** — Temes
+- `04_sistemas_e_mescelanea.csv:4345` **d_temes_adj** — Temesite
+- `04_sistemas_e_mescelanea.csv:4346` **c_belgrade_adj** — Belgradian
+- `04_sistemas_e_mescelanea.csv:4347` **b_belgrade** — Belgrade
+- `04_sistemas_e_mescelanea.csv:4348` **b_zemun** — Zemlin
+- `04_sistemas_e_mescelanea.csv:4349` **b_smederevo** — Smederevo
+- `04_sistemas_e_mescelanea.csv:4350` **b_kragujevac** — Kragujevac
+- `04_sistemas_e_mescelanea.csv:4351` **b_rudnik** — Rudnik
+- `04_sistemas_e_mescelanea.csv:4352` **b_branicevo** — Branicevo
+- `04_sistemas_e_mescelanea.csv:4353` **b_pozarevac** — Pozarevac
+- `04_sistemas_e_mescelanea.csv:4354` **b_lipovic** — Lipovic
+- `04_sistemas_e_mescelanea.csv:4355` **c_temes_adj** — Temesian
+- `04_sistemas_e_mescelanea.csv:4356` **b_temesvar** — Temesvar
+- `04_sistemas_e_mescelanea.csv:4357` **b_lugos** — Lugos
+- `04_sistemas_e_mescelanea.csv:4358` **b_csak** — Csák
+- `04_sistemas_e_mescelanea.csv:4359` **b_buzias** — Buziás
+- `04_sistemas_e_mescelanea.csv:4360` **b_versecz** — Versecz
+- `04_sistemas_e_mescelanea.csv:4361` **b_detta** — Detta
+- `04_sistemas_e_mescelanea.csv:4362` **b_kevevara** — Kevevára
+- `04_sistemas_e_mescelanea.csv:4363` **b_karansebes** — Karánsebes
+- `04_sistemas_e_mescelanea.csv:4364` **c_bacs_adj** — Bacsian
+- `04_sistemas_e_mescelanea.csv:4365` **b_bacs** — Bács
+- `04_sistemas_e_mescelanea.csv:4366` **b_apatin** — Apatin
+- `04_sistemas_e_mescelanea.csv:4367` **b_szintarev** — Szintarev
+- `04_sistemas_e_mescelanea.csv:4368` **b_baja** — Baja
+- `04_sistemas_e_mescelanea.csv:4369` **b_zombor** — Zombor
+- `04_sistemas_e_mescelanea.csv:4370` **b_bacsalmas** — Bácsalmás
+- `04_sistemas_e_mescelanea.csv:4371` **b_pancsova** — Pancsova
+- `04_sistemas_e_mescelanea.csv:4372` **b_pardany** — Párdány
+- `04_sistemas_e_mescelanea.csv:4373` **d_rashka** — Rashka
+- `04_sistemas_e_mescelanea.csv:4374` **d_rashka_adj** — Rashkan
+- `04_sistemas_e_mescelanea.csv:4375` **c_rashka_adj** — Rashkan
+- `04_sistemas_e_mescelanea.csv:4376` **b_prizren** — Prizren
+- `04_sistemas_e_mescelanea.csv:4377` **b_decani** — Decani
+- `04_sistemas_e_mescelanea.csv:4378` **b_dioclea** — Dioclea
+- `04_sistemas_e_mescelanea.csv:4379` **b_svetispas** — Svetie Spas
+- `04_sistemas_e_mescelanea.csv:4380` **b_trepca** — Trepca
+- `04_sistemas_e_mescelanea.csv:4381` **b_zvecan** — Zvecan
+- `04_sistemas_e_mescelanea.csv:4382` **b_djakovica** — Djakovica
+- `04_sistemas_e_mescelanea.csv:4383` **b_polog** — Polog
+- `04_sistemas_e_mescelanea.csv:4385` **b_plav** — Plav
+- `04_sistemas_e_mescelanea.csv:4386` **b_pec** — Pec
+- `04_sistemas_e_mescelanea.csv:4387` **b_novipazar** — Trgovište
+- `04_sistemas_e_mescelanea.csv:4388` **b_stupovi** — Stupovi
+- `04_sistemas_e_mescelanea.csv:4389` **b_belacrkva** — Bela Crkva
+- `04_sistemas_e_mescelanea.csv:4390` **b_bradarevo** — Bradarevo
+- `04_sistemas_e_mescelanea.csv:4391` **b_moraca** — Moraca
+- `04_sistemas_e_mescelanea.csv:4392` **b_medun** — Medun
+- `04_sistemas_e_mescelanea.csv:4393` **d_dioclea** — Dioclea
+- `04_sistemas_e_mescelanea.csv:4394` **d_dioclea_adj** — Dioclean
+- `04_sistemas_e_mescelanea.csv:4395` **c_zeta_adj** — Zetan
+- `04_sistemas_e_mescelanea.csv:4396` **b_podgorica** — Podgorica
+- `04_sistemas_e_mescelanea.csv:4397` **b_bar** — Bar
+- `04_sistemas_e_mescelanea.csv:4399` **b_skadar** — Skadar
+- `04_sistemas_e_mescelanea.csv:4400` **b_ulcinj** — Ulcinj
+- `04_sistemas_e_mescelanea.csv:4401` **b_budva** — Budva
+- `04_sistemas_e_mescelanea.csv:4402` **b_danj** — Danj
+- `04_sistemas_e_mescelanea.csv:4403` **b_drivast** — Drivast
+- `04_sistemas_e_mescelanea.csv:4404` **c_ragusa_adj** — Ragusan
+- `04_sistemas_e_mescelanea.csv:4405` **b_ragusa** — Ragusa
+- `04_sistemas_e_mescelanea.csv:4406` **b_narona** — Narona
+- `04_sistemas_e_mescelanea.csv:4407` **b_cavtat** — Cavtat
+- `04_sistemas_e_mescelanea.csv:4408` **b_zaton** — Zaton
+- `04_sistemas_e_mescelanea.csv:4409` **b_slano** — Slano
+- `04_sistemas_e_mescelanea.csv:4410` **b_mljet** — Mljet
+- `04_sistemas_e_mescelanea.csv:4411` **b_kolocep** — Kolocep
+- `04_sistemas_e_mescelanea.csv:4412` **b_sipan** — Sipan
+- `04_sistemas_e_mescelanea.csv:4413` **k_croatia** — Croatia
+- `04_sistemas_e_mescelanea.csv:4414` **k_croatia_adj** — Croatian
+- `04_sistemas_e_mescelanea.csv:4415` **d_slavonia** — Slavonia
+- `04_sistemas_e_mescelanea.csv:4416` **d_slavonia_adj** — Slavonian
+- `04_sistemas_e_mescelanea.csv:4417` **c_krizevci_adj** — Krizevcian
+- `04_sistemas_e_mescelanea.csv:4418` **b_krizevci** — Krizevci
+- `04_sistemas_e_mescelanea.csv:4419` **b_koprivnica** — Koprivnica
+- `04_sistemas_e_mescelanea.csv:4420` **b_osijek** — Osijek
+- `04_sistemas_e_mescelanea.csv:4421` **b_vinkovci** — Vinkovci
+- `04_sistemas_e_mescelanea.csv:4422` **b_vukovar** — Vukovar
+- `04_sistemas_e_mescelanea.csv:4423` **b_durdevac** — Durdevac
+- `04_sistemas_e_mescelanea.csv:4424` **b_pozega** — Pozega
+- `04_sistemas_e_mescelanea.csv:4425` **b_virovitica** — Vitrovitica
+- `04_sistemas_e_mescelanea.csv:4426` **c_zagreb_adj** — Zagrebian
+- `04_sistemas_e_mescelanea.csv:4427` **b_zagreb** — Zagreb
+- `04_sistemas_e_mescelanea.csv:4428` **b_sisak** — Sisak
+- `04_sistemas_e_mescelanea.csv:4429` **b_karlovac** — Karlovac
+- `04_sistemas_e_mescelanea.csv:4430` **b_cetin** — Cetin
+- `04_sistemas_e_mescelanea.csv:4431` **b_zrin** — Zrin
+- `04_sistemas_e_mescelanea.csv:4432` **b_dreznik** — Dreznik
+- `04_sistemas_e_mescelanea.csv:4433` **b_stenicnjak** — Stenicnjak
+- `04_sistemas_e_mescelanea.csv:4434` **b_ozalj** — Ozalj
+- `04_sistemas_e_mescelanea.csv:4435` **c_varadzin_adj** — Varazdinian
+- `04_sistemas_e_mescelanea.csv:4436` **b_varazdin** — Varazdin
+- `04_sistemas_e_mescelanea.csv:4437` **b_cakovec** — Cakovec
+- `04_sistemas_e_mescelanea.csv:4438` **b_ludbreg** — Ludbreg
+- `04_sistemas_e_mescelanea.csv:4439` **b_lepoglava** — Lepoglava
+- `04_sistemas_e_mescelanea.csv:4440` **b_toplice** — Toplice
+- `04_sistemas_e_mescelanea.csv:4441` **b_krapina** — Krapina
+- `04_sistemas_e_mescelanea.csv:4442` **b_donjastubica** — Donja Stubica
+- `04_sistemas_e_mescelanea.csv:4443` **b_oroslavje** — Oroslavje
+- `04_sistemas_e_mescelanea.csv:4444` **d_bosnia** — Bosnia
+- `04_sistemas_e_mescelanea.csv:4445` **d_bosnia_adj** — Bosnian
+- `04_sistemas_e_mescelanea.csv:4447` **b_rama** — Rama
+- `04_sistemas_e_mescelanea.csv:4448` **b_samobor** — Samobor
+- `04_sistemas_e_mescelanea.csv:4449` **b_usice** — Usice
+- `04_sistemas_e_mescelanea.csv:4450` **b_borac** — Borac
+- `04_sistemas_e_mescelanea.csv:4451` **b_srebrenica** — Srebrenica
+- `04_sistemas_e_mescelanea.csv:4452` **b_srebrnik** — Srebrnik
+- `04_sistemas_e_mescelanea.csv:4453` **b_zenica** — Zenica
+- `04_sistemas_e_mescelanea.csv:4454` **b_zvornik** — Zvornik
+- `04_sistemas_e_mescelanea.csv:4456` **b_usora** — Usora
+- `04_sistemas_e_mescelanea.csv:4457` **b_banjaluka** — Banja Luka
+- `04_sistemas_e_mescelanea.csv:4458` **b_bihac** — Bihac
+- `04_sistemas_e_mescelanea.csv:4459` **b_jajce** — Jajce
+- `04_sistemas_e_mescelanea.csv:4460` **b_bocac** — Bocac
+- `04_sistemas_e_mescelanea.csv:4461` **b_kuljc** — Kuljc
+- `04_sistemas_e_mescelanea.csv:4462` **b_prijedor** — Prijedor
+- `04_sistemas_e_mescelanea.csv:4463` **b_blagaj** — Blagaj
+- `04_sistemas_e_mescelanea.csv:4464` **d_croatia** — Croatia
+- `04_sistemas_e_mescelanea.csv:4465` **d_croatia_adj** — Croatian
+- `04_sistemas_e_mescelanea.csv:4466` **c_zachlumia_adj** — Zachlumian
+- `04_sistemas_e_mescelanea.csv:4467` **b_mostar** — Mostar
+- `04_sistemas_e_mescelanea.csv:4468` **b_duvno** — Duvno
+- `04_sistemas_e_mescelanea.csv:4469` **b_livno** — Livno
+- `04_sistemas_e_mescelanea.csv:4470` **b_capljina** — Caplijna
+- `04_sistemas_e_mescelanea.csv:4471` **b_sirokibrijeg** — Siroki Brijeg
+- `04_sistemas_e_mescelanea.csv:4472` **b_ljubuski** — Ljubuski
+- `04_sistemas_e_mescelanea.csv:4473` **b_drvar** — Drvar
+- `04_sistemas_e_mescelanea.csv:4474` **b_neretva** — Neretva
+- `04_sistemas_e_mescelanea.csv:4475` **c_senj_adj** — Senjian
+- `04_sistemas_e_mescelanea.csv:4476` **b_senj** — Senj
+- `04_sistemas_e_mescelanea.csv:4477` **b_kaseg** — Kaseg
+- `04_sistemas_e_mescelanea.csv:4478` **b_brinje** — Brinje
+- `04_sistemas_e_mescelanea.csv:4479` **b_karlobag** — Karlobag
+- `04_sistemas_e_mescelanea.csv:4480` **b_perusic** — Perusic
+- `04_sistemas_e_mescelanea.csv:4481` **b_donjilapac** — Donji Lapac
+- `04_sistemas_e_mescelanea.csv:4482` **b_udbina** — Udbina
+- `04_sistemas_e_mescelanea.csv:4483` **b_otocac** — Otocac
+- `04_sistemas_e_mescelanea.csv:4484` **c_veglia_adj** — Veglian
+- `04_sistemas_e_mescelanea.csv:4485` **b_veglia** — Veglia
+- `04_sistemas_e_mescelanea.csv:4486` **b_krk** — Krk
+- `04_sistemas_e_mescelanea.csv:4487` **b_kraljevica** — Kraljevica
+- `04_sistemas_e_mescelanea.csv:4488` **b_frankopan** — Frankopan
+- `04_sistemas_e_mescelanea.csv:4489` **b_bakar** — Bakar
+- `04_sistemas_e_mescelanea.csv:4490` **b_crikvenica** — Crikvenica
+- `04_sistemas_e_mescelanea.csv:4491` **b_cres** — Cres
+- `04_sistemas_e_mescelanea.csv:4492` **b_vrbovsko** — Vrbovsko
+- `04_sistemas_e_mescelanea.csv:4495` **c_split_adj** — Splitian
+- `04_sistemas_e_mescelanea.csv:4496` **b_split** — Split
+- `04_sistemas_e_mescelanea.csv:4497` **b_hvar** — Hvar
+- `04_sistemas_e_mescelanea.csv:4498` **b_trogir** — Trogir
+- `04_sistemas_e_mescelanea.csv:4499` **b_solin** — Solin
+- `04_sistemas_e_mescelanea.csv:4500` **b_klis** — Klis
+- `04_sistemas_e_mescelanea.csv:4501` **b_makarska** — Makarska
+- `04_sistemas_e_mescelanea.csv:4502` **b_sinj** — Sinj
+- `04_sistemas_e_mescelanea.csv:4503` **b_imotski** — Imotski
+- `04_sistemas_e_mescelanea.csv:4504` **c_zadar_adj** — Zadarian
+- `04_sistemas_e_mescelanea.csv:4505` **b_zadar** — Zadar
+- `04_sistemas_e_mescelanea.csv:4506` **b_nin** — Nin
+- `04_sistemas_e_mescelanea.csv:4507` **b_knin** — Knin
+- `04_sistemas_e_mescelanea.csv:4508` **b_sibenik** — Sibenik
+- `04_sistemas_e_mescelanea.csv:4509` **b_novigrad** — Novigrad
+- `04_sistemas_e_mescelanea.csv:4510` **b_benkovac** — Benkovac
+- `04_sistemas_e_mescelanea.csv:4511` **b_obrovac** — Obrovac
+- `04_sistemas_e_mescelanea.csv:4512` **b_pag** — Pag
+- `04_sistemas_e_mescelanea.csv:4513` **k_hungary** — Hungary
+- `04_sistemas_e_mescelanea.csv:4514` **k_hungary_adj** — Hungarian
+- `04_sistemas_e_mescelanea.csv:4515` **d_pecs** — Pecs
+- `04_sistemas_e_mescelanea.csv:4516` **d_pecs_adj** — Pecsian
+- `04_sistemas_e_mescelanea.csv:4517` **c_pecs_adj** — Pecsian
+- `04_sistemas_e_mescelanea.csv:4518` **b_pecs** — Pécs
+- `04_sistemas_e_mescelanea.csv:4519` **b_kalocsa** — Kalocsa
+- `04_sistemas_e_mescelanea.csv:4520` **b_mohacs** — Mohács
+- `04_sistemas_e_mescelanea.csv:4521` **b_sasd** — Sásd
+- `04_sistemas_e_mescelanea.csv:4522` **b_pecsvarad** — Pécsvárad
+- `04_sistemas_e_mescelanea.csv:4523` **b_siklos** — Siklós
+- `04_sistemas_e_mescelanea.csv:4524` **b_szentlorinc** — Szentlörinc
+- `04_sistemas_e_mescelanea.csv:4525` **b_darda** — Darda
+- `04_sistemas_e_mescelanea.csv:4526` **c_szekezfehervar_adj** — Szekesfehervarian
+- `04_sistemas_e_mescelanea.csv:4527` **b_szekezfehervar** — Székezfehérvár
+- `04_sistemas_e_mescelanea.csv:4528` **b_csurgo** — Csurgó
+- `04_sistemas_e_mescelanea.csv:4529` **b_kaposvar** — Kaposvár
+- `04_sistemas_e_mescelanea.csv:4530` **b_szigetvar** — Szigetvár
+- `04_sistemas_e_mescelanea.csv:4531` **b_barcs** — Barcs
+- `04_sistemas_e_mescelanea.csv:4532` **b_marcali** — Marcali
+- `04_sistemas_e_mescelanea.csv:4533` **b_nagyatad** — Nagytád
+- `04_sistemas_e_mescelanea.csv:4534` **b_lengyeltoti** — Lengyeltóti
+- `04_sistemas_e_mescelanea.csv:4535` **c_vas_adj** — Vasian
+- `04_sistemas_e_mescelanea.csv:4536` **b_szombathely** — Szombathely
+- `04_sistemas_e_mescelanea.csv:4537` **b_szentgotthard** — Szentgotthárd
+- `04_sistemas_e_mescelanea.csv:4538` **b_vasvar** — Vasvár
+- `04_sistemas_e_mescelanea.csv:4539` **b_sarvar** — Sárvár
+- `04_sistemas_e_mescelanea.csv:4540` **b_celldomolk** — Celldömölk
+- `04_sistemas_e_mescelanea.csv:4541` **b_kormend** — Körmend
+- `04_sistemas_e_mescelanea.csv:4542` **b_koszeg** — Köszeg
+- `04_sistemas_e_mescelanea.csv:4543` **b_nemetujvar** — Németújvár
+- `04_sistemas_e_mescelanea.csv:4544` **c_fejer_adj** — Fejerian
+- `04_sistemas_e_mescelanea.csv:4545` **b_sarbogard** — Sárbogárd
+- `04_sistemas_e_mescelanea.csv:4546` **b_adony** — Adony
+- `04_sistemas_e_mescelanea.csv:4549` **b_szekszard** — Szekszárd
+- `04_sistemas_e_mescelanea.csv:4550` **b_dombovar** — Dombóvár
+- `04_sistemas_e_mescelanea.csv:4551` **b_tamasi** — Tamási
+- `04_sistemas_e_mescelanea.csv:4552` **b_bonyhad** — Bonyhád
+- `04_sistemas_e_mescelanea.csv:4553` **d_esztergom** — Esztergom
+- `04_sistemas_e_mescelanea.csv:4554` **d_esztergom_adj** — Esztergomite
+- `04_sistemas_e_mescelanea.csv:4555` **c_sopron_adj** — Sopronian
+- `04_sistemas_e_mescelanea.csv:4556` **b_sopron** — Sopron
+- `04_sistemas_e_mescelanea.csv:4557` **b_gyor** — Györ
+- `04_sistemas_e_mescelanea.csv:4558` **b_csorna** — Csorna
+- `04_sistemas_e_mescelanea.csv:4559` **b_borsmonostor** — Borsmonostor
+- `04_sistemas_e_mescelanea.csv:4560` **b_csepreg** — Csepreg
+- `04_sistemas_e_mescelanea.csv:4561` **b_kapuvar** — Kapuvár
+- `04_sistemas_e_mescelanea.csv:4562` **b_kismarton** — Kismarton
+- `04_sistemas_e_mescelanea.csv:4563` **b_nagymarton** — Nagymarton
+- `04_sistemas_e_mescelanea.csv:4564` **c_esztergom_adj** — Esztergomian
+- `04_sistemas_e_mescelanea.csv:4565` **b_esztergom** — Esztergom
+- `04_sistemas_e_mescelanea.csv:4566` **b_komarom** — Komárom
+- `04_sistemas_e_mescelanea.csv:4567` **b_kakath** — Kakath
+- `04_sistemas_e_mescelanea.csv:4568` **b_tatabanya** — Tatabánya
+- `04_sistemas_e_mescelanea.csv:4569` **b_nagyigmand** — Nagyigmánd
+- `04_sistemas_e_mescelanea.csv:4570` **b_nemesocsa** — Nemesócsa
+- `04_sistemas_e_mescelanea.csv:4571` **b_ogylla** — Ógyalla
+- `04_sistemas_e_mescelanea.csv:4572` **b_gyorszentmarton** — Gyorszentmárton
+- `04_sistemas_e_mescelanea.csv:4573` **c_pressburg_adj** — Pressburgian
+- `04_sistemas_e_mescelanea.csv:4574` **b_pressburg** — Pressburg
+- `04_sistemas_e_mescelanea.csv:4575` **b_nagyszombat** — Nagyszombat
+- `04_sistemas_e_mescelanea.csv:4576` **b_bazin** — Bazin
+- `04_sistemas_e_mescelanea.csv:4577` **b_modor** — Modor
+- `04_sistemas_e_mescelanea.csv:4578` **b_szentgyorgy** — Szentgyörgy
+- `04_sistemas_e_mescelanea.csv:4579` **b_dunaszerdahely** — Dunaszerdahely
+- `04_sistemas_e_mescelanea.csv:4580` **b_galanta** — Galánta
+- `04_sistemas_e_mescelanea.csv:4581` **b_somorja** — Somorja
+- `04_sistemas_e_mescelanea.csv:4582` **d_nyitra** — Nyitra
+- `04_sistemas_e_mescelanea.csv:4583` **d_nyitra_adj** — Nyitran
+- `04_sistemas_e_mescelanea.csv:4584` **c_nitra_adj** — Nyitran
+- `04_sistemas_e_mescelanea.csv:4585` **b_nyitra** — Nyitra
+- `04_sistemas_e_mescelanea.csv:4586` **b_nagytapolcsany** — Nagytapolcsány
+- `04_sistemas_e_mescelanea.csv:4587` **b_stbenedek** — St Benedek
+- `04_sistemas_e_mescelanea.csv:4588` **b_nagysurany** — Nagysurány
+- `04_sistemas_e_mescelanea.csv:4589` **b_galgoc** — Galgóc
+- `04_sistemas_e_mescelanea.csv:4590` **b_zabokreky** — Zabokreky
+- `04_sistemas_e_mescelanea.csv:4591` **b_postyen** — Pöstyén
+- `04_sistemas_e_mescelanea.csv:4592` **b_preuigan** — Preuigan
+- `04_sistemas_e_mescelanea.csv:4593` **c_trencin_adj** — Trencínian
+- `04_sistemas_e_mescelanea.csv:4594` **b_trencsen** — Trencsén
+- `04_sistemas_e_mescelanea.csv:4595` **b_zilina** — Zilina
+- `04_sistemas_e_mescelanea.csv:4596` **b_turoc** — Turóc
+- `04_sistemas_e_mescelanea.csv:4598` **b_illava** — Illava
+- `04_sistemas_e_mescelanea.csv:4599` **b_povazskabystrica** — Považská Bystrica
+- `04_sistemas_e_mescelanea.csv:4600` **b_congsberg** — Congsberg
+- `04_sistemas_e_mescelanea.csv:4601` **b_puho** — Puhó
+- `04_sistemas_e_mescelanea.csv:4602` **c_gemer_adj** — Gemerian
+- `04_sistemas_e_mescelanea.csv:4604` **b_losonc** — Losonc
+- `04_sistemas_e_mescelanea.csv:4605` **b_dobsina** — Dobsina
+- `04_sistemas_e_mescelanea.csv:4606` **b_rozsnyo** — Rozsnyó
+- `04_sistemas_e_mescelanea.csv:4607` **b_balassagyarmat** — Balassagyarmat
+- `04_sistemas_e_mescelanea.csv:4608` **b_jolsva** — Jolsva
+- `04_sistemas_e_mescelanea.csv:4609` **b_nagyroce** — Nagyröce
+- `04_sistemas_e_mescelanea.csv:4610` **b_nyustya** — Nyustya
+- `04_sistemas_e_mescelanea.csv:4611` **b_arvavara** — Árva Vára
+- `04_sistemas_e_mescelanea.csv:4612` **b_nameszto** — Námesztó
+- `04_sistemas_e_mescelanea.csv:4613` **b_liptovskymikulas** — Liptovský Mikuláš
+- `04_sistemas_e_mescelanea.csv:4614` **b_zolyom** — Zólyom
+- `04_sistemas_e_mescelanea.csv:4615` **b_trsztena** — Trsztena
+- `04_sistemas_e_mescelanea.csv:4616` **b_turdossin** — Turdossin
+- `04_sistemas_e_mescelanea.csv:4617` **b_nemetlipcse** — Németlipcse
+- `04_sistemas_e_mescelanea.csv:4618` **b_rozsahegy** — Rózsahegy
+- `04_sistemas_e_mescelanea.csv:4619` **d_ungvar** — Ungvar
+- `04_sistemas_e_mescelanea.csv:4620` **d_ungvar_adj** — Ungvaran
+- `04_sistemas_e_mescelanea.csv:4621` **b_saris** — Spis
+- `04_sistemas_e_mescelanea.csv:4622` **b_bartfa** — Bártfa
+- `04_sistemas_e_mescelanea.csv:4623` **b_kisszeben** — Kisszeben
+- `04_sistemas_e_mescelanea.csv:4624` **b_eperjes** — Eperjes
+- `04_sistemas_e_mescelanea.csv:4625` **b_scyuidnyk** — Scyuidnyk
+- `04_sistemas_e_mescelanea.csv:4626` **b_giralth** — Giralth
+- `04_sistemas_e_mescelanea.csv:4627` **b_hethars** — Héthárs
+- `04_sistemas_e_mescelanea.csv:4628` **b_lemesany** — Lemesany
+- `04_sistemas_e_mescelanea.csv:4629` **c_bereg_adj** — Beregian
+- `04_sistemas_e_mescelanea.csv:4630` **b_beregszasz** — Beregszász
+- `04_sistemas_e_mescelanea.csv:4631` **b_perecseny** — Perecseny
+- `04_sistemas_e_mescelanea.csv:4632` **b_munkacs** — Munkács
+- `04_sistemas_e_mescelanea.csv:4633` **b_ungvar** — Ungvár
+- `04_sistemas_e_mescelanea.csv:4634` **b_ilosva** — Ilosva
+- `04_sistemas_e_mescelanea.csv:4635` **b_szolyva** — Szolyva
+- `04_sistemas_e_mescelanea.csv:4636` **b_szobranc** — Szobránc
+- `04_sistemas_e_mescelanea.csv:4637` **b_kapos** — Kapos
+- `04_sistemas_e_mescelanea.csv:4638` **c_abauj_adj** — Abaujian
+- `04_sistemas_e_mescelanea.csv:4639` **b_abauj** — Abaúj
+- `04_sistemas_e_mescelanea.csv:4640` **b_satoraljaujhely** — Sátoraljaújhely
+- `04_sistemas_e_mescelanea.csv:4641` **b_kassa** — Kassa
+- `04_sistemas_e_mescelanea.csv:4642` **b_szikszo** — Szikszó
+- `04_sistemas_e_mescelanea.csv:4643` **b_turna** — Turna
+- `04_sistemas_e_mescelanea.csv:4644` **b_szepsi** — Szepsi
+- `04_sistemas_e_mescelanea.csv:4645` **b_sarospatak** — Sárospatak
+- `04_sistemas_e_mescelanea.csv:4646` **b_tokaj** — Tokaj
+- `04_sistemas_e_mescelanea.csv:4647` **c_marmaros_adj** — Marmarosian
+- `04_sistemas_e_mescelanea.csv:4648` **b_maramarossziget** — Máramarossziget
+- `04_sistemas_e_mescelanea.csv:4649` **b_nagybanya** — Nagybánya
+- `04_sistemas_e_mescelanea.csv:4650` **b_nagykaroly** — Nagykároly
+- `04_sistemas_e_mescelanea.csv:4651` **b_huszt** — Huszt
+- `04_sistemas_e_mescelanea.csv:4652` **b_aknasugatag** — Aknasugatag
+- `04_sistemas_e_mescelanea.csv:4653` **b_tecso** — Téscö
+- `04_sistemas_e_mescelanea.csv:4654` **b_raho** — Rahó
+- `04_sistemas_e_mescelanea.csv:4655` **b_felsoviso** — Felsövisó
+- `04_sistemas_e_mescelanea.csv:4656` **d_pest** — Pest
+- `04_sistemas_e_mescelanea.csv:4657` **d_pest_adj** — Pesti
+- `04_sistemas_e_mescelanea.csv:4658` **c_heves_adj** — Hevian
+- `04_sistemas_e_mescelanea.csv:4659` **b_heves** — Heves
+- `04_sistemas_e_mescelanea.csv:4660` **b_eger** — Eger
+- `04_sistemas_e_mescelanea.csv:4661` **b_gyongyos** — Gyöngyös
+- `04_sistemas_e_mescelanea.csv:4662` **b_miskolc** — Miskolc
+- `04_sistemas_e_mescelanea.csv:4663` **b_petervasara** — Pétervására
+- `04_sistemas_e_mescelanea.csv:4664` **b_hatvan** — Hatvan
+- `04_sistemas_e_mescelanea.csv:4665` **b_tiszafured** — Tiszafüred
+- `04_sistemas_e_mescelanea.csv:4666` **b_mezokovesd** — Mezökövesd
+- `04_sistemas_e_mescelanea.csv:4667` **c_pest_adj** — Pestian
+- `04_sistemas_e_mescelanea.csv:4668` **b_pest** — Pest
+- `04_sistemas_e_mescelanea.csv:4670` **b_kecskemet** — Kecskemét
+- `04_sistemas_e_mescelanea.csv:4671` **b_kiskunhalas** — Kiskunhalas
+- `04_sistemas_e_mescelanea.csv:4672` **b_szentendre** — Szentendre
+- `04_sistemas_e_mescelanea.csv:4673` **b_cegled** — Cegléd
+- `04_sistemas_e_mescelanea.csv:4674` **b_abrahamtelke** — Ábrahámtelke
+- `04_sistemas_e_mescelanea.csv:4675` **b_kiskoros** — Kiskörös
+- `04_sistemas_e_mescelanea.csv:4676` **c_csanad_adj** — Csanadian
+- `04_sistemas_e_mescelanea.csv:4677` **b_csanad** — Csanád
+- `04_sistemas_e_mescelanea.csv:4678` **b_szeged** — Szeged
+- `04_sistemas_e_mescelanea.csv:4679` **b_mako** — Makó
+- `04_sistemas_e_mescelanea.csv:4680` **b_battonya** — Battonya
+- `04_sistemas_e_mescelanea.csv:4681` **b_csongrad** — Csongrád
+- `04_sistemas_e_mescelanea.csv:4682` **b_mindszent** — Mindszent
+- `04_sistemas_e_mescelanea.csv:4683` **b_szentes** — Szenetes
+- `04_sistemas_e_mescelanea.csv:4684` **b_hodmezovasarhely** — Hódmezövásárhely
+- `04_sistemas_e_mescelanea.csv:4685` **d_transylvania** — Transylvania
+- `04_sistemas_e_mescelanea.csv:4686` **d_transylvania_adj** — Transylvanian
+- `04_sistemas_e_mescelanea.csv:4687` **c_szekelyfold_adj** — Szekelyfoldian
+- `04_sistemas_e_mescelanea.csv:4688` **b_csik** — Csik
+- `04_sistemas_e_mescelanea.csv:4689` **b_aranyos** — Aranyosszék
+- `04_sistemas_e_mescelanea.csv:4690` **b_haromszek** — Háromszék
+- `04_sistemas_e_mescelanea.csv:4691` **b_maros** — Maros
+- `04_sistemas_e_mescelanea.csv:4692` **b_kezdi** — Kézdi
+- `04_sistemas_e_mescelanea.csv:4693` **b_szekelyudvarhely** — Székelyudvarhely
+- `04_sistemas_e_mescelanea.csv:4694` **b_sepsiszentgyorgy** — Sepsiszentgyörgy
+- `04_sistemas_e_mescelanea.csv:4695` **b_marosvasarhely** — Marosvásárhely
+- `04_sistemas_e_mescelanea.csv:4696` **c_bihar_adj** — Biharian
+- `04_sistemas_e_mescelanea.csv:4697` **b_bihar** — Bihar
+- `04_sistemas_e_mescelanea.csv:4698` **b_nagyvarad** — Nagyvárad 
+- `04_sistemas_e_mescelanea.csv:4699` **b_debrecen** — Debrecen
+- `04_sistemas_e_mescelanea.csv:4700` **b_biharkeresztes** — Biharkeresztes
+- `04_sistemas_e_mescelanea.csv:4701` **b_nagybajom** — Nagybajom
+- `04_sistemas_e_mescelanea.csv:4702` **b_szalard** — Szalárd
+- `04_sistemas_e_mescelanea.csv:4703` **b_zolonta** — Zolonta
+- `04_sistemas_e_mescelanea.csv:4704` **b_elesd** — Élesd
+- `04_sistemas_e_mescelanea.csv:4705` **c_feher_adj** — Feherian
+- `04_sistemas_e_mescelanea.csv:4706` **b_feher** — Fehér
+- `04_sistemas_e_mescelanea.csv:4707` **b_arad** — Arad
+- `04_sistemas_e_mescelanea.csv:4708` **b_gyulafehervar** — Gyulafehérvár
+- `04_sistemas_e_mescelanea.csv:4709` **b_elek** — Elek
+- `04_sistemas_e_mescelanea.csv:4710` **b_abrudbanya** — Abrudbánya
+- `04_sistemas_e_mescelanea.csv:4711` **b_nagyenyed** — Nagyenyed
+- `04_sistemas_e_mescelanea.csv:4712` **b_vizakna** — Vizakna
+- `04_sistemas_e_mescelanea.csv:4713` **b_tovis** — Tövis
+- `04_sistemas_e_mescelanea.csv:4714` **k_italy** — Italy
+- `04_sistemas_e_mescelanea.csv:4715` **k_italy_adj** — Italian
+- `04_sistemas_e_mescelanea.csv:4716` **e_italy** — Italia
+- `04_sistemas_e_mescelanea.csv:4717` **e_italy_adj** — Italian
+- `04_sistemas_e_mescelanea.csv:4718` **d_carinthia** — Carinthia
+- `04_sistemas_e_mescelanea.csv:4719` **d_carinthia_adj** — Carinthian
+- `04_sistemas_e_mescelanea.csv:4720` **c_istria_adj** — Istrian
+- `04_sistemas_e_mescelanea.csv:4721` **b_mitterburg** — Mitterburg
+- `04_sistemas_e_mescelanea.csv:4722` **b_trieste** — Trieste
+- `04_sistemas_e_mescelanea.csv:4723` **b_fiume** — Fiume
+- `04_sistemas_e_mescelanea.csv:4724` **b_lovrana** — Lovrana
+- `04_sistemas_e_mescelanea.csv:4725` **b_wolauska** — Wolauska
+- `04_sistemas_e_mescelanea.csv:4726` **b_karstberg** — Karstberg
+- `04_sistemas_e_mescelanea.csv:4727` **b_duino** — Duino
+- `04_sistemas_e_mescelanea.csv:4728` **b_pula** — Pula
+- `04_sistemas_e_mescelanea.csv:4729` **b_gorz** — Görz
+- `04_sistemas_e_mescelanea.csv:4730` **b_krainburg** — Krainburg
+- `04_sistemas_e_mescelanea.csv:4731` **b_gurk** — Gurk
+- `04_sistemas_e_mescelanea.csv:4732` **b_stain** — Stain
+- `04_sistemas_e_mescelanea.csv:4733` **b_guetenegg** — Guetenegg
+- `04_sistemas_e_mescelanea.csv:4734` **b_auersperg** — Auersperg
+- `04_sistemas_e_mescelanea.csv:4735` **b_zerknitz** — Zerknitz
+- `04_sistemas_e_mescelanea.csv:4736` **b_stveit** — Sankt Veith
+- `04_sistemas_e_mescelanea.csv:4737` **b_villach** — Villach
+- `04_sistemas_e_mescelanea.csv:4738` **b_klagenfurt** — Klagenfurt
+- `04_sistemas_e_mescelanea.csv:4739` **b_ossiach** — Ossiach
+- `04_sistemas_e_mescelanea.csv:4740` **b_laibach** — Laibach
+- `04_sistemas_e_mescelanea.csv:4741` **b_treffen** — Treffen
+- `04_sistemas_e_mescelanea.csv:4742` **b_sann** — Sann
+- `04_sistemas_e_mescelanea.csv:4743` **b_pettau** — Pettau
+- `04_sistemas_e_mescelanea.csv:4744` **b_wolfsberg** — Wolfsberg
+- `04_sistemas_e_mescelanea.csv:4745` **d_venice** — Venice
+- `04_sistemas_e_mescelanea.csv:4746` **d_venice_adj** — Venetian
+- `04_sistemas_e_mescelanea.csv:4747` **c_aquileia_adj** — Aquileian
+- `04_sistemas_e_mescelanea.csv:4748` **b_aquileia** — Aquileia
+- `04_sistemas_e_mescelanea.csv:4749` **b_udine** — Udine
+- `04_sistemas_e_mescelanea.csv:4750` **b_friuli** — Tarcento
+- `04_sistemas_e_mescelanea.csv:4751` **b_motta** — Motta
+- `04_sistemas_e_mescelanea.csv:4752` **b_concordia** — Concordia
+- `04_sistemas_e_mescelanea.csv:4753` **b_ciridale** — Cividale
+- `04_sistemas_e_mescelanea.csv:4754` **b_portoguaro** — Portogruaro
+- `04_sistemas_e_mescelanea.csv:4755` **b_sacile** — Sacile
+- `04_sistemas_e_mescelanea.csv:4756` **c_venezia_adj** — Venezian
+- `04_sistemas_e_mescelanea.csv:4757` **b_venezia** — Venezia
+- `04_sistemas_e_mescelanea.csv:4758` **b_rialto** — Rialto
+- `04_sistemas_e_mescelanea.csv:4759` **b_pallestrina** — Pallestrina
+- `04_sistemas_e_mescelanea.csv:4760` **b_lido** — Lido
+- `04_sistemas_e_mescelanea.csv:4761` **b_jesolo** — Jesolo
+- `04_sistemas_e_mescelanea.csv:4762` **b_murano** — Murano
+- `04_sistemas_e_mescelanea.csv:4763` **b_torcello** — Torcello
+- `04_sistemas_e_mescelanea.csv:4764` **b_fusina** — Fusina
+- `04_sistemas_e_mescelanea.csv:4765` **d_verona** — Verona
+- `04_sistemas_e_mescelanea.csv:4766` **d_verona_adj** — Veronian
+- `04_sistemas_e_mescelanea.csv:4767` **c_treviso_adj** — Trevisian
+- `04_sistemas_e_mescelanea.csv:4768` **b_treviso** — Treviso
+- `04_sistemas_e_mescelanea.csv:4769` **b_bassano** — Bassano
+- `04_sistemas_e_mescelanea.csv:4770` **b_oderzo** — Oderzo
+- `04_sistemas_e_mescelanea.csv:4771` **b_castelfranco** — Castelfranco
+- `04_sistemas_e_mescelanea.csv:4772` **b_asola** — Asola
+- `04_sistemas_e_mescelanea.csv:4773` **b_citadella** — Citadella
+- `04_sistemas_e_mescelanea.csv:4774` **b_ceneda** — Caneda
+- `04_sistemas_e_mescelanea.csv:4775` **b_paese** — Paese
+- `04_sistemas_e_mescelanea.csv:4776` **c_verona_adj** — Veronian
+- `04_sistemas_e_mescelanea.csv:4777` **b_verona** — Verona
+- `04_sistemas_e_mescelanea.csv:4778` **b_vicenza** — Vicenza
+- `04_sistemas_e_mescelanea.csv:4779` **b_sanmartino** — San Martino
+- `04_sistemas_e_mescelanea.csv:4780` **b_schio** — Schio
+- `04_sistemas_e_mescelanea.csv:4781` **b_montecchio** — Montecchio
+- `04_sistemas_e_mescelanea.csv:4782` **b_arzignano** — Arzignano
+- `04_sistemas_e_mescelanea.csv:4783` **b_lonigo** — Lonigo
+- `04_sistemas_e_mescelanea.csv:4784` **b_barbarano** — Barbarano
+- `04_sistemas_e_mescelanea.csv:4785` **c_padova_adj** — Padovian
+- `04_sistemas_e_mescelanea.csv:4786` **c_mantua_adj** — Mantuian
+- `04_sistemas_e_mescelanea.csv:4787` **b_mantua** — Mantua
+- `04_sistemas_e_mescelanea.csv:4788` **b_serravalle** — Serravalle
+- `04_sistemas_e_mescelanea.csv:4789` **b_castellucchio** — Castellucchio
+- `04_sistemas_e_mescelanea.csv:4790` **b_gonzaga** — Gonzaga
+- `04_sistemas_e_mescelanea.csv:4791` **b_marmirolo** — Marmirolo
+- `04_sistemas_e_mescelanea.csv:4792` **b_curtatone** — Curtatone
+- `04_sistemas_e_mescelanea.csv:4793` **b_virgilio** — Virgilio
+- `04_sistemas_e_mescelanea.csv:4794` **b_bagnolosanvito** — Bagnolo San Vito
+- `04_sistemas_e_mescelanea.csv:4795` **c_padua** — Paduan
+- `04_sistemas_e_mescelanea.csv:4796` **b_padova** — Padova
+- `04_sistemas_e_mescelanea.csv:4797` **b_este** — Este
+- `04_sistemas_e_mescelanea.csv:4798` **b_polesine** — Polesine
+- `04_sistemas_e_mescelanea.csv:4799` **b_montagnana** — Montagnana
+- `04_sistemas_e_mescelanea.csv:4800` **b_adria** — Adria
+- `04_sistemas_e_mescelanea.csv:4801` **b_chioggia** — Chioggia
+- `04_sistemas_e_mescelanea.csv:4802` **b_rovigo** — Rovigo
+- `04_sistemas_e_mescelanea.csv:4803` **b_vigonza** — Vigonza
+- `04_sistemas_e_mescelanea.csv:4804` **b_milano** — Milano
+- `04_sistemas_e_mescelanea.csv:4805` **b_monza** — Monza
+- `04_sistemas_e_mescelanea.csv:4806` **b_lodi** — Lodi
+- `04_sistemas_e_mescelanea.csv:4807` **b_vigevano** — Viegvano
+- `04_sistemas_e_mescelanea.csv:4808` **b_maggiore** — Maggiore
+- `04_sistemas_e_mescelanea.csv:4809` **b_legnano** — Legnano
+- `04_sistemas_e_mescelanea.csv:4810` **b_chiavenna** — Chiavenna
+- `04_sistemas_e_mescelanea.csv:4811` **c_brescia_adj** — Brescian
+- `04_sistemas_e_mescelanea.csv:4812` **b_brescia** — Brescia
+- `04_sistemas_e_mescelanea.csv:4813` **b_bergamo** — Bergamo
+- `04_sistemas_e_mescelanea.csv:4814` **b_peschiera** — Peschiera
+- `04_sistemas_e_mescelanea.csv:4815` **b_treviglio** — Treviglio
+- `04_sistemas_e_mescelanea.csv:4816` **b_salo** — Salo
+- `04_sistemas_e_mescelanea.csv:4817` **b_lumezzane** — Lumezzane
+- `04_sistemas_e_mescelanea.csv:4818` **b_montichiari** — Montichiari
+- `04_sistemas_e_mescelanea.csv:4819` **b_castiglione** — Castiglione
+- `04_sistemas_e_mescelanea.csv:4820` **c_chur** — Churian
+- `04_sistemas_e_mescelanea.csv:4821` **b_chur** — Chur
+- `04_sistemas_e_mescelanea.csv:4822` **b_churwalden** — Churwalden
+- `04_sistemas_e_mescelanea.csv:4823` **b_davos** — Davos
+- `04_sistemas_e_mescelanea.csv:4824` **b_maienfeld** — Maienfeld
+- `04_sistemas_e_mescelanea.csv:4825` **b_illanz** — Illanz
+- `04_sistemas_e_mescelanea.csv:4826` **b_thusis** — Thusis
+- `04_sistemas_e_mescelanea.csv:4827` **b_glurns** — Glurns
+- `04_sistemas_e_mescelanea.csv:4828` **b_zuoz** — Zuos
+- `04_sistemas_e_mescelanea.csv:4829` **c_grisons_adj** — Grisonian
+- `04_sistemas_e_mescelanea.csv:4830` **b_disentis** — Disentis
+- `04_sistemas_e_mescelanea.csv:4831` **b_mendrisio** — Mendrisio
+- `04_sistemas_e_mescelanea.csv:4832` **c_pavia_adj** — Pavian
+- `04_sistemas_e_mescelanea.csv:4833` **b_pavia** — Pavia
+- `04_sistemas_e_mescelanea.csv:4834` **b_bobbio** — Bobbio
+- `04_sistemas_e_mescelanea.csv:4835` **b_piacenza** — Piacenza
+- `04_sistemas_e_mescelanea.csv:4836` **b_voghera** — Voghera
+- `04_sistemas_e_mescelanea.csv:4837` **b_alessandria** — Alessandria
+- `04_sistemas_e_mescelanea.csv:4838` **b_casteggio** — Casteggio
+- `04_sistemas_e_mescelanea.csv:4839` **b_colorno** — Colorno
+- `04_sistemas_e_mescelanea.csv:4840` **b_montebello** — Montebello
+- `04_sistemas_e_mescelanea.csv:4841` **c_cremona_adj** — Cremonian
+- `04_sistemas_e_mescelanea.csv:4842` **b_cremona** — Cremona
+- `04_sistemas_e_mescelanea.csv:4843` **b_crema** — Crema
+- `04_sistemas_e_mescelanea.csv:4844` **b_sospiro** — Sospiro
+- `04_sistemas_e_mescelanea.csv:4845` **b_vescovato** — Vecsovato
+- `04_sistemas_e_mescelanea.csv:4846` **b_viadana** — Viadana
+- `04_sistemas_e_mescelanea.csv:4847` **b_castelgoffredo** — Castel Goffredo
+- `04_sistemas_e_mescelanea.csv:4848` **b_casalmaggiore** — Casalmaggiore
+- `04_sistemas_e_mescelanea.csv:4849` **b_manerbio** — Manerbio
+- `04_sistemas_e_mescelanea.csv:4850` **d_genoa** — Genoa
+- `04_sistemas_e_mescelanea.csv:4851` **d_genoa_adj** — Genoese
+- `04_sistemas_e_mescelanea.csv:4852` **b_genoa** — Genoa
+- `04_sistemas_e_mescelanea.csv:4853` **b_rapallo** — Rapallo
+- `04_sistemas_e_mescelanea.csv:4854` **b_luna** — Luna
+- `04_sistemas_e_mescelanea.csv:4855` **b_ventimiglia** — Ventimiglia
+- `04_sistemas_e_mescelanea.csv:4856` **b_savona** — Savona
+- `04_sistemas_e_mescelanea.csv:4857` **b_chiavari** — Chiavari
+- `04_sistemas_e_mescelanea.csv:4858` **b_albenga** — Albenga
+- `04_sistemas_e_mescelanea.csv:4859` **b_fosdinovo** — Fosdinovo
+- `04_sistemas_e_mescelanea.csv:4860` **c_monferrato_adj** — Monferratian
+- `04_sistemas_e_mescelanea.csv:4861` **b_monferrato** — Moncalvo
+- `04_sistemas_e_mescelanea.csv:4862` **b_casale** — Casale
+- `04_sistemas_e_mescelanea.csv:4863` **b_asti** — Asti
+- `04_sistemas_e_mescelanea.csv:4864` **b_acqui** — Acqui
+- `04_sistemas_e_mescelanea.csv:4865` **b_tortona** — Tortona
+- `04_sistemas_e_mescelanea.csv:4866` **b_alba** — Alba
+- `04_sistemas_e_mescelanea.csv:4867` **b_canelli** — Canelli
+- `04_sistemas_e_mescelanea.csv:4868` **c_genoa_adj** — Genoese
+- `04_sistemas_e_mescelanea.csv:4869` **d_modena** — Modena
+- `04_sistemas_e_mescelanea.csv:4870` **d_modena_adj** — Modenian
+- `04_sistemas_e_mescelanea.csv:4871` **c_modena_adj** — Modenian
+- `04_sistemas_e_mescelanea.csv:4872` **b_modena** — Modena
+- `04_sistemas_e_mescelanea.csv:4873` **b_reggionellemila** — Reggio nell'Emilia
+- `04_sistemas_e_mescelanea.csv:4874` **b_carpi** — Carpi
+- `04_sistemas_e_mescelanea.csv:4875` **b_mirandola** — Mirandola
+- `04_sistemas_e_mescelanea.csv:4876` **b_novellara** — Novellara
+- `04_sistemas_e_mescelanea.csv:4877` **b_sabbioneta** — Sabbioneta
+- `04_sistemas_e_mescelanea.csv:4878` **b_sassuolo** — Sassuolo
+- `04_sistemas_e_mescelanea.csv:4879` **b_bomporto** — Bomporto
+- `04_sistemas_e_mescelanea.csv:4880` **c_parma_adj** — Parmian
+- `04_sistemas_e_mescelanea.csv:4881` **b_parma** — Parma
+- `04_sistemas_e_mescelanea.csv:4882` **b_massa** — Massa
+- `04_sistemas_e_mescelanea.csv:4883` **b_guastalla** — Guastalla
+- `04_sistemas_e_mescelanea.csv:4884` **b_fornovo** — Fornovo
+- `04_sistemas_e_mescelanea.csv:4885` **b_fidenza** — Fidenza
+- `04_sistemas_e_mescelanea.csv:4886` **b_fontanellato** — Fontanellato
+- `04_sistemas_e_mescelanea.csv:4887` **b_laspezia** — La Spezia
+- `04_sistemas_e_mescelanea.csv:4888` **b_noceto** — Noceto
+- `04_sistemas_e_mescelanea.csv:4889` **d_ferrara** — Ferrara
+- `04_sistemas_e_mescelanea.csv:4890` **d_ferrara_adj** — Ferraran
+- `04_sistemas_e_mescelanea.csv:4891` **c_bologna_adj** — Bolognian
+- `04_sistemas_e_mescelanea.csv:4892` **b_bologna** — Bologna
+- `04_sistemas_e_mescelanea.csv:4893` **b_faenza** — Faenza
+- `04_sistemas_e_mescelanea.csv:4894` **b_forli** — Forli
+- `04_sistemas_e_mescelanea.csv:4895` **b_imola** — Imola
+- `04_sistemas_e_mescelanea.csv:4896` **b_bentivoglio** — Bentivoglio
+- `04_sistemas_e_mescelanea.csv:4897` **b_budno** — Budno
+- `04_sistemas_e_mescelanea.csv:4898` **b_castelguelfo** — Castel Guelfo
+- `04_sistemas_e_mescelanea.csv:4899` **b_bagnacavallo** — Bagnacavallo
+- `04_sistemas_e_mescelanea.csv:4900` **c_ferrara_adj** — Ferrarian
+- `04_sistemas_e_mescelanea.csv:4901` **b_ferrara** — Ferrara
+- `04_sistemas_e_mescelanea.csv:4902` **b_commacchio** — Commacchio
+- `04_sistemas_e_mescelanea.csv:4903` **b_tresigallo** — Tresigallo
+- `04_sistemas_e_mescelanea.csv:4904` **b_occhiobello** — Occhiobello
+- `04_sistemas_e_mescelanea.csv:4905` **b_copparo** — Copparo
+- `04_sistemas_e_mescelanea.csv:4906` **b_codigoro** — Codigoro
+- `04_sistemas_e_mescelanea.csv:4907` **b_bondeno** — Bondeno
+- `04_sistemas_e_mescelanea.csv:4908` **b_voghiera** — Voghiera
+- `04_sistemas_e_mescelanea.csv:4909` **c_ravenna_adj** — Ravennian
+- `04_sistemas_e_mescelanea.csv:4910` **b_ravenna** — Ravenna
+- `04_sistemas_e_mescelanea.csv:4911` **b_cesena** — Cesena
+- `04_sistemas_e_mescelanea.csv:4912` **b_cervia** — Cervia
+- `04_sistemas_e_mescelanea.csv:4913` **b_russi** — Russi
+- `04_sistemas_e_mescelanea.csv:4914` **b_alfonsine** — Alfonsine
+- `04_sistemas_e_mescelanea.csv:4915` **b_cesenatico** — Cesenatico
+- `04_sistemas_e_mescelanea.csv:4916` **b_gambettola** — Gambettola
+- `04_sistemas_e_mescelanea.csv:4917` **d_toscana** — Tuscany
+- `04_sistemas_e_mescelanea.csv:4918` **d_toscana_adj** — Tuscan
+- `04_sistemas_e_mescelanea.csv:4919` **c_lucca_adj** — Luccian
+- `04_sistemas_e_mescelanea.csv:4920` **b_lucca** — Lucca
+- `04_sistemas_e_mescelanea.csv:4921` **b_pistoia** — Pistoia
+- `04_sistemas_e_mescelanea.csv:4922` **b_cascina** — Cascina
+- `04_sistemas_e_mescelanea.csv:4923` **b_altopascio** — Altopascio
+- `04_sistemas_e_mescelanea.csv:4924` **b_viareggio** — Viareggio
+- `04_sistemas_e_mescelanea.csv:4925` **b_seravezza** — Seravezza
+- `04_sistemas_e_mescelanea.csv:4926` **b_capannori** — Capannori
+- `04_sistemas_e_mescelanea.csv:4927` **b_calcinaia** — Calcinaia
+- `04_sistemas_e_mescelanea.csv:4928` **c_firenze_adj** — Florentine
+- `04_sistemas_e_mescelanea.csv:4929` **b_firenze** — Florence
+- `04_sistemas_e_mescelanea.csv:4930` **b_arezzo** — Arezzo
+- `04_sistemas_e_mescelanea.csv:4931` **b_prato** — Prato
+- `04_sistemas_e_mescelanea.csv:4932` **b_fiesole** — Fiesole
+- `04_sistemas_e_mescelanea.csv:4933` **b_montevarchi** — Montevarchi
+- `04_sistemas_e_mescelanea.csv:4934` **b_certaldo** — Certaldo
+- `04_sistemas_e_mescelanea.csv:4935` **b_lucignano** — Lucignano
+- `04_sistemas_e_mescelanea.csv:4936` **b_sansepolcro** — Sansepolcro
+- `04_sistemas_e_mescelanea.csv:4937` **c_siena_adj** — Sienian
+- `04_sistemas_e_mescelanea.csv:4938` **b_siena** — Siena
+- `04_sistemas_e_mescelanea.csv:4939` **b_pienza** — Pienza
+- `04_sistemas_e_mescelanea.csv:4940` **b_montepulciano** — Montepulciano
+- `04_sistemas_e_mescelanea.csv:4941` **b_montalcino** — Montalcino
+- `04_sistemas_e_mescelanea.csv:4942` **b_sangimignano** — San Gimignano
+- `04_sistemas_e_mescelanea.csv:4943` **b_colledievaldelsa** — Colle di Val d'Elsa
+- `04_sistemas_e_mescelanea.csv:4944` **b_monteriggioni** — Monteriggioni
+- `04_sistemas_e_mescelanea.csv:4945` **d_pisa** — Pisa
+- `04_sistemas_e_mescelanea.csv:4946` **d_pisa_adj** — Pisan
+- `04_sistemas_e_mescelanea.csv:4947` **c_pisa_adj** — Pisan
+- `04_sistemas_e_mescelanea.csv:4948` **b_pisa** — Pisa
+- `04_sistemas_e_mescelanea.csv:4949` **b_livorno** — Livorno
+- `04_sistemas_e_mescelanea.csv:4950` **b_canefro** — Canefro
+- `04_sistemas_e_mescelanea.csv:4951` **b_volterra** — Volterra
+- `04_sistemas_e_mescelanea.csv:4952` **b_vicopisano** — Vicopisano
+- `04_sistemas_e_mescelanea.csv:4953` **b_sanminiato** — San Miniato
+- `04_sistemas_e_mescelanea.csv:4954` **b_portoferraio** — Portoferraio
+- `04_sistemas_e_mescelanea.csv:4955` **b_giglio** — Giglio
+- `04_sistemas_e_mescelanea.csv:4956` **c_piombino_adj** — Piombinian
+- `04_sistemas_e_mescelanea.csv:4957` **b_piombino** — Piombino
+- `04_sistemas_e_mescelanea.csv:4958` **b_suvereto** — Suvereto
+- `04_sistemas_e_mescelanea.csv:4959` **b_radicofani** — Radicofani
+- `04_sistemas_e_mescelanea.csv:4960` **b_populonia** — Populonia
+- `04_sistemas_e_mescelanea.csv:4961` **b_campiglia** — Campiglia
+- `04_sistemas_e_mescelanea.csv:4962` **b_follonica** — Follonica
+- `04_sistemas_e_mescelanea.csv:4963` **b_sanvincenzo** — San Vincenzo
+- `04_sistemas_e_mescelanea.csv:4964` **b_barrati** — Barrati
+- `04_sistemas_e_mescelanea.csv:4965` **c_orbetello_adj** — Orbetellian
+- `04_sistemas_e_mescelanea.csv:4966` **b_orbetello** — Orbetello
+- `04_sistemas_e_mescelanea.csv:4967` **b_grosseto** — Grosseto
+- `04_sistemas_e_mescelanea.csv:4968` **b_pitigliano** — Pitigliano
+- `04_sistemas_e_mescelanea.csv:4969` **b_roselle** — Roselle
+- `04_sistemas_e_mescelanea.csv:4970` **b_sorano** — Sorano
+- `04_sistemas_e_mescelanea.csv:4971` **b_sovana** — Sovana
+- `04_sistemas_e_mescelanea.csv:4972` **b_vetulonia** — Vetulonia
+- `04_sistemas_e_mescelanea.csv:4973` **b_rusellae** — Rusellae
+- `04_sistemas_e_mescelanea.csv:4974` **d_ancona** — Ancona
+- `04_sistemas_e_mescelanea.csv:4975` **d_ancona_adj** — Anconitan
+- `04_sistemas_e_mescelanea.csv:4976` **b_ancona** — Ancona
+- `04_sistemas_e_mescelanea.csv:4977` **b_pesaro** — Pesaro
+- `04_sistemas_e_mescelanea.csv:4978` **b_rimini** — Rimini
+- `04_sistemas_e_mescelanea.csv:4979` **b_matelica** — Matelica
+- `04_sistemas_e_mescelanea.csv:4980` **b_osimo** — Osimo
+- `04_sistemas_e_mescelanea.csv:4981` **b_fermo** — Fermo
+- `04_sistemas_e_mescelanea.csv:4982` **b_recanati** — Recanati
+- `04_sistemas_e_mescelanea.csv:4983` **b_camerino** — Camerino
+- `04_sistemas_e_mescelanea.csv:4984` **c_ancona_adj** — Anconian
+- `04_sistemas_e_mescelanea.csv:4985` **c_urbino_adj** — Urbinian
+- `04_sistemas_e_mescelanea.csv:4986` **b_urbino** — Urbino
+- `04_sistemas_e_mescelanea.csv:4987` **b_sanseverino** — San Severino
+- `04_sistemas_e_mescelanea.csv:4988` **b_sanmarino** — San Marino
+- `04_sistemas_e_mescelanea.csv:4989` **b_montefeltro** — Montefeltro
+- `04_sistemas_e_mescelanea.csv:4990` **b_gubbio** — Gubbio
+- `04_sistemas_e_mescelanea.csv:4991` **b_fano** — Fano
+- `04_sistemas_e_mescelanea.csv:4992` **b_cittadicastello** — Cittá di Castello
+- `04_sistemas_e_mescelanea.csv:4993` **b_fossombrone** — Fossombrone
+- `04_sistemas_e_mescelanea.csv:4994` **d_spoleto** — Spoleto
+- `04_sistemas_e_mescelanea.csv:4995` **d_spoleto_adj** — Spoletan
+- `04_sistemas_e_mescelanea.csv:4996` **c_roma_adj** — Roman
+- `04_sistemas_e_mescelanea.csv:4997` **b_roma** — Rome
+- `04_sistemas_e_mescelanea.csv:4998` **b_viterbo** — Viterbo
+- `04_sistemas_e_mescelanea.csv:4999` **b_tusculum** — Tusculum
+- `04_sistemas_e_mescelanea.csv:5000` **b_tivoli** — Tivoli
+- `04_sistemas_e_mescelanea.csv:5001` **b_ostia** — Ostia
+- `04_sistemas_e_mescelanea.csv:5002` **b_sutri** — Sutri
+- `04_sistemas_e_mescelanea.csv:5003` **b_aragni** — Anagni
+- `04_sistemas_e_mescelanea.csv:5004` **b_terracina** — Terracina
+- `04_sistemas_e_mescelanea.csv:5005` **c_spoleto_adj** — Spoletian
+- `04_sistemas_e_mescelanea.csv:5006` **b_spoleto** — Spoleto
+- `04_sistemas_e_mescelanea.csv:5007` **b_perugia** — Perugia
+- `04_sistemas_e_mescelanea.csv:5008` **b_assisi** — Assisi
+- `04_sistemas_e_mescelanea.csv:5009` **b_chieti** — Chieti
+- `04_sistemas_e_mescelanea.csv:5010` **b_nursia** — Nursia
+- `04_sistemas_e_mescelanea.csv:5011` **b_todi** — Todi
+- `04_sistemas_e_mescelanea.csv:5012` **b_aquila** — Aquila
+- `04_sistemas_e_mescelanea.csv:5013` **b_valva** — Valva
+- `04_sistemas_e_mescelanea.csv:5014` **c_orvieto_adj** — Orvietian
+- `04_sistemas_e_mescelanea.csv:5015` **b_orvieto** — Orvieto
+- `04_sistemas_e_mescelanea.csv:5016` **b_terni** — Terni
+- `04_sistemas_e_mescelanea.csv:5017` **b_narni** — Narni
+- `04_sistemas_e_mescelanea.csv:5018` **b_alviano** — Alviano
+- `04_sistemas_e_mescelanea.csv:5019` **b_montecastrilli** — Montecastrilli
+- `04_sistemas_e_mescelanea.csv:5020` **b_otricoli** — Otricoli
+- `04_sistemas_e_mescelanea.csv:5021` **b_amelia** — Amelia
+- `04_sistemas_e_mescelanea.csv:5022` **b_baschi** — Baschi
+- `04_sistemas_e_mescelanea.csv:5023` **d_sardinia** — Sardinia
+- `04_sistemas_e_mescelanea.csv:5024` **d_sardinia_adj** — Sardinian
+- `04_sistemas_e_mescelanea.csv:5025` **c_corsica_adj** — Corsican
+- `04_sistemas_e_mescelanea.csv:5026` **b_ajaccio** — Ajaccio
+- `04_sistemas_e_mescelanea.csv:5027` **b_bonifacio** — Bonifacio
+- `04_sistemas_e_mescelanea.csv:5028` **b_bastia** — Bastia
+- `04_sistemas_e_mescelanea.csv:5029` **b_portevecchio** — Portevecchio
+- `04_sistemas_e_mescelanea.csv:5030` **b_filitosa** — Filitosa
+- `04_sistemas_e_mescelanea.csv:5031` **b_corte** — Corte
+- `04_sistemas_e_mescelanea.csv:5032` **b_sartene** — Sartène
+- `04_sistemas_e_mescelanea.csv:5033` **b_aleria** — Aléria
+- `04_sistemas_e_mescelanea.csv:5034` **c_arborea_adj** — Arborean
+- `04_sistemas_e_mescelanea.csv:5035` **b_oristano** — Oristano
+- `04_sistemas_e_mescelanea.csv:5036` **b_ardara** — Ardara
+- `04_sistemas_e_mescelanea.csv:5037` **b_sassari** — Sassari
+- `04_sistemas_e_mescelanea.csv:5038` **b_portotorres** — Porto Torres
+- `04_sistemas_e_mescelanea.csv:5039` **b_olbia** — Olbia
+- `04_sistemas_e_mescelanea.csv:5040` **b_ottana** — Ottana
+- `04_sistemas_e_mescelanea.csv:5041` **b_tharros** — Tharros
+- `04_sistemas_e_mescelanea.csv:5042` **b_santaigia** — Santaigia
+- `04_sistemas_e_mescelanea.csv:5043` **c_cagliari_adj** — Cagliarian
+- `04_sistemas_e_mescelanea.csv:5044` **b_cagliari** — Cagliari
+- `04_sistemas_e_mescelanea.csv:5045` **b_ogliastra** — Ogliastra
+- `04_sistemas_e_mescelanea.csv:5046` **b_assemini** — Assemini
+- `04_sistemas_e_mescelanea.csv:5047` **b_sanluri** — Sanluri
+- `04_sistemas_e_mescelanea.csv:5048` **b_muravera** — Muravera
+- `04_sistemas_e_mescelanea.csv:5049` **b_dolianova** — Dolianova
+- `04_sistemas_e_mescelanea.csv:5050` **b_carbonia** — Carbonia
+- `04_sistemas_e_mescelanea.csv:5051` **b_capoterra** — Capoterra
+- `04_sistemas_e_mescelanea.csv:5052` **k_sicily** — Sicily
+- `04_sistemas_e_mescelanea.csv:5053` **k_sicily_adj** — Sicilian
+- `04_sistemas_e_mescelanea.csv:5054` **d_benevento** — Benevento
+- `04_sistemas_e_mescelanea.csv:5055` **d_benevento_adj** — Benevenetian
+- `04_sistemas_e_mescelanea.csv:5056` **c_benevento_adj** — Benevenetian
+- `04_sistemas_e_mescelanea.csv:5057` **b_benevento** — Benevento
+- `04_sistemas_e_mescelanea.csv:5058` **b_avellino** — Avellino
+- `04_sistemas_e_mescelanea.csv:5059` **b_ascoli** — Ascoli
+- `04_sistemas_e_mescelanea.csv:5060` **b_montemarono** — Montemarono
+- `04_sistemas_e_mescelanea.csv:5061` **b_frigento** — Frigento
+- `04_sistemas_e_mescelanea.csv:5062` **b_trevico** — Trevico
+- `04_sistemas_e_mescelanea.csv:5063` **b_conza** — Conza
+- `04_sistemas_e_mescelanea.csv:5064` **b_sanangelo** — San Angelo
+- `04_sistemas_e_mescelanea.csv:5065` **c_capua_adj** — Capuan
+- `04_sistemas_e_mescelanea.csv:5066` **b_capua** — Capua
+- `04_sistemas_e_mescelanea.csv:5067` **b_aquino** — Aquino
+- `04_sistemas_e_mescelanea.csv:5068` **b_teano** — Teano
+- `04_sistemas_e_mescelanea.csv:5069` **b_gaeta** — Gaeta
+- `04_sistemas_e_mescelanea.csv:5070` **b_montecassino** — Monte Cassino
+- `04_sistemas_e_mescelanea.csv:5071` **b_caserta** — Caserta
+- `04_sistemas_e_mescelanea.csv:5072` **b_calvi** — Calvi
+- `04_sistemas_e_mescelanea.csv:5073` **b_acerra** — Acerra
+- `04_sistemas_e_mescelanea.csv:5074` **d_apulia** — Apulia
+- `04_sistemas_e_mescelanea.csv:5075` **d_apulia_adj** — Apulian
+- `04_sistemas_e_mescelanea.csv:5076` **c_apulia_adj** — Apulian
+- `04_sistemas_e_mescelanea.csv:5077` **b_melfi** — Melfi
+- `04_sistemas_e_mescelanea.csv:5078` **b_trani** — Trani
+- `04_sistemas_e_mescelanea.csv:5079` **b_cannae** — Cannae
+- `04_sistemas_e_mescelanea.csv:5080` **b_salapia** — Salapia
+- `04_sistemas_e_mescelanea.csv:5081` **b_barletta** — Barletta
+- `04_sistemas_e_mescelanea.csv:5082` **b_minervo** — Minervo
+- `04_sistemas_e_mescelanea.csv:5083` **b_lavello** — Lavello
+- `04_sistemas_e_mescelanea.csv:5084` **b_lucano** — Lucano
+- `04_sistemas_e_mescelanea.csv:5085` **c_foggia_adj** — Foggian
+- `04_sistemas_e_mescelanea.csv:5086` **b_foggia** — Foggia
+- `04_sistemas_e_mescelanea.csv:5087` **b_siponto** — Siponto
+- `04_sistemas_e_mescelanea.csv:5088` **b_lucera** — Lucera
+- `04_sistemas_e_mescelanea.csv:5089` **b_troia** — Troia
+- `04_sistemas_e_mescelanea.csv:5090` **b_bovino** — Bovino
+- `04_sistemas_e_mescelanea.csv:5091` **b_salapla** — Salapla
+- `04_sistemas_e_mescelanea.csv:5092` **b_vieste** — Vieste
+- `04_sistemas_e_mescelanea.csv:5093` **c_bari_adj** — Barian
+- `04_sistemas_e_mescelanea.csv:5094` **b_bari** — Bari
+- `04_sistemas_e_mescelanea.csv:5095` **b_conversano** — Conversano
+- `04_sistemas_e_mescelanea.csv:5096` **b_giovinazzo** — Giovinazzo
+- `04_sistemas_e_mescelanea.csv:5097` **b_andria** — Andria
+- `04_sistemas_e_mescelanea.csv:5098` **b_ruvo** — Ruvo
+- `04_sistemas_e_mescelanea.csv:5099` **b_molietta** — Molietta
+- `04_sistemas_e_mescelanea.csv:5100` **b_bitonto** — Bitonto
+- `04_sistemas_e_mescelanea.csv:5101` **b_polignano** — Polignano
+- `04_sistemas_e_mescelanea.csv:5102` **c_lecce_adj** — Leccian
+- `04_sistemas_e_mescelanea.csv:5103` **b_lecce** — Lecce
+- `04_sistemas_e_mescelanea.csv:5104` **b_otranto** — Otranto
+- `04_sistemas_e_mescelanea.csv:5105` **b_brindisi** — Brindisi
+- `04_sistemas_e_mescelanea.csv:5106` **b_leuca** — Leuca
+- `04_sistemas_e_mescelanea.csv:5107` **b_castro** — Castro
+- `04_sistemas_e_mescelanea.csv:5108` **b_ligento** — Ligento
+- `04_sistemas_e_mescelanea.csv:5109` **b_andrano** — Andrano
+- `04_sistemas_e_mescelanea.csv:5110` **b_oria** — Oria
+- `04_sistemas_e_mescelanea.csv:5111` **d_salerno** — Salerno
+- `04_sistemas_e_mescelanea.csv:5112` **d_salerno_adj** — Salernian
+- `04_sistemas_e_mescelanea.csv:5113` **c_salerno_adj** — Salernian
+- `04_sistemas_e_mescelanea.csv:5114` **b_salerno** — Salerno
+- `04_sistemas_e_mescelanea.csv:5115` **b_acenzera** — Acenzera
+- `04_sistemas_e_mescelanea.csv:5116` **b_amalfi** — Amalfi
+- `04_sistemas_e_mescelanea.csv:5117` **b_nocera** — Nocera
+- `04_sistemas_e_mescelanea.csv:5118` **b_acerno** — Acerno
+- `04_sistemas_e_mescelanea.csv:5119` **b_lucania** — Lucania
+- `04_sistemas_e_mescelanea.csv:5120` **b_agropoli** — Agropoli
+- `04_sistemas_e_mescelanea.csv:5121` **b_sarno** — Sarno
+- `04_sistemas_e_mescelanea.csv:5122` **c_napoli_adj** — Napolitanian
+- `04_sistemas_e_mescelanea.csv:5123` **b_napoli** — Napoli
+- `04_sistemas_e_mescelanea.csv:5124` **b_aversa** — Aversa
+- `04_sistemas_e_mescelanea.csv:5125` **b_cumae** — Cumae
+- `04_sistemas_e_mescelanea.csv:5126` **b_pozzuoli** — Pozzuoli
+- `04_sistemas_e_mescelanea.csv:5127` **b_ischia** — Ischia
+- `04_sistemas_e_mescelanea.csv:5128` **b_castellamare** — Castellamare
+- `04_sistemas_e_mescelanea.csv:5129` **b_sorrento** — Sorrento
+- `04_sistemas_e_mescelanea.csv:5130` **b_capri** — Capri
+- `04_sistemas_e_mescelanea.csv:5131` **d_calabria** — Calabria
+- `04_sistemas_e_mescelanea.csv:5132` **d_calabria_adj** — Calabrian
+- `04_sistemas_e_mescelanea.csv:5133` **c_taranto_adj** — Tarantian
+- `04_sistemas_e_mescelanea.csv:5134` **b_taranto** — Taranto
+- `04_sistemas_e_mescelanea.csv:5135` **b_mottola** — Mottola
+- `04_sistemas_e_mescelanea.csv:5136` **b_castellaneta** — Castellaneta
+- `04_sistemas_e_mescelanea.csv:5137` **b_tursi** — Tursi
+- `04_sistemas_e_mescelanea.csv:5138` **b_montepeloso** — Montepeloso
+- `04_sistemas_e_mescelanea.csv:5139` **b_tricanico** — Tricanico
+- `04_sistemas_e_mescelanea.csv:5140` **b_gravina** — Gravina
+- `04_sistemas_e_mescelanea.csv:5141` **b_cassano** — Cassano
+- `04_sistemas_e_mescelanea.csv:5142` **b_cosenza** — Cosenza
+- `04_sistemas_e_mescelanea.csv:5143` **b_rossano** — Rossano
+- `04_sistemas_e_mescelanea.csv:5144` **b_umbriatico** — Umbriatico
+- `04_sistemas_e_mescelanea.csv:5145` **b_strongoli** — Strongoli
+- `04_sistemas_e_mescelanea.csv:5146` **b_argentano** — Argentano
+- `04_sistemas_e_mescelanea.csv:5147` **b_scalea** — Scalea
+- `04_sistemas_e_mescelanea.csv:5148` **b_cerenzia** — Cerenzia
+- `04_sistemas_e_mescelanea.csv:5149` **b_crotone** — Crotone
+- `04_sistemas_e_mescelanea.csv:5150` **c_reggio_adj** — Reggioian
+- `04_sistemas_e_mescelanea.csv:5151` **b_reggio** — Reggio
+- `04_sistemas_e_mescelanea.csv:5152` **b_mileto** — Mileto
+- `04_sistemas_e_mescelanea.csv:5153` **b_nicotera** — Nicotera
+- `04_sistemas_e_mescelanea.csv:5154` **b_belcastro** — Belcastro
+- `04_sistemas_e_mescelanea.csv:5155` **b_bova** — Bova
+- `04_sistemas_e_mescelanea.csv:5156` **b_gerace** — Gerace
+- `04_sistemas_e_mescelanea.csv:5157` **b_tropea** — Tropea
+- `04_sistemas_e_mescelanea.csv:5158` **b_squillace** — Squillace
+- `04_sistemas_e_mescelanea.csv:5159` **d_sicily** — Sicily
+- `04_sistemas_e_mescelanea.csv:5160` **d_sicily_adj** — Sicilian
+- `04_sistemas_e_mescelanea.csv:5161` **c_messina_adj** — Messinian
+- `04_sistemas_e_mescelanea.csv:5162` **b_messina** — Messina
+- `04_sistemas_e_mescelanea.csv:5163` **b_lipari** — Lipari
+- `04_sistemas_e_mescelanea.csv:5164` **b_taormina** — Taormina
+- `04_sistemas_e_mescelanea.csv:5165` **b_sanmarcodalunzio** — San Marco d'Alunzio
+- `04_sistemas_e_mescelanea.csv:5166` **b_furnari** — Furnari
+- `04_sistemas_e_mescelanea.csv:5167` **b_cataratti** — Cataratti
+- `04_sistemas_e_mescelanea.csv:5168` **c_palermo_adj** — Palermian
+- `04_sistemas_e_mescelanea.csv:5169` **b_palermo** — Palermo
+- `04_sistemas_e_mescelanea.csv:5170` **b_monreale** — Monreale
+- `04_sistemas_e_mescelanea.csv:5171` **b_gratteri** — Gratteri
+- `04_sistemas_e_mescelanea.csv:5172` **b_caltavuturo** — Caltavuturo
+- `04_sistemas_e_mescelanea.csv:5173` **b_petralia** — Petralia
+- `04_sistemas_e_mescelanea.csv:5174` **b_misilmeri** — Misilmeri
+- `04_sistemas_e_mescelanea.csv:5175` **b_mistretta** — Mistretta
+- `04_sistemas_e_mescelanea.csv:5176` **c_siracusa_adj** — Siracusian
+- `04_sistemas_e_mescelanea.csv:5177` **b_syracusa** — Syracusa
+- `04_sistemas_e_mescelanea.csv:5178` **b_catania** — Catania
+- `04_sistemas_e_mescelanea.csv:5179` **b_lentini** — Lentini
+- `04_sistemas_e_mescelanea.csv:5180` **b_noto** — Noto
+- `04_sistemas_e_mescelanea.csv:5181` **b_caltagirone** — Caltagirone
+- `04_sistemas_e_mescelanea.csv:5182` **b_centuripe** — Centuripe
+- `04_sistemas_e_mescelanea.csv:5183` **b_augusta** — Augusta
+- `04_sistemas_e_mescelanea.csv:5184` **b_caltabellotta** — Caltabellotta
+- `04_sistemas_e_mescelanea.csv:5185` **b_butera** — Butera
+- `04_sistemas_e_mescelanea.csv:5186` **b_sanbiagioplatani** — San Biagio Platani
+- `04_sistemas_e_mescelanea.csv:5187` **b_gela** — Gela
+- `04_sistemas_e_mescelanea.csv:5188` **b_licata** — Licata
+- `04_sistemas_e_mescelanea.csv:5189` **b_raffadali** — Raffadali
+- `04_sistemas_e_mescelanea.csv:5190` **b_montallegro** — Montallegro
+- `04_sistemas_e_mescelanea.csv:5191` **c_trapani_adj** — Trapanian
+- `04_sistemas_e_mescelanea.csv:5192` **b_trapani** — Trapani
+- `04_sistemas_e_mescelanea.csv:5193` **b_mazara** — Mazara
+- `04_sistemas_e_mescelanea.csv:5194` **b_erice** — Erice
+- `04_sistemas_e_mescelanea.csv:5195` **b_castelvertrano** — Castelvertrano
+- `04_sistemas_e_mescelanea.csv:5196` **b_santaninfa** — Santa Ninfa
+- `04_sistemas_e_mescelanea.csv:5197` **b_marsala** — Marsala
+- `04_sistemas_e_mescelanea.csv:5198` **c_malta_adj** — Maltese
+- `04_sistemas_e_mescelanea.csv:5199` **b_mdina** — Mdina
+- `04_sistemas_e_mescelanea.csv:5200` **b_sliema** — Rabat
+- `04_sistemas_e_mescelanea.csv:5201` **b_sanpawl** — San Pawl
+- `04_sistemas_e_mescelanea.csv:5202` **b_gozo** — Castrum Maris
+- `04_sistemas_e_mescelanea.csv:5203` **b_birzebbuga** — Cittadella
+- `04_sistemas_e_mescelanea.csv:5204` **b_marsascala** — Borgo
+- `04_sistemas_e_mescelanea.csv:5205` **b_mgarr** — Zurico
+- `04_sistemas_e_mescelanea.csv:5206` **b_sangjilan** — Nascario
+- `04_sistemas_e_mescelanea.csv:5207` **k_burgundy** — Burgundy
+- `04_sistemas_e_mescelanea.csv:5208` **k_burgundy_adj** — Burgundian
+- `04_sistemas_e_mescelanea.csv:5209` **c_nice_adj** — Niçois
+- `04_sistemas_e_mescelanea.csv:5210` **b_nizza** — Nizza
+- `04_sistemas_e_mescelanea.csv:5211` **b_monaco** — Monaco
+- `04_sistemas_e_mescelanea.csv:5212` **b_mentone** — Mentone
+- `04_sistemas_e_mescelanea.csv:5213` **b_antibes** — Antibes
+- `04_sistemas_e_mescelanea.csv:5214` **b_sanremo** — Sanremo
+- `04_sistemas_e_mescelanea.csv:5215` **b_campogrosso** — Campogrosso
+- `04_sistemas_e_mescelanea.csv:5216` **b_lantosque** — Lantosque
+- `04_sistemas_e_mescelanea.csv:5217` **b_contes** — Contes
+- `04_sistemas_e_mescelanea.csv:5218` **d_provence** — Provence
+- `04_sistemas_e_mescelanea.csv:5219` **d_provence_adj** — Provencal
+- `04_sistemas_e_mescelanea.csv:5220` **c_provence_adj** — Provencal
+- `04_sistemas_e_mescelanea.csv:5221` **b_arles** — Arles
+- `04_sistemas_e_mescelanea.csv:5222` **b_aix** — Aix
+- `04_sistemas_e_mescelanea.csv:5223` **b_marseille** — Marseille
+- `04_sistemas_e_mescelanea.csv:5224` **b_grimaud** — Grimaud
+- `04_sistemas_e_mescelanea.csv:5225` **b_frejus** — Fréjus
+- `04_sistemas_e_mescelanea.csv:5226` **b_grasse** — Grasse
+- `04_sistemas_e_mescelanea.csv:5227` **b_castellane** — Castellane
+- `04_sistemas_e_mescelanea.csv:5228` **b_tarascon** — Tarascon
+- `04_sistemas_e_mescelanea.csv:5229` **c_forcalquier_adj** — Forcalquierian
+- `04_sistemas_e_mescelanea.csv:5230` **b_forcalquier** — Forcalquier
+- `04_sistemas_e_mescelanea.csv:5231` **b_nyons** — Nyons
+- `04_sistemas_e_mescelanea.csv:5232` **b_embrun** — Embrun
+- `04_sistemas_e_mescelanea.csv:5233` **b_sisteron** — Sisteron
+- `04_sistemas_e_mescelanea.csv:5234` **b_briancon** — Briançon
+- `04_sistemas_e_mescelanea.csv:5235` **b_vaison** — Vaison
+- `04_sistemas_e_mescelanea.csv:5236` **b_gap** — Gap
+- `04_sistemas_e_mescelanea.csv:5237` **b_apt** — Apt
+- `04_sistemas_e_mescelanea.csv:5238` **c_venaissin_adj** — Venaissinian
+- `04_sistemas_e_mescelanea.csv:5239` **b_orange** — Orange
+- `04_sistemas_e_mescelanea.csv:5240` **b_avignon** — Avignon
+- `04_sistemas_e_mescelanea.csv:5241` **b_cavaillon** — Cavaillon
+- `04_sistemas_e_mescelanea.csv:5242` **b_venasque** — Veasque
+- `04_sistemas_e_mescelanea.csv:5243` **b_carpentras** — Carpentras
+- `04_sistemas_e_mescelanea.csv:5244` **b_chateauneufdupape** — Châteauneuf-du-Pape
+- `04_sistemas_e_mescelanea.csv:5245` **b_stpaul** — St. Paul
+- `04_sistemas_e_mescelanea.csv:5246` **b_mondragon** — Mondragon
+- `04_sistemas_e_mescelanea.csv:5247` **c_saluzzo_adj** — Saluzzian
+- `04_sistemas_e_mescelanea.csv:5248` **b_saluzzo** — Saluzzo
+- `04_sistemas_e_mescelanea.csv:5249` **b_pinerolo** — Pinerolo
+- `04_sistemas_e_mescelanea.csv:5250` **b_cuneo** — Cuneo
+- `04_sistemas_e_mescelanea.csv:5251` **b_savigliano** — Savigliano
+- `04_sistemas_e_mescelanea.csv:5252` **b_busca** — Busca
+- `04_sistemas_e_mescelanea.csv:5253` **b_paesana** — Paesana
+- `04_sistemas_e_mescelanea.csv:5254` **b_verzuolo** — Verzuolo
+- `04_sistemas_e_mescelanea.csv:5255` **b_caraglio** — Caraglio
+- `04_sistemas_e_mescelanea.csv:5256` **d_savoie** — Savoy
+- `04_sistemas_e_mescelanea.csv:5257` **d_savoie_adj** — Savoyard
+- `04_sistemas_e_mescelanea.csv:5258` **c_piemonte_adj** — Piemontian
+- `04_sistemas_e_mescelanea.csv:5259` **b_ivrea** — Ivrea
+- `04_sistemas_e_mescelanea.csv:5260` **b_torino** — Torino
+- `04_sistemas_e_mescelanea.csv:5261` **b_settimo** — Settimo
+- `04_sistemas_e_mescelanea.csv:5262` **b_auriate** — Auriate
+- `04_sistemas_e_mescelanea.csv:5263` **b_novara** — Novara
+- `04_sistemas_e_mescelanea.csv:5264` **b_ferrero** — Ferrero
+- `04_sistemas_e_mescelanea.csv:5265` **b_messarano** — Messarano
+- `04_sistemas_e_mescelanea.csv:5266` **b_crevacuore** — Crevacuore
+- `04_sistemas_e_mescelanea.csv:5267` **c_savoie_adj** — Savoian
+- `04_sistemas_e_mescelanea.csv:5268` **b_savosusa** — Susa
+- `04_sistemas_e_mescelanea.csv:5269` **b_ciamberi** — Ciamberi
+- `04_sistemas_e_mescelanea.csv:5270` **b_pombia** — Pombia
+- `04_sistemas_e_mescelanea.csv:5271` **b_montjovet** — Montjovet
+- `04_sistemas_e_mescelanea.csv:5272` **b_vercelli** — Vercelli
+- `04_sistemas_e_mescelanea.csv:5273` **b_bussoleno** — Bussoleno
+- `04_sistemas_e_mescelanea.csv:5274` **c_valais_adj** — Valaisian
+- `04_sistemas_e_mescelanea.csv:5275` **b_brig** — Brig
+- `04_sistemas_e_mescelanea.csv:5276` **b_monthey** — Monthey
+- `04_sistemas_e_mescelanea.csv:5277` **b_aigle** — Aigle
+- `04_sistemas_e_mescelanea.csv:5278` **b_martigny** — Martigny
+- `04_sistemas_e_mescelanea.csv:5279` **b_siders** — Siders
+- `04_sistemas_e_mescelanea.csv:5280` **b_sitten** — Sitten
+- `04_sistemas_e_mescelanea.csv:5281` **b_greyerz** — Greyerz
+- `04_sistemas_e_mescelanea.csv:5282` **b_chateaudoex** — Château d'Oex
+- `04_sistemas_e_mescelanea.csv:5283` **c_geneve_adj** — Genevan
+- `04_sistemas_e_mescelanea.csv:5284` **b_geneve** — Genève
+- `04_sistemas_e_mescelanea.csv:5285` **b_romainmotier** — Romainmôtier
+- `04_sistemas_e_mescelanea.csv:5286` **b_nyon** — Nyon
+- `04_sistemas_e_mescelanea.csv:5287` **b_lausanne** — Lausanne
+- `04_sistemas_e_mescelanea.csv:5288` **b_echallens** — Échallens
+- `04_sistemas_e_mescelanea.csv:5289` **b_aubonne** — Aubonne
+- `04_sistemas_e_mescelanea.csv:5290` **b_orbe** — Orbe
+- `04_sistemas_e_mescelanea.csv:5291` **d_dauphine** — Dauphiné
+- `04_sistemas_e_mescelanea.csv:5292` **b_montelimar** — Montélimar
+- `04_sistemas_e_mescelanea.csv:5293` **b_vienne** — Vienne
+- `04_sistemas_e_mescelanea.csv:5294` **b_valence** — Valence
+- `04_sistemas_e_mescelanea.csv:5295` **b_grenoble** — Grenoble
+- `04_sistemas_e_mescelanea.csv:5296` **b_chartreuse** — Chartreuse
+- `04_sistemas_e_mescelanea.csv:5297` **b_albon** — Albon
+- `04_sistemas_e_mescelanea.csv:5298` **b_stantoine** — St Antoine
+- `04_sistemas_e_mescelanea.csv:5299` **b_valreas** — Valréas
+- `04_sistemas_e_mescelanea.csv:5300` **c_lyon_adj** — Lyonnais
+- `04_sistemas_e_mescelanea.csv:5301` **b_brindas** — Brindas
+- `04_sistemas_e_mescelanea.csv:5302` **b_stjeanbaptiste** — St Jean-Baptiste
+- `04_sistemas_e_mescelanea.csv:5303` **b_lyon** — Lyon
+- `04_sistemas_e_mescelanea.csv:5304` **b_anse** — Anse
+- `04_sistemas_e_mescelanea.csv:5305` **b_chessy** — Chessy
+- `04_sistemas_e_mescelanea.csv:5306` **b_lacenas** — Lacenas
+- `04_sistemas_e_mescelanea.csv:5307` **b_pusignan** — Pusignan
+- `04_sistemas_e_mescelanea.csv:5308` **b_irigny** — Irigny
+- `04_sistemas_e_mescelanea.csv:5309` **c_forez_adj** — Forezian
+- `04_sistemas_e_mescelanea.csv:5310` **b_couzan** — Couzan
+- `04_sistemas_e_mescelanea.csv:5311` **b_montbrison** — Montbrison
+- `04_sistemas_e_mescelanea.csv:5312` **b_thiers** — Thiers
+- `04_sistemas_e_mescelanea.csv:5313` **b_feurs** — Feurs
+- `04_sistemas_e_mescelanea.csv:5314` **b_roanne** — Roanne
+- `04_sistemas_e_mescelanea.csv:5315` **b_charlieu** — Charlieu
+- `04_sistemas_e_mescelanea.csv:5316` **b_chalmazel** — Chalmazel
+- `04_sistemas_e_mescelanea.csv:5317` **b_stetienne** — St-Étienne
+- `04_sistemas_e_mescelanea.csv:5318` **d_upper_burgundy_adj** — Upper Burgundian
+- `04_sistemas_e_mescelanea.csv:5319` **c_chalons_adj** — Chalonnian
+- `04_sistemas_e_mescelanea.csv:5320` **b_brancion** — Brancion
+- `04_sistemas_e_mescelanea.csv:5321` **b_chalon** — Chalon
+- `04_sistemas_e_mescelanea.csv:5322` **b_tournus** — Tournus
+- `04_sistemas_e_mescelanea.csv:5323` **b_louhans** — Louhans
+- `04_sistemas_e_mescelanea.csv:5324` **b_chamilly** — Chamilly
+- `04_sistemas_e_mescelanea.csv:5325` **b_seurre** — Seurre
+- `04_sistemas_e_mescelanea.csv:5326` **b_stjeandelosne** — St Jean-de-Losne
+- `04_sistemas_e_mescelanea.csv:5327` **b_cuisery** — Cuisery
+- `04_sistemas_e_mescelanea.csv:5328` **c_neuchatel_adj** — Neuchatelian
+- `04_sistemas_e_mescelanea.csv:5329` **b_neuchatel** — Neuchatel
+- `04_sistemas_e_mescelanea.csv:5330` **b_stimier** — Saint-Imier
+- `04_sistemas_e_mescelanea.csv:5331` **b_grandson** — Grandson
+- `04_sistemas_e_mescelanea.csv:5332` **b_yverdon** — Yverdon
+- `04_sistemas_e_mescelanea.csv:5333` **b_estavayer** — Estavayer
+- `04_sistemas_e_mescelanea.csv:5334` **b_avences** — Avences
+- `04_sistemas_e_mescelanea.csv:5335` **b_murten** — Murten
+- `04_sistemas_e_mescelanea.csv:5336` **b_bern** — Bern
+- `04_sistemas_e_mescelanea.csv:5337` **b_interlaken** — Interlaken
+- `04_sistemas_e_mescelanea.csv:5338` **b_luzern** — Luzern
+- `04_sistemas_e_mescelanea.csv:5339` **b_biel** — Biel
+- `04_sistemas_e_mescelanea.csv:5340` **b_sempach** — Sempach
+- `04_sistemas_e_mescelanea.csv:5341` **b_langenthal** — Langenthal
+- `04_sistemas_e_mescelanea.csv:5342` **b_kyburg** — Kyburg
+- `04_sistemas_e_mescelanea.csv:5343` **b_sursee** — Sursee
+- `04_sistemas_e_mescelanea.csv:5344` **c_schwyz_adj** — Schwyzian
+- `04_sistemas_e_mescelanea.csv:5345` **b_schwyz** — Schwyz
+- `04_sistemas_e_mescelanea.csv:5346` **b_engelberg** — Engelberg
+- `04_sistemas_e_mescelanea.csv:5347` **b_zurich** — Zürich
+- `04_sistemas_e_mescelanea.csv:5348` **b_zug** — Zug
+- `04_sistemas_e_mescelanea.csv:5349` **b_altdorf** — Altdorf
+- `04_sistemas_e_mescelanea.csv:5350` **b_stans** — Stans
+- `04_sistemas_e_mescelanea.csv:5351` **b_glarus** — Glarus
+- `04_sistemas_e_mescelanea.csv:5352` **b_winterthur** — Winterthur
+- `04_sistemas_e_mescelanea.csv:5353` **b_aargau** — Aargau
+- `04_sistemas_e_mescelanea.csv:5354` **b_habsburg** — Habsburg
+- `04_sistemas_e_mescelanea.csv:5355` **b_rheinfelden** — Rheinfelden
+- `04_sistemas_e_mescelanea.csv:5356` **b_schaffhausen** — Schaffhausen
+- `04_sistemas_e_mescelanea.csv:5357` **b_lenzburg** — Lenzburg
+- `04_sistemas_e_mescelanea.csv:5358` **b_laufenburg** — Laufenburg
+- `04_sistemas_e_mescelanea.csv:5359` **c_besancon_adj** — Besanconian
+- `04_sistemas_e_mescelanea.csv:5360` **b_besancon** — Besançon
+- `04_sistemas_e_mescelanea.csv:5361` **b_belfort** — Belfort
+- `04_sistemas_e_mescelanea.csv:5362` **b_vesoul** — Vesoul
+- `04_sistemas_e_mescelanea.csv:5363` **b_montbeliard** — Montbéliard
+- `04_sistemas_e_mescelanea.csv:5364` **b_beaucourt** — Beaucourt
+- `04_sistemas_e_mescelanea.csv:5365` **b_valdahon** — Valdahon
+- `04_sistemas_e_mescelanea.csv:5366` **b_maiche** — Maîche
+- `04_sistemas_e_mescelanea.csv:5367` **b_morteau** — Morteau
+- `04_sistemas_e_mescelanea.csv:5369` **k_france_adj** — French
+- `04_sistemas_e_mescelanea.csv:5370` **d_toulouse** — Toulouse
+- `04_sistemas_e_mescelanea.csv:5371` **d_toulouse_adj** — Toulousan
+- `04_sistemas_e_mescelanea.csv:5372` **c_montpellier_adj** — Montpellierian
+- `04_sistemas_e_mescelanea.csv:5373` **b_beaucaire** — Beaucaire
+- `04_sistemas_e_mescelanea.csv:5374` **b_montpellier** — Montpellier
+- `04_sistemas_e_mescelanea.csv:5375` **b_maguelone** — Maguelone
+- `04_sistemas_e_mescelanea.csv:5376` **b_nimes** — Nîmes
+- `04_sistemas_e_mescelanea.csv:5377` **b_aiguesmortes** — Aigues-Mortes
+- `04_sistemas_e_mescelanea.csv:5378` **b_bagnolssurceze** — Bagnols-sur-Cèze
+- `04_sistemas_e_mescelanea.csv:5379` **b_saintguilhemledesert** — St Guilhem-le-Désert
+- `04_sistemas_e_mescelanea.csv:5380` **b_melgueil** — Melgueil
+- `04_sistemas_e_mescelanea.csv:5381` **c_viviers_adj** — Vivieran
+- `04_sistemas_e_mescelanea.csv:5382` **b_aubenas** — Aubenas
+- `04_sistemas_e_mescelanea.csv:5383` **b_tournon** — Tournon
+- `04_sistemas_e_mescelanea.csv:5384` **b_viviers** — Viviers
+- `04_sistemas_e_mescelanea.csv:5385` **b_albalaromaine** — Alba-la-Romaine
+- `04_sistemas_e_mescelanea.csv:5386` **b_privas** — Privas
+- `04_sistemas_e_mescelanea.csv:5387` **b_lecheylard** — Le Cheylard
+- `04_sistemas_e_mescelanea.csv:5388` **b_largentiere** — Largentière
+- `04_sistemas_e_mescelanea.csv:5389` **b_joyeuse** — Joyeuse
+- `04_sistemas_e_mescelanea.csv:5390` **c_narbonne_adj** — Narbonnian
+- `04_sistemas_e_mescelanea.csv:5391` **b_albi** — Albi
+- `04_sistemas_e_mescelanea.csv:5392` **b_narbonne** — Narbonne
+- `04_sistemas_e_mescelanea.csv:5393` **b_agde** — Agde
+- `04_sistemas_e_mescelanea.csv:5394` **b_beziers** — Béziers
+- `04_sistemas_e_mescelanea.csv:5395` **b_puisserguier** — Puisserguier
+- `04_sistemas_e_mescelanea.csv:5396` **b_stponsdethomieres** — St Pons-de-Thomières
+- `04_sistemas_e_mescelanea.csv:5397` **b_castres** — Castres
+- `04_sistemas_e_mescelanea.csv:5398` **b_queribus** — Quéribus
+- `04_sistemas_e_mescelanea.csv:5399` **b_saissac** — Saissac
+- `04_sistemas_e_mescelanea.csv:5400` **b_carcassonne** — Carcassonne
+- `04_sistemas_e_mescelanea.csv:5401` **b_alet** — Alet
+- `04_sistemas_e_mescelanea.csv:5402` **b_termes** — Termes
+- `04_sistemas_e_mescelanea.csv:5403` **b_lagrasse** — Lagrasse
+- `04_sistemas_e_mescelanea.csv:5404` **b_lastours** — Lastours
+- `04_sistemas_e_mescelanea.csv:5405` **b_cabaret** — Cabaret
+- `04_sistemas_e_mescelanea.csv:5406` **b_minerve** — Minerve
+- `04_sistemas_e_mescelanea.csv:5407` **c_toulouse_adj** — Toulousian
+- `04_sistemas_e_mescelanea.csv:5408` **b_castelnaudary** — Castelnaudary
+- `04_sistemas_e_mescelanea.csv:5409` **b_toulouse** — Toulouse
+- `04_sistemas_e_mescelanea.csv:5410` **b_lavaur** — Lavaur
+- `04_sistemas_e_mescelanea.csv:5411` **b_montauban** — Montauban
+- `04_sistemas_e_mescelanea.csv:5412` **b_lombez** — Lombez
+- `04_sistemas_e_mescelanea.csv:5413` **b_hautpoul** — Hautpoul
+- `04_sistemas_e_mescelanea.csv:5414` **b_montgiscard** — Montgiscard
+- `04_sistemas_e_mescelanea.csv:5415` **b_muret** — Muret
+- `04_sistemas_e_mescelanea.csv:5416` **c_rouergue_adj** — Rouerguian
+- `04_sistemas_e_mescelanea.csv:5417` **b_rodez** — Rodez
+- `04_sistemas_e_mescelanea.csv:5418` **b_millau** — Millau
+- `04_sistemas_e_mescelanea.csv:5419` **b_vabres** — Vabres
+- `04_sistemas_e_mescelanea.csv:5420` **b_najac** — Najac
+- `04_sistemas_e_mescelanea.csv:5421` **b_villefranche** — Villefrance
+- `04_sistemas_e_mescelanea.csv:5422` **b_caylus** — Caylus
+- `04_sistemas_e_mescelanea.csv:5423` **b_staffrique** — St Affrique
+- `04_sistemas_e_mescelanea.csv:5424` **b_estaing** — Estaing
+- `04_sistemas_e_mescelanea.csv:5425` **d_gascogne** — Gascogne
+- `04_sistemas_e_mescelanea.csv:5426` **d_gascogne_adj** — Gascognian
+- `04_sistemas_e_mescelanea.csv:5427` **c_foix_adj** — Foixian
+- `04_sistemas_e_mescelanea.csv:5428` **b_foix** — Foix
+- `04_sistemas_e_mescelanea.csv:5429` **b_pamiers** — Pamiers
+- `04_sistemas_e_mescelanea.csv:5430` **b_mirepoix** — Mirepoix
+- `04_sistemas_e_mescelanea.csv:5431` **b_montsegur** — Montségur
+- `04_sistemas_e_mescelanea.csv:5432` **b_stbertrand** — St Bertrand
+- `04_sistemas_e_mescelanea.csv:5433` **b_roquefeuil** — Roquefeuil
+- `04_sistemas_e_mescelanea.csv:5434` **b_stgaudens** — St Gaudens
+- `04_sistemas_e_mescelanea.csv:5435` **b_usson** — Usson
+- `04_sistemas_e_mescelanea.csv:5436` **c_bearn_adj** — Bearnian
+- `04_sistemas_e_mescelanea.csv:5437` **b_pau** — Pau
+- `04_sistemas_e_mescelanea.csv:5438` **b_morlaas** — Morlaàs
+- `04_sistemas_e_mescelanea.csv:5439` **b_lescar** — Lescar
+- `04_sistemas_e_mescelanea.csv:5440` **b_tarbes** — Tarbes
+- `04_sistemas_e_mescelanea.csv:5441` **b_mauleonlicharre** — Mauléon-Licharre
+- `04_sistemas_e_mescelanea.csv:5442` **b_orthez** — Orthez
+- `04_sistemas_e_mescelanea.csv:5443` **b_oloron** — Oloron
+- `04_sistemas_e_mescelanea.csv:5444` **b_montaner** — Montaner
+- `04_sistemas_e_mescelanea.csv:5445` **c_armagnac_adj** — Armagnacs
+- `04_sistemas_e_mescelanea.csv:5446` **b_castelnau** — Castelnau
+- `04_sistemas_e_mescelanea.csv:5447` **b_auch** — Auch
+- `04_sistemas_e_mescelanea.csv:5448` **b_condom** — Condom
+- `04_sistemas_e_mescelanea.csv:5449` **b_lectoure** — Lectoure
+- `04_sistemas_e_mescelanea.csv:5450` **b_lisle** — L'Isle
+- `04_sistemas_e_mescelanea.csv:5451` **b_eauze** — Eauze
+- `04_sistemas_e_mescelanea.csv:5452` **b_mirande** — Mirande
+- `04_sistemas_e_mescelanea.csv:5453` **b_laplume** — Laplume
+- `04_sistemas_e_mescelanea.csv:5454` **c_labourd_adj** — Labourdian
+- `04_sistemas_e_mescelanea.csv:5455` **b_sauveterre** — Sauveterre
+- `04_sistemas_e_mescelanea.csv:5456` **b_bayonne** — Bayonne
+- `04_sistemas_e_mescelanea.csv:5457` **b_stsever** — St Sever
+- `04_sistemas_e_mescelanea.csv:5458` **b_dax** — Dax
+- `04_sistemas_e_mescelanea.csv:5459` **b_labastideclairence** — La Bastide-Clairence
+- `04_sistemas_e_mescelanea.csv:5460` **b_aire** — Aire
+- `04_sistemas_e_mescelanea.csv:5461` **b_montdemarsan** — Mont-de-Marsan
+- `04_sistemas_e_mescelanea.csv:5462` **b_gabarret** — Gabarret
+- `04_sistemas_e_mescelanea.csv:5463` **b_taillebourg** — Taillebourg
+- `04_sistemas_e_mescelanea.csv:5464` **b_sorde** — Sorde
+- `04_sistemas_e_mescelanea.csv:5465` **b_hasparren** — Hasparren
+- `04_sistemas_e_mescelanea.csv:5466` **c_albret_adj** — Albretian
+- `04_sistemas_e_mescelanea.csv:5467` **b_labrit** — Labrit
+- `04_sistemas_e_mescelanea.csv:5468` **b_tartas** — Tartas
+- `04_sistemas_e_mescelanea.csv:5469` **b_bazas** — Bazas
+- `04_sistemas_e_mescelanea.csv:5470` **b_roquefort** — Roquefort
+- `04_sistemas_e_mescelanea.csv:5471` **b_mimizan** — Mimizan
+- `04_sistemas_e_mescelanea.csv:5472` **b_latestedebuch** — La Teste-de-Buch
+- `04_sistemas_e_mescelanea.csv:5473` **b_nerac** — Nérac
+- `04_sistemas_e_mescelanea.csv:5474` **b_gabaret** — Gabarret
+- `04_sistemas_e_mescelanea.csv:5475` **d_aquitaine** — Aquitaine
+- `04_sistemas_e_mescelanea.csv:5476` **c_bordeaux_adj** — Bordelais
+- `04_sistemas_e_mescelanea.csv:5477` **b_castillon** — Castillon
+- `04_sistemas_e_mescelanea.csv:5478` **b_bordeaux** — Bordeaux
+- `04_sistemas_e_mescelanea.csv:5479` **b_stemilion** — Stemilion
+- `04_sistemas_e_mescelanea.csv:5480` **b_blaye** — Blaye
+- `04_sistemas_e_mescelanea.csv:5481` **b_bourg** — Bourg
+- `04_sistemas_e_mescelanea.csv:5482` **b_lasauve** — Lasauve
+- `04_sistemas_e_mescelanea.csv:5483` **b_lareole** — La Réole
+- `04_sistemas_e_mescelanea.csv:5484` **b_libourne** — Libourne
+- `04_sistemas_e_mescelanea.csv:5485` **c_agen_adj** — Agenian
+- `04_sistemas_e_mescelanea.csv:5486` **b_penne** — Penne
+- `04_sistemas_e_mescelanea.csv:5487` **b_cahors** — Cahors
+- `04_sistemas_e_mescelanea.csv:5488` **b_agen** — Agen
+- `04_sistemas_e_mescelanea.csv:5489` **b_luzech** — Luzech
+- `04_sistemas_e_mescelanea.csv:5490` **b_moissac** — Moissac
+- `04_sistemas_e_mescelanea.csv:5491` **b_figeac** — Figeac
+- `04_sistemas_e_mescelanea.csv:5492` **b_rocamadour** — Rocamadour
+- `04_sistemas_e_mescelanea.csv:5493` **b_blanquefort** — Blanquefort
+- `04_sistemas_e_mescelanea.csv:5494` **c_perigord_adj** — Perigordian
+- `04_sistemas_e_mescelanea.csv:5495` **b_baneuil** — Baneuil
+- `04_sistemas_e_mescelanea.csv:5496` **b_perigueux** — Périgueux
+- `04_sistemas_e_mescelanea.csv:5497` **b_sarlat** — Sarlat
+- `04_sistemas_e_mescelanea.csv:5498` **b_biron** — Biron
+- `04_sistemas_e_mescelanea.csv:5499` **b_auberoche** — Auberoche
+- `04_sistemas_e_mescelanea.csv:5500` **b_bergerac** — Bergerac
+- `04_sistemas_e_mescelanea.csv:5501` **b_chancelade** — Chancelade
+- `04_sistemas_e_mescelanea.csv:5502` **b_bonaguil** — Bonaguil
+- `04_sistemas_e_mescelanea.csv:5503` **c_angouleme_adj** — Angoulemian
+- `04_sistemas_e_mescelanea.csv:5504` **b_jarnac** — Jarnac
+- `04_sistemas_e_mescelanea.csv:5505` **b_angouleme** — Angoulême
+- `04_sistemas_e_mescelanea.csv:5506` **b_bassac** — Bassac
+- `04_sistemas_e_mescelanea.csv:5507` **b_larochefoucauld** — La Rochefoucauld
+- `04_sistemas_e_mescelanea.csv:5508` **b_cognac** — Cognac
+- `04_sistemas_e_mescelanea.csv:5509` **b_richemont** — Richemont
+- `04_sistemas_e_mescelanea.csv:5510` **b_fontdouce** — Fontdouce
+- `04_sistemas_e_mescelanea.csv:5511` **b_latranchade** — La Tranchade
+- `04_sistemas_e_mescelanea.csv:5512` **d_auvergne** — Auvergne
+- `04_sistemas_e_mescelanea.csv:5513` **d_auvergne_adj** — Auvergnian
+- `04_sistemas_e_mescelanea.csv:5514` **c_auvergne_adj** — Auvergnian
+- `04_sistemas_e_mescelanea.csv:5515` **b_tournoel** — Tournoël
+- `04_sistemas_e_mescelanea.csv:5516` **b_clermont** — Clermont
+- `04_sistemas_e_mescelanea.csv:5517` **b_mozac** — Mozac
+- `04_sistemas_e_mescelanea.csv:5518` **b_murol** — Murol
+- `04_sistemas_e_mescelanea.csv:5519` **b_aurillac** — Aurillac
+- `04_sistemas_e_mescelanea.csv:5520` **b_carlat** — Carlat
+- `04_sistemas_e_mescelanea.csv:5521` **b_brioude** — Brioude
+- `04_sistemas_e_mescelanea.csv:5522` **b_domeyrat** — Domeyrat
+- `04_sistemas_e_mescelanea.csv:5523` **c_gevaudan_adj** — Gevaudanian
+- `04_sistemas_e_mescelanea.csv:5524` **b_grezes** — Grèzes
+- `04_sistemas_e_mescelanea.csv:5525` **b_mende** — Mende
+- `04_sistemas_e_mescelanea.csv:5526` **b_lepuy** — Le Puy
+- `04_sistemas_e_mescelanea.csv:5527` **b_apchier** — Apchier
+- `04_sistemas_e_mescelanea.csv:5528` **b_marvejols** — Marvejols
+- `04_sistemas_e_mescelanea.csv:5529` **b_florac** — Florac
+- `04_sistemas_e_mescelanea.csv:5530` **b_stsauveur** — St Sauveur
+- `04_sistemas_e_mescelanea.csv:5531` **b_tournel** — Tournel
+- `04_sistemas_e_mescelanea.csv:5532` **d_burgundy** — Burgundy
+- `04_sistemas_e_mescelanea.csv:5533` **d_burgundy_adj** — Burgundian
+- `04_sistemas_e_mescelanea.csv:5534` **c_macon_adj** — Maconian
+- `04_sistemas_e_mescelanea.csv:5535` **b_fuisse** — Fuissé
+- `04_sistemas_e_mescelanea.csv:5536` **b_macon** — Mâcon
+- `04_sistemas_e_mescelanea.csv:5537` **b_cluny** — Cluny
+- `04_sistemas_e_mescelanea.csv:5538` **b_davaye** — Davayé
+- `04_sistemas_e_mescelanea.csv:5539` **b_beaujeu** — Beaujeu
+- `04_sistemas_e_mescelanea.csv:5540` **b_lugny** — Lugny
+- `04_sistemas_e_mescelanea.csv:5541` **b_berze** — Berzé
+- `04_sistemas_e_mescelanea.csv:5542` **b_villefranchesursaone** — Villefranche-sur-Saône
+- `04_sistemas_e_mescelanea.csv:5543` **c_dijon_adj** — Dijonian
+- `04_sistemas_e_mescelanea.csv:5544` **b_semur** — Semur
+- `04_sistemas_e_mescelanea.csv:5545` **b_dijon** — Dijon
+- `04_sistemas_e_mescelanea.csv:5546` **b_autun** — Autun
+- `04_sistemas_e_mescelanea.csv:5547` **b_vezelay** — Vézelay
+- `04_sistemas_e_mescelanea.csv:5548` **b_avallon** — Avallon
+- `04_sistemas_e_mescelanea.csv:5549` **b_citeaux** — Cîteaux
+- `04_sistemas_e_mescelanea.csv:5550` **b_beaune** — Beaune
+- `04_sistemas_e_mescelanea.csv:5551` **b_noyers** — Noyers
+- `04_sistemas_e_mescelanea.csv:5552` **c_nevers_adj** — Neverian
+- `04_sistemas_e_mescelanea.csv:5553` **b_courtenay** — Courtenay
+- `04_sistemas_e_mescelanea.csv:5554` **b_nevers** — Nevers
+- `04_sistemas_e_mescelanea.csv:5555` **b_lacharite** — La Charité
+- `04_sistemas_e_mescelanea.csv:5556` **b_donzy** — Donzy
+- `04_sistemas_e_mescelanea.csv:5557` **b_chateauchinon** — Château-Chinon
+- `04_sistemas_e_mescelanea.csv:5558` **b_vandenesse** — Vandenesse
+- `04_sistemas_e_mescelanea.csv:5559` **b_clamecy** — Clamecy
+- `04_sistemas_e_mescelanea.csv:5560` **b_cosne** — Cosne
+- `04_sistemas_e_mescelanea.csv:5561` **c_charolais_adj** — Charolaian
+- `04_sistemas_e_mescelanea.csv:5562` **b_montstvincent** — Mont-St Vincent
+- `04_sistemas_e_mescelanea.csv:5563` **b_charolles** — Charolles
+- `04_sistemas_e_mescelanea.csv:5564` **b_paray** — Paray
+- `04_sistemas_e_mescelanea.csv:5565` **b_semurenbrionnais** — Semur-en-Brionnais
+- `04_sistemas_e_mescelanea.csv:5566` **b_toulonsurarroux** — Toulon-sur-Arroux
+- `04_sistemas_e_mescelanea.csv:5567` **b_perrecy** — Perrecy
+- `04_sistemas_e_mescelanea.csv:5568` **b_digoine** — Digoine
+- `04_sistemas_e_mescelanea.csv:5569` **b_joncy** — Joncy
+- `04_sistemas_e_mescelanea.csv:5570` **d_bourbon** — Bourbon
+- `04_sistemas_e_mescelanea.csv:5571` **b_bourbon** — Bourbon
+- `04_sistemas_e_mescelanea.csv:5572` **b_moulins** — Moulins
+- `04_sistemas_e_mescelanea.csv:5573` **b_lancy** — Lancy
+- `04_sistemas_e_mescelanea.csv:5574` **b_montlucon** — Montluçon
+- `04_sistemas_e_mescelanea.csv:5575` **b_vichy** — Vichy
+- `04_sistemas_e_mescelanea.csv:5576` **b_murat** — Murat
+- `04_sistemas_e_mescelanea.csv:5577` **b_souvigny** — Souvigny
+- `04_sistemas_e_mescelanea.csv:5578` **b_montpensier** — Montpensier
+- `04_sistemas_e_mescelanea.csv:5579` **c_limousin_adj** — Limousinian
+- `04_sistemas_e_mescelanea.csv:5580` **b_turenne** — Turenne
+- `04_sistemas_e_mescelanea.csv:5581` **b_limoges** — Limoges
+- `04_sistemas_e_mescelanea.csv:5582` **b_comborn** — Comborn
+- `04_sistemas_e_mescelanea.csv:5583` **b_rochechouart** — Rochechouart
+- `04_sistemas_e_mescelanea.csv:5584` **b_thiviers** — Thiviers
+- `04_sistemas_e_mescelanea.csv:5585` **b_stleonard** — St Léonard
+- `04_sistemas_e_mescelanea.csv:5586` **b_ventadour** — Ventadour
+- `04_sistemas_e_mescelanea.csv:5587` **b_chalus** — Châlus
+- `04_sistemas_e_mescelanea.csv:5588` **c_la_marche_adj** — La Marchian
+- `04_sistemas_e_mescelanea.csv:5589` **b_crozant** — Crozant
+- `04_sistemas_e_mescelanea.csv:5590` **b_bellac** — Bellac
+- `04_sistemas_e_mescelanea.csv:5591` **b_gueret** — Guéret
+- `04_sistemas_e_mescelanea.csv:5592` **b_aubusson** — Aubusson
+- `04_sistemas_e_mescelanea.csv:5593` **b_boussac** — Boussac
+- `04_sistemas_e_mescelanea.csv:5594` **b_lasouterraine** — La Souterraine
+- `04_sistemas_e_mescelanea.csv:5595` **b_bourganeuf** — Bourganeuf
+- `04_sistemas_e_mescelanea.csv:5596` **b_jouillat** — Jouillat
+- `04_sistemas_e_mescelanea.csv:5597` **d_poitou** — Poitou
+- `04_sistemas_e_mescelanea.csv:5598` **c_lusignan_adj** — Lusignian
+- `04_sistemas_e_mescelanea.csv:5599` **b_lusignan** — Lusignan
+- `04_sistemas_e_mescelanea.csv:5600` **b_charroux** — Charroux
+- `04_sistemas_e_mescelanea.csv:5601` **b_niort** — Niort
+- `04_sistemas_e_mescelanea.csv:5602` **b_melle** — Melle
+- `04_sistemas_e_mescelanea.csv:5603` **b_civray** — Civray
+- `04_sistemas_e_mescelanea.csv:5604` **b_maillezais** — Maillezais
+- `04_sistemas_e_mescelanea.csv:5605` **b_confolens** — Confolens
+- `04_sistemas_e_mescelanea.csv:5606` **b_stmaixent** — St Maixent
+- `04_sistemas_e_mescelanea.csv:5607` **c_saintonge_adj** — Saintongian
+- `04_sistemas_e_mescelanea.csv:5608` **b_montguyon** — Montguyon
+- `04_sistemas_e_mescelanea.csv:5609` **b_saintes** — Saintes
+- `04_sistemas_e_mescelanea.csv:5610` **b_stjeandangely** — St Jean-d'Angély
+- `04_sistemas_e_mescelanea.csv:5611` **b_villeneuve** — Villeneuve
+- `04_sistemas_e_mescelanea.csv:5612` **b_tonnay** — Tonnay
+- `04_sistemas_e_mescelanea.csv:5613` **b_aulnay** — Aulnay
+- `04_sistemas_e_mescelanea.csv:5614` **b_royan** — Royan
+- `04_sistemas_e_mescelanea.csv:5615` **b_rochefort** — Rochefort
+- `04_sistemas_e_mescelanea.csv:5616` **c_poitiers_adj** — Poitierian
+- `04_sistemas_e_mescelanea.csv:5617` **b_chauvigny** — Chauvigny
+- `04_sistemas_e_mescelanea.csv:5618` **b_poitiers** — Poitiers
+- `04_sistemas_e_mescelanea.csv:5619` **b_stsavin** — St Savin
+- `04_sistemas_e_mescelanea.csv:5620` **b_moncontour** — Montcontour
+- `04_sistemas_e_mescelanea.csv:5621` **b_mirebeau** — Mirebeau
+- `04_sistemas_e_mescelanea.csv:5622` **b_loudun** — Loudun
+- `04_sistemas_e_mescelanea.csv:5623` **b_chatellerault** — Châtellerault
+- `04_sistemas_e_mescelanea.csv:5624` **c_thouars_adj** — Thouarian
+- `04_sistemas_e_mescelanea.csv:5625` **b_thouars** — Thouars
+- `04_sistemas_e_mescelanea.csv:5626` **b_larochelle** — La Rochelle
+- `04_sistemas_e_mescelanea.csv:5627` **b_lucon** — Luçon
+- `04_sistemas_e_mescelanea.csv:5628` **b_chatelaillon** — Châtelaillon
+- `04_sistemas_e_mescelanea.csv:5629` **b_bressuire** — Bressuire
+- `04_sistemas_e_mescelanea.csv:5630` **b_olonne** — Olonne
+- `04_sistemas_e_mescelanea.csv:5631` **b_mauleon** — Mauléon
+- `04_sistemas_e_mescelanea.csv:5632` **b_fontenay** — Fontenay
+- `04_sistemas_e_mescelanea.csv:5633` **d_berry** — Berry
+- `04_sistemas_e_mescelanea.csv:5634` **d_berry_adj** — Berrian
+- `04_sistemas_e_mescelanea.csv:5635` **c_tourraine_adj** — Tourrainian
+- `04_sistemas_e_mescelanea.csv:5636` **b_chinon** — Chinon
+- `04_sistemas_e_mescelanea.csv:5637` **b_tours** — Tours
+- `04_sistemas_e_mescelanea.csv:5638` **b_beaulieu** — Beaulieu
+- `04_sistemas_e_mescelanea.csv:5639` **b_amboise** — Amboise
+- `04_sistemas_e_mescelanea.csv:5640` **b_loches** — Locjes
+- `04_sistemas_e_mescelanea.csv:5641` **b_langeais** — Langeais
+- `04_sistemas_e_mescelanea.csv:5642` **b_fierbois** — Fierbois
+- `04_sistemas_e_mescelanea.csv:5643` **b_montbazon** — Montbazon
+- `04_sistemas_e_mescelanea.csv:5644` **c_bourges_adj** — Bourgesian
+- `04_sistemas_e_mescelanea.csv:5645` **b_chateauroux** — Châteauroux
+- `04_sistemas_e_mescelanea.csv:5646` **b_deols** — Déols
+- `04_sistemas_e_mescelanea.csv:5647` **b_bourges** — Bourges
+- `04_sistemas_e_mescelanea.csv:5648` **b_issoudun** — Issoudun
+- `04_sistemas_e_mescelanea.csv:5649` **b_stsatur** — St Satur
+- `04_sistemas_e_mescelanea.csv:5650` **b_sancerre** — Sancerre
+- `04_sistemas_e_mescelanea.csv:5651` **b_mehun** — Mehun
+- `04_sistemas_e_mescelanea.csv:5652` **b_vierzon** — Vierzon
+- `04_sistemas_e_mescelanea.csv:5653` **d_brittany** — Brittany
+- `04_sistemas_e_mescelanea.csv:5654` **d_brittany_adj** — Breton
+- `04_sistemas_e_mescelanea.csv:5655` **c_nantes_adj** — Nantesian
+- `04_sistemas_e_mescelanea.csv:5656` **b_nantes** — Nantes
+- `04_sistemas_e_mescelanea.csv:5657` **b_chateaubriant** — Châteaubriant
+- `04_sistemas_e_mescelanea.csv:5658` **b_redon** — Redon
+- `04_sistemas_e_mescelanea.csv:5659` **b_guerande** — Guerande
+- `04_sistemas_e_mescelanea.csv:5660` **b_clisson** — Clisson
+- `04_sistemas_e_mescelanea.csv:5661` **b_donges** — Donges
+- `04_sistemas_e_mescelanea.csv:5662` **b_la_roche-bernard** — La Roche-bernard
+- `04_sistemas_e_mescelanea.csv:5663` **b_st_nazaire** — St. Nazaire
+- `04_sistemas_e_mescelanea.csv:5664` **c_vannes_adj** — Vannesian
+- `04_sistemas_e_mescelanea.csv:5665` **b_vannes** — Vannes
+- `04_sistemas_e_mescelanea.csv:5666` **b_josselin** — Josselin
+- `04_sistemas_e_mescelanea.csv:5667` **b_st_gildas** — St. Gildas
+- `04_sistemas_e_mescelanea.csv:5668` **b_locmine** — Locmine
+- `04_sistemas_e_mescelanea.csv:5669` **b_hennebont** — Hennebont
+- `04_sistemas_e_mescelanea.csv:5670` **b_pontivy** — Pontivy
+- `04_sistemas_e_mescelanea.csv:5671` **b_auray** — Auray
+- `04_sistemas_e_mescelanea.csv:5672` **b_ploermel** — Ploermel
+- `04_sistemas_e_mescelanea.csv:5673` **c_cornouaille_adj** — Cornouaillian
+- `04_sistemas_e_mescelanea.csv:5674` **b_quimper** — Quimper
+- `04_sistemas_e_mescelanea.csv:5675` **b_carhaix** — Carhaix
+- `04_sistemas_e_mescelanea.csv:5676` **b_quimperle** — Quimperle
+- `04_sistemas_e_mescelanea.csv:5677` **b_landevennec** — LandÉvennec
+- `04_sistemas_e_mescelanea.csv:5678` **b_corlay** — Corlay
+- `04_sistemas_e_mescelanea.csv:5679` **b_huelgoat** — Huelgoat
+- `04_sistemas_e_mescelanea.csv:5680` **b_langonnet** — Langonnet
+- `04_sistemas_e_mescelanea.csv:5681` **b_lezergue** — Lezergue
+- `04_sistemas_e_mescelanea.csv:5682` **c_french_leon_adj** — Leonian
+- `04_sistemas_e_mescelanea.csv:5683` **b_brest** — Brest
+- `04_sistemas_e_mescelanea.csv:5684` **b_guingamp** — Guingamp
+- `04_sistemas_e_mescelanea.csv:5685` **b_st_pol_de_leon** — St Pol de Leon
+- `04_sistemas_e_mescelanea.csv:5686` **b_treguier** — Treguier
+- `04_sistemas_e_mescelanea.csv:5687` **b_morlaix** — Morlaix
+- `04_sistemas_e_mescelanea.csv:5688` **b_roscoff** — Roscoff
+- `04_sistemas_e_mescelanea.csv:5689` **b_plougonven** — Plougonven
+- `04_sistemas_e_mescelanea.csv:5690` **b_plourivo** — Plourivo
+- `04_sistemas_e_mescelanea.csv:5691` **c_penthievre_adj** — Penthièvrian
+- `04_sistemas_e_mescelanea.csv:5692` **b_monkontour** — Monkontour
+- `04_sistemas_e_mescelanea.csv:5693` **b_st_brieuc** — St. Brieuc
+- `04_sistemas_e_mescelanea.csv:5694` **b_paimpol** — Paimpol
+- `04_sistemas_e_mescelanea.csv:5695` **b_peran** — Peran
+- `04_sistemas_e_mescelanea.csv:5696` **b_loudeac** — Loudéac
+- `04_sistemas_e_mescelanea.csv:5697` **b_verdelet** — Verdelet
+- `04_sistemas_e_mescelanea.csv:5698` **b_chatelaudren** — Châtelaudren
+- `04_sistemas_e_mescelanea.csv:5699` **b_quintin** — Quintin
+- `04_sistemas_e_mescelanea.csv:5700` **c_rennes_adj** — Rennesian
+- `04_sistemas_e_mescelanea.csv:5701` **b_rennes** — Rennes
+- `04_sistemas_e_mescelanea.csv:5702` **b_fougeres** — Fougeres
+- `04_sistemas_e_mescelanea.csv:5703` **b_st_michel** — St. Michel
+- `04_sistemas_e_mescelanea.csv:5704` **b_st_malo** — St. Malo
+- `04_sistemas_e_mescelanea.csv:5705` **b_dol** — Dol
+- `04_sistemas_e_mescelanea.csv:5706` **b_dinan** — Dinan
+- `04_sistemas_e_mescelanea.csv:5707` **b_st_meen** — St. Meen
+- `04_sistemas_e_mescelanea.csv:5708` **b_porhoet** — Porhoet
+- `04_sistemas_e_mescelanea.csv:5709` **d_anjou** — Anjou
+- `04_sistemas_e_mescelanea.csv:5710` **d_anjou_adj** — Angevin
+- `04_sistemas_e_mescelanea.csv:5711` **c_anjou_adj** — Angevin
+- `04_sistemas_e_mescelanea.csv:5712` **b_vihiers** — Vihiers
+- `04_sistemas_e_mescelanea.csv:5713` **b_angers** — Angers
+- `04_sistemas_e_mescelanea.csv:5714` **b_fontevraud** — Fontevraud
+- `04_sistemas_e_mescelanea.csv:5715` **b_saumur** — Saumur
+- `04_sistemas_e_mescelanea.csv:5716` **b_montsoreau** — Montsoreau
+- `04_sistemas_e_mescelanea.csv:5717` **b_cholet** — Cholet
+- `04_sistemas_e_mescelanea.csv:5718` **b_treves** — Trèves
+- `04_sistemas_e_mescelanea.csv:5719` **b_chateaugontier** — Château-Gontier
+- `04_sistemas_e_mescelanea.csv:5720` **c_vendome_adj** — Vendomian
+- `04_sistemas_e_mescelanea.csv:5721` **b_lavardin** — Lavardin
+- `04_sistemas_e_mescelanea.csv:5722` **b_vendome** — Vendôme
+- `04_sistemas_e_mescelanea.csv:5723` **b_cloyes** — Cloyes
+- `04_sistemas_e_mescelanea.csv:5724` **b_freteval** — Fréteval
+- `04_sistemas_e_mescelanea.csv:5725` **b_chateaurenault** — Château-Renault
+- `04_sistemas_e_mescelanea.csv:5726` **b_montoire** — Montoire
+- `04_sistemas_e_mescelanea.csv:5727` **b_montmirail** — Montmirail
+- `04_sistemas_e_mescelanea.csv:5728` **b_stavit** — St Avit
+- `04_sistemas_e_mescelanea.csv:5729` **c_maine_adj** — Mainian
+- `04_sistemas_e_mescelanea.csv:5730` **b_le_mans** — Le Mans
+- `04_sistemas_e_mescelanea.csv:5731` **b_beaumont** — Beaumont
+- `04_sistemas_e_mescelanea.csv:5732` **b_evron** — Evron
+- `04_sistemas_e_mescelanea.csv:5733` **b_mayenne** — Mayenne
+- `04_sistemas_e_mescelanea.csv:5734` **b_laval** — Laval
+- `04_sistemas_e_mescelanea.csv:5735` **b_sable** — Sable
+- `04_sistemas_e_mescelanea.csv:5736` **b_craon** — Craon
+- `04_sistemas_e_mescelanea.csv:5737` **b_montenay** — Montenay
+- `04_sistemas_e_mescelanea.csv:5738` **d_normandy** — Normandy
+- `04_sistemas_e_mescelanea.csv:5739` **d_normandy_adj** — Norman
+- `04_sistemas_e_mescelanea.csv:5740` **c_evreux_adj** — Evreuxian
+- `04_sistemas_e_mescelanea.csv:5741` **b_evreux** — Évreux
+- `04_sistemas_e_mescelanea.csv:5742` **b_falaise** — Falaise
+- `04_sistemas_e_mescelanea.csv:5743` **b_lisieux** — Lisieux
+- `04_sistemas_e_mescelanea.csv:5744` **b_alencon** — Alençon
+- `04_sistemas_e_mescelanea.csv:5745` **b_argentan** — Argentan
+- `04_sistemas_e_mescelanea.csv:5746` **b_sees** — Sees
+- `04_sistemas_e_mescelanea.csv:5747` **b_verneuil** — Verneuil
+- `04_sistemas_e_mescelanea.csv:5748` **b_honfleur** — Honfleur
+- `04_sistemas_e_mescelanea.csv:5749` **c_avranches_adj** — Avranchesian
+- `04_sistemas_e_mescelanea.csv:5750` **b_caen** — Caen
+- `04_sistemas_e_mescelanea.csv:5751` **b_coutances** — Coutances
+- `04_sistemas_e_mescelanea.csv:5752` **b_bayeux** — Bayeux
+- `04_sistemas_e_mescelanea.csv:5753` **b_avranches** — Avranches
+- `04_sistemas_e_mescelanea.csv:5754` **b_mortain** — Mortain
+- `04_sistemas_e_mescelanea.csv:5755` **b_domfront** — Domfront
+- `04_sistemas_e_mescelanea.csv:5756` **b_barfleur** — Barfleur
+- `04_sistemas_e_mescelanea.csv:5757` **b_cherbourg** — Cherbourg
+- `04_sistemas_e_mescelanea.csv:5758` **c_vexin_adj** — Vexinian
+- `04_sistemas_e_mescelanea.csv:5759` **b_larocheguyon** — La Roche-Guyon
+- `04_sistemas_e_mescelanea.csv:5760` **b_mantes** — Mantes
+- `04_sistemas_e_mescelanea.csv:5761` **b_pontoise** — Pontoise
+- `04_sistemas_e_mescelanea.csv:5762` **b_harcourt** — Harcourt
+- `04_sistemas_e_mescelanea.csv:5763` **b_gisors** — Gisors
+- `04_sistemas_e_mescelanea.csv:5764` **b_andely** — Andely
+- `04_sistemas_e_mescelanea.csv:5765` **b_ivry** — Ivry
+- `04_sistemas_e_mescelanea.csv:5766` **b_abbayedemortemer** — Abbaye de Mortemer
+- `04_sistemas_e_mescelanea.csv:5767` **c_arques_adj** — Arquesian
+- `04_sistemas_e_mescelanea.csv:5768` **b_fecamp** — Fecamp
+- `04_sistemas_e_mescelanea.csv:5769` **b_rouen** — Rouen
+- `04_sistemas_e_mescelanea.csv:5770` **b_lillebonne** — Lillebonne
+- `04_sistemas_e_mescelanea.csv:5771` **b_harfleur** — Harfleur
+- `04_sistemas_e_mescelanea.csv:5772` **b_arques** — Arques
+- `04_sistemas_e_mescelanea.csv:5773` **b_dieppe** — Dieppe
+- `04_sistemas_e_mescelanea.csv:5774` **b_jumieges** — Jumieges
+- `04_sistemas_e_mescelanea.csv:5775` **b_longueville** — Longueville
+- `04_sistemas_e_mescelanea.csv:5776` **c_eu_adj** — Euian
+- `04_sistemas_e_mescelanea.csv:5777` **b_eu** — Eu
+- `04_sistemas_e_mescelanea.csv:5778` **b_mortemer** — Mortemer
+- `04_sistemas_e_mescelanea.csv:5779` **b_gournay** — Gournay
+- `04_sistemas_e_mescelanea.csv:5780` **b_aumale** — Aumale
+- `04_sistemas_e_mescelanea.csv:5781` **b_forges** — Forges
+- `04_sistemas_e_mescelanea.csv:5782` **b_drincourt** — Drincourt
+- `04_sistemas_e_mescelanea.csv:5783` **b_neufchatel-en-bray** — Neufchatel-en-Bray
+- `04_sistemas_e_mescelanea.csv:5784` **b_serqueux** — Serqueux
+- `04_sistemas_e_mescelanea.csv:5787` **c_blois_adj** — Bloisian
+- `04_sistemas_e_mescelanea.csv:5788` **b_beaugency** — Beaugency
+- `04_sistemas_e_mescelanea.csv:5789` **b_blois** — Blois
+- `04_sistemas_e_mescelanea.csv:5790` **b_staignan** — St Aignan
+- `04_sistemas_e_mescelanea.csv:5791` **b_chaumontsurloire** — Chaumont-sur-Loire
+- `04_sistemas_e_mescelanea.csv:5792` **b_montrichard** — Montrichard
+- `04_sistemas_e_mescelanea.csv:5793` **b_fougeressurbievre** — Fougères-sur-Bièvre
+- `04_sistemas_e_mescelanea.csv:5794` **b_romorantin** — Romorantin
+- `04_sistemas_e_mescelanea.csv:5795` **b_stgeorgesdubois** — St Georges du Bois
+- `04_sistemas_e_mescelanea.csv:5796` **c_orleans_adj** — Orleanian
+- `04_sistemas_e_mescelanea.csv:5797` **b_gien** — Gien
+- `04_sistemas_e_mescelanea.csv:5798` **b_orleans** — Orléans
+- `04_sistemas_e_mescelanea.csv:5799` **b_fleury** — Fleury
+- `04_sistemas_e_mescelanea.csv:5800` **b_lepuiset** — Le Puiset
+- `04_sistemas_e_mescelanea.csv:5801` **b_sully** — Sully
+- `04_sistemas_e_mescelanea.csv:5802` **b_meung** — Meung
+- `04_sistemas_e_mescelanea.csv:5803` **b_janville** — Janville
+- `04_sistemas_e_mescelanea.csv:5804` **b_jargeau** — Jargeau
+- `04_sistemas_e_mescelanea.csv:5805` **c_chartres_adj** — Chartresian
+- `04_sistemas_e_mescelanea.csv:5806` **b_chateaudun** — Châteaudun
+- `04_sistemas_e_mescelanea.csv:5807` **b_chartres** — Chartres
+- `04_sistemas_e_mescelanea.csv:5808` **b_dreux** — Dreux
+- `04_sistemas_e_mescelanea.csv:5809` **b_nogent** — Nogent
+- `04_sistemas_e_mescelanea.csv:5810` **b_gallardon** — Gallardon
+- `04_sistemas_e_mescelanea.csv:5811` **b_epernon** — Épernon
+- `04_sistemas_e_mescelanea.csv:5812` **b_bonneval** — Bonneval
+- `04_sistemas_e_mescelanea.csv:5813` **b_tiron** — Tiron
+- `04_sistemas_e_mescelanea.csv:5814` **c_sens_adj** — Sensian
+- `04_sistemas_e_mescelanea.csv:5815` **b_montargis** — Montargis
+- `04_sistemas_e_mescelanea.csv:5816` **b_sens** — Sens
+- `04_sistemas_e_mescelanea.csv:5817` **b_nemours** — Nemours
+- `04_sistemas_e_mescelanea.csv:5818` **b_chateaulandon** — Château-Landon
+- `04_sistemas_e_mescelanea.csv:5819` **b_nogentsurseine** — Nogent-sur-Seine
+- `04_sistemas_e_mescelanea.csv:5820` **b_joigny** — Joigny
+- `04_sistemas_e_mescelanea.csv:5821` **b_montereau** — Montereau
+- `04_sistemas_e_mescelanea.csv:5822` **b_villeneuveleroi** — Villeneuve-le-Roi
+- `04_sistemas_e_mescelanea.csv:5823` **d_champagne** — Champagne
+- `04_sistemas_e_mescelanea.csv:5824` **d_champagne_adj** — Champagnan
+- `04_sistemas_e_mescelanea.csv:5825` **c_auxerre_adj** — Auxerrian
+- `04_sistemas_e_mescelanea.csv:5826` **b_auxerre** — Auxerre
+- `04_sistemas_e_mescelanea.csv:5827` **b_druyes** — Druyes
+- `04_sistemas_e_mescelanea.csv:5828` **b_tonnerre** — Tonnere
+- `04_sistemas_e_mescelanea.csv:5829` **b_pontigny** — Pontigny
+- `04_sistemas_e_mescelanea.csv:5830` **b_cravant** — Cravant
+- `04_sistemas_e_mescelanea.csv:5831` **b_crisenon** — Crisenon
+- `04_sistemas_e_mescelanea.csv:5832` **b_stsauveurenpuisaye** — St Sauveur-en-Puisaye
+- `04_sistemas_e_mescelanea.csv:5833` **b_mailly** — Mailly
+- `04_sistemas_e_mescelanea.csv:5834` **c_troyes_adj** — Troyesian
+- `04_sistemas_e_mescelanea.csv:5835` **b_brienne** — Brienne
+- `04_sistemas_e_mescelanea.csv:5836` **b_troyes** — Troyes
+- `04_sistemas_e_mescelanea.csv:5837` **b_langres** — Langres
+- `04_sistemas_e_mescelanea.csv:5838` **b_chaumont** — Chaumont
+- `04_sistemas_e_mescelanea.csv:5839` **b_clairvaux** — Clairvaux
+- `04_sistemas_e_mescelanea.csv:5840` **b_rosnay** — Rosnay
+- `04_sistemas_e_mescelanea.csv:5841` **b_joinville** — Joinville
+- `04_sistemas_e_mescelanea.csv:5842` **b_chacenay** — Chacenay
+- `04_sistemas_e_mescelanea.csv:5843` **c_reims_adj** — Reimsian
+- `04_sistemas_e_mescelanea.csv:5844` **b_reims** — Reims
+- `04_sistemas_e_mescelanea.csv:5845` **b_chateauthierry** — Château-Thierry
+- `04_sistemas_e_mescelanea.csv:5846` **b_provins** — Provins
+- `04_sistemas_e_mescelanea.csv:5847` **b_chalons** — Châlons
+- `04_sistemas_e_mescelanea.csv:5848` **b_chatillon** — Châtillon
+- `04_sistemas_e_mescelanea.csv:5849` **b_vertus** — Vertus
+- `04_sistemas_e_mescelanea.csv:5850` **b_epernay** — Épernay
+- `04_sistemas_e_mescelanea.csv:5851` **b_roucy** — Roucy
+- `04_sistemas_e_mescelanea.csv:5853` **c_ile_de_france_adj** — Ile de Francian
+- `04_sistemas_e_mescelanea.csv:5854` **b_paris** — Paris
+- `04_sistemas_e_mescelanea.csv:5855` **b_melun** — Melun
+- `04_sistemas_e_mescelanea.csv:5856` **b_stdenis** — St Denis
+- `04_sistemas_e_mescelanea.csv:5857` **b_meaux** — Meaux
+- `04_sistemas_e_mescelanea.csv:5858` **b_etampes** — Étampes
+- `04_sistemas_e_mescelanea.csv:5859` **b_montfortlamaury** — Montfort-l'Amaury
+- `04_sistemas_e_mescelanea.csv:5860` **b_senlis** — Senlis
+- `04_sistemas_e_mescelanea.csv:5861` **b_compiegne** — Compiègne
+- `04_sistemas_e_mescelanea.csv:5862` **c_vermandois_adj** — Vermandoisian
+- `04_sistemas_e_mescelanea.csv:5863` **b_coucy** — Coucy
+- `04_sistemas_e_mescelanea.csv:5864` **b_stquentin** — St Quentin
+- `04_sistemas_e_mescelanea.csv:5865` **b_laon** — Laon
+- `04_sistemas_e_mescelanea.csv:5866` **b_crepy** — Crépy
+- `04_sistemas_e_mescelanea.csv:5867` **b_montaigu** — Montaigu
+- `04_sistemas_e_mescelanea.csv:5868` **b_rethel** — Rethel
+- `04_sistemas_e_mescelanea.csv:5869` **b_guise** — Guise
+- `04_sistemas_e_mescelanea.csv:5870` **b_signy** — Signy
+- `04_sistemas_e_mescelanea.csv:5871` **c_amiens_adj** — Amienian
+- `04_sistemas_e_mescelanea.csv:5872` **b_peronne** — Péronne
+- `04_sistemas_e_mescelanea.csv:5873` **b_amiens** — Amiens
+- `04_sistemas_e_mescelanea.csv:5874` **b_beauvais** — Beauvais
+- `04_sistemas_e_mescelanea.csv:5875` **b_soissons** — Soissons
+- `04_sistemas_e_mescelanea.csv:5876` **b_corbie** — Corbie
+- `04_sistemas_e_mescelanea.csv:5877` **b_noyon** — Noyon
+- `04_sistemas_e_mescelanea.csv:5878` **b_montdidier** — Montdidier
+- `04_sistemas_e_mescelanea.csv:5879` **b_breteuil** — Breteuil
+- `04_sistemas_e_mescelanea.csv:5880` **d_flanders** — Flanders
+- `04_sistemas_e_mescelanea.csv:5881` **d_flanders_adj** — Flemish
+- `04_sistemas_e_mescelanea.csv:5882` **b_arras** — Arras
+- `04_sistemas_e_mescelanea.csv:5883` **b_terwaan** — Terwaan
+- `04_sistemas_e_mescelanea.csv:5884` **b_bethune** — Bethune
+- `04_sistemas_e_mescelanea.csv:5885` **b_lens** — Lens
+- `04_sistemas_e_mescelanea.csv:5886` **b_lille** — Lille
+- `04_sistemas_e_mescelanea.csv:5887` **b_bouvines** — Bouvines
+- `04_sistemas_e_mescelanea.csv:5888` **b_beaumetz** — Beaumetz
+- `04_sistemas_e_mescelanea.csv:5889` **b_bapaume** — Bapaume
+- `04_sistemas_e_mescelanea.csv:5890` **c_boulogne_adj** — Boulognian
+- `04_sistemas_e_mescelanea.csv:5891` **b_boulogne** — Boulogne
+- `04_sistemas_e_mescelanea.csv:5892` **b_montreuil** — Montreuil
+- `04_sistemas_e_mescelanea.csv:5893` **b_saintpol** — Saint-Pol
+- `04_sistemas_e_mescelanea.csv:5894` **b_hesdin** — Hesdin
+- `04_sistemas_e_mescelanea.csv:5895` **b_fauquembergues** — Fauquembergues
+- `04_sistemas_e_mescelanea.csv:5896` **b_ternouis** — Ternouis
+- `04_sistemas_e_mescelanea.csv:5897` **b_therouanne** — Therouanne
+- `04_sistemas_e_mescelanea.csv:5898` **b_ardres** — Ardres
+- `04_sistemas_e_mescelanea.csv:5899` **c_guines_adj** — Guinesian
+- `04_sistemas_e_mescelanea.csv:5900` **b_guines** — Guines
+- `04_sistemas_e_mescelanea.csv:5901` **b_saintomer** — Saint-Omer
+- `04_sistemas_e_mescelanea.csv:5902` **b_calais** — Calais
+- `04_sistemas_e_mescelanea.csv:5903` **b_dunkerque** — Dunkerque
+- `04_sistemas_e_mescelanea.csv:5904` **b_bourbourg** — Bourbourg
+- `04_sistemas_e_mescelanea.csv:5905` **b_marck** — Marck
+- `04_sistemas_e_mescelanea.csv:5906` **b_gravelines** — Gravelines
+- `04_sistemas_e_mescelanea.csv:5907` **b_coulogne** — Coulogne
+- `04_sistemas_e_mescelanea.csv:5908` **c_yperen_adj** — Yperenian
+- `04_sistemas_e_mescelanea.csv:5909` **b_ypres** — Ypres
+- `04_sistemas_e_mescelanea.csv:5910` **b_rosebeke** — Rosebeke
+- `04_sistemas_e_mescelanea.csv:5911` **b_cassel** — Cassel
+- `04_sistemas_e_mescelanea.csv:5912` **b_roeselare** — Roeselare
+- `04_sistemas_e_mescelanea.csv:5913` **b_poperinge** — Poperinge
+- `04_sistemas_e_mescelanea.csv:5914` **b_menen** — Menen
+- `04_sistemas_e_mescelanea.csv:5915` **b_diksmuide** — Diksmuide
+- `04_sistemas_e_mescelanea.csv:5916` **b_wervik** — Wervik
+- `04_sistemas_e_mescelanea.csv:5917` **c_brugge_adj** — Bruggian
+- `04_sistemas_e_mescelanea.csv:5918` **b_brugge** — Brugge
+- `04_sistemas_e_mescelanea.csv:5919` **b_damme** — Damme
+- `04_sistemas_e_mescelanea.csv:5920` **b_sluys** — Sluys
+- `04_sistemas_e_mescelanea.csv:5921` **b_oostende** — Oostende
+- `04_sistemas_e_mescelanea.csv:5922` **b_male** — Male
+- `04_sistemas_e_mescelanea.csv:5923` **b_nieuwpoort** — Nieuwpoort
+- `04_sistemas_e_mescelanea.csv:5924` **b_torhout** — Torhout
+- `04_sistemas_e_mescelanea.csv:5925` **b_aardenburg** — Aardenburg
+- `04_sistemas_e_mescelanea.csv:5926` **c_gent_adj** — Gentian
+- `04_sistemas_e_mescelanea.csv:5927` **b_gent** — Gent
+- `04_sistemas_e_mescelanea.csv:5928` **b_doornik** — Doornik
+- `04_sistemas_e_mescelanea.csv:5929` **b_oudenaarde** — Oudenaarde
+- `04_sistemas_e_mescelanea.csv:5930` **b_aalst** — Aalst
+- `04_sistemas_e_mescelanea.csv:5931` **b_st_niklaas** — St. Niklaas
+- `04_sistemas_e_mescelanea.csv:5932` **b_dendermonde** — Dendermonde
+- `04_sistemas_e_mescelanea.csv:5933` **b_kortrijk** — Kortrijk
+- `04_sistemas_e_mescelanea.csv:5934` **b_geraardsbergen** — Geraardsbergen
+- `04_sistemas_e_mescelanea.csv:5935` **k_aragon** — Aragon
+- `04_sistemas_e_mescelanea.csv:5936` **k_aragon_adj** — Aragonian
+- `04_sistemas_e_mescelanea.csv:5937` **d_navarra** — Navarra
+- `04_sistemas_e_mescelanea.csv:5938` **d_navarra_adj** — Navarran
+- `04_sistemas_e_mescelanea.csv:5939` **c_navarra_adj** — Navarran
+- `04_sistemas_e_mescelanea.csv:5940` **b_haro** — Haro
+- `04_sistemas_e_mescelanea.csv:5941` **b_leyre** — Leyre
+- `04_sistemas_e_mescelanea.csv:5942` **b_tudela** — Tudela
+- `04_sistemas_e_mescelanea.csv:5943` **b_santodomingodelacalzada** — Santo Domingo de la Calzada
+- `04_sistemas_e_mescelanea.csv:5944` **b_olite** — Olite
+- `04_sistemas_e_mescelanea.csv:5945` **b_carcastillo** — Carcastillo
+- `04_sistemas_e_mescelanea.csv:5946` **b_sanguesa** — Sangüesa
+- `04_sistemas_e_mescelanea.csv:5947` **b_estella** — Estella
+- `04_sistemas_e_mescelanea.csv:5948` **c_najera_adj** — Nájeran
+- `04_sistemas_e_mescelanea.csv:5949` **b_pamplona** — Pamplona
+- `04_sistemas_e_mescelanea.csv:5950` **b_logrone** — Logroño
+- `04_sistemas_e_mescelanea.csv:5951` **b_calahorra** — Calahorra
+- `04_sistemas_e_mescelanea.csv:5952` **b_najera** — Nájera
+- `04_sistemas_e_mescelanea.csv:5953` **b_arnedo** — Arnedo
+- `04_sistemas_e_mescelanea.csv:5954` **b_alfara** — Alfara
+- `04_sistemas_e_mescelanea.csv:5955` **b_zizurmayor** — Zizur Mayor
+- `04_sistemas_e_mescelanea.csv:5956` **b_tafalla** — Tafalla
+- `04_sistemas_e_mescelanea.csv:5957` **d_aragon** — Aragon
+- `04_sistemas_e_mescelanea.csv:5958` **d_aragon_adj** — Aragonese
+- `04_sistemas_e_mescelanea.csv:5959` **c_albarracin_adj** — Albarracinian
+- `04_sistemas_e_mescelanea.csv:5960` **b_albarracin** — Albarracin
+- `04_sistemas_e_mescelanea.csv:5961` **b_teruel** — Teruel
+- `04_sistemas_e_mescelanea.csv:5962` **b_hijar** — Híjar
+- `04_sistemas_e_mescelanea.csv:5963` **b_utrillas** — Utrillas
+- `04_sistemas_e_mescelanea.csv:5964` **b_calanda** — Calanda
+- `04_sistemas_e_mescelanea.csv:5965` **b_montalban** — Montalbán
+- `04_sistemas_e_mescelanea.csv:5966` **b_alcaniz** — Alcañiz
+- `04_sistemas_e_mescelanea.csv:5967` **b_calamocha** — Calamocha
+- `04_sistemas_e_mescelanea.csv:5968` **c_alto_aragon_adj** — Alto Aragónian
+- `04_sistemas_e_mescelanea.csv:5969` **b_jaca** — Jaca
+- `04_sistemas_e_mescelanea.csv:5970` **b_huesca** — Huesca
+- `04_sistemas_e_mescelanea.csv:5971` **b_barbastro** — Barbastro
+- `04_sistemas_e_mescelanea.csv:5972` **b_loarre** — Loarre
+- `04_sistemas_e_mescelanea.csv:5973` **b_ayerbe** — Ayerbe
+- `04_sistemas_e_mescelanea.csv:5974` **b_almudevar** — Almudévar
+- `04_sistemas_e_mescelanea.csv:5975` **b_uncastillo** — Uncastillo
+- `04_sistemas_e_mescelanea.csv:5976` **b_alquezar** — Alquézar
+- `04_sistemas_e_mescelanea.csv:5977` **c_zaragoza_adj** — Zaragozan
+- `04_sistemas_e_mescelanea.csv:5978` **b_alagon** — Alagón
+- `04_sistemas_e_mescelanea.csv:5979` **b_zaragoza** — Zaragoza
+- `04_sistemas_e_mescelanea.csv:5980` **b_veruela** — Veruela
+- `04_sistemas_e_mescelanea.csv:5981` **b_caspe** — Caspe
+- `04_sistemas_e_mescelanea.csv:5982` **b_borja** — Borja
+- `04_sistemas_e_mescelanea.csv:5983` **b_medianadearagon** — Mediana de Aragón
+- `04_sistemas_e_mescelanea.csv:5984` **b_ejea** — Ejea
+- `04_sistemas_e_mescelanea.csv:5985` **b_epila** — Épila
+- `04_sistemas_e_mescelanea.csv:5986` **c_calatayud_adj** — Calatayudian
+- `04_sistemas_e_mescelanea.csv:5987` **b_calatayud** — Calatayud
+- `04_sistemas_e_mescelanea.csv:5988` **b_piedra** — Piedra
+- `04_sistemas_e_mescelanea.csv:5989` **b_alhamadearagon** — Alhama de Aragón
+- `04_sistemas_e_mescelanea.csv:5990` **b_nuevalos** — Nuévalos
+- `04_sistemas_e_mescelanea.csv:5991` **b_daroca** — Daroca
+- `04_sistemas_e_mescelanea.csv:5992` **b_munebrega** — Munébrega
+- `04_sistemas_e_mescelanea.csv:5993` **b_calmarza** — Calmarza
+- `04_sistemas_e_mescelanea.csv:5994` **b_cimballa** — Cimballa
+- `04_sistemas_e_mescelanea.csv:5995` **d_barcelona** — Barcelona
+- `04_sistemas_e_mescelanea.csv:5996` **d_barcelona_adj** — Barcelonian
+- `04_sistemas_e_mescelanea.csv:5997` **c_barcelona_adj** — Barcelonian
+- `04_sistemas_e_mescelanea.csv:5998` **b_berga** — Berga
+- `04_sistemas_e_mescelanea.csv:5999` **b_barcelona** — Barcelona
+- `04_sistemas_e_mescelanea.csv:6000` **b_vic** — Vic
+- `04_sistemas_e_mescelanea.csv:6001` **b_manresa** — Manresa
+- `04_sistemas_e_mescelanea.csv:6002` **b_osona** — Osona
+- `04_sistemas_e_mescelanea.csv:6003` **b_igualada** — Igualada
+- `04_sistemas_e_mescelanea.csv:6004` **b_vallparadis** — Vallparadís
+- `04_sistemas_e_mescelanea.csv:6005` **b_provencana** — Provençana
+- `04_sistemas_e_mescelanea.csv:6006` **c_urgell_adj** — Urgellian
+- `04_sistemas_e_mescelanea.csv:6007` **b_pallars** — Pallars
+- `04_sistemas_e_mescelanea.csv:6008` **b_urgell** — Urgell
+- `04_sistemas_e_mescelanea.csv:6009` **b_suert** — Suert
+- `04_sistemas_e_mescelanea.csv:6010` **b_viella** — Viella
+- `04_sistemas_e_mescelanea.csv:6011` **b_puigcerda** — Puigcerdà
+- `04_sistemas_e_mescelanea.csv:6012` **b_valledebohi** — Vall de Boí
+- `04_sistemas_e_mescelanea.csv:6013` **b_elpuidesegur** — El Pui de Segur
+- `04_sistemas_e_mescelanea.csv:6014` **b_tremp** — Tremp
+- `04_sistemas_e_mescelanea.csv:6015` **c_rosello_adj** — Rosellian
+- `04_sistemas_e_mescelanea.csv:6016` **b_cotlliure** — Cotlliure
+- `04_sistemas_e_mescelanea.csv:6017` **b_perpinya** — Perpinyà
+- `04_sistemas_e_mescelanea.csv:6018` **b_elna** — Elna
+- `04_sistemas_e_mescelanea.csv:6019` **b_cuixa** — Cuixà
+- `04_sistemas_e_mescelanea.csv:6020` **b_prada** — Prada
+- `04_sistemas_e_mescelanea.csv:6021` **b_oltrera** — Oltrera
+- `04_sistemas_e_mescelanea.csv:6022` **b_canigo** — Canigó
+- `04_sistemas_e_mescelanea.csv:6023` **b_ceret** — Ceret
+- `04_sistemas_e_mescelanea.csv:6024` **c_empuries_adj** — Empuriesian
+- `04_sistemas_e_mescelanea.csv:6025` **b_empuries** — Empúries
+- `04_sistemas_e_mescelanea.csv:6026` **b_labisbaldemporda** — La Bisbal d'Empordà
+- `04_sistemas_e_mescelanea.csv:6027` **b_girona** — Girona
+- `04_sistemas_e_mescelanea.csv:6028` **b_figueras** — Figueres
+- `04_sistemas_e_mescelanea.csv:6029` **b_cerdana** — Cerdanya
+- `04_sistemas_e_mescelanea.csv:6030` **b_besalu** — Besalú
+- `04_sistemas_e_mescelanea.csv:6031` **b_banyoles** — Banyoles
+- `04_sistemas_e_mescelanea.csv:6032` **b_castelldaro** — Castell d'Aro
+- `04_sistemas_e_mescelanea.csv:6033` **c_lleida_adj** — Lleidan
+- `04_sistemas_e_mescelanea.csv:6034` **b_lleida** — Lleida
+- `04_sistemas_e_mescelanea.csv:6035` **b_cervera** — Cervera
+- `04_sistemas_e_mescelanea.csv:6036` **b_solsona** — Solsona
+- `04_sistemas_e_mescelanea.csv:6037` **b_agramunt** — Agramunt
+- `04_sistemas_e_mescelanea.csv:6038` **b_tarrega** — Tàrrega
+- `04_sistemas_e_mescelanea.csv:6039` **b_balaguer** — Balaguer
+- `04_sistemas_e_mescelanea.csv:6040` **b_borgesblanques** — Les Borges Blanques
+- `04_sistemas_e_mescelanea.csv:6041` **b_verdu** — Verdú
+- `04_sistemas_e_mescelanea.csv:6042` **c_tarragona_adj** — Tarragonan
+- `04_sistemas_e_mescelanea.csv:6043` **b_tarragona** — Tarragona
+- `04_sistemas_e_mescelanea.csv:6044` **b_spantortosa** — Tortosa
+- `04_sistemas_e_mescelanea.csv:6045` **b_cambrils** — Cambrils
+- `04_sistemas_e_mescelanea.csv:6046` **b_reus** — Reus
+- `04_sistemas_e_mescelanea.csv:6047` **b_montblanc** — Montblanc
+- `04_sistemas_e_mescelanea.csv:6048` **b_vendrell** — Vendrell
+- `04_sistemas_e_mescelanea.csv:6049` **b_amposta** — Amposta
+- `04_sistemas_e_mescelanea.csv:6050` **b_sancugat** — Sant Cugat
+- `04_sistemas_e_mescelanea.csv:6051` **d_valencia** — València
+- `04_sistemas_e_mescelanea.csv:6052` **d_valencia_adj** — Valencian
+- `04_sistemas_e_mescelanea.csv:6053` **c_castellon_adj** — Castellonian
+- `04_sistemas_e_mescelanea.csv:6054` **b_castellon** — Castelló
+- `04_sistemas_e_mescelanea.csv:6055` **b_alpuente** — Alpuente
+- `04_sistemas_e_mescelanea.csv:6056` **b_nules** — Nules
+- `04_sistemas_e_mescelanea.csv:6057` **b_vinaros** — Vinaròs
+- `04_sistemas_e_mescelanea.csv:6058` **b_morella** — Morella
+- `04_sistemas_e_mescelanea.csv:6059` **b_vilarreal** — Vila-Real
+- `04_sistemas_e_mescelanea.csv:6060` **b_burriana** — Burriana
+- `04_sistemas_e_mescelanea.csv:6061` **b_alcalaten** — Alcalatén
+- `04_sistemas_e_mescelanea.csv:6062` **c_valencia_adj** — Valèncian
+- `04_sistemas_e_mescelanea.csv:6063` **b_gandia** — Gandia
+- `04_sistemas_e_mescelanea.csv:6064` **b_valencia** — València
+- `04_sistemas_e_mescelanea.csv:6065` **b_jativa** — Xàtiva
+- `04_sistemas_e_mescelanea.csv:6066` **b_cuartdepoblet** — Quart de Poblet
+- `04_sistemas_e_mescelanea.csv:6067` **b_alberique** — Alberic
+- `04_sistemas_e_mescelanea.csv:6068` **b_alacuas** — Alacuàs
+- `04_sistemas_e_mescelanea.csv:6069` **b_torrent** — Torrent
+- `04_sistemas_e_mescelanea.csv:6070` **b_chiva** — Chiva
+- `04_sistemas_e_mescelanea.csv:6071` **c_denia_adj** — Dénian
+- `04_sistemas_e_mescelanea.csv:6072` **b_denia** — Dénia
+- `04_sistemas_e_mescelanea.csv:6073` **b_alicante** — Alacant
+- `04_sistemas_e_mescelanea.csv:6074` **b_elche** — Elx
+- `04_sistemas_e_mescelanea.csv:6075` **b_villena** — Villena
+- `04_sistemas_e_mescelanea.csv:6076` **b_orihuela** — Orihuela
+- `04_sistemas_e_mescelanea.csv:6077` **b_castalla** — Castalla
+- `04_sistemas_e_mescelanea.csv:6078` **b_albatera** — Albatera
+- `04_sistemas_e_mescelanea.csv:6079` **b_benissa** — Benissa
+- `04_sistemas_e_mescelanea.csv:6080` **d_mallorca** — Mallorca
+- `04_sistemas_e_mescelanea.csv:6081` **d_mallorca_adj** — Mallorcan
+- `04_sistemas_e_mescelanea.csv:6082` **c_mallorca_adj** — Mallorcan
+- `04_sistemas_e_mescelanea.csv:6083` **b_alcudia** — Alcúdia
+- `04_sistemas_e_mescelanea.csv:6084` **b_palma** — Palma
+- `04_sistemas_e_mescelanea.csv:6085` **b_algaida** — Algaida
+- `04_sistemas_e_mescelanea.csv:6086` **b_felanitx** — Felanitx
+- `04_sistemas_e_mescelanea.csv:6087` **b_santaponsa** — Santa Ponsa
+- `04_sistemas_e_mescelanea.csv:6088` **b_eivissa** — Eivissa
+- `04_sistemas_e_mescelanea.csv:6089` **b_manacor** — Manacor
+- `04_sistemas_e_mescelanea.csv:6090` **b_formentera** — Formentera
+- `04_sistemas_e_mescelanea.csv:6091` **c_menorca_adj** — Menorcan
+- `04_sistemas_e_mescelanea.csv:6092` **b_ciutadella** — Ciutadella
+- `04_sistemas_e_mescelanea.csv:6093` **b_mahon** — Maó
+- `04_sistemas_e_mescelanea.csv:6094` **b_alaior** — Alaior
+- `04_sistemas_e_mescelanea.csv:6095` **b_santaagueda** — Santa Àgueda
+- `04_sistemas_e_mescelanea.csv:6096` **b_esmercadal** — Es Mercadal
+- `04_sistemas_e_mescelanea.csv:6097` **b_santlluis** — Sant Lluís
+- `04_sistemas_e_mescelanea.csv:6098` **b_ferreries** — Ferreries
+- `04_sistemas_e_mescelanea.csv:6099` **b_escastell** — Es Castell
+- `04_sistemas_e_mescelanea.csv:6100` **k_castille** — Castille
+- `04_sistemas_e_mescelanea.csv:6101` **k_castille_adj** — Castilian
+- `04_sistemas_e_mescelanea.csv:6102` **d_castilla** — Castille
+- `04_sistemas_e_mescelanea.csv:6103` **d_castilla_adj** — Castilian
+- `04_sistemas_e_mescelanea.csv:6104` **c_viscaya_adj** — Viscayan
+- `04_sistemas_e_mescelanea.csv:6105` **b_irun** — Irún
+- `04_sistemas_e_mescelanea.csv:6106` **b_sansebastian** — San Sebastián
+- `04_sistemas_e_mescelanea.csv:6107` **b_eibar** — Eibar
+- `04_sistemas_e_mescelanea.csv:6108` **b_onate** — Oñate
+- `04_sistemas_e_mescelanea.csv:6109` **b_tolosa** — Tolosa
+- `04_sistemas_e_mescelanea.csv:6110` **b_bilbao** — Bilbao
+- `04_sistemas_e_mescelanea.csv:6111` **b_vitoria** — Vitoria
+- `04_sistemas_e_mescelanea.csv:6112` **b_guernica** — Guernica
+- `04_sistemas_e_mescelanea.csv:6113` **c_burgos_adj** — Burgosian
+- `04_sistemas_e_mescelanea.csv:6114` **b_aguilardecampo** — Aguilar de Campo
+- `04_sistemas_e_mescelanea.csv:6115` **b_burgos** — Burgos
+- `04_sistemas_e_mescelanea.csv:6116` **b_palencia** — Palencia
+- `04_sistemas_e_mescelanea.csv:6117` **b_silos** — Silos
+- `04_sistemas_e_mescelanea.csv:6118` **b_castrobarte** — Castrobarte
+- `04_sistemas_e_mescelanea.csv:6119` **b_mirandadeebro** — Miranda de Ebro
+- `04_sistemas_e_mescelanea.csv:6120` **b_arandadeduero** — Aranda de Duero
+- `04_sistemas_e_mescelanea.csv:6121` **b_carrion** — Carrión
+- `04_sistemas_e_mescelanea.csv:6122` **c_valladolid_adj** — Valladolidan
+- `04_sistemas_e_mescelanea.csv:6123` **b_valladolid** — Valladolid
+- `04_sistemas_e_mescelanea.csv:6124` **b_tordesillas** — Tordesillas
+- `04_sistemas_e_mescelanea.csv:6125` **b_segovia** — Segovia
+- `04_sistemas_e_mescelanea.csv:6126` **b_medinadelcampo** — Medina del Campo
+- `04_sistemas_e_mescelanea.csv:6127` **b_simancas** — Simancas
+- `04_sistemas_e_mescelanea.csv:6128` **b_penafiel** — Peñafiel
+- `04_sistemas_e_mescelanea.csv:6129` **b_iscar** — Iscar
+- `04_sistemas_e_mescelanea.csv:6130` **b_avila** — Avila
+- `04_sistemas_e_mescelanea.csv:6131` **c_soria_adj** — Sorian
+- `04_sistemas_e_mescelanea.csv:6132` **b_soria** — Soria
+- `04_sistemas_e_mescelanea.csv:6133` **b_osma** — Osma
+- `04_sistemas_e_mescelanea.csv:6134` **b_almazan** — Almazán
+- `04_sistemas_e_mescelanea.csv:6135` **b_gormaz** — Gormaz
+- `04_sistemas_e_mescelanea.csv:6136` **b_castromoro** — Castromoro
+- `04_sistemas_e_mescelanea.csv:6137` **b_medinacelli** — Medinacelli
+- `04_sistemas_e_mescelanea.csv:6138` **b_sanleonardodeyague** — San Leonardo de Yagüe
+- `04_sistemas_e_mescelanea.csv:6139` **b_covaleda** — Covaleda
+- `04_sistemas_e_mescelanea.csv:6140` **d_toledo** — Toledo
+- `04_sistemas_e_mescelanea.csv:6141` **d_toledo_adj** — Toledan
+- `04_sistemas_e_mescelanea.csv:6142` **c_toledo_adj** — Toledan
+- `04_sistemas_e_mescelanea.csv:6143` **b_madrid** — Madrid
+- `04_sistemas_e_mescelanea.csv:6144` **b_toledo** — Toledo
+- `04_sistemas_e_mescelanea.csv:6145` **b_orgaz** — Orgaz
+- `04_sistemas_e_mescelanea.csv:6146` **b_tolemora** — Mora
+- `04_sistemas_e_mescelanea.csv:6147` **b_talavera** — Talavera
+- `04_sistemas_e_mescelanea.csv:6148` **b_consuegra** — Consuegra
+- `04_sistemas_e_mescelanea.csv:6149` **b_fuensalida** — Fuensalida
+- `04_sistemas_e_mescelanea.csv:6150` **b_illescas** — Illescas
+- `04_sistemas_e_mescelanea.csv:6151` **c_molina_adj** — Molinan
+- `04_sistemas_e_mescelanea.csv:6152` **b_olmeda** — Olmeda
+- `04_sistemas_e_mescelanea.csv:6153` **b_molina** — Molina
+- `04_sistemas_e_mescelanea.csv:6154` **b_hinojosa** — Hinojosa
+- `04_sistemas_e_mescelanea.csv:6155` **b_pinilla** — Pinilla
+- `04_sistemas_e_mescelanea.csv:6156` **b_cabanillasdelcampo** — Cabanillas del Campo
+- `04_sistemas_e_mescelanea.csv:6157` **b_elpedregal** — El Pedregal
+- `04_sistemas_e_mescelanea.csv:6158` **b_elcasar** — El Casar
+- `04_sistemas_e_mescelanea.csv:6159` **b_maranchon** — Maranchón
+- `04_sistemas_e_mescelanea.csv:6160` **c_cuenca_adj** — Cuencan
+- `04_sistemas_e_mescelanea.csv:6161` **b_cuenca** — Cuenca
+- `04_sistemas_e_mescelanea.csv:6162` **b_guadalajara** — Guadalajara
+- `04_sistemas_e_mescelanea.csv:6163` **b_siguenza** — Sigüenza
+- `04_sistemas_e_mescelanea.csv:6164` **b_pastrana** — Pastrana
+- `04_sistemas_e_mescelanea.csv:6165` **b_villanuevadelajara** — Villanueva de la Jara
+- `04_sistemas_e_mescelanea.csv:6166` **b_tarancon** — Tarancon
+- `04_sistemas_e_mescelanea.csv:6167` **b_azuqueca** — Azuqueca
+- `04_sistemas_e_mescelanea.csv:6168` **b_motadelcuervo** — Mota del Cuervo
+- `04_sistemas_e_mescelanea.csv:6169` **d_cordoba** — Cordoba
+- `04_sistemas_e_mescelanea.csv:6170` **d_cordoba_adj** — Cordoban
+- `04_sistemas_e_mescelanea.csv:6171` **c_cordoba_adj** — Cordoban
+- `04_sistemas_e_mescelanea.csv:6172` **b_cordoba** — Cordoba
+- `04_sistemas_e_mescelanea.csv:6173` **b_alcolea** — Alcolea
+- `04_sistemas_e_mescelanea.csv:6174` **b_cabra** — Cabra
+- `04_sistemas_e_mescelanea.csv:6176` **b_lucena** — Lucena
+- `04_sistemas_e_mescelanea.csv:6177` **b_martos** — Martós
+- `04_sistemas_e_mescelanea.csv:6178` **b_belalcazar** — Belalcázar
+- `04_sistemas_e_mescelanea.csv:6179` **b_canetedelastorres** — Cañete de las Torres
+- `04_sistemas_e_mescelanea.csv:6180` **c_la_mancha_adj** — La Manchan
+- `04_sistemas_e_mescelanea.csv:6181` **b_alarcon** — Alarcón
+- `04_sistemas_e_mescelanea.csv:6182` **b_laroda** — La Roda
+- `04_sistemas_e_mescelanea.csv:6183` **b_tarazona** — Tarazona
+- `04_sistemas_e_mescelanea.csv:6184` **b_quintanardelrey** — Quintanar del Rey
+- `04_sistemas_e_mescelanea.csv:6185` **b_lagineta** — La Gineta
+- `04_sistemas_e_mescelanea.csv:6186` **b_barrax** — Barrax
+- `04_sistemas_e_mescelanea.csv:6187` **b_munera** — Munera
+- `04_sistemas_e_mescelanea.csv:6188` **b_jorquera** — Jorquera
+- `04_sistemas_e_mescelanea.csv:6189` **c_calatrava_adj** — Calatravan
+- `04_sistemas_e_mescelanea.csv:6190` **b_calatrava** — Calatrava
+- `04_sistemas_e_mescelanea.csv:6191` **b_villareal** — Villa Real
+- `04_sistemas_e_mescelanea.csv:6192` **b_caracuel** — Caracuel
+- `04_sistemas_e_mescelanea.csv:6193` **b_alcazardesanjuan** — Alcázar de San Juan
+- `04_sistemas_e_mescelanea.csv:6194` **b_alarcos** — Alarcos
+- `04_sistemas_e_mescelanea.csv:6195` **b_medellin** — Medellin
+- `04_sistemas_e_mescelanea.csv:6196` **b_almadeo** — Almadeo
+- `04_sistemas_e_mescelanea.csv:6197` **b_almodovardelcampo** — Almodovar-del-Campo
+- `04_sistemas_e_mescelanea.csv:6198` **d_murcia** — Murcia
+- `04_sistemas_e_mescelanea.csv:6199` **d_murcia_adj** — Murcian
+- `04_sistemas_e_mescelanea.csv:6200` **c_almansa_adj** — Almansan
+- `04_sistemas_e_mescelanea.csv:6201` **b_almansa** — Almansa
+- `04_sistemas_e_mescelanea.csv:6202` **b_albacete** — Albacete
+- `04_sistemas_e_mescelanea.csv:6203` **b_hellin** — Hellín
+- `04_sistemas_e_mescelanea.csv:6204` **b_caudete** — Caudete
+- `04_sistemas_e_mescelanea.csv:6205` **b_villarrobledo** — Villarrobledo
+- `04_sistemas_e_mescelanea.csv:6206` **b_alcaladeljucar** — Alcalá del Júcar
+- `04_sistemas_e_mescelanea.csv:6207` **b_pozocanada** — Pozo Cañada
+- `04_sistemas_e_mescelanea.csv:6208` **b_tobarra** — Tobarra
+- `04_sistemas_e_mescelanea.csv:6209` **c_murcia_adj** — Murcian
+- `04_sistemas_e_mescelanea.csv:6210` **b_murcia** — Murcia
+- `04_sistemas_e_mescelanea.csv:6211` **b_cartagena** — Cartagena
+- `04_sistemas_e_mescelanea.csv:6212` **b_lorca** — Lorca
+- `04_sistemas_e_mescelanea.csv:6213` **b_alcantarilla** — Alcantarilla
+- `04_sistemas_e_mescelanea.csv:6214` **b_medinasiyasa** — Medina Siyâsa
+- `04_sistemas_e_mescelanea.csv:6215` **b_molinalaseca** — Molina la Seca
+- `04_sistemas_e_mescelanea.csv:6216` **b_yecla** — Yecla
+- `04_sistemas_e_mescelanea.csv:6217` **b_nogalte** — Nogalte
+- `04_sistemas_e_mescelanea.csv:6218` **d_granada** — Granada
+- `04_sistemas_e_mescelanea.csv:6219` **d_granada_adj** — Granadan
+- `04_sistemas_e_mescelanea.csv:6220` **c_granada_adj** — Granadan
+- `04_sistemas_e_mescelanea.csv:6221` **b_jaen** — Jaén
+- `04_sistemas_e_mescelanea.csv:6222` **b_granada** — Granada
+- `04_sistemas_e_mescelanea.csv:6223` **b_elvira** — Elvira
+- `04_sistemas_e_mescelanea.csv:6224` **b_baeza** — Baeza
+- `04_sistemas_e_mescelanea.csv:6225` **b_moclin** — Moclin
+- `04_sistemas_e_mescelanea.csv:6226` **b_iznajar** — Iznájar
+- `04_sistemas_e_mescelanea.csv:6227` **b_guadix** — Guadíx
+- `04_sistemas_e_mescelanea.csv:6228` **b_huelma** — Huelma
+- `04_sistemas_e_mescelanea.csv:6229` **c_almeria_adj** — Almerian
+- `04_sistemas_e_mescelanea.csv:6230` **b_pechina** — Pechina
+- `04_sistemas_e_mescelanea.csv:6231` **b_almeria** — Almería
+- `04_sistemas_e_mescelanea.csv:6232` **b_baza** — Baza
+- `04_sistemas_e_mescelanea.csv:6233` **b_berja** — Berja
+- `04_sistemas_e_mescelanea.csv:6234` **b_motril** — Motril
+- `04_sistemas_e_mescelanea.csv:6235` **b_albox** — Albox
+- `04_sistemas_e_mescelanea.csv:6236` **b_purchena** — Purchena
+- `04_sistemas_e_mescelanea.csv:6237` **b_vera** — Vera
+- `04_sistemas_e_mescelanea.csv:6238` **c_malaga_adj** — Málagan
+- `04_sistemas_e_mescelanea.csv:6239` **b_antequera** — Antequera
+- `04_sistemas_e_mescelanea.csv:6240` **b_malaga** — Malaga
+- `04_sistemas_e_mescelanea.csv:6241` **b_benalmadena** — Benalmádena
+- `04_sistemas_e_mescelanea.csv:6242` **b_tamisa** — Tamisa
+- `04_sistemas_e_mescelanea.csv:6243` **b_coin** — Coín
+- `04_sistemas_e_mescelanea.csv:6244` **b_suel** — Suel
+- `04_sistemas_e_mescelanea.csv:6245` **b_cartajima** — Cartajima
+- `04_sistemas_e_mescelanea.csv:6246` **b_velezmalaga** — Vélez-Málaga
+- `04_sistemas_e_mescelanea.csv:6247` **d_sevilla** — Seville
+- `04_sistemas_e_mescelanea.csv:6248` **d_sevilla_adj** — Sevillan
+- `04_sistemas_e_mescelanea.csv:6249` **c_sevilla_adj** — Sevillan
+- `04_sistemas_e_mescelanea.csv:6250` **b_carmona** — Carmona
+- `04_sistemas_e_mescelanea.csv:6251` **b_sevilla** — Seville
+- `04_sistemas_e_mescelanea.csv:6252` **b_ecija** — Écija 
+- `04_sistemas_e_mescelanea.csv:6253` **b_sevimoron** — Morón
+- `04_sistemas_e_mescelanea.csv:6254` **b_alcaladeguadaira** — Alcalá de Guadaíra
+- `04_sistemas_e_mescelanea.csv:6255` **b_doshermanas** — Dos Hermanas
+- `04_sistemas_e_mescelanea.csv:6256` **b_laalgaba** — La Algaba
+- `04_sistemas_e_mescelanea.csv:6257` **b_utrera** — Utrera
+- `04_sistemas_e_mescelanea.csv:6258` **c_cadiz_adj** — Cadizian
+- `04_sistemas_e_mescelanea.csv:6259` **b_jerez** — Jeréz
+- `04_sistemas_e_mescelanea.csv:6260` **b_cadiz** — Cádiz
+- `04_sistemas_e_mescelanea.csv:6261` **b_medinasidonia** — Medina Sidonia
+- `04_sistemas_e_mescelanea.csv:6262` **b_arcos** — Arcos
+- `04_sistemas_e_mescelanea.csv:6263` **b_sanjosedelvalle** — San Jose del Valle
+- `04_sistemas_e_mescelanea.csv:6264` **b_sanlucadebarrameda** — Sanlúcar de Barrameda
+- `04_sistemas_e_mescelanea.csv:6265` **b_sanfernando** — San Fernando
+- `04_sistemas_e_mescelanea.csv:6266` **b_alcaladelosgazules** — Alcalá de los Gazules
+- `04_sistemas_e_mescelanea.csv:6267` **c_algeciras_adj** — Algeciran
+- `04_sistemas_e_mescelanea.csv:6268` **b_gibraltar** — Gibraltar
+- `04_sistemas_e_mescelanea.csv:6269` **b_algericas** — Algeciras
+- `04_sistemas_e_mescelanea.csv:6270` **b_ronda** — Ronda
+- `04_sistemas_e_mescelanea.csv:6271` **b_sanroque** — San Roque
+- `04_sistemas_e_mescelanea.csv:6272` **b_tarifa** — Tarifa
+- `04_sistemas_e_mescelanea.csv:6273` **b_estepona** — Estepona
+- `04_sistemas_e_mescelanea.csv:6274` **b_jimenadelafrontera** — Jimena de la Frontera
+- `04_sistemas_e_mescelanea.csv:6275` **b_casares** — Casares
+- `04_sistemas_e_mescelanea.csv:6276` **c_aracena_adj** — Aracenan
+- `04_sistemas_e_mescelanea.csv:6277` **b_aracena** — Aracena
+- `04_sistemas_e_mescelanea.csv:6278` **b_italica** — Itálica
+- `04_sistemas_e_mescelanea.csv:6279` **b_almonasterlareal** — Almonaster la Real
+- `04_sistemas_e_mescelanea.csv:6280` **b_calanas** — Calañas
+- `04_sistemas_e_mescelanea.csv:6281` **b_cortegana** — Cortegana
+- `04_sistemas_e_mescelanea.csv:6282` **b_facanias** — Facanias
+- `04_sistemas_e_mescelanea.csv:6283` **b_alajar** — Alájar
+- `04_sistemas_e_mescelanea.csv:6284` **b_galaroza** — Galaroza
+- `04_sistemas_e_mescelanea.csv:6285` **c_niebla_adj** — Nieblan
+- `04_sistemas_e_mescelanea.csv:6286` **b_huelva** — Huelva
+- `04_sistemas_e_mescelanea.csv:6287` **b_niebla** — Niebla
+- `04_sistemas_e_mescelanea.csv:6288` **b_lepe** — Lepe
+- `04_sistemas_e_mescelanea.csv:6289` **b_gibraleon** — Gibraleon
+- `04_sistemas_e_mescelanea.csv:6290` **b_nerva** — Nerva
+- `04_sistemas_e_mescelanea.csv:6291` **b_moguer** — Moguer
+- `04_sistemas_e_mescelanea.csv:6292` **b_almonte** — Almonte
+- `04_sistemas_e_mescelanea.csv:6293` **b_aljaraque** — Aljaraque
+- `04_sistemas_e_mescelanea.csv:6294` **k_leon** — León
+- `04_sistemas_e_mescelanea.csv:6295` **k_leon_adj** — Léonese
+- `04_sistemas_e_mescelanea.csv:6296` **d_asturias** — Asturias
+- `04_sistemas_e_mescelanea.csv:6297` **d_asturias_adj** — Asturian
+- `04_sistemas_e_mescelanea.csv:6298` **c_asturias_de_oviedo_adj** — Oviedonian
+- `04_sistemas_e_mescelanea.csv:6299` **b_oviedo** — Oviedo
+- `04_sistemas_e_mescelanea.csv:6300` **b_gijon** — Gijón
+- `04_sistemas_e_mescelanea.csv:6301` **b_cangasdeonis** — Cangas de Onís
+- `04_sistemas_e_mescelanea.csv:6302` **b_tineo** — Tineo
+- `04_sistemas_e_mescelanea.csv:6303` **b_cangasdelnarcea** — Cangas del Narcea
+- `04_sistemas_e_mescelanea.csv:6304` **b_villaviciosa** — Villaviciosa
+- `04_sistemas_e_mescelanea.csv:6305` **b_luarca** — Luarca
+- `04_sistemas_e_mescelanea.csv:6306` **b_norena** — Noreña
+- `04_sistemas_e_mescelanea.csv:6307` **c_asturias_de_santillana_adj** — Asturias de Santillanian
+- `04_sistemas_e_mescelanea.csv:6308` **b_santander** — Santander
+- `04_sistemas_e_mescelanea.csv:6309` **b_santillanadelmar** — Santillana del Mar
+- `04_sistemas_e_mescelanea.csv:6310` **b_laredo** — Laredo
+- `04_sistemas_e_mescelanea.csv:6311` **b_castrourdiales** — Castro Urdiales
+- `04_sistemas_e_mescelanea.csv:6312` **b_santona** — Santoña
+- `04_sistemas_e_mescelanea.csv:6313` **b_reinosa** — Reinosa
+- `04_sistemas_e_mescelanea.csv:6314` **b_suances** — Suances
+- `04_sistemas_e_mescelanea.csv:6315` **b_camargo** — Camargo
+- `04_sistemas_e_mescelanea.csv:6316` **d_galicia** — Galicia
+- `04_sistemas_e_mescelanea.csv:6317` **d_galicia_adj** — Galician
+- `04_sistemas_e_mescelanea.csv:6318` **c_coruna_adj** — Coruñan
+- `04_sistemas_e_mescelanea.csv:6319` **b_corunna** — A Corunnã
+- `04_sistemas_e_mescelanea.csv:6320` **b_mondonedo** — Mondoñedo
+- `04_sistemas_e_mescelanea.csv:6321` **b_lugo** — Lugo
+- `04_sistemas_e_mescelanea.csv:6322` **b_ferrol** — Ferrol
+- `04_sistemas_e_mescelanea.csv:6323` **b_villalba** — Villalba
+- `04_sistemas_e_mescelanea.csv:6324` **b_viveiro** — Viveiro
+- `04_sistemas_e_mescelanea.csv:6325` **b_burela** — Burela
+- `04_sistemas_e_mescelanea.csv:6326` **b_triacastela** — Triacastela
+- `04_sistemas_e_mescelanea.csv:6327` **c_santiago_adj** — Santiagonian
+- `04_sistemas_e_mescelanea.csv:6328` **b_santiago** — Santiago
+- `04_sistemas_e_mescelanea.csv:6329` **b_vigo** — Vigo
+- `04_sistemas_e_mescelanea.csv:6330` **b_pontevedra** — Pontevedra
+- `04_sistemas_e_mescelanea.csv:6332` **b_ourense** — Ourense
+- `04_sistemas_e_mescelanea.csv:6333` **b_verin** — Verín
+- `04_sistemas_e_mescelanea.csv:6334` **b_padron** — Padrón
+- `04_sistemas_e_mescelanea.csv:6335` **b_vilagarcia** — Vilagarcía
+- `04_sistemas_e_mescelanea.csv:6336` **c_astorga_adj** — Astorgan
+- `04_sistemas_e_mescelanea.csv:6337` **b_ponferrada** — Ponferrada
+- `04_sistemas_e_mescelanea.csv:6338` **b_bembibre** — Bembibre
+- `04_sistemas_e_mescelanea.csv:6339` **b_ribadelago** — Ribadelago
+- `04_sistemas_e_mescelanea.csv:6340` **b_cacabelos** — Cacabelos
+- `04_sistemas_e_mescelanea.csv:6341` **b_fabero** — Fabero
+- `04_sistemas_e_mescelanea.csv:6342` **b_camponaraya** — Camponaraya
+- `04_sistemas_e_mescelanea.csv:6343` **b_toreno** — Toreno
+- `04_sistemas_e_mescelanea.csv:6344` **b_astorga** — Astorga
+- `04_sistemas_e_mescelanea.csv:6345` **d_leon** — León
+- `04_sistemas_e_mescelanea.csv:6346` **d_leon_adj** — Léonian
+- `04_sistemas_e_mescelanea.csv:6347` **c_leon_adj** — Léonian
+- `04_sistemas_e_mescelanea.csv:6348` **b_leon** — León
+- `04_sistemas_e_mescelanea.csv:6349` **b_valenciadecampos** — Valencia de Campos
+- `04_sistemas_e_mescelanea.csv:6350` **b_villablino** — Villablino
+- `04_sistemas_e_mescelanea.csv:6351` **b_sanpedrodeperix** — San Pedro de Périx
+- `04_sistemas_e_mescelanea.csv:6352` **b_saldana** — Saldaña
+- `04_sistemas_e_mescelanea.csv:6353` **b_sahagun** — Sahagún
+- `04_sistemas_e_mescelanea.csv:6354` **b_larobla** — La Robla
+- `04_sistemas_e_mescelanea.csv:6355` **b_cistierna** — Cistierna
+- `04_sistemas_e_mescelanea.csv:6356` **c_zamora_adj** — Zamoran
+- `04_sistemas_e_mescelanea.csv:6357` **b_zamora** — Zamora
+- `04_sistemas_e_mescelanea.csv:6358` **b_benavente** — Benavente
+- `04_sistemas_e_mescelanea.csv:6359` **b_fermoselle** — Fermoselle
+- `04_sistemas_e_mescelanea.csv:6360` **b_toro** — Toro
+- `04_sistemas_e_mescelanea.csv:6361` **b_sanabria** — Sanabria
+- `04_sistemas_e_mescelanea.csv:6362` **b_corrales** — Corrales
+- `04_sistemas_e_mescelanea.csv:6363` **b_fuentesauco** — Fuentesaúco
+- `04_sistemas_e_mescelanea.csv:6364` **b_polvorosa** — Polvorosa
+- `04_sistemas_e_mescelanea.csv:6365` **c_salamanca_adj** — Salamancan
+- `04_sistemas_e_mescelanea.csv:6366` **b_salbejar** — Béjar
+- `04_sistemas_e_mescelanea.csv:6367` **b_salamanca** — Salamanca
+- `04_sistemas_e_mescelanea.csv:6368` **b_ciudadrodrigo** — Ciudad Rodrigo
+- `04_sistemas_e_mescelanea.csv:6369` **b_bracamonte** — Bracamonte
+- `04_sistemas_e_mescelanea.csv:6370` **b_albadetormes** — Alba de Tormes
+- `04_sistemas_e_mescelanea.csv:6371` **b_terradillos** — Terradillos
+- `04_sistemas_e_mescelanea.csv:6372` **b_carbajosadelasagrada** — Carbajosa de la Sagrada
+- `04_sistemas_e_mescelanea.csv:6373` **b_lumbrales** — Lumbrales
+- `04_sistemas_e_mescelanea.csv:6374` **d_badajoz** — Badajoz
+- `04_sistemas_e_mescelanea.csv:6375` **d_badajoz_adj** — Badajozan
+- `04_sistemas_e_mescelanea.csv:6376` **c_plasencia_adj** — Plasencian
+- `04_sistemas_e_mescelanea.csv:6377` **b_hervas** — Hervás
+- `04_sistemas_e_mescelanea.csv:6378` **b_plasencia** — Plasencia
+- `04_sistemas_e_mescelanea.csv:6379` **b_jaraiz** — Jaraíz
+- `04_sistemas_e_mescelanea.csv:6380` **b_lazarza** — La Zarza
+- `04_sistemas_e_mescelanea.csv:6381` **b_montehermoso** — Montehermoso
+- `04_sistemas_e_mescelanea.csv:6382` **b_ventadelmoral** — Venta del Moral
+- `04_sistemas_e_mescelanea.csv:6383` **b_jarandilla** — Jarandilla
+- `04_sistemas_e_mescelanea.csv:6384` **b_talayuela** — Talayuela
+- `04_sistemas_e_mescelanea.csv:6385` **c_alcantara_adj** — Alcantaran
+- `04_sistemas_e_mescelanea.csv:6386` **b_alcantara** — Alcantara
+- `04_sistemas_e_mescelanea.csv:6387` **b_coria** — Coria
+- `04_sistemas_e_mescelanea.csv:6388` **b_moraleja** — Moraleja
+- `04_sistemas_e_mescelanea.csv:6389` **b_brozas** — Brozas
+- `04_sistemas_e_mescelanea.csv:6390` **b_lamata** — La Mata
+- `04_sistemas_e_mescelanea.csv:6391` **b_racharachel** — Racha Rachel
+- `04_sistemas_e_mescelanea.csv:6392` **b_lasnavasdelmadrono** — Las Navas del Madrono
+- `04_sistemas_e_mescelanea.csv:6393` **b_ceclavin** — Ceclavin
+- `04_sistemas_e_mescelanea.csv:6394` **c_caceres_adj** — Caceresian
+- `04_sistemas_e_mescelanea.csv:6395` **b_caceres** — Cáceres
+- `04_sistemas_e_mescelanea.csv:6396` **b_guadalupe** — Guadalupe
+- `04_sistemas_e_mescelanea.csv:6397` **b_trujillo** — Trujillo
+- `04_sistemas_e_mescelanea.csv:6398` **b_alburquerque** — Alburquerque
+- `04_sistemas_e_mescelanea.csv:6399` **b_alia** — Alia
+- `04_sistemas_e_mescelanea.csv:6400` **b_arroyodelalluz** — Arroyo de la Luz
+- `04_sistemas_e_mescelanea.csv:6401` **b_logrosan** — Logrosán
+- `04_sistemas_e_mescelanea.csv:6402` **b_alcuescar** — Alcuéscar
+- `04_sistemas_e_mescelanea.csv:6403` **c_badajoz_adj** — Badajozian
+- `04_sistemas_e_mescelanea.csv:6404` **b_jerezdeloscaballeros** — Jeréz de los Caballeros 
+- `04_sistemas_e_mescelanea.csv:6405` **b_badajoz** — Badajoz
+- `04_sistemas_e_mescelanea.csv:6406` **b_merida** — Mérida
+- `04_sistemas_e_mescelanea.csv:6407` **b_zafra** — Zafra
+- `04_sistemas_e_mescelanea.csv:6408` **b_almendralejo** — Almendralejo
+- `04_sistemas_e_mescelanea.csv:6409` **b_villalbadelosbarros** — Villalba de los Barros
+- `04_sistemas_e_mescelanea.csv:6410` **b_guarena** — Guareña
+- `04_sistemas_e_mescelanea.csv:6411` **b_fuentedelmaestre** — Fuente del Maestre
+- `04_sistemas_e_mescelanea.csv:6412` **k_portugal** — Portugal
+- `04_sistemas_e_mescelanea.csv:6413` **k_portugal_adj** — Portuguese
+- `04_sistemas_e_mescelanea.csv:6414` **d_porto** — Portucale
+- `04_sistemas_e_mescelanea.csv:6415` **d_porto_adj** — Portucalese
+- `04_sistemas_e_mescelanea.csv:6416` **c_porto_adj** — Portan
+- `04_sistemas_e_mescelanea.csv:6417` **b_braga** — Braga
+- `04_sistemas_e_mescelanea.csv:6418` **b_porto** — Porto
+- `04_sistemas_e_mescelanea.csv:6419` **b_guimaraes** — Guimarães
+- `04_sistemas_e_mescelanea.csv:6420` **b_vianadocastelo** — Viana do Castelo
+- `04_sistemas_e_mescelanea.csv:6421` **b_pontedelima** — Ponte de Lima
+- `04_sistemas_e_mescelanea.csv:6422` **b_barcelos** — Barcelos
+- `04_sistemas_e_mescelanea.csv:6423` **b_arcosdevaldevez** — Arcos de Valdevez
+- `04_sistemas_e_mescelanea.csv:6424` **b_moncao** — Monção
+- `04_sistemas_e_mescelanea.csv:6425` **c_braganza_adj** — Bragançan
+- `04_sistemas_e_mescelanea.csv:6426` **b_braganza** — Bragança
+- `04_sistemas_e_mescelanea.csv:6427` **b_chaves** — Chaves
+- `04_sistemas_e_mescelanea.csv:6428` **b_vilareal** — Vila Real
+- `04_sistemas_e_mescelanea.csv:6429` **b_torredemoncorvo** — Torre de Moncorvo
+- `04_sistemas_e_mescelanea.csv:6430` **b_mogadouro** — Mogadouro
+- `04_sistemas_e_mescelanea.csv:6431` **b_castelomelhor** — Castelo Melhor
+- `04_sistemas_e_mescelanea.csv:6432` **b_castelorodrigo** — Castelo Rodrigo
+- `04_sistemas_e_mescelanea.csv:6433` **b_azinhoso** — Azinhoso
+- `04_sistemas_e_mescelanea.csv:6435` **b_castelobranco** — Castelo Branco
+- `04_sistemas_e_mescelanea.csv:6436` **b_guarda** — Guarda
+- `04_sistemas_e_mescelanea.csv:6437` **b_covilha** — Covilhã
+- `04_sistemas_e_mescelanea.csv:6438` **b_acores** — Açores
+- `04_sistemas_e_mescelanea.csv:6439` **b_trancoso** — Trancoso
+- `04_sistemas_e_mescelanea.csv:6440` **b_sabugal** — Sabugal
+- `04_sistemas_e_mescelanea.csv:6441` **b_pinhel** — Pinhel
+- `04_sistemas_e_mescelanea.csv:6442` **b_almeida** — Almeida
+- `04_sistemas_e_mescelanea.csv:6443` **c_coimbra_adj** — Coimbran
+- `04_sistemas_e_mescelanea.csv:6444` **b_coimbra** — Coimbra
+- `04_sistemas_e_mescelanea.csv:6445` **b_viseu** — Viseu
+- `04_sistemas_e_mescelanea.csv:6446` **b_aveiro** — Aveiro
+- `04_sistemas_e_mescelanea.csv:6447` **b_pedondo** — Pedondo
+- `04_sistemas_e_mescelanea.csv:6448` **b_cantanhede** — Cantanhede
+- `04_sistemas_e_mescelanea.csv:6449` **b_condeixa** — Condeixa
+- `04_sistemas_e_mescelanea.csv:6450` **b_montereal** — Monte Real
+- `04_sistemas_e_mescelanea.csv:6451` **b_penela** — Penela
+- `04_sistemas_e_mescelanea.csv:6452` **d_beja** — Beja
+- `04_sistemas_e_mescelanea.csv:6453` **d_beja_adj** — Bejan
+- `04_sistemas_e_mescelanea.csv:6454` **c_lisboa_adj** — Lisboan
+- `04_sistemas_e_mescelanea.csv:6455` **b_lisboa** — Lisboa
+- `04_sistemas_e_mescelanea.csv:6456` **b_alcobaca** — Alcobaça
+- `04_sistemas_e_mescelanea.csv:6457` **b_setubal** — Setúbal
+- `04_sistemas_e_mescelanea.csv:6458` **b_batalha** — Batalha
+- `04_sistemas_e_mescelanea.csv:6459` **b_alenquer** — Alenquer
+- `04_sistemas_e_mescelanea.csv:6460` **b_santarem** — Santarém
+- `04_sistemas_e_mescelanea.csv:6461` **b_atouguia** — Atouguia
+- `04_sistemas_e_mescelanea.csv:6462` **b_tomar** — Tomar
+- `04_sistemas_e_mescelanea.csv:6463` **c_evora_adj** — Évoran
+- `04_sistemas_e_mescelanea.csv:6464` **b_avis** — Avis
+- `04_sistemas_e_mescelanea.csv:6465` **b_evora** — Évora
+- `04_sistemas_e_mescelanea.csv:6466` **b_portalegre** — Portalegre
+- `04_sistemas_e_mescelanea.csv:6467` **b_marvao** — Marvão
+- `04_sistemas_e_mescelanea.csv:6468` **b_castelodevide** — Castelo de Vide
+- `04_sistemas_e_mescelanea.csv:6469` **b_crato** — Crato
+- `04_sistemas_e_mescelanea.csv:6470` **b_monforte** — Monforte
+- `04_sistemas_e_mescelanea.csv:6471` **b_ouguela** — Ouguela
+- `04_sistemas_e_mescelanea.csv:6472` **c_alcacer_do_sal_adj** — Alcácer do Salian
+- `04_sistemas_e_mescelanea.csv:6473` **b_alcacerdosal** — Alcácer do Sal
+- `04_sistemas_e_mescelanea.csv:6474` **b_alcacovas** — Alcáçovas
+- `04_sistemas_e_mescelanea.csv:6475` **b_espinheiro** — Espinheiro
+- `04_sistemas_e_mescelanea.csv:6476` **b_montemoronovo** — Montemor-o-Novo
+- `04_sistemas_e_mescelanea.csv:6477` **b_alvito** — Alvito
+- `04_sistemas_e_mescelanea.csv:6478` **b_santiagodocacem** — Santiago do Cacém
+- `04_sistemas_e_mescelanea.csv:6479` **b_sines** — Sines
+- `04_sistemas_e_mescelanea.csv:6480` **b_grandola** — Grândola
+- `04_sistemas_e_mescelanea.csv:6481` **c_mertola_adj** — Mértolan
+- `04_sistemas_e_mescelanea.csv:6482` **b_mertola** — Mértola
+- `04_sistemas_e_mescelanea.csv:6483` **b_beja** — Beja
+- `04_sistemas_e_mescelanea.csv:6484` **b_monsaraz** — Monsaraz
+- `04_sistemas_e_mescelanea.csv:6485` **b_noudal** — Noudal
+- `04_sistemas_e_mescelanea.csv:6486` **b_moura** — Moura
+- `04_sistemas_e_mescelanea.csv:6487` **b_portel** — Portel
+- `04_sistemas_e_mescelanea.csv:6488` **b_serpa** — Serpa
+- `04_sistemas_e_mescelanea.csv:6489` **b_mourao** — Mourão
+- `04_sistemas_e_mescelanea.csv:6490` **d_algarve** — Algarve
+- `04_sistemas_e_mescelanea.csv:6491` **d_algarve_adj** — Algarvian
+- `04_sistemas_e_mescelanea.csv:6492` **c_silves_adj** — Silvesian
+- `04_sistemas_e_mescelanea.csv:6493` **b_aljustrel** — Aljustrel
+- `04_sistemas_e_mescelanea.csv:6494` **b_silves** — Silves
+- `04_sistemas_e_mescelanea.csv:6495` **b_lagos** — Lagos
+- `04_sistemas_e_mescelanea.csv:6496` **b_castroverde** — Castro Verde
+- `04_sistemas_e_mescelanea.csv:6497` **b_odemira** — Odemira
+- `04_sistemas_e_mescelanea.csv:6498` **b_ourique** — Ourique
+- `04_sistemas_e_mescelanea.csv:6499` **b_monchique** — Monchique
+- `04_sistemas_e_mescelanea.csv:6500` **b_almodovar** — Almodôvar
+- `04_sistemas_e_mescelanea.csv:6501` **c_faro_adj** — Faronian
+- `04_sistemas_e_mescelanea.csv:6502` **b_faro** — Faro
+- `04_sistemas_e_mescelanea.csv:6503` **b_loule** — Loulé
+- `04_sistemas_e_mescelanea.csv:6504` **b_tavira** — Tavira
+- `04_sistemas_e_mescelanea.csv:6505` **b_castromarim** — Castro Marim
+- `04_sistemas_e_mescelanea.csv:6506` **b_alcoutim** — Alcoutim
+- `04_sistemas_e_mescelanea.csv:6507` **b_aljezur** — Aljezur
+- `04_sistemas_e_mescelanea.csv:6508` **b_saobrasdealportel** — São Brás de Alportel
+- `04_sistemas_e_mescelanea.csv:6509` **b_olhao** — Olhão
+- `04_sistemas_e_mescelanea.csv:6510` **c_canarias_adj** — Canarian
+- `04_sistemas_e_mescelanea.csv:6511` **b_grancanaria** — Gran Canaria
+- `04_sistemas_e_mescelanea.csv:6512` **b_tenerife** — Tenerife
+- `04_sistemas_e_mescelanea.csv:6513` **b_lagomera** — La Gomera
+- `04_sistemas_e_mescelanea.csv:6514` **b_lanzarote** — Lanzarote
+- `04_sistemas_e_mescelanea.csv:6515` **b_fuerteventura** — Fuerteventura
+- `04_sistemas_e_mescelanea.csv:6516` **b_lagraciosa** — La Graciosa
+- `04_sistemas_e_mescelanea.csv:6517` **b_alegranza** — Alegranza
+- `04_sistemas_e_mescelanea.csv:6518` **b_lapalma** — La Palma
+- `04_sistemas_e_mescelanea.csv:6519` **d_marrakech** — Marrakech
+- `04_sistemas_e_mescelanea.csv:6520` **d_marrakech_adj** — Marrakechi
+- `04_sistemas_e_mescelanea.csv:6521` **c_marrakech_adj** — Marrakechi
+- `04_sistemas_e_mescelanea.csv:6522` **b_marrakech** — Marrakech
+- `04_sistemas_e_mescelanea.csv:6523` **b_sidirahhal** — Sidi Rahhal
+- `04_sistemas_e_mescelanea.csv:6524` **b_ouarzazate** — Ouarzazate
+- `04_sistemas_e_mescelanea.csv:6525` **b_elanakir** — El Anakir
+- `04_sistemas_e_mescelanea.csv:6526` **b_demnat** — Demnat
+- `04_sistemas_e_mescelanea.csv:6527` **b_asni** — Asni
+- `04_sistemas_e_mescelanea.csv:6528` **b_thineghir** — Thineghir
+- `04_sistemas_e_mescelanea.csv:6529` **b_alnif** — Alnif
+- `04_sistemas_e_mescelanea.csv:6530` **b_tharasset** — Tamdoult
+- `04_sistemas_e_mescelanea.csv:6531` **b_tartaya** — Tartaya
+- `04_sistemas_e_mescelanea.csv:6532` **b_tantan** — Tantan
+- `04_sistemas_e_mescelanea.csv:6533` **b_akhfennir** — Akhfennir
+- `04_sistemas_e_mescelanea.csv:6534` **b_chbika** — Chbika
+- `04_sistemas_e_mescelanea.csv:6535` **b_tidergit** — Tidergit
+- `04_sistemas_e_mescelanea.csv:6536` **b_amot** — Amot
+- `04_sistemas_e_mescelanea.csv:6537` **b_tiglit** — Tiglit
+- `04_sistemas_e_mescelanea.csv:6538` **b_ifni** — Taroudant
+- `04_sistemas_e_mescelanea.csv:6539` **b_tiznit** — Tiznit
+- `04_sistemas_e_mescelanea.csv:6540` **b_ouaouteit** — Ouaouteit
+- `04_sistemas_e_mescelanea.csv:6541` **b_rgab** — Rgab
+- `04_sistemas_e_mescelanea.csv:6542` **b_guelmim** — Guelmim
+- `04_sistemas_e_mescelanea.csv:6543` **b_belkassem** — Belkassem
+- `04_sistemas_e_mescelanea.csv:6544` **b_mihrleft** — Mihrleft
+- `04_sistemas_e_mescelanea.csv:6545` **b_tizgui** — Tizgui
+- `04_sistemas_e_mescelanea.csv:6546` **b_agadir** — Agadir
+- `04_sistemas_e_mescelanea.csv:6547` **b_taroudaut** — Taroudaut
+- `04_sistemas_e_mescelanea.csv:6548` **b_tata** — Tata
+- `04_sistemas_e_mescelanea.csv:6549` **b_biourga** — Biourga
+- `04_sistemas_e_mescelanea.csv:6550` **b_kasbaeljoua** — Kasba-el-Joua
+- `04_sistemas_e_mescelanea.csv:6551` **b_argana** — Argana
+- `04_sistemas_e_mescelanea.csv:6552` **b_illrh** — Illrh
+- `04_sistemas_e_mescelanea.csv:6553` **b_alogoum** — Alogoum
+- `04_sistemas_e_mescelanea.csv:6554` **b_essaouira** — Essaouira
+- `04_sistemas_e_mescelanea.csv:6555` **b_akermoud** — Akermoud
+- `04_sistemas_e_mescelanea.csv:6556` **b_safi** — Safi
+- `04_sistemas_e_mescelanea.csv:6557` **b_haddraa** — Had Draa
+- `04_sistemas_e_mescelanea.csv:6558` **b_aitelaouni** — Ait el Aouni
+- `04_sistemas_e_mescelanea.csv:6559` **b_qumelaioun** — Qum el Aioun
+- `04_sistemas_e_mescelanea.csv:6560` **b_aguedal** — Aguedal
+- `04_sistemas_e_mescelanea.csv:6561` **b_agouidir** — Agouidir
+- `04_sistemas_e_mescelanea.csv:6562` **d_tangiers** — Tangier
+- `04_sistemas_e_mescelanea.csv:6563` **d_tangiers_adj** — Tangieran
+- `04_sistemas_e_mescelanea.csv:6564` **c_tangiers_adj** — Tangieran
+- `04_sistemas_e_mescelanea.csv:6565` **b_tangiers** — Tangier
+- `04_sistemas_e_mescelanea.csv:6566` **b_laraiche** — Laraiche
+- `04_sistemas_e_mescelanea.csv:6567` **b_mulaybuselham** — Mulay Buselham
+- `04_sistemas_e_mescelanea.csv:6568` **b_alcazarquivir** — Alcazarquivir
+- `04_sistemas_e_mescelanea.csv:6569` **b_asilah** — Asilah
+- `04_sistemas_e_mescelanea.csv:6570` **b_ainbenamar** — Ain Ben Amar
+- `04_sistemas_e_mescelanea.csv:6571` **b_barrha** — Barrha
+- `04_sistemas_e_mescelanea.csv:6572` **b_charkia** — Charkia
+- `04_sistemas_e_mescelanea.csv:6573` **c_infa_adj** — Infan
+- `04_sistemas_e_mescelanea.csv:6574` **b_infa** — Infa
+- `04_sistemas_e_mescelanea.csv:6575` **b_rabat** — Rabat
+- `04_sistemas_e_mescelanea.csv:6576` **b_sale** — Salé
+- `04_sistemas_e_mescelanea.csv:6577` **b_tiflet** — Tiflet
+- `04_sistemas_e_mescelanea.csv:6578` **b_berrechid** — Berrechid
+- `04_sistemas_e_mescelanea.csv:6579` **b_azemmour** — Azemmour
+- `04_sistemas_e_mescelanea.csv:6580` **b_khouribga** — Khouribga
+- `04_sistemas_e_mescelanea.csv:6581` **b_oulmes** — Oulmés
+- `04_sistemas_e_mescelanea.csv:6582` **b_tetouan** — Tétouan
+- `04_sistemas_e_mescelanea.csv:6583` **b_Xauen** — Xauen
+- `04_sistemas_e_mescelanea.csv:6584` **b_aulef** — Aulef
+- `04_sistemas_e_mescelanea.csv:6585` **b_babtaza** — Bab Taza
+- `04_sistemas_e_mescelanea.csv:6586` **b_targuist** — Targuist
+- `04_sistemas_e_mescelanea.csv:6587` **b_mdiq** — M'diq
+- `04_sistemas_e_mescelanea.csv:6588` **b_martil** — Martil
+- `04_sistemas_e_mescelanea.csv:6589` **d_fes** — Fes
+- `04_sistemas_e_mescelanea.csv:6590` **d_fes_adj** — Fesian
+- `04_sistemas_e_mescelanea.csv:6591` **c_fes_adj** — Fesian
+- `04_sistemas_e_mescelanea.csv:6593` **b_meknes** — Meknès
+- `04_sistemas_e_mescelanea.csv:6594` **b_zerhoun** — Zerhoun
+- `04_sistemas_e_mescelanea.csv:6595` **b_elhajeb** — El Hajeb
+- `04_sistemas_e_mescelanea.csv:6596` **b_sefrou** — Sefrou
+- `04_sistemas_e_mescelanea.csv:6597` **b_missour** — Missour
+- `04_sistemas_e_mescelanea.csv:6598` **b_enjil** — Enjil
+- `04_sistemas_e_mescelanea.csv:6599` **b_bouanane** — Bouanane
+- `04_sistemas_e_mescelanea.csv:6600` **c_el_rif_adj** — El Rifian
+- `04_sistemas_e_mescelanea.csv:6601` **b_melilla** — Melilla
+- `04_sistemas_e_mescelanea.csv:6602` **b_alhoceima** — Alhoceima
+- `04_sistemas_e_mescelanea.csv:6603` **b_midar** — Midar
+- `04_sistemas_e_mescelanea.csv:6604` **b_ketama** — Ketama
+- `04_sistemas_e_mescelanea.csv:6605` **b_nador** — Nador
+- `04_sistemas_e_mescelanea.csv:6606` **b_driouch** — Driouch
+- `04_sistemas_e_mescelanea.csv:6607` **b_saka** — Saka
+- `04_sistemas_e_mescelanea.csv:6608` **b_geurcif** — Geurcif
+- `04_sistemas_e_mescelanea.csv:6609` **b_figuig** — Figuig
+- `04_sistemas_e_mescelanea.csv:6610` **b_bouarfa** — Bouarfa
+- `04_sistemas_e_mescelanea.csv:6611` **b_safsaf** — Safsaf
+- `04_sistemas_e_mescelanea.csv:6612` **b_benitajjit** — Beni Tajjit
+- `04_sistemas_e_mescelanea.csv:6613` **b_ainechchair** — Ain ech Chair
+- `04_sistemas_e_mescelanea.csv:6614` **b_ich** — Ich
+- `04_sistemas_e_mescelanea.csv:6615` **b_bechar** — Béchar 
+- `04_sistemas_e_mescelanea.csv:6616` **b_boudnib** — Boudnib
+- `04_sistemas_e_mescelanea.csv:6617` **b_jerada** — Jerada
+- `04_sistemas_e_mescelanea.csv:6618` **b_saldia** — Saldia
+- `04_sistemas_e_mescelanea.csv:6619` **b_ainbenimathar** — Ain Beni Mathar
+- `04_sistemas_e_mescelanea.csv:6620` **b_debdou** — Debdou
+- `04_sistemas_e_mescelanea.csv:6621` **b_tendrara** — Tendrara
+- `04_sistemas_e_mescelanea.csv:6622` **b_berkane** — Berkane
+- `04_sistemas_e_mescelanea.csv:6623` **b_ahfir** — Ahfir
+- `04_sistemas_e_mescelanea.csv:6624` **d_alger** — Alger
+- `04_sistemas_e_mescelanea.csv:6625` **d_alger_adj** — Algerian
+- `04_sistemas_e_mescelanea.csv:6626` **d_tlemcen** — Tlemcen
+- `04_sistemas_e_mescelanea.csv:6627` **d_tlemcen_adj** — Tlemcenian
+- `04_sistemas_e_mescelanea.csv:6628` **c_tlemcen_adj** — Tlemcenian
+- `04_sistemas_e_mescelanea.csv:6629` **b_tlemcen** — Tlemcen
+- `04_sistemas_e_mescelanea.csv:6630` **b_sidibelabbes** — Sidi-bel-Abbes
+- `04_sistemas_e_mescelanea.csv:6631` **b_muaskar** — Muaskar
+- `04_sistemas_e_mescelanea.csv:6632` **b_bedrabine** — Bedrabine
+- `04_sistemas_e_mescelanea.csv:6633` **b_tessala** — Tessala
+- `04_sistemas_e_mescelanea.csv:6634` **b_letelagh** — Le Telagh
+- `04_sistemas_e_mescelanea.csv:6635` **b_dhaya** — Dhaya
+- `04_sistemas_e_mescelanea.csv:6636` **b_elhaicaiba** — El Haicaiba
+- `04_sistemas_e_mescelanea.csv:6637` **c_orania_adj** — Oranian
+- `04_sistemas_e_mescelanea.csv:6638` **b_oran** — Oran
+- `04_sistemas_e_mescelanea.csv:6639` **b_mostaganem** — Mostaganem
+- `04_sistemas_e_mescelanea.csv:6640` **b_aintemouchent** — Ain Témoucent
+- `04_sistemas_e_mescelanea.csv:6641` **b_maghnia** — Maghnia
+- `04_sistemas_e_mescelanea.csv:6642` **b_benisaf** — Beni Saf
+- `04_sistemas_e_mescelanea.csv:6643` **b_ainelberd** — Ain-el-Berd
+- `04_sistemas_e_mescelanea.csv:6644` **b_merselhadjad** — Mers-El-Hadjad
+- `04_sistemas_e_mescelanea.csv:6645` **b_gdyel** — Gdyvel
+- `04_sistemas_e_mescelanea.csv:6646` **b_hanyan** — Hanyan
+- `04_sistemas_e_mescelanea.csv:6647` **b_naama** — Naama
+- `04_sistemas_e_mescelanea.csv:6648` **b_saida** — Saida
+- `04_sistemas_e_mescelanea.csv:6649` **b_alkasdir** — El Kasdir
+- `04_sistemas_e_mescelanea.csv:6650` **b_alancha** — El Ancha
+- `04_sistemas_e_mescelanea.csv:6651` **b_magoura** — Magoura
+- `04_sistemas_e_mescelanea.csv:6652` **b_raselma** — Ras el Ma
+- `04_sistemas_e_mescelanea.csv:6653` **b_bougtob** — Bougtob
+- `04_sistemas_e_mescelanea.csv:6654` **b_tiaret** — Tiaret
+- `04_sistemas_e_mescelanea.csv:6655` **b_djelfa** — Djelfa
+- `04_sistemas_e_mescelanea.csv:6656` **b_bordj** — Bordj
+- `04_sistemas_e_mescelanea.csv:6657` **b_elyourh** — El Yourh
+- `04_sistemas_e_mescelanea.csv:6658` **b_selmana** — Selmana
+- `04_sistemas_e_mescelanea.csv:6659` **b_ainrich** — Aïn Rich
+- `04_sistemas_e_mescelanea.csv:6660` **b_ainzmila** — Aïn Zmila
+- `04_sistemas_e_mescelanea.csv:6661` **b_hassibenmadjeb** — Hassi ben Madjeb
+- `04_sistemas_e_mescelanea.csv:6663` **b_relizane** — Relizane
+- `04_sistemas_e_mescelanea.csv:6664` **b_aindefla** — Aïn Defla
+- `04_sistemas_e_mescelanea.csv:6665` **b_elrhenb** — El Rhenb
+- `04_sistemas_e_mescelanea.csv:6666` **b_aintorki** — Aïn Torki
+- `04_sistemas_e_mescelanea.csv:6667` **b_blida** — Blida
+- `04_sistemas_e_mescelanea.csv:6668` **b_elhachem** — El Hachem
+- `04_sistemas_e_mescelanea.csv:6669` **b_sidimohammed** — Sidi-Mohammed
+- `04_sistemas_e_mescelanea.csv:6670` **c_al_djazair_adj** — Al Djazairian
+- `04_sistemas_e_mescelanea.csv:6671` **b_algiers** — Algiers
+- `04_sistemas_e_mescelanea.csv:6672` **b_tipasa** — Tipasa
+- `04_sistemas_e_mescelanea.csv:6673` **b_chiffa** — Chiffa
+- `04_sistemas_e_mescelanea.csv:6674` **b_sidiakacha** — Sidi-Akacha
+- `04_sistemas_e_mescelanea.csv:6675` **b_rhedadoua** — Rhedadoua
+- `04_sistemas_e_mescelanea.csv:6676` **b_elachour** — El-Achour
+- `04_sistemas_e_mescelanea.csv:6677` **b_elRdair** — El Rdair
+- `04_sistemas_e_mescelanea.csv:6678` **b_tirourda** — Tirourda
+- `04_sistemas_e_mescelanea.csv:6679` **d_kabylia** — Kabylia
+- `04_sistemas_e_mescelanea.csv:6680` **d_kabylia_adj** — Kabylian
+- `04_sistemas_e_mescelanea.csv:6681` **c_beni_yanni_adj** — Beni Yannian
+- `04_sistemas_e_mescelanea.csv:6682` **b_bourmedes** — Boumerdès
+- `04_sistemas_e_mescelanea.csv:6683` **b_tafoughalt** — Tafoughalt
+- `04_sistemas_e_mescelanea.csv:6684` **b_tigzirt** — Tigzirt
+- `04_sistemas_e_mescelanea.csv:6685` **b_bujima** — Bujima
+- `04_sistemas_e_mescelanea.csv:6686` **b_azeffoun** — Azeffoun
+- `04_sistemas_e_mescelanea.csv:6687` **b_azazga** — Azazga
+- `04_sistemas_e_mescelanea.csv:6688` **b_taoudouch** — Taoudouch
+- `04_sistemas_e_mescelanea.csv:6689` **b_thiza** — Thiza
+- `04_sistemas_e_mescelanea.csv:6690` **b_tiziouzou** — Tizi Ouzou
+- `04_sistemas_e_mescelanea.csv:6691` **b_zaoula** — Zaoula
+- `04_sistemas_e_mescelanea.csv:6692` **b_akaoudj** — Akaoudj
+- `04_sistemas_e_mescelanea.csv:6693` **b_mirabeau** — Mirabeau
+- `04_sistemas_e_mescelanea.csv:6694` **b_nacina** — Nacina
+- `04_sistemas_e_mescelanea.csv:6695` **b_draaelmizan** — Draa el Mizan
+- `04_sistemas_e_mescelanea.csv:6696` **b_tagoughalt** — Tagoughalt
+- `04_sistemas_e_mescelanea.csv:6697` **b_mechreck** — Mechreck
+- `04_sistemas_e_mescelanea.csv:6698` **b_mzab** — Mzab
+- `04_sistemas_e_mescelanea.csv:6699` **b_noumerat** — Noumerat
+- `04_sistemas_e_mescelanea.csv:6700` **b_sebseb** — Sebseb
+- `04_sistemas_e_mescelanea.csv:6701` **b_elalia** — El Alia
+- `04_sistemas_e_mescelanea.csv:6702` **b_ouargla** — Ouargla
+- `04_sistemas_e_mescelanea.csv:6703` **b_zelfana** — Zelfana
+- `04_sistemas_e_mescelanea.csv:6704` **b_bermane** — Bermane
+- `04_sistemas_e_mescelanea.csv:6705` **b_elbour** — El Bour
+- `04_sistemas_e_mescelanea.csv:6706` **b_tubirett** — Tubirett
+- `04_sistemas_e_mescelanea.csv:6707` **b_msila** — M'Sila
+- `04_sistemas_e_mescelanea.csv:6708` **b_sidiheg** — Sidi Heg
+- `04_sistemas_e_mescelanea.csv:6709` **b_roumana** — Roumana
+- `04_sistemas_e_mescelanea.csv:6710` **b_ainzia** — Ain Zia
+- `04_sistemas_e_mescelanea.csv:6711` **b_sidinhar** — Sidi Nhar
+- `04_sistemas_e_mescelanea.csv:6712` **b_beneldir** — Ben el Dir
+- `04_sistemas_e_mescelanea.csv:6713` **b_bordjelcaid** — Bordj el Caid
+- `04_sistemas_e_mescelanea.csv:6714` **k_africa** — Africa
+- `04_sistemas_e_mescelanea.csv:6715` **k_africa_adj** — African
+- `04_sistemas_e_mescelanea.csv:6716` **d_constantine** — Constantine
+- `04_sistemas_e_mescelanea.csv:6717` **b_constantine** — Constantine
+- `04_sistemas_e_mescelanea.csv:6718` **b_guelma** — Guelma
+- `04_sistemas_e_mescelanea.csv:6719` **b_tebessa** — Tébessa
+- `04_sistemas_e_mescelanea.csv:6720` **b_elkhroub** — El Khroub
+- `04_sistemas_e_mescelanea.csv:6721` **b_tadjenanet** — Tadjenanet
+- `04_sistemas_e_mescelanea.csv:6722` **b_oumelbouaghi** — Oum el Bouaghi
+- `04_sistemas_e_mescelanea.csv:6723` **b_mechtakebira** — Mechta Kebira
+- `04_sistemas_e_mescelanea.csv:6724` **b_guerrah** — Guerrah
+- `04_sistemas_e_mescelanea.csv:6725` **c_biskra_adj** — Biskran
+- `04_sistemas_e_mescelanea.csv:6726` **b_biskra** — Biskra
+- `04_sistemas_e_mescelanea.csv:6727` **b_batna** — Batna
+- `04_sistemas_e_mescelanea.csv:6728` **b_khenchela** — Khenchela
+- `04_sistemas_e_mescelanea.csv:6729` **b_sidiokba** — Sidi Okba
+- `04_sistemas_e_mescelanea.csv:6730` **b_nebka** — Nebka
+- `04_sistemas_e_mescelanea.csv:6731` **b_bigou** — Bigou
+- `04_sistemas_e_mescelanea.csv:6732` **b_branis** — Branis
+- `04_sistemas_e_mescelanea.csv:6733` **b_mekhadma** — Mekhadma
+- `04_sistemas_e_mescelanea.csv:6734` **c_bejaija_adj** — Bejaijan
+- `04_sistemas_e_mescelanea.csv:6735` **b_bejaija** — Bejaija
+- `04_sistemas_e_mescelanea.csv:6737` **b_mila** — Mila
+- `04_sistemas_e_mescelanea.csv:6738` **b_elbekara** — El Bekara
+- `04_sistemas_e_mescelanea.csv:6739` **b_jijel** — Jijel
+- `04_sistemas_e_mescelanea.csv:6740` **b_boudaoud** — Bou Daoud
+- `04_sistemas_e_mescelanea.csv:6741` **b_gantas** — Gantas
+- `04_sistemas_e_mescelanea.csv:6742` **b_eldjabia** — El Djabia
+- `04_sistemas_e_mescelanea.csv:6743` **c_annaba_adj** — Annaban
+- `04_sistemas_e_mescelanea.csv:6744` **b_annabah** — Annabah
+- `04_sistemas_e_mescelanea.csv:6745` **b_eltarf** — El Tarf
+- `04_sistemas_e_mescelanea.csv:6746` **b_soukahras** — Souk Ahras
+- `04_sistemas_e_mescelanea.csv:6747` **b_skikda** — Skikda
+- `04_sistemas_e_mescelanea.csv:6748` **b_elbouni** — El Bouni
+- `04_sistemas_e_mescelanea.csv:6749` **b_boudjama** — Bou Djama
+- `04_sistemas_e_mescelanea.csv:6750` **b_drean** — Dréan
+- `04_sistemas_e_mescelanea.csv:6751` **b_meroudj** — Meroudj
+- `04_sistemas_e_mescelanea.csv:6752` **d_tunis** — Tunis
+- `04_sistemas_e_mescelanea.csv:6753` **d_tunis_adj** — Tunisian
+- `04_sistemas_e_mescelanea.csv:6754` **c_tunis_adj** — Tunisian
+- `04_sistemas_e_mescelanea.csv:6755` **b_tunis** — Tunis
+- `04_sistemas_e_mescelanea.csv:6756` **b_ariana** — Ariana
+- `04_sistemas_e_mescelanea.csv:6757` **b_sousse** — Sousse
+- `04_sistemas_e_mescelanea.csv:6758` **b_cartaghe** — Carthage
+- `04_sistemas_e_mescelanea.csv:6759` **b_zaghouan** — Zaghouan
+- `04_sistemas_e_mescelanea.csv:6760` **b_benarous** — Ben Arous
+- `04_sistemas_e_mescelanea.csv:6761` **b_kelibia** — Kelibia
+- `04_sistemas_e_mescelanea.csv:6762` **b_hammamet** — Hammamet
+- `04_sistemas_e_mescelanea.csv:6763` **c_medjerda_adj** — Medjerdan
+- `04_sistemas_e_mescelanea.csv:6764` **b_medjerda** — Medjerda
+- `04_sistemas_e_mescelanea.csv:6765` **b_lekef** — Le Kef
+- `04_sistemas_e_mescelanea.csv:6766` **b_siliana** — Siliana
+- `04_sistemas_e_mescelanea.csv:6767` **b_kasserine** — Kasserine
+- `04_sistemas_e_mescelanea.csv:6768` **b_qaafur** — Qa Afur
+- `04_sistemas_e_mescelanea.csv:6769` **b_sidimubarak** — Sidi Mubarak
+- `04_sistemas_e_mescelanea.csv:6770` **b_dougga** — Dougga
+- `04_sistemas_e_mescelanea.csv:6771` **b_elkrib** — El Krib
+- `04_sistemas_e_mescelanea.csv:6772` **c_bizerte_adj** — Bizertenian
+- `04_sistemas_e_mescelanea.csv:6773` **b_bizerte** — Bizerte
+- `04_sistemas_e_mescelanea.csv:6774` **b_tunbeja** — Beja
+- `04_sistemas_e_mescelanea.csv:6775` **b_jendouba** — Jendouba
+- `04_sistemas_e_mescelanea.csv:6776` **b_ghezala** — Ghezala
+- `04_sistemas_e_mescelanea.csv:6777` **b_manziljamal** — Manzil Jamal
+- `04_sistemas_e_mescelanea.csv:6778` **b_almatin** — Al Matin
+- `04_sistemas_e_mescelanea.csv:6779` **b_tamra** — Tamra
+- `04_sistemas_e_mescelanea.csv:6780` **b_netza** — Netza
+- `04_sistemas_e_mescelanea.csv:6781` **b_kairouan** — Kairouan
+- `04_sistemas_e_mescelanea.csv:6782` **b_gafsa** — Gafsa
+- `04_sistemas_e_mescelanea.csv:6783` **b_tozeur** — Tozeur
+- `04_sistemas_e_mescelanea.csv:6784` **b_sidibouzid** — Sidi Bou Zid
+- `04_sistemas_e_mescelanea.csv:6785` **b_haffouz** — Haffouz
+- `04_sistemas_e_mescelanea.csv:6786` **b_chebika** — Chebika
+- `04_sistemas_e_mescelanea.csv:6787` **b_meknassy** — Meknassy
+- `04_sistemas_e_mescelanea.csv:6788` **b_sidimansour** — Sidi Mansour
+- `04_sistemas_e_mescelanea.csv:6789` **c_mahdia_adj** — Mahdian
+- `04_sistemas_e_mescelanea.csv:6790` **b_mahdia** — Mahdia
+- `04_sistemas_e_mescelanea.csv:6791` **b_monastir** — Monastir
+- `04_sistemas_e_mescelanea.csv:6792` **b_sfax** — Sfax
+- `04_sistemas_e_mescelanea.csv:6793` **b_msaken** — M'Saken
+- `04_sistemas_e_mescelanea.csv:6794` **b_agareb** — Agareb
+- `04_sistemas_e_mescelanea.csv:6795` **b_neffatia** — Neffatia
+- `04_sistemas_e_mescelanea.csv:6796` **b_lalaouza** — La Laouza 
+- `04_sistemas_e_mescelanea.csv:6797` **b_lacroix** — Lacroix
+- `04_sistemas_e_mescelanea.csv:6798` **c_gabes_adj** — Gabesian
+- `04_sistemas_e_mescelanea.csv:6799` **b_gabes** — Gabes
+- `04_sistemas_e_mescelanea.csv:6800` **b_kebili** — Kébili
+- `04_sistemas_e_mescelanea.csv:6801` **b_medenine** — Medenine
+- `04_sistemas_e_mescelanea.csv:6802` **b_tataouine** — Tataouine
+- `04_sistemas_e_mescelanea.csv:6803` **b_aljanain** — Al Jana'in
+- `04_sistemas_e_mescelanea.csv:6804` **b_haddej** — Haddej
+- `04_sistemas_e_mescelanea.csv:6805` **b_steftimi** — Steftimi
+- `04_sistemas_e_mescelanea.csv:6806` **b_alqalah** — Al Qalah
+- `04_sistemas_e_mescelanea.csv:6807` **d_tripolitania** — Tripolitania
+- `04_sistemas_e_mescelanea.csv:6808` **d_tripolitana_adj** — Tripolitanian
+- `04_sistemas_e_mescelanea.csv:6809` **c_tripolitana_adj** — Tripolitanian
+- `04_sistemas_e_mescelanea.csv:6810` **b_libtripoli** — Tripoli
+- `04_sistemas_e_mescelanea.csv:6811` **b_sabratah** — Sabratah
+- `04_sistemas_e_mescelanea.csv:6812` **b_nalut** — Nalut
+- `04_sistemas_e_mescelanea.csv:6813` **b_baniwaled** — Bani Waled
+- `04_sistemas_e_mescelanea.csv:6814` **b_gherlan** — Gherlan
+- `04_sistemas_e_mescelanea.csv:6815` **b_funduq** — Fundug
+- `04_sistemas_e_mescelanea.csv:6816` **b_aljamil** — Al Jamil
+- `04_sistemas_e_mescelanea.csv:6817` **b_mazuzah** — Mazuzah
+- `04_sistemas_e_mescelanea.csv:6818` **c_djerba_adj** — Djerban
+- `04_sistemas_e_mescelanea.csv:6819` **b_houmtsouk** — Houmt Souk
+- `04_sistemas_e_mescelanea.csv:6820` **b_midoun** — Midoun
+- `04_sistemas_e_mescelanea.csv:6821` **b_ajim** — Ajim
+- `04_sistemas_e_mescelanea.csv:6822` **b_aghir** — Aghir
+- `04_sistemas_e_mescelanea.csv:6823` **b_abarda** — Abarda
+- `04_sistemas_e_mescelanea.csv:6824` **b_elmey** — El Mey
+- `04_sistemas_e_mescelanea.csv:6825` **b_cedriane** — Cedriane
+- `04_sistemas_e_mescelanea.csv:6826` **b_taguermess** — Taguermess
+- `04_sistemas_e_mescelanea.csv:6827` **c_leptis_magna_adj** — Leptis Magnan
+- `04_sistemas_e_mescelanea.csv:6828` **b_leptismagna** — Leptis Magna
+- `04_sistemas_e_mescelanea.csv:6829` **b_misratah** — Misratah
+- `04_sistemas_e_mescelanea.csv:6830` **b_alhasun** — Al Hasun
+- `04_sistemas_e_mescelanea.csv:6831` **b_abunujaym** — Abu Nujaym
+- `04_sistemas_e_mescelanea.csv:6832` **b_qirdah** — Girdah
+- `04_sistemas_e_mescelanea.csv:6833` **b_alghiran** — Al Ghiran
+- `04_sistemas_e_mescelanea.csv:6834` **b_naimah** — Na'imah
+- `04_sistemas_e_mescelanea.csv:6835` **b_gioda** — Gioda
+- `04_sistemas_e_mescelanea.csv:6836` **c_syrte_adj** — Syrtenian
+- `04_sistemas_e_mescelanea.csv:6837` **b_syrte** — Syrte
+- `04_sistemas_e_mescelanea.csv:6838` **b_abuhadi** — Abu Hadi
+- `04_sistemas_e_mescelanea.csv:6839` **b_assultan** — As Sultan
+- `04_sistemas_e_mescelanea.csv:6840` **b_assidr** — As Sidr
+- `04_sistemas_e_mescelanea.csv:6841` **b_lanuf** — Lanuf
+- `04_sistemas_e_mescelanea.csv:6842` **b_bishr** — Bishr
+- `04_sistemas_e_mescelanea.csv:6843` **b_qaryatbishr** — Qaryat Bishr
+- `04_sistemas_e_mescelanea.csv:6844` **b_nawfalliyah** — Nawfalliyah
+- `04_sistemas_e_mescelanea.csv:6845` **d_cyrenaica** — Cyrenaica
+- `04_sistemas_e_mescelanea.csv:6846` **d_cyrenaica_adj** — Cyrenaican
+- `04_sistemas_e_mescelanea.csv:6847` **c_cyrenaica_adj** — Cyrenaican
+- `04_sistemas_e_mescelanea.csv:6848` **b_cyrene** — Cyrene
+- `04_sistemas_e_mescelanea.csv:6849` **b_marsasusah** — Marsa Susah
+- `04_sistemas_e_mescelanea.csv:6850` **b_derna** — Derna
+- `04_sistemas_e_mescelanea.csv:6851` **b_altamimi** — Al Tamimi
+- `04_sistemas_e_mescelanea.csv:6852` **b_alqubbah** — Al Qubbah
+- `04_sistemas_e_mescelanea.csv:6853` **b_athrun** — Athrun
+- `04_sistemas_e_mescelanea.csv:6854` **b_mukhayta** — Mukhayta
+- `04_sistemas_e_mescelanea.csv:6855` **b_khadra** — Khadra
+- `04_sistemas_e_mescelanea.csv:6856` **c_senoussi_adj** — Senoussian
+- `04_sistemas_e_mescelanea.csv:6857` **b_kufra** — Kufra
+- `04_sistemas_e_mescelanea.csv:6858` **b_jalu** — Jalu
+- `04_sistemas_e_mescelanea.csv:6859` **b_jakharrah** — Jakharrah
+- `04_sistemas_e_mescelanea.csv:6860` **b_gabr** — Gabr
+- `04_sistemas_e_mescelanea.csv:6861` **b_attallab** — At Tallab
+- `04_sistemas_e_mescelanea.csv:6862` **b_attaj** — At Taj
+- `04_sistemas_e_mescelanea.csv:6863` **b_buzayman** — Buzayman
+- `04_sistemas_e_mescelanea.csv:6864` **b_tazirbu** — Tazirbu
+- `04_sistemas_e_mescelanea.csv:6865` **c_benghazi_adj** — Benghazian
+- `04_sistemas_e_mescelanea.csv:6866` **b_benghazi** — Benghazi
+- `04_sistemas_e_mescelanea.csv:6867` **b_barca** — Barca
+- `04_sistemas_e_mescelanea.csv:6868` **b_oriana** — Oriana
+- `04_sistemas_e_mescelanea.csv:6869` **b_tulmaytath** — Tulmaytath
+- `04_sistemas_e_mescelanea.csv:6870` **b_ajdabiya** — Ajdabiya
+- `04_sistemas_e_mescelanea.csv:6871` **b_daryanah** — Daryanah
+- `04_sistemas_e_mescelanea.csv:6872` **b_tansulukh** — Tansulukh
+- `04_sistemas_e_mescelanea.csv:6873` **b_jardinah** — Jardinah
+- `04_sistemas_e_mescelanea.csv:6874` **c_tobruk_adj** — Tobrukian
+- `04_sistemas_e_mescelanea.csv:6875` **b_tobruk** — Tobruk
+- `04_sistemas_e_mescelanea.csv:6876` **b_bardia** — Bardia
+- `04_sistemas_e_mescelanea.csv:6877` **b_sollum** — Sollum
+- `04_sistemas_e_mescelanea.csv:6878` **b_alqardabah** — Al Qardabah
+- `04_sistemas_e_mescelanea.csv:6879` **b_acroma** — Acroma
+- `04_sistemas_e_mescelanea.csv:6880` **b_kambut** — Kambut
+- `04_sistemas_e_mescelanea.csv:6881` **b_zanzur** — Zanzur
+- `04_sistemas_e_mescelanea.csv:6882` **b_rukbah** — Rukbah
+- `04_sistemas_e_mescelanea.csv:6883` **k_egypt** — Egypt
+- `04_sistemas_e_mescelanea.csv:6884` **k_egypt_adj** — Egyptian
+- `04_sistemas_e_mescelanea.csv:6885` **d_alexandria** — Alexandria
+- `04_sistemas_e_mescelanea.csv:6886` **d_alexandria_adj** — Alexandrian
+- `04_sistemas_e_mescelanea.csv:6887` **c_alexandria_adj** — Alexandrian
+- `04_sistemas_e_mescelanea.csv:6888` **b_alexandria** — Alexandria
+- `04_sistemas_e_mescelanea.csv:6889` **b_abukir** — Abukir
+- `04_sistemas_e_mescelanea.csv:6890` **b_damanhur** — Damanhur
+- `04_sistemas_e_mescelanea.csv:6891` **b_hammam** — Hammam
+- `04_sistemas_e_mescelanea.csv:6892` **b_naucratis** — Naucratis
+- `04_sistemas_e_mescelanea.csv:6893` **b_burgelarab** — Burg El-Arab
+- `04_sistemas_e_mescelanea.csv:6894` **b_marabout** — Marabout
+- `04_sistemas_e_mescelanea.csv:6895` **b_elkanoun** — El-Kanoun
+- `04_sistemas_e_mescelanea.csv:6897` **b_elalamein** — El-Alamein
+- `04_sistemas_e_mescelanea.csv:6898` **b_mersamatruh** — Mersa Matruh
+- `04_sistemas_e_mescelanea.csv:6899` **b_sidibarrani** — Sidi Barrani
+- `04_sistemas_e_mescelanea.csv:6900` **b_fuka** — Fuka
+- `04_sistemas_e_mescelanea.csv:6901` **b_katabathmos** — Katabathmos
+- `04_sistemas_e_mescelanea.csv:6902` **b_ghazal** — Ghazal
+- `04_sistemas_e_mescelanea.csv:6903` **b_paraitonion** — Paraitonion
+- `04_sistemas_e_mescelanea.csv:6904` **b_shammas** — Shammas
+- `04_sistemas_e_mescelanea.csv:6905` **c_quattara_adj** — Quattaran
+- `04_sistemas_e_mescelanea.csv:6906` **b_siwa** — Siwa
+- `04_sistemas_e_mescelanea.csv:6907` **b_quattara** — Quattara
+- `04_sistemas_e_mescelanea.csv:6908` **b_caraoasis** — Cara
+- `04_sistemas_e_mescelanea.csv:6909` **b_qaretagnes** — Qaret Agnes
+- `04_sistemas_e_mescelanea.csv:6910` **b_abdannabi** — Abd an Nabi
+- `04_sistemas_e_mescelanea.csv:6911` **b_dayr** — Dayr
+- `04_sistemas_e_mescelanea.csv:6912` **b_alamelshwawish** — Alam el Shawish
+- `04_sistemas_e_mescelanea.csv:6913` **b_ziwaelbahari** — Ziwa el Bahari
+- `04_sistemas_e_mescelanea.csv:6916` **b_mut** — Mut
+- `04_sistemas_e_mescelanea.csv:6917` **b_qasrfarfra** — Qasr Farfra
+- `04_sistemas_e_mescelanea.csv:6918` **b_elkharga** — El-Kharga
+- `04_sistemas_e_mescelanea.csv:6919` **b_baris** — Baris
+- `04_sistemas_e_mescelanea.csv:6920` **b_budhkula** — Budhkula
+- `04_sistemas_e_mescelanea.csv:6921` **b_abuminqar** — Abu Minqar
+- `04_sistemas_e_mescelanea.csv:6922` **b_ismant** — Ismant
+- `04_sistemas_e_mescelanea.csv:6924` **b_aburowash** — Abu Rowash
+- `04_sistemas_e_mescelanea.csv:6925` **b_dashur** — Dashur
+- `04_sistemas_e_mescelanea.csv:6926` **b_zawyetalayran** — Zawyet al-'Ayran
+- `04_sistemas_e_mescelanea.csv:6927` **b_abughorob** — Abu Ghorob
+- `04_sistemas_e_mescelanea.csv:6928` **b_abusir** — Abusir
+- `04_sistemas_e_mescelanea.csv:6929` **b_saqqara** — Saqqara
+- `04_sistemas_e_mescelanea.csv:6930` **b_ellisht** — El-Lisht
+- `04_sistemas_e_mescelanea.csv:6931` **d_damietta** — Damietta
+- `04_sistemas_e_mescelanea.csv:6932` **d_damietta_adj** — Damiettan
+- `04_sistemas_e_mescelanea.csv:6935` **b_sais** — Sais
+- `04_sistemas_e_mescelanea.csv:6936` **b_fuwa** — Fuwa
+- `04_sistemas_e_mescelanea.csv:6937` **b_xois** — Xois
+- `04_sistemas_e_mescelanea.csv:6938` **b_hermopolis** — Hermopolis
+- `04_sistemas_e_mescelanea.csv:6939` **b_buto** — Buto
+- `04_sistemas_e_mescelanea.csv:6940` **b_disuq** — Disuq
+- `04_sistemas_e_mescelanea.csv:6941` **b_mutubis** — Mutubis
+- `04_sistemas_e_mescelanea.csv:6942` **c_delta_adj** — Deltan
+- `04_sistemas_e_mescelanea.csv:6943` **b_damietta** — Damietta
+- `04_sistemas_e_mescelanea.csv:6944` **b_burlus** — Burlus
+- `04_sistemas_e_mescelanea.csv:6945` **b_saramsah** — Saramsah
+- `04_sistemas_e_mescelanea.csv:6946` **b_burah** — Burah
+- `04_sistemas_e_mescelanea.csv:6947` **b_fareskur** — Fareskur
+- `04_sistemas_e_mescelanea.csv:6948` **b_baramun** — Baramun
+- `04_sistemas_e_mescelanea.csv:6949` **b_tanis** — Tanis
+- `04_sistemas_e_mescelanea.csv:6950` **b_shirbin** — Shirbin
+- `04_sistemas_e_mescelanea.csv:6953` **b_tinis** — Tinis
+- `04_sistemas_e_mescelanea.csv:6954` **b_alsalihiyah** — Al-Salihiyah
+- `04_sistemas_e_mescelanea.csv:6955` **b_sile** — Sile
+- `04_sistemas_e_mescelanea.csv:6956` **b_ismaillia** — Isma'illa
+- `04_sistemas_e_mescelanea.csv:6957` **b_said** — Said
+- `04_sistemas_e_mescelanea.csv:6958` **b_pithom** — Pithom
+- `04_sistemas_e_mescelanea.csv:6959` **b_serapeum** — Serapeum
+- `04_sistemas_e_mescelanea.csv:6961` **b_manusura** — Manusura
+- `04_sistemas_e_mescelanea.csv:6962` **b_almahallah** — Al-Mahallah
+- `04_sistemas_e_mescelanea.csv:6963` **b_bilbays** — Bilbays
+- `04_sistemas_e_mescelanea.csv:6964` **b_zagazig** — Zagazig
+- `04_sistemas_e_mescelanea.csv:6965` **b_athribis** — Athribis
+- `04_sistemas_e_mescelanea.csv:6966` **b_bubastis** — Bubastis
+- `04_sistemas_e_mescelanea.csv:6967` **b_qantir** — Qantir
+- `04_sistemas_e_mescelanea.csv:6968` **b_busiris** — Busiris
+- `04_sistemas_e_mescelanea.csv:6969` **d_cairo** — Cairo
+- `04_sistemas_e_mescelanea.csv:6970` **d_cairo_adj** — Cairene
+- `04_sistemas_e_mescelanea.csv:6971` **c_cairo_adj** — Cairene
+- `04_sistemas_e_mescelanea.csv:6972` **b_cairo** — Cairo
+- `04_sistemas_e_mescelanea.csv:6973` **b_fustat** — Fustat
+- `04_sistemas_e_mescelanea.csv:6974` **b_memphis** — Memphis
+- `04_sistemas_e_mescelanea.csv:6975` **b_helwan** — Helwan
+- `04_sistemas_e_mescelanea.csv:6976` **b_heliopolis** — Heliopolis
+- `04_sistemas_e_mescelanea.csv:6977` **b_maadi** — Maadi
+- `04_sistemas_e_mescelanea.csv:6978` **b_tekkekyahudiyya** — Tell el-Yahudiyya
+- `04_sistemas_e_mescelanea.csv:6979` **b_merimdabenisalama** — Merimda Ben Salama
+- `04_sistemas_e_mescelanea.csv:6982` **b_clysma** — Clysma
+- `04_sistemas_e_mescelanea.csv:6983` **b_atfih** — Atfih
+- `04_sistemas_e_mescelanea.csv:6984` **b_taufiq** — Taufiq
+- `04_sistemas_e_mescelanea.csv:6985` **b_agruda** — Agruda
+- `04_sistemas_e_mescelanea.csv:6986` **b_shallufa** — Shallufa
+- `04_sistemas_e_mescelanea.csv:6987` **b_alhaifar** — Al-Haifar
+- `04_sistemas_e_mescelanea.csv:6988` **b_suez** — Suez
+- `04_sistemas_e_mescelanea.csv:6989` **c_quena_adj** — Quenan
+- `04_sistemas_e_mescelanea.csv:6990` **b_quena** — Quena
+- `04_sistemas_e_mescelanea.csv:6991` **b_kosseir** — Kosseir
+- `04_sistemas_e_mescelanea.csv:6992` **b_qus** — Qus
+- `04_sistemas_e_mescelanea.csv:6993` **b_abughusun** — Abu Ghusun
+- `04_sistemas_e_mescelanea.csv:6994` **b_safaga** — Safaga
+- `04_sistemas_e_mescelanea.csv:6995` **b_marsaalam** — Marsa Alam
+- `04_sistemas_e_mescelanea.csv:6996` **b_troglodytica** — Troglodytica
+- `04_sistemas_e_mescelanea.csv:6997` **b_ummrus** — Umm Rus
+- `04_sistemas_e_mescelanea.csv:6998` **c_asyut_adj** — Asyutian
+- `04_sistemas_e_mescelanea.csv:6999` **b_asyut** — Asyut
+- `04_sistemas_e_mescelanea.csv:7000` **b_kusai** — Kusai
+- `04_sistemas_e_mescelanea.csv:7001` **b_durunka** — Durunka
+- `04_sistemas_e_mescelanea.csv:7002` **b_egypthebes** — Thebes
+- `04_sistemas_e_mescelanea.csv:7003` **b_egypabydos** — Abydos
+- `04_sistemas_e_mescelanea.csv:7004` **b_wannina** — Wannina
+- `04_sistemas_e_mescelanea.csv:7005` **b_beitkhallaf** — Beit Khallaf
+- `04_sistemas_e_mescelanea.csv:7006` **b_luxor** — Luxor
+- `04_sistemas_e_mescelanea.csv:7007` **b_meir** — Meir
+- `04_sistemas_e_mescelanea.csv:7008` **d_aswan** — Aswan
+- `04_sistemas_e_mescelanea.csv:7009` **d_aswan_adj** — Aswani
+- `04_sistemas_e_mescelanea.csv:7010` **b_aswan** — Aswan
+- `04_sistemas_e_mescelanea.csv:7011` **b_elefantina** — Elefantina
+- `04_sistemas_e_mescelanea.csv:7012` **b_faras** — Pakhoras
+- `04_sistemas_e_mescelanea.csv:7013` **b_qasribrim** — Qasr Ibrim
+- `04_sistemas_e_mescelanea.csv:7014` **b_veset** — Veset
+- `04_sistemas_e_mescelanea.csv:7015` **b_philae** — Philae
+- `04_sistemas_e_mescelanea.csv:7016` **b_girge** — Girge
+- `04_sistemas_e_mescelanea.csv:7017` **b_jebeladda** — Jebel Adda
+- `04_sistemas_e_mescelanea.csv:7018` **c_aswan_adj** — Aswanian
+- `04_sistemas_e_mescelanea.csv:7019` **c_makuria_adj** — Makurian
+- `04_sistemas_e_mescelanea.csv:7020` **b_semna** — Semna
+- `04_sistemas_e_mescelanea.csv:7021` **b_dongola** — Dongola
+- `04_sistemas_e_mescelanea.csv:7022` **b_ghazali** — Ghazali
+- `04_sistemas_e_mescelanea.csv:7023` **b_dotawo** — Dotawo
+- `04_sistemas_e_mescelanea.csv:7024` **b_kawa** — Kawa
+- `04_sistemas_e_mescelanea.csv:7025` **b_qubban** — Qubban
+- `04_sistemas_e_mescelanea.csv:7026` **b_kalabsha** — Kalabsha
+- `04_sistemas_e_mescelanea.csv:7027` **b_wawa** — Wawa
+- `04_sistemas_e_mescelanea.csv:7028` **c_nubia_adj** — Nubian
+- `04_sistemas_e_mescelanea.csv:7029` **b_alwa** — Alwa
+- `04_sistemas_e_mescelanea.csv:7030` **b_salala** — Salala
+- `04_sistemas_e_mescelanea.csv:7031` **b_komelshokafa** — Komel-Shokafa
+- `04_sistemas_e_mescelanea.csv:7032` **b_dubarua** — Dubarua
+- `04_sistemas_e_mescelanea.csv:7033` **b_derkin** — Derkin
+- `04_sistemas_e_mescelanea.csv:7034` **b_farata** — Farata
+- `04_sistemas_e_mescelanea.csv:7035` **b_dradate** — Dradate
+- `04_sistemas_e_mescelanea.csv:7036` **b_derri** — Derri
+- `04_sistemas_e_mescelanea.csv:7037` **k_arabia** — Arabia
+- `04_sistemas_e_mescelanea.csv:7038` **k_arabia_adj** — Arabian
+- `04_sistemas_e_mescelanea.csv:7039` **d_sinai** — Sinai
+- `04_sistemas_e_mescelanea.csv:7040` **d_sinai_adj** — Sinaite
+- `04_sistemas_e_mescelanea.csv:7043` **b_sin** — Sin
+- `04_sistemas_e_mescelanea.csv:7044` **b_seyan** — Seyan
+- `04_sistemas_e_mescelanea.csv:7045` **b_romani** — Romani
+- `04_sistemas_e_mescelanea.csv:7046` **b_birqatia** — Bir Qatia
+- `04_sistemas_e_mescelanea.csv:7047` **b_birelabd** — Bir El-Abd
+- `04_sistemas_e_mescelanea.csv:7048` **b_zaaraniq** — Zaaraniq
+- `04_sistemas_e_mescelanea.csv:7049` **b_mustabiq** — Mustabiq
+- `04_sistemas_e_mescelanea.csv:7050` **c_sinai_adj** — Sinaian
+- `04_sistemas_e_mescelanea.csv:7051` **b_attur** — At Tur
+- `04_sistemas_e_mescelanea.csv:7052` **b_sharmelsheikh** — Sharm el-Sheikh
+- `04_sistemas_e_mescelanea.csv:7053` **b_mamlah** — Mamlah
+- `04_sistemas_e_mescelanea.csv:7054` **b_nuweiba** — Nuweiba
+- `04_sistemas_e_mescelanea.csv:7055` **b_sinbarqa** — Barqa
+- `04_sistemas_e_mescelanea.csv:7056` **b_dahab** — Dahab
+- `04_sistemas_e_mescelanea.csv:7057` **b_jabalsamra** — Jabal Samra
+- `04_sistemas_e_mescelanea.csv:7058` **b_nabq** — Nabq
+- `04_sistemas_e_mescelanea.csv:7059` **c_eilat_adj** — Eilatian
+- `04_sistemas_e_mescelanea.csv:7060` **b_eilat** — Eilat
+- `04_sistemas_e_mescelanea.csv:7061` **b_yahel** — Yahel
+- `04_sistemas_e_mescelanea.csv:7062` **b_lotan** — Lotan
+- `04_sistemas_e_mescelanea.csv:7063` **b_ketura** — Ketura
+- `04_sistemas_e_mescelanea.csv:7064` **b_sapir** — Sapir
+- `04_sistemas_e_mescelanea.csv:7065` **b_urim** — Urim
+- `04_sistemas_e_mescelanea.csv:7066` **b_tzofar** — Tzofar
+- `04_sistemas_e_mescelanea.csv:7067` **b_eliot** — Eliot
+- `04_sistemas_e_mescelanea.csv:7068` **c_el-arish_adj** — El-Arishian
+- `04_sistemas_e_mescelanea.csv:7069` **b_arish** — Arish
+- `04_sistemas_e_mescelanea.csv:7070` **b_tukkot** — Tukkot
+- `04_sistemas_e_mescelanea.csv:7071` **b_kharruba** — Kharruba
+- `04_sistemas_e_mescelanea.csv:7072` **b_masyada** — Masyada
+- `04_sistemas_e_mescelanea.csv:7073` **b_birelhamma** — Bir El-Hamma
+- `04_sistemas_e_mescelanea.csv:7074` **b_mitmatna** — Mitmatna
+- `04_sistemas_e_mescelanea.csv:7075` **b_abuaweigila** — Abu-Aweigila
+- `04_sistemas_e_mescelanea.csv:7076` **b_zuwayid** — Zuwayid
+- `04_sistemas_e_mescelanea.csv:7077` **d_arabia_petrae** — Arabia
+- `04_sistemas_e_mescelanea.csv:7078` **d_arabia_petrae_adj** — Arabian
+- `04_sistemas_e_mescelanea.csv:7079` **c_al_aqabah_adj** — Al Aqabahian
+- `04_sistemas_e_mescelanea.csv:7080` **b_aqabah** — Aqabah
+- `04_sistemas_e_mescelanea.csv:7081` **b_reeshah** — Reeshah
+- `04_sistemas_e_mescelanea.csv:7082` **b_quwairah** — Quwairah
+- `04_sistemas_e_mescelanea.csv:7083` **b_mazraa** — Mazraa
+- `04_sistemas_e_mescelanea.csv:7084` **b_feifa** — Feifa
+- `04_sistemas_e_mescelanea.csv:7085` **b_samar** — Samar
+- `04_sistemas_e_mescelanea.csv:7086` **b_elifaz** — Elifaz
+- `04_sistemas_e_mescelanea.csv:7087` **b_yotvata** — Yotvata
+- `04_sistemas_e_mescelanea.csv:7088` **c_maan_adj** — Ma'anian
+- `04_sistemas_e_mescelanea.csv:7089` **b_maan** — Ma'an
+- `04_sistemas_e_mescelanea.csv:7090` **b_mutah** — Mu'tah
+- `04_sistemas_e_mescelanea.csv:7091` **b_shubak** — Shubak
+- `04_sistemas_e_mescelanea.csv:7092` **b_maanaljafr** — Al-Jafr
+- `04_sistemas_e_mescelanea.csv:7093` **b_buseira** — Buseira
+- `04_sistemas_e_mescelanea.csv:7094` **b_maanalhasa** — Al-Hasa
+- `04_sistemas_e_mescelanea.csv:7095` **b_afra** — Afra
+- `04_sistemas_e_mescelanea.csv:7096` **b_bubeita** — Bubeita
+- `04_sistemas_e_mescelanea.csv:7097` **c_tabuk_adj** — Tabukian
+- `04_sistemas_e_mescelanea.csv:7098` **b_tabuk** — Tabuk
+- `04_sistemas_e_mescelanea.csv:7099` **b_duba** — Duba
+- `04_sistemas_e_mescelanea.csv:7100` **b_mariyiat** — Mariyiat
+- `04_sistemas_e_mescelanea.csv:7101` **b_muwaylih** — Muwaylih
+- `04_sistemas_e_mescelanea.csv:7102` **b_abu_ujayyijat** — Abu Ujayyijat
+- `04_sistemas_e_mescelanea.csv:7103` **b_gabouk** — Gabouk
+- `04_sistemas_e_mescelanea.csv:7104` **b_shaghab** — Shaghab
+- `04_sistemas_e_mescelanea.csv:7105` **b_sharmah** — Sharmah
+- `04_sistemas_e_mescelanea.csv:7106` **c_petra_adj** — Petran
+- `04_sistemas_e_mescelanea.csv:7107` **b_tophel** — Tophel
+- `04_sistemas_e_mescelanea.csv:7108` **b_petra** — Petra
+- `04_sistemas_e_mescelanea.csv:7109` **b_wadi_musa** — Wadi Musa
+- `04_sistemas_e_mescelanea.csv:7110` **b_bozrah** — Bozrah
+- `04_sistemas_e_mescelanea.csv:7111` **b_shoubak** — Shoubak
+- `04_sistemas_e_mescelanea.csv:7112` **b_abdelliya** — Abdelliya
+- `04_sistemas_e_mescelanea.csv:7113` **b_hamza** — Hamza
+- `04_sistemas_e_mescelanea.csv:7114` **b_husseiniya** — Husseiniya
+- `04_sistemas_e_mescelanea.csv:7115` **d_arabia_felix** — Arabia Felix
+- `04_sistemas_e_mescelanea.csv:7116` **d_arabia_felix_adj** — Felician
+- `04_sistemas_e_mescelanea.csv:7117` **c_al_jawf_adj** — Al Jawfian
+- `04_sistemas_e_mescelanea.csv:7118` **b_al_jawf** — Al Jawf
+- `04_sistemas_e_mescelanea.csv:7119` **b_sakakah** — Sakakah
+- `04_sistemas_e_mescelanea.csv:7120` **b_aladan** — Al Adan
+- `04_sistemas_e_mescelanea.csv:7121` **b_dumat_al_jandal** — Dumat Al Jandal
+- `04_sistemas_e_mescelanea.csv:7122` **b_radifah** — Al Radifah
+- `04_sistemas_e_mescelanea.csv:7123` **b_tuwayr** — At Tuwayr
+- `04_sistemas_e_mescelanea.csv:7124` **b_tyer** — At Tyer
+- `04_sistemas_e_mescelanea.csv:7125` **b_qurayyat** — Qurayyat
+- `04_sistemas_e_mescelanea.csv:7126` **b_al_ola** — Al 'Ula
+- `04_sistemas_e_mescelanea.csv:7127` **b_tayma** — Tayma
+- `04_sistemas_e_mescelanea.csv:7128` **b_leuke_kome** — Leuke Kome
+- `04_sistemas_e_mescelanea.csv:7129` **b_higra** — Higra
+- `04_sistemas_e_mescelanea.csv:7130` **b_madain_salih** — Madain Salih
+- `04_sistemas_e_mescelanea.csv:7131` **b_mughayra** — Mughayra
+- `04_sistemas_e_mescelanea.csv:7132` **b_samur** — Samur
+- `04_sistemas_e_mescelanea.csv:7133` **b_tawala** — Tawala
+- `04_sistemas_e_mescelanea.csv:7134` **c_medina_adj** — Medinan
+- `04_sistemas_e_mescelanea.csv:7135` **b_medina** — Medina
+- `04_sistemas_e_mescelanea.csv:7136` **b_khaybar** — Khaybar
+- `04_sistemas_e_mescelanea.csv:7137` **b_rabig** — Rabig
+- `04_sistemas_e_mescelanea.csv:7138` **b_yanbu** — Yanbu
+- `04_sistemas_e_mescelanea.csv:7139` **b_kuba** — Kuba
+- `04_sistemas_e_mescelanea.csv:7140` **b_farsh** — Farsh
+- `04_sistemas_e_mescelanea.csv:7141` **b_sidi_hamzah** — Sidi Hamzah
+- `04_sistemas_e_mescelanea.csv:7142` **b_milha** — Milha
+- `04_sistemas_e_mescelanea.csv:7143` **c_mecca_adj** — Meccan
+- `04_sistemas_e_mescelanea.csv:7144` **b_mecca** — Mecca
+- `04_sistemas_e_mescelanea.csv:7145` **b_jeddah** — Jeddah
+- `04_sistemas_e_mescelanea.csv:7146` **b_taif** — Ta'if
+- `04_sistemas_e_mescelanea.csv:7147` **b_al_johfa** — Al Johfa
+- `04_sistemas_e_mescelanea.csv:7148` **b_turubah** — Turubah
+- `04_sistemas_e_mescelanea.csv:7149` **b_al_lith** — Al Lith
+- `04_sistemas_e_mescelanea.csv:7150` **b_jmumum** — Jmumum
+- `04_sistemas_e_mescelanea.csv:7151` **b_qunfudhah** — Qunfudhah
+- `04_sistemas_e_mescelanea.csv:7152` **c_asir_adj** — Asirian
+- `04_sistemas_e_mescelanea.csv:7153` **b_kamaran** — Kamaran
+- `04_sistemas_e_mescelanea.csv:7154` **b_bahah** — Bahah
+- `04_sistemas_e_mescelanea.csv:7155` **b_najran** — Najran
+- `04_sistemas_e_mescelanea.csv:7156` **b_sadah** — Sadah
+- `04_sistemas_e_mescelanea.csv:7157` **b_hajjah** — Hajjah
+- `04_sistemas_e_mescelanea.csv:7158` **b_hamr** — Hamr
+- `04_sistemas_e_mescelanea.csv:7159` **b_huth** — Huth
+- `04_sistemas_e_mescelanea.csv:7160` **b_abs** — Abs
+- `04_sistemas_e_mescelanea.csv:7161` **c_rafha_adj** — Rafhan
+- `04_sistemas_e_mescelanea.csv:7162` **b_rafha** — Rafha
+- `04_sistemas_e_mescelanea.csv:7163` **b_aljumaymah** — Al-Jumaymah
+- `04_sistemas_e_mescelanea.csv:7164` **b_timiat** — Timiat
+- `04_sistemas_e_mescelanea.csv:7165` **b_markuz** — Markuz
+- `04_sistemas_e_mescelanea.csv:7166` **b_lawqah** — Lawqah
+- `04_sistemas_e_mescelanea.csv:7167` **b_duwayd** — Duwayd
+- `04_sistemas_e_mescelanea.csv:7168` **b_uwayqilah** — Uwayqilah
+- `04_sistemas_e_mescelanea.csv:7169` **b_ashshir** — Ash Shir
+- `04_sistemas_e_mescelanea.csv:7170` **c_hail_adj** — Hailian
+- `04_sistemas_e_mescelanea.csv:7171` **b_hail** — Ha'il
+- `04_sistemas_e_mescelanea.csv:7172` **b_asshinan** — Asshinan
+- `04_sistemas_e_mescelanea.csv:7173` **b_alghazalah** — Al-Ghazalah
+- `04_sistemas_e_mescelanea.csv:7174` **b_baqa** — Baqa
+- `04_sistemas_e_mescelanea.csv:7175` **b_iqdah** — Iqdah
+- `04_sistemas_e_mescelanea.csv:7176` **b_mawqaq** — Mawqaq
+- `04_sistemas_e_mescelanea.csv:7177` **b_murayfiq** — Murayfiq
+- `04_sistemas_e_mescelanea.csv:7178` **b_saban** — Sab'an
+- `04_sistemas_e_mescelanea.csv:7179` **c_hajr_adj** — Hajrian
+- `04_sistemas_e_mescelanea.csv:7180` **b_alhudaydah** — Al Hudaydah
+- `04_sistemas_e_mescelanea.csv:7181` **b_assalif** — As Salif
+- `04_sistemas_e_mescelanea.csv:7182` **b_almaqah** — Almaqah
+- `04_sistemas_e_mescelanea.csv:7183` **b_abha** — Abha
+- `04_sistemas_e_mescelanea.csv:7184` **b_khamismushait** — Khamis Mushait
+- `04_sistemas_e_mescelanea.csv:7185` **b_bisha** — Bisha
+- `04_sistemas_e_mescelanea.csv:7186` **b_baljurashi** — Baljurashi
+- `04_sistemas_e_mescelanea.csv:7187` **b_jizan** — Jizan
+- `04_sistemas_e_mescelanea.csv:7188` **c_halaban_adj** — Halabanian
+- `04_sistemas_e_mescelanea.csv:7189` **b_afif** — Afif
+- `04_sistemas_e_mescelanea.csv:7190` **b_badaiidyan** — Badai Idyan
+- `04_sistemas_e_mescelanea.csv:7191` **b_alqaiyah** — Al-Qaiyah
+- `04_sistemas_e_mescelanea.csv:7192` **b_aljammaniyah** — Al-Jammaniyah
+- `04_sistemas_e_mescelanea.csv:7193` **b_albijadiyah** — Al-Bijadiyah
+- `04_sistemas_e_mescelanea.csv:7194` **b_almaklah** — Al-Maklah
+- `04_sistemas_e_mescelanea.csv:7195` **b_albaharah** — Al-Baharah
+- `04_sistemas_e_mescelanea.csv:7196` **b_arradum** — Ar-Radum
+- `04_sistemas_e_mescelanea.csv:7197` **d_sanaa** — Sanaa
+- `04_sistemas_e_mescelanea.csv:7198` **d_sanaa_adj** — Sanaan
+- `04_sistemas_e_mescelanea.csv:7199` **c_bayda_adj** — Baydanian
+- `04_sistemas_e_mescelanea.csv:7200` **b_bayda** — Bayda
+- `04_sistemas_e_mescelanea.csv:7201` **b_habban** — Habban
+- `04_sistemas_e_mescelanea.csv:7202` **b_ashshubaykah** — Ash Shubaykah
+- `04_sistemas_e_mescelanea.csv:7203` **b_timna** — Timna
+- `04_sistemas_e_mescelanea.csv:7204` **b_ataq** — Ataq
+- `04_sistemas_e_mescelanea.csv:7205` **b_zinjibar** — Zinjibar
+- `04_sistemas_e_mescelanea.csv:7206` **b_alkhabr** — Al-Khabr
+- `04_sistemas_e_mescelanea.csv:7207` **b_yashbum** — Yashbum
+- `04_sistemas_e_mescelanea.csv:7208` **c_sanaa_adj** — Sanaan
+- `04_sistemas_e_mescelanea.csv:7209` **b_sanaa** — Sanaa
+- `04_sistemas_e_mescelanea.csv:7210` **b_marib** — Marib
+- `04_sistemas_e_mescelanea.csv:7211` **b_qataba** — Qataba
+- `04_sistemas_e_mescelanea.csv:7212` **b_dhamar** — Dhamar
+- `04_sistemas_e_mescelanea.csv:7213` **b_jabalannabishuayb** — Jabal an Nabi Shuayb
+- `04_sistemas_e_mescelanea.csv:7214` **b_jabaltiyal** — Jabal Tiyal
+- `04_sistemas_e_mescelanea.csv:7215` **b_hodeida** — Hodeida
+- `04_sistemas_e_mescelanea.csv:7216` **c_taizz_adj** — Taizzian
+- `04_sistemas_e_mescelanea.csv:7217` **b_ibb** — Ibb
+- `04_sistemas_e_mescelanea.csv:7218` **b_mocha** — Mocha
+- `04_sistemas_e_mescelanea.csv:7219` **b_taizz** — Taizz
+- `04_sistemas_e_mescelanea.csv:7220` **b_zafar** — Zafar
+- `04_sistemas_e_mescelanea.csv:7221` **b_perim** — Perim
+- `04_sistemas_e_mescelanea.csv:7222` **b_shuqra** — Shuqra
+- `04_sistemas_e_mescelanea.csv:7223` **b_jibla** — Jibla
+- `04_sistemas_e_mescelanea.csv:7224` **b_dhisufal** — Dhi Sufal
+- `04_sistemas_e_mescelanea.csv:7225` **c_aden_adj** — Adenian
+- `04_sistemas_e_mescelanea.csv:7226` **b_aden** — Aden
+- `04_sistemas_e_mescelanea.csv:7227` **b_lahej** — Lahej
+- `04_sistemas_e_mescelanea.csv:7228` **b_dhala** — Dhala
+- `04_sistemas_e_mescelanea.csv:7229` **b_alawbhali** — Al Awbhali
+- `04_sistemas_e_mescelanea.csv:7230` **b_jaar** — Jaar
+- `04_sistemas_e_mescelanea.csv:7231` **b_alkawd** — Al Kawd
+- `04_sistemas_e_mescelanea.csv:7232` **b_almilah** — Al Milah
+- `04_sistemas_e_mescelanea.csv:7233` **b_alarbadi** — Al Arbadi
+- `04_sistemas_e_mescelanea.csv:7234` **c_kathiri_adj** — Kathirian
+- `04_sistemas_e_mescelanea.csv:7235` **b_shabwa** — Shabwa
+- `04_sistemas_e_mescelanea.csv:7236` **b_lodar** — Lodar
+- `04_sistemas_e_mescelanea.csv:7237` **b_qana** — Qana
+- `04_sistemas_e_mescelanea.csv:7238` **b_seiyun** — Seiyun
+- `04_sistemas_e_mescelanea.csv:7239` **b_mukalla** — Mukalla
+- `04_sistemas_e_mescelanea.csv:7240` **b_shihar** — Shihar
+- `04_sistemas_e_mescelanea.csv:7241` **b_nisab** — Nisab
+- `04_sistemas_e_mescelanea.csv:7242` **b_azzan** — Azzan
+- `04_sistemas_e_mescelanea.csv:7243` **d_oman** — Oman
+- `04_sistemas_e_mescelanea.csv:7244` **d_oman_adj** — Omani
+- `04_sistemas_e_mescelanea.csv:7245` **b_sohar** — Sohar
+- `04_sistemas_e_mescelanea.csv:7246` **b_dibba** — Dibba
+- `04_sistemas_e_mescelanea.csv:7247` **b_qutuf** — Qutuf
+- `04_sistemas_e_mescelanea.csv:7248` **b_dhuzabi** — Dhu Zabi
+- `04_sistemas_e_mescelanea.csv:7249` **b_khorfakkan** — Khor Fakkan
+- `04_sistemas_e_mescelanea.csv:7250` **b_dubai** — Dubai
+- `04_sistemas_e_mescelanea.csv:7251` **b_julfar** — Julfar
+- `04_sistemas_e_mescelanea.csv:7252` **b_sharjah** — Sharjah
+- `04_sistemas_e_mescelanea.csv:7253` **b_alhamra** — Al Hamra
+- `04_sistemas_e_mescelanea.csv:7254` **b_nizwa** — Nizwa
+- `04_sistemas_e_mescelanea.csv:7255` **b_ibri** — Ibri
+- `04_sistemas_e_mescelanea.csv:7256` **b_jabrin** — Jabrin
+- `04_sistemas_e_mescelanea.csv:7257` **b_rustaq** — Rustaq
+- `04_sistemas_e_mescelanea.csv:7258` **b_haran** — Haran
+- `04_sistemas_e_mescelanea.csv:7259` **b_masruq** — Masruq
+- `04_sistemas_e_mescelanea.csv:7260` **b_yanqui** — Yanqui
+- `04_sistemas_e_mescelanea.csv:7261` **c_muscat_adj** — Muscatian
+- `04_sistemas_e_mescelanea.csv:7262` **b_muscat** — Muscat
+- `04_sistemas_e_mescelanea.csv:7263` **b_sur** — Sur
+- `04_sistemas_e_mescelanea.csv:7264` **b_samail** — Samail
+- `04_sistemas_e_mescelanea.csv:7265` **b_adam** — Adam
+- `04_sistemas_e_mescelanea.csv:7266` **b_ibra** — Ibra
+- `04_sistemas_e_mescelanea.csv:7267` **b_sabt** — Sabt
+- `04_sistemas_e_mescelanea.csv:7268` **b_lizq** — Lizq
+- `04_sistemas_e_mescelanea.csv:7269` **b_shiya** — Shiya
+- `04_sistemas_e_mescelanea.csv:7270` **b_duqm** — Duqm
+- `04_sistemas_e_mescelanea.csv:7271` **b_aljazir** — Al Jazir
+- `04_sistemas_e_mescelanea.csv:7272` **b_bank** — Bank
+- `04_sistemas_e_mescelanea.csv:7273` **b_harima** — Harima
+- `04_sistemas_e_mescelanea.csv:7274` **b_nimr** — Nimr
+- `04_sistemas_e_mescelanea.csv:7275` **b_mahut** — Mahur
+- `04_sistemas_e_mescelanea.csv:7276` **b_hubara** — Hubara
+- `04_sistemas_e_mescelanea.csv:7277` **b_masirah** — Masirah
+- `04_sistemas_e_mescelanea.csv:7278` **c_dhofar_adj** — Dhofarian
+- `04_sistemas_e_mescelanea.csv:7279` **b_salalah** — Salalah
+- `04_sistemas_e_mescelanea.csv:7280` **b_thamarit** — Thamarit
+- `04_sistemas_e_mescelanea.csv:7281` **b_raysut** — Raysut
+- `04_sistemas_e_mescelanea.csv:7282` **b_amal** — Amal
+- `04_sistemas_e_mescelanea.csv:7283` **b_shisr** — Shisr
+- `04_sistemas_e_mescelanea.csv:7284` **b_dawkah** — Dawkah
+- `04_sistemas_e_mescelanea.csv:7285` **b_durrah** — Durrah
+- `04_sistemas_e_mescelanea.csv:7286` **b_harzan** — Harzan
+- `04_sistemas_e_mescelanea.csv:7287` **c_mahra_adj** — Mahran
+- `04_sistemas_e_mescelanea.csv:7288` **b_ghaydah** — Ghaydah
+- `04_sistemas_e_mescelanea.csv:7289` **b_nishtun** — Nishtun
+- `04_sistemas_e_mescelanea.csv:7290` **b_damqwat** — Damqwat
+- `04_sistemas_e_mescelanea.csv:7291` **b_qishn** — Qishn
+- `04_sistemas_e_mescelanea.csv:7292` **b_haswayn** — Haswayn
+- `04_sistemas_e_mescelanea.csv:7293` **b_itab** — Itab
+- `04_sistemas_e_mescelanea.csv:7294` **b_alkurah** — Al Kurah
+- `04_sistemas_e_mescelanea.csv:7295` **b_alhalya** — Al Halya
+- `04_sistemas_e_mescelanea.csv:7296` **k_abyssinia** — Abyssinia
+- `04_sistemas_e_mescelanea.csv:7297` **k_abyssinia_adj** — Abyssinian
+- `04_sistemas_e_mescelanea.csv:7298` **d_harer** — Berbera
+- `04_sistemas_e_mescelanea.csv:7299` **d_harer_adj** — Berberan
+- `04_sistemas_e_mescelanea.csv:7300` **c_busaso_adj** — Busasonian
+- `04_sistemas_e_mescelanea.csv:7301` **b_mosylon** — Mosylon
+- `04_sistemas_e_mescelanea.csv:7302` **b_bandaraassim** — Bandar Qassim
+- `04_sistemas_e_mescelanea.csv:7303` **b_lasanod** — Las Anod
+- `04_sistemas_e_mescelanea.csv:7304` **b_garoowe** — Garoowe
+- `04_sistemas_e_mescelanea.csv:7305` **b_qardho** — Qardho
+- `04_sistemas_e_mescelanea.csv:7306` **b_erigavo** — Erigavo
+- `04_sistemas_e_mescelanea.csv:7307` **b_hadaftimo** — Hadaftimo
+- `04_sistemas_e_mescelanea.csv:7308` **b_buraan** — Buraan
+- `04_sistemas_e_mescelanea.csv:7309` **c_berbera_adj** — Berberan
+- `04_sistemas_e_mescelanea.csv:7310` **b_berbera** — Berbera
+- `04_sistemas_e_mescelanea.csv:7311` **b_maydh** — Maydh
+- `04_sistemas_e_mescelanea.csv:7312` **b_amud** — Amud
+- `04_sistemas_e_mescelanea.csv:7313` **b_gabiley** — Gabiley
+- `04_sistemas_e_mescelanea.csv:7314` **b_burco** — Burco
+- `04_sistemas_e_mescelanea.csv:7315` **b_mandera** — Mandera
+- `04_sistemas_e_mescelanea.csv:7316` **b_daarbuduq** — Daarbuduq
+- `04_sistemas_e_mescelanea.csv:7317` **b_shiikh** — Shiikh
+- `04_sistemas_e_mescelanea.csv:7318` **c_harer_adj** — Harerian
+- `04_sistemas_e_mescelanea.csv:7319` **b_zeila** — Zeila
+- `04_sistemas_e_mescelanea.csv:7320` **b_harar** — Harar
+- `04_sistemas_e_mescelanea.csv:7321` **b_hargeysa** — Hargeysa
+- `04_sistemas_e_mescelanea.csv:7322` **b_diridawa** — Diri Dawa
+- `04_sistemas_e_mescelanea.csv:7323` **b_jijiga** — Jijiga
+- `04_sistemas_e_mescelanea.csv:7324` **b_kurfachele** — Kurfa Chele
+- `04_sistemas_e_mescelanea.csv:7325` **b_kombolcha** — Kombolcha
+- `04_sistemas_e_mescelanea.csv:7326` **b_babile** — Babile
+- `04_sistemas_e_mescelanea.csv:7327` **c_tadjoura_adj** — Tadjouran
+- `04_sistemas_e_mescelanea.csv:7328` **b_tadjoura** — Tadjoura
+- `04_sistemas_e_mescelanea.csv:7329` **b_berenice** — Berenice
+- `04_sistemas_e_mescelanea.csv:7330` **b_obock** — Obock
+- `04_sistemas_e_mescelanea.csv:7331` **b_galafi** — Galafi
+- `04_sistemas_e_mescelanea.csv:7332` **b_dikhil** — Dikhil
+- `04_sistemas_e_mescelanea.csv:7333` **b_djibouti** — Djibouti
+- `04_sistemas_e_mescelanea.csv:7334` **b_holhol** — Holhol
+- `04_sistemas_e_mescelanea.csv:7335` **b_randa** — Randa
+- `04_sistemas_e_mescelanea.csv:7336` **d_axum** — Axum
+- `04_sistemas_e_mescelanea.csv:7337` **d_axum_adj** — Axumite
+- `04_sistemas_e_mescelanea.csv:7338` **c_aksum_adj** — Axumite
+- `04_sistemas_e_mescelanea.csv:7339` **b_adwa** — Adwa
+- `04_sistemas_e_mescelanea.csv:7340` **b_aksum** — Aksum
+- `04_sistemas_e_mescelanea.csv:7341` **b_mekele** — Mek'ele
+- `04_sistemas_e_mescelanea.csv:7342` **b_sembel** — Sembel
+- `04_sistemas_e_mescelanea.csv:7343` **b_adigrat** — Adigrat
+- `04_sistemas_e_mescelanea.csv:7344` **b_adulis** — Adulis
+- `04_sistemas_e_mescelanea.csv:7345` **b_matara** — Matara
+- `04_sistemas_e_mescelanea.csv:7346` **b_qohaito** — Qohaito
+- `04_sistemas_e_mescelanea.csv:7347` **c_akordat_adj** — Akordatian
+- `04_sistemas_e_mescelanea.csv:7348` **b_akordat** — Akordat
+- `04_sistemas_e_mescelanea.csv:7349` **b_cheren** — Cheren
+- `04_sistemas_e_mescelanea.csv:7350` **b_teseney** — Teseney
+- `04_sistemas_e_mescelanea.csv:7351` **b_dahano** — Dahano
+- `04_sistemas_e_mescelanea.csv:7352` **b_barentu** — Barentu
+- `04_sistemas_e_mescelanea.csv:7353` **b_dghe** — Dghe
+- `04_sistemas_e_mescelanea.csv:7354` **b_mogolo** — Mogolo
+- `04_sistemas_e_mescelanea.csv:7355` **b_shambuko** — Shambuko
+- `04_sistemas_e_mescelanea.csv:7356` **c_kassala_adj** — Kassalan
+- `04_sistemas_e_mescelanea.csv:7357` **b_kassala** — Kassala
+- `04_sistemas_e_mescelanea.csv:7358` **b_doka** — Doka
+- `04_sistemas_e_mescelanea.csv:7359` **b_sawakin** — Sawakin
+- `04_sistemas_e_mescelanea.csv:7360` **b_dinder** — Dinder
+- `04_sistemas_e_mescelanea.csv:7361` **b_musmer** — Musmer
+- `04_sistemas_e_mescelanea.csv:7362` **b_sinkat** — Sinkat
+- `04_sistemas_e_mescelanea.csv:7363` **b_salum** — Salum
+- `04_sistemas_e_mescelanea.csv:7364` **b_kataigarsa** — Katai Garsa
+- `04_sistemas_e_mescelanea.csv:7365` **c_hayya_adj** — Hayyan
+- `04_sistemas_e_mescelanea.csv:7366` **b_marawi** — Marawi
+- `04_sistemas_e_mescelanea.csv:7367` **b_kanisah** — Kanisah
+- `04_sistemas_e_mescelanea.csv:7368` **b_affat** — Affat
+- `04_sistemas_e_mescelanea.csv:7369` **b_korti** — Korti
+- `04_sistemas_e_mescelanea.csv:7370` **b_gabriya** — Gabriya
+- `04_sistemas_e_mescelanea.csv:7371` **b_keheilli** — Keheilli
+- `04_sistemas_e_mescelanea.csv:7372` **b_abudis** — Abu Dis
+- `04_sistemas_e_mescelanea.csv:7373` **b_ummmardi** — Umm Mardi
+- `04_sistemas_e_mescelanea.csv:7374` **c_atbara_adj** — Atbaran
+- `04_sistemas_e_mescelanea.csv:7375` **b_atbara** — Atbara
+- `04_sistemas_e_mescelanea.csv:7376` **b_omdurman** — Omdurman
+- `04_sistemas_e_mescelanea.csv:7377` **b_begarawiyah** — Begarawiyah
+- `04_sistemas_e_mescelanea.csv:7378` **b_soba** — Soba
+- `04_sistemas_e_mescelanea.csv:7379` **b_tabat** — Tabat
+- `04_sistemas_e_mescelanea.csv:7380` **b_wadrawah** — Wad Rawah
+- `04_sistemas_e_mescelanea.csv:7381` **b_meruwah** — Meruwah
+- `04_sistemas_e_mescelanea.csv:7382` **b_hajaralasla** — Hajaral Asla
+- `04_sistemas_e_mescelanea.csv:7383` **c_sennar_adj** — Sennarian
+- `04_sistemas_e_mescelanea.csv:7384` **b_sennar** — Sennar
+- `04_sistemas_e_mescelanea.csv:7385` **b_kosti** — Kosti
+- `04_sistemas_e_mescelanea.csv:7386` **b_sinjah** — Sinjah
+- `04_sistemas_e_mescelanea.csv:7387` **b_bakkah** — Bakkah
+- `04_sistemas_e_mescelanea.csv:7388` **b_kukur** — Kukur
+- `04_sistemas_e_mescelanea.csv:7389` **b_galgani** — Galgani
+- `04_sistemas_e_mescelanea.csv:7390` **b_kinanah** — Kinanah
+- `04_sistemas_e_mescelanea.csv:7391` **b_abbeit** — Abbeit
+- `04_sistemas_e_mescelanea.csv:7392` **d_gondar** — Gondar
+- `04_sistemas_e_mescelanea.csv:7393` **d_gondar_adj** — Gondari
+- `04_sistemas_e_mescelanea.csv:7394` **c_asosa_adj** — Asosan
+- `04_sistemas_e_mescelanea.csv:7395` **b_asosa** — Asosa
+- `04_sistemas_e_mescelanea.csv:7396` **b_bambasi** — Bambasi
+- `04_sistemas_e_mescelanea.csv:7397` **b_genetemariam** — Genete Mariam
+- `04_sistemas_e_mescelanea.csv:7398` **b_debrezeyit** — Debre Zeyit
+- `04_sistemas_e_mescelanea.csv:7399` **b_mankush** — Mankush
+- `04_sistemas_e_mescelanea.csv:7400` **b_dibate** — Dibate
+- `04_sistemas_e_mescelanea.csv:7401` **b_ketema** — Ketema
+- `04_sistemas_e_mescelanea.csv:7402` **b_kormuk** — Kormuk
+- `04_sistemas_e_mescelanea.csv:7403` **c_ankober_adj** — Ankoberian
+- `04_sistemas_e_mescelanea.csv:7404` **b_ankober** — Ankober
+- `04_sistemas_e_mescelanea.csv:7405` **b_doqaqit** — Doqaqit
+- `04_sistemas_e_mescelanea.csv:7406` **b_qundi** — Qundi
+- `04_sistemas_e_mescelanea.csv:7407` **b_saqqa** — Saqqa
+- `04_sistemas_e_mescelanea.csv:7408` **b_aliyuamba** — Aliyu Amba
+- `04_sistemas_e_mescelanea.csv:7409` **b_berehet** — Berehet
+- `04_sistemas_e_mescelanea.csv:7410` **b_keyagebriel** — Keya Gebriel
+- `04_sistemas_e_mescelanea.csv:7411` **b_tegulet** — Tegulet
+- `04_sistemas_e_mescelanea.csv:7412` **c_gondar_adj** — Gondarian
+- `04_sistemas_e_mescelanea.csv:7413` **b_fasilghebbi** — Fasilghebbi
+- `04_sistemas_e_mescelanea.csv:7414` **b_gondar** — Gondar
+- `04_sistemas_e_mescelanea.csv:7415` **b_roha** — Roha
+- `04_sistemas_e_mescelanea.csv:7416` **b_ambassel** — Ambassel
+- `04_sistemas_e_mescelanea.csv:7417` **b_bahirdar** — Bahir Dar
+- `04_sistemas_e_mescelanea.csv:7418` **b_magdala** — Magdala
+- `04_sistemas_e_mescelanea.csv:7419` **b_tanaqirqos** — Tana Qirqos
+- `04_sistemas_e_mescelanea.csv:7420` **b_dembiya** — Dembiya
+- `04_sistemas_e_mescelanea.csv:7421` **c_antalo_adj** — Antalonian
+- `04_sistemas_e_mescelanea.csv:7422` **b_entoto** — Entoto
+- `04_sistemas_e_mescelanea.csv:7423` **b_hayq** — Hayq
+- `04_sistemas_e_mescelanea.csv:7424` **b_shewa** — Shewa
+- `04_sistemas_e_mescelanea.csv:7425` **b_antsokia** — Antsokia
+- `04_sistemas_e_mescelanea.csv:7426` **b_debreberhan** — Debre Berhan
+- `04_sistemas_e_mescelanea.csv:7427` **b_bale** — Bale
+- `04_sistemas_e_mescelanea.csv:7428` **b_debrelibanos** — Debre Libanos
+- `04_sistemas_e_mescelanea.csv:7429` **b_oromos** — Oromos
+- `04_sistemas_e_mescelanea.csv:7430` **c_matamma_adj** — Matamman
+- `04_sistemas_e_mescelanea.csv:7431` **b_ginbo** — Ginbo
+- `04_sistemas_e_mescelanea.csv:7432` **b_bonga** — Bonga
+- `04_sistemas_e_mescelanea.csv:7433` **b_gishabay** — Gish Abay
+- `04_sistemas_e_mescelanea.csv:7434` **b_wacha** — Wacha
+- `04_sistemas_e_mescelanea.csv:7435` **b_chiri** — Chiri
+- `04_sistemas_e_mescelanea.csv:7436` **b_kaffa** — Kaffa
+- `04_sistemas_e_mescelanea.csv:7437` **b_yadeta** — Yadeta
+- `04_sistemas_e_mescelanea.csv:7438` **b_garo** — Garo
+- `04_sistemas_e_mescelanea.csv:7439` **k_jerusalem** — Jerusalem
+- `04_sistemas_e_mescelanea.csv:7440` **k_jerusalem_adj** — Jerusalemite
+- `04_sistemas_e_mescelanea.csv:7441` **d_oultrejourdain** — Oultrejourdain
+- `04_sistemas_e_mescelanea.csv:7442` **d_oultrejourdain_adj** — Oultrejourdainian
+- `04_sistemas_e_mescelanea.csv:7443` **c_negev_adj** — Negevian
+- `04_sistemas_e_mescelanea.csv:7444` **b_negev** — Negev
+- `04_sistemas_e_mescelanea.csv:7445` **b_yeruham** — Yeruham
+- `04_sistemas_e_mescelanea.csv:7446` **b_dimona** — Dimona
+- `04_sistemas_e_mescelanea.csv:7447` **b_avdat** — Avdat
+- `04_sistemas_e_mescelanea.csv:7448` **b_albaqar** — Al-Baqar
+- `04_sistemas_e_mescelanea.csv:7449` **b_kmehin** — Kmehin
+- `04_sistemas_e_mescelanea.csv:7450` **b_ezuz** — Ezuz
+- `04_sistemas_e_mescelanea.csv:7451` **b_haluza** — Haluza
+- `04_sistemas_e_mescelanea.csv:7452` **c_monreal_adj** — Monrealian
+- `04_sistemas_e_mescelanea.csv:7453` **b_monreal** — Monreal
+- `04_sistemas_e_mescelanea.csv:7454` **b_hurmniz** — Hurmniz
+- `04_sistemas_e_mescelanea.csv:7455` **b_sela** — Sela
+- `04_sistemas_e_mescelanea.csv:7456` **b_wadimusah** — Wadi Musah
+- `04_sistemas_e_mescelanea.csv:7457` **b_tafila** — Tafila
+- `04_sistemas_e_mescelanea.csv:7458` **b_bildad** — Bildad
+- `04_sistemas_e_mescelanea.csv:7459` **b_paran** — Paran
+- `04_sistemas_e_mescelanea.csv:7460` **b_idan** — Idan
+- `04_sistemas_e_mescelanea.csv:7461` **c_kerak_adj** — Kerakian
+- `04_sistemas_e_mescelanea.csv:7462` **b_krakdemoab** — Krak de Moab
+- `04_sistemas_e_mescelanea.csv:7463` **b_kerak** — Kerak
+- `04_sistemas_e_mescelanea.csv:7464` **b_tamar** — Tamar
+- `04_sistemas_e_mescelanea.csv:7465` **b_zoar** — Zoar
+- `04_sistemas_e_mescelanea.csv:7466` **b_zaimona** — Zaimona
+- `04_sistemas_e_mescelanea.csv:7467` **b_bozra** — Bozra
+- `04_sistemas_e_mescelanea.csv:7468` **b_punon** — Punon
+- `04_sistemas_e_mescelanea.csv:7469` **b_kirhaseset** — Kir-Haseset
+- `04_sistemas_e_mescelanea.csv:7470` **d_ascalon** — Ascalon
+- `04_sistemas_e_mescelanea.csv:7471` **d_ascalon_adj** — Ascalonite
+- `04_sistemas_e_mescelanea.csv:7472` **c_darum_adj** — Darumian
+- `04_sistemas_e_mescelanea.csv:7473` **b_darum** — Darum
+- `04_sistemas_e_mescelanea.csv:7474` **b_gaza** — Gaza
+- `04_sistemas_e_mescelanea.csv:7475` **b_rafah** — Rafah
+- `04_sistemas_e_mescelanea.csv:7476` **b_radwan** — Radwan
+- `04_sistemas_e_mescelanea.csv:7477` **b_salqah** — Salqah
+- `04_sistemas_e_mescelanea.csv:7478` **b_gerar** — Gerar
+- `04_sistemas_e_mescelanea.csv:7479` **b_jarara** — Jarara
+- `04_sistemas_e_mescelanea.csv:7480` **b_abasan** — Abasan
+- `04_sistemas_e_mescelanea.csv:7481` **c_jaffa_adj** — Jaffan
+- `04_sistemas_e_mescelanea.csv:7482` **b_jaffa** — Jaffa
+- `04_sistemas_e_mescelanea.csv:7483` **b_arsuf** — Arsuf
+- `04_sistemas_e_mescelanea.csv:7484` **b_lydda** — Lydda
+- `04_sistemas_e_mescelanea.csv:7485` **b_ibelin** — Ibelin
+- `04_sistemas_e_mescelanea.csv:7486` **b_ramleh** — Ramleh
+- `04_sistemas_e_mescelanea.csv:7487` **b_beitdejan** — Beit Dejan
+- `04_sistemas_e_mescelanea.csv:7488` **b_yazur** — Yazur
+- `04_sistemas_e_mescelanea.csv:7489` **b_qula** — Qula
+- `04_sistemas_e_mescelanea.csv:7490` **c_ascalon_adj** — Ascalonian
+- `04_sistemas_e_mescelanea.csv:7491` **b_ascalon** — Ascalon
+- `04_sistemas_e_mescelanea.csv:7492` **b_harbijah** — Harbijah
+- `04_sistemas_e_mescelanea.csv:7493` **b_agelen** — Agelen
+- `04_sistemas_e_mescelanea.csv:7494` **b_laforbie** — La Forbie
+- `04_sistemas_e_mescelanea.csv:7495` **b_blanchegarde** — Blanche Garde
+- `04_sistemas_e_mescelanea.csv:7496` **b_bothme** — Bothme
+- `04_sistemas_e_mescelanea.csv:7497` **b_huidre** — Huidre
+- `04_sistemas_e_mescelanea.csv:7498` **b_semsem** — Semsem
+- `04_sistemas_e_mescelanea.csv:7499` **c_beersheb_adj** — Beershebian
+- `04_sistemas_e_mescelanea.csv:7500` **b_beersheb** — Beersheb
+- `04_sistemas_e_mescelanea.csv:7501` **b_estemon** — Estemon
+- `04_sistemas_e_mescelanea.csv:7502` **b_massada** — Massada
+- `04_sistemas_e_mescelanea.csv:7503` **b_debir** — Debir
+- `04_sistemas_e_mescelanea.csv:7504` **b_gilat** — Gilat
+- `04_sistemas_e_mescelanea.csv:7505` **b_rahat** — Rahat
+- `04_sistemas_e_mescelanea.csv:7506` **b_ofakim** — Ofakim
+- `04_sistemas_e_mescelanea.csv:7507` **b_abuzqayqa** — Abu-Zqayqa
+- `04_sistemas_e_mescelanea.csv:7508` **d_jerusalem** — Jerusalem
+- `04_sistemas_e_mescelanea.csv:7509` **d_jerusalem_adj** — Jerusalemite
+- `04_sistemas_e_mescelanea.csv:7510` **c_jerusalem_adj** — Jerusalemite
+- `04_sistemas_e_mescelanea.csv:7511` **b_jerusalem** — Jerusalem
+- `04_sistemas_e_mescelanea.csv:7512` **b_nablus** — Nablus
+- `04_sistemas_e_mescelanea.csv:7513` **b_mirabel** — Majdal Yaba
+- `04_sistemas_e_mescelanea.csv:7514` **b_rammala** — Rammala
+- `04_sistemas_e_mescelanea.csv:7515` **b_beitnuba** — Beit Nuba
+- `04_sistemas_e_mescelanea.csv:7516` **b_montgisard** — Montgisard
+- `04_sistemas_e_mescelanea.csv:7517` **b_jericho** — Jericho
+- `04_sistemas_e_mescelanea.csv:7518` **b_saintsamuel** — Saint Samuel
+- `04_sistemas_e_mescelanea.csv:7519` **c_acre_adj** — Acrenian
+- `04_sistemas_e_mescelanea.csv:7520` **b_acre** — Acre
+- `04_sistemas_e_mescelanea.csv:7521` **b_haifa** — Haifa
+- `04_sistemas_e_mescelanea.csv:7522` **b_syrcaesarea** — Caesarea
+- `04_sistemas_e_mescelanea.csv:7523` **b_merle** — Merle
+- `04_sistemas_e_mescelanea.csv:7524` **b_adelon** — Adelon
+- `04_sistemas_e_mescelanea.csv:7525` **b_manawat** — Manawat
+- `04_sistemas_e_mescelanea.csv:7526` **b_athlith** — Athlith
+- `04_sistemas_e_mescelanea.csv:7527` **b_recordana** — Recordana
+- `04_sistemas_e_mescelanea.csv:7528` **c_hebron_adj** — Hebronian
+- `04_sistemas_e_mescelanea.csv:7529` **b_hebron** — Hebron
+- `04_sistemas_e_mescelanea.csv:7530` **b_bethlehem** — Bethlehem
+- `04_sistemas_e_mescelanea.csv:7531` **b_deimachar** — Deimachar
+- `04_sistemas_e_mescelanea.csv:7532` **b_syrbelmont** — Belmont
+- `04_sistemas_e_mescelanea.csv:7533` **b_bethgibelin** — Beth Gibelin
+- `04_sistemas_e_mescelanea.csv:7534` **b_alsamoa** — Al-Samoa
+- `04_sistemas_e_mescelanea.csv:7535` **b_saintcharlton** — Saint Charlton
+- `04_sistemas_e_mescelanea.csv:7536` **b_latrun** — Latrun
+- `04_sistemas_e_mescelanea.csv:7537` **d_galilee** — Galilee
+- `04_sistemas_e_mescelanea.csv:7538` **d_galilee_adj** — Galilean
+- `04_sistemas_e_mescelanea.csv:7539` **c_tiberias_adj** — Tiberian
+- `04_sistemas_e_mescelanea.csv:7540` **b_tiberias** — Tiberias
+- `04_sistemas_e_mescelanea.csv:7541` **b_nazareth** — Nazareth
+- `04_sistemas_e_mescelanea.csv:7542` **b_mnttabor** — Tabor
+- `04_sistemas_e_mescelanea.csv:7543` **b_bethsan** — Bethsan
+- `04_sistemas_e_mescelanea.csv:7544` **b_caymont** — Caymont
+- `04_sistemas_e_mescelanea.csv:7545` **b_lafeve** — La Feve
+- `04_sistemas_e_mescelanea.csv:7546` **b_hattin** — Hattin
+- `04_sistemas_e_mescelanea.csv:7547` **b_ashtera** — Ashtera
+- `04_sistemas_e_mescelanea.csv:7548` **c_tyrus_adj** — Tyrusian
+- `04_sistemas_e_mescelanea.csv:7549` **b_tyrus** — Tyrus
+- `04_sistemas_e_mescelanea.csv:7550` **b_sarafand** — Sarafand
+- `04_sistemas_e_mescelanea.csv:7551` **b_scandalon** — Scandalon
+- `04_sistemas_e_mescelanea.csv:7552` **b_syrbelfort** — Belfort
+- `04_sistemas_e_mescelanea.csv:7553` **b_megedel** — Megedel
+- `04_sistemas_e_mescelanea.csv:7554` **b_syrmontfort** — Montfort
+- `04_sistemas_e_mescelanea.csv:7555` **b_casalimbert** — Casal Imbert
+- `04_sistemas_e_mescelanea.csv:7556` **b_hunin** — Hunin
+- `04_sistemas_e_mescelanea.csv:7557` **c_beirut_adj** — Beirutian
+- `04_sistemas_e_mescelanea.csv:7558` **b_beirut** — Beirut
+- `04_sistemas_e_mescelanea.csv:7559` **b_sidon** — Sidon
+- `04_sistemas_e_mescelanea.csv:7560` **b_journie** — Journie
+- `04_sistemas_e_mescelanea.csv:7561` **b_abualhasan** — Abu-al-Hasan
+- `04_sistemas_e_mescelanea.csv:7562` **b_cavedetyron** — Cave de Tyron
+- `04_sistemas_e_mescelanea.csv:7563` **b_mashgarah** — Mashgarah
+- `04_sistemas_e_mescelanea.csv:7564` **b_sarepta** — Sarepta
+- `04_sistemas_e_mescelanea.csv:7565` **b_beitkfeya** — Beit Kfeya
+- `04_sistemas_e_mescelanea.csv:7566` **c_safed_adj** — Safedian
+- `04_sistemas_e_mescelanea.csv:7567` **b_safed** — Safed
+- `04_sistemas_e_mescelanea.csv:7568` **b_banyas** — Banyas
+- `04_sistemas_e_mescelanea.csv:7569` **b_chastelet** — Chastelet
+- `04_sistemas_e_mescelanea.csv:7570` **b_toron** — Toron
+- `04_sistemas_e_mescelanea.csv:7571` **b_belvoir** — Belvoir
+- `04_sistemas_e_mescelanea.csv:7572` **b_subeiba** — Subeiba
+- `04_sistemas_e_mescelanea.csv:7573` **b_karmel** — Karmel
+- `04_sistemas_e_mescelanea.csv:7574` **b_qatsrin** — Qatsrin
+- `04_sistemas_e_mescelanea.csv:7575` **k_syria** — Syria
+- `04_sistemas_e_mescelanea.csv:7576` **k_syria_adj** — Syrian
+- `04_sistemas_e_mescelanea.csv:7577` **d_aleppo** — Aleppo
+- `04_sistemas_e_mescelanea.csv:7578` **d_aleppo_adj** — Aleppan
+- `04_sistemas_e_mescelanea.csv:7579` **c_asas_adj** — Asasian
+- `04_sistemas_e_mescelanea.csv:7580` **b_asas** — Asas
+- `04_sistemas_e_mescelanea.csv:7581` **b_rakka** — Rakka
+- `04_sistemas_e_mescelanea.csv:7582` **b_kallinikos** — Kallinikos
+- `04_sistemas_e_mescelanea.csv:7583` **b_talabyad** — Tal Abyad
+- `04_sistemas_e_mescelanea.csv:7584` **b_tabqa** — Tabqa
+- `04_sistemas_e_mescelanea.csv:7585` **b_souriya** — Souriya
+- `04_sistemas_e_mescelanea.csv:7586` **b_resafa** — Resafa
+- `04_sistemas_e_mescelanea.csv:7587` **b_zaazouaa** — Zaazoûaa
+- `04_sistemas_e_mescelanea.csv:7588` **c_palmyra_adj** — Palmyran
+- `04_sistemas_e_mescelanea.csv:7589` **b_arak** — Arak
+- `04_sistemas_e_mescelanea.csv:7590` **b_palmyra** — Palmyra
+- `04_sistemas_e_mescelanea.csv:7591` **b_arraml** — Ar-Raml
+- `04_sistemas_e_mescelanea.csv:7592` **b_alqasr** — Al-Qasr
+- `04_sistemas_e_mescelanea.csv:7593` **b_jihar** — Jihar
+- `04_sistemas_e_mescelanea.csv:7594` **b_tiace** — Tiace
+- `04_sistemas_e_mescelanea.csv:7595` **b_alhuwaysis** — Al-Huwaysis
+- `04_sistemas_e_mescelanea.csv:7596` **b_khirbat** — Khirbat
+- `04_sistemas_e_mescelanea.csv:7597` **c_aleppo_adj** — Alepponian
+- `04_sistemas_e_mescelanea.csv:7598` **b_aleppo** — Aleppo
+- `04_sistemas_e_mescelanea.csv:7599` **b_azaz** — Azaz
+- `04_sistemas_e_mescelanea.csv:7600` **b_mashala** — Mashala
+- `04_sistemas_e_mescelanea.csv:7601` **b_lerminet** — L'Erminet
+- `04_sistemas_e_mescelanea.csv:7602` **b_sarmin** — Sarmin
+- `04_sistemas_e_mescelanea.csv:7603` **b_harim** — Harim
+- `04_sistemas_e_mescelanea.csv:7604` **b_qusayr** — Qusayr
+- `04_sistemas_e_mescelanea.csv:7605` **b_maaratannuman** — Ma'arat an Numan
+- `04_sistemas_e_mescelanea.csv:7606` **c_homs_adj** — Homsian
+- `04_sistemas_e_mescelanea.csv:7607` **b_homs** — Homs
+- `04_sistemas_e_mescelanea.csv:7608` **b_zweitina** — Zweitina
+- `04_sistemas_e_mescelanea.csv:7609` **b_emesa** — Emesa
+- `04_sistemas_e_mescelanea.csv:7610` **b_alkhazandar** — al-Khazandar
+- `04_sistemas_e_mescelanea.csv:7611` **b_qadesh** — Qadesh
+- `04_sistemas_e_mescelanea.csv:7612` **b_sadad** — Sadad
+- `04_sistemas_e_mescelanea.csv:7613` **b_marmarita** — Marmarita
+- `04_sistemas_e_mescelanea.csv:7614` **b_qatna** — Qatna
+- `04_sistemas_e_mescelanea.csv:7615` **c_hama_adj** — Haman
+- `04_sistemas_e_mescelanea.csv:7616` **b_hama** — Hama
+- `04_sistemas_e_mescelanea.csv:7617` **b_hamath** — Hamath
+- `04_sistemas_e_mescelanea.csv:7618` **b_mhardeh** — Mhardeh
+- `04_sistemas_e_mescelanea.csv:7619` **b_qarqar** — Qarqar
+- `04_sistemas_e_mescelanea.csv:7620` **b_bara** — Bara
+- `04_sistemas_e_mescelanea.csv:7621` **b_salamiyah** — Salamiyah
+- `04_sistemas_e_mescelanea.csv:7622` **b_serjilla** — Serjilla
+- `04_sistemas_e_mescelanea.csv:7623` **b_kharsan** — Kharsan
+- `04_sistemas_e_mescelanea.csv:7624` **d_antioch** — Antioch
+- `04_sistemas_e_mescelanea.csv:7625` **d_antioch_adj** — Antiochian
+- `04_sistemas_e_mescelanea.csv:7626` **c_antiocheia_adj** — Antiochian
+- `04_sistemas_e_mescelanea.csv:7627` **b_antiocheia** — Antioch
+- `04_sistemas_e_mescelanea.csv:7628` **b_latakiah** — Latakiah
+- `04_sistemas_e_mescelanea.csv:7629` **b_stsymeon** — Saint Symeon
+- `04_sistemas_e_mescelanea.csv:7630` **b_darbsak** — Darbasak
+- `04_sistemas_e_mescelanea.csv:7631` **b_hazart** — Hazart
+- `04_sistemas_e_mescelanea.csv:7632` **b_saone** — Saone
+- `04_sistemas_e_mescelanea.csv:7633` **b_harenc** — Harenc
+- `04_sistemas_e_mescelanea.csv:7634` **b_baghras** — Baghras
+- `04_sistemas_e_mescelanea.csv:7635` **c_archa_adj** — Archan
+- `04_sistemas_e_mescelanea.csv:7636` **b_archa** — Archa
+- `04_sistemas_e_mescelanea.csv:7637` **b_shayzar** — Shayzar
+- `04_sistemas_e_mescelanea.csv:7638` **b_famia** — Famia
+- `04_sistemas_e_mescelanea.csv:7639` **b_masyaf** — Masyaf
+- `04_sistemas_e_mescelanea.csv:7640` **b_chastelblanc** — Castel Blanc
+- `04_sistemas_e_mescelanea.csv:7641` **b_krakdeschevaliers** — Krak des Chevaliers
+- `04_sistemas_e_mescelanea.csv:7642` **b_kafroun** — Kafroun
+- `04_sistemas_e_mescelanea.csv:7643` **b_treiz** — Treiz
+- `04_sistemas_e_mescelanea.csv:7644` **c_alexandretta_adj** — Alexandrettan
+- `04_sistemas_e_mescelanea.csv:7645` **b_alexandretta** — Alexandretta
+- `04_sistemas_e_mescelanea.csv:7646` **b_rhosus** — Rhosus
+- `04_sistemas_e_mescelanea.csv:7647` **b_portbonnel** — Port Bonnel
+- `04_sistemas_e_mescelanea.csv:7648` **b_myriandros** — Myriandros
+- `04_sistemas_e_mescelanea.csv:7649` **b_portella** — Portella
+- `04_sistemas_e_mescelanea.csv:7650` **b_derbasak** — Derbasak
+- `04_sistemas_e_mescelanea.csv:7651` **b_sarvantikar** — Sarvantikar
+- `04_sistemas_e_mescelanea.csv:7652` **b_larochederissole** — La Roche de Rissole
+- `04_sistemas_e_mescelanea.csv:7653` **d_tripoli** — Tripoli
+- `04_sistemas_e_mescelanea.csv:7654` **d_tripoli_adj** — Tripolitanian
+- `04_sistemas_e_mescelanea.csv:7655` **c_tortosa_adj** — Tortosan
+- `04_sistemas_e_mescelanea.csv:7656` **b_tortosa** — Tortosa
+- `04_sistemas_e_mescelanea.csv:7657` **b_maraclea** — Maraclea
+- `04_sistemas_e_mescelanea.csv:7658` **b_balemia** — Balemia
+- `04_sistemas_e_mescelanea.csv:7659` **b_jabala** — Jabala
+- `04_sistemas_e_mescelanea.csv:7660` **b_margat** — Margat
+- `04_sistemas_e_mescelanea.csv:7661` **b_valania** — Valania
+- `04_sistemas_e_mescelanea.csv:7662` **b_ruad** — Ruad
+- `04_sistemas_e_mescelanea.csv:7663` **b_alkhawabi** — Al-Khawabi
+- `04_sistemas_e_mescelanea.csv:7664` **c_tripoli_adj** — Tripolitanian
+- `04_sistemas_e_mescelanea.csv:7665` **b_syrtripoli** — Tripoli
+- `04_sistemas_e_mescelanea.csv:7666` **b_gibelet** — Gibelet
+- `04_sistemas_e_mescelanea.csv:7667` **b_boutron** — Boutron
+- `04_sistemas_e_mescelanea.csv:7668` **b_arqah** — Arqah
+- `04_sistemas_e_mescelanea.csv:7669` **b_besmedin** — Besmedin
+- `04_sistemas_e_mescelanea.csv:7670` **b_alqulayat** — Al-Qulayat
+- `04_sistemas_e_mescelanea.csv:7671` **b_nephin** — Nephin
+- `04_sistemas_e_mescelanea.csv:7672` **b_alqadmus** — Al-Qadmus
+- `04_sistemas_e_mescelanea.csv:7673` **c_baalbek_adj** — Baalbekian
+- `04_sistemas_e_mescelanea.csv:7674` **b_baalbek** — Ba'albek
+- `04_sistemas_e_mescelanea.csv:7675` **b_akkar** — Akkar
+- `04_sistemas_e_mescelanea.csv:7676` **b_halbah** — Halbah
+- `04_sistemas_e_mescelanea.csv:7677` **b_zahle** — Zahle
+- `04_sistemas_e_mescelanea.csv:7678` **b_laboue** — Laboue
+- `04_sistemas_e_mescelanea.csv:7679` **b_buissera** — Buissera
+- `04_sistemas_e_mescelanea.csv:7680` **b_riyaq** — Riyaq
+- `04_sistemas_e_mescelanea.csv:7681` **b_chlifa** — Chlifa
+- `04_sistemas_e_mescelanea.csv:7682` **d_damascus** — Damascus
+- `04_sistemas_e_mescelanea.csv:7683` **d_damascus_adj** — Damascan
+- `04_sistemas_e_mescelanea.csv:7684` **c_damascus_adj** — Damascan
+- `04_sistemas_e_mescelanea.csv:7685` **b_qsarbardawil** — Qsar Bardawil
+- `04_sistemas_e_mescelanea.csv:7686` **b_damascus** — Damascus
+- `04_sistemas_e_mescelanea.csv:7687` **b_daraa** — Daraa
+- `04_sistemas_e_mescelanea.csv:7688` **b_shahba** — Shahba
+- `04_sistemas_e_mescelanea.csv:7689` **b_suada** — Suada
+- `04_sistemas_e_mescelanea.csv:7690` **b_alsanamayn** — Al-Sanamayn
+- `04_sistemas_e_mescelanea.csv:7691` **b_izra** — Izra
+- `04_sistemas_e_mescelanea.csv:7692` **b_duma** — Duma
+- `04_sistemas_e_mescelanea.csv:7693` **c_irbid_adj** — Irbidian
+- `04_sistemas_e_mescelanea.csv:7694` **b_aljun** — Aljun
+- `04_sistemas_e_mescelanea.csv:7695` **b_irbid** — Irbid
+- `04_sistemas_e_mescelanea.csv:7696` **b_pella** — Pella
+- `04_sistemas_e_mescelanea.csv:7697` **b_yarmouk** — Yarmouk
+- `04_sistemas_e_mescelanea.csv:7698` **b_habisjaldak** — Habis Jaldak
+- `04_sistemas_e_mescelanea.csv:7699` **b_aydoun** — Aydoun
+- `04_sistemas_e_mescelanea.csv:7700` **b_ummqais** — Umm Qais
+- `04_sistemas_e_mescelanea.csv:7701` **b_gadera** — Gadera
+- `04_sistemas_e_mescelanea.csv:7702` **c_amman_adj** — Ammanian
+- `04_sistemas_e_mescelanea.csv:7703` **b_madaba** — Madaba
+- `04_sistemas_e_mescelanea.csv:7704` **b_dhiban** — Dhiban
+- `04_sistemas_e_mescelanea.csv:7705` **b_salt** — Salt
+- `04_sistemas_e_mescelanea.csv:7706` **b_mahis** — Mahis
+- `04_sistemas_e_mescelanea.csv:7707` **b_fuheis** — Fuheis
+- `04_sistemas_e_mescelanea.csv:7708` **b_deir_alla** — Deir Alla
+- `04_sistemas_e_mescelanea.csv:7709` **b_jerash** — Jerash
+- `04_sistemas_e_mescelanea.csv:7710` **b_al_balqa** — Al Balqa
+- `04_sistemas_e_mescelanea.csv:7711` **c_al_mafraq_adj** — Al Mafraqian
+- `04_sistemas_e_mescelanea.csv:7712` **b_mafraq** — Mafraq
+- `04_sistemas_e_mescelanea.csv:7713` **b_thughra** — Thughra
+- `04_sistemas_e_mescelanea.csv:7714` **b_jarash** — Jarash
+- `04_sistemas_e_mescelanea.csv:7715` **b_nasib** — Nasib
+- `04_sistemas_e_mescelanea.csv:7716` **b_buwayda** — Buwayda
+- `04_sistemas_e_mescelanea.csv:7717` **b_ramtah** — Ramtah
+- `04_sistemas_e_mescelanea.csv:7718` **b_taebah** — Taebah
+- `04_sistemas_e_mescelanea.csv:7719` **b_elemtaih** — Elemtaih
+- `04_sistemas_e_mescelanea.csv:7720` **d_syria** — Syria
+- `04_sistemas_e_mescelanea.csv:7721` **d_syria_adj** — Syrian
+- `04_sistemas_e_mescelanea.csv:7722` **b_amrah** — Amrah
+- `04_sistemas_e_mescelanea.csv:7723` **b_otaybah** — Otaybah
+- `04_sistemas_e_mescelanea.csv:7724` **b_adra** — Adra
+- `04_sistemas_e_mescelanea.csv:7725` **b_jarba** — Jarba
+- `04_sistemas_e_mescelanea.csv:7726` **b_qasmiye** — Qásmiyé
+- `04_sistemas_e_mescelanea.csv:7727` **b_hayjanah** — Hayjanah
+- `04_sistemas_e_mescelanea.csv:7728` **b_buraq** — Buraq
+- `04_sistemas_e_mescelanea.csv:7729` **b_baly** — Baly
+- `04_sistemas_e_mescelanea.csv:7730` **c_druz_adj** — Druzian
+- `04_sistemas_e_mescelanea.csv:7731` **b_salkhard** — Salkhard
+- `04_sistemas_e_mescelanea.csv:7732` **b_dibin** — Dibin
+- `04_sistemas_e_mescelanea.csv:7733` **b_awas** — Awas
+- `04_sistemas_e_mescelanea.csv:7734` **b_busra** — Busra
+- `04_sistemas_e_mescelanea.csv:7735` **b_ghariyah** — Ghariyah
+- `04_sistemas_e_mescelanea.csv:7736` **b_shannireh** — Shannireh
+- `04_sistemas_e_mescelanea.csv:7737` **b_samj** — Samj
+- `04_sistemas_e_mescelanea.csv:7738` **b_thoula** — T'houla
+- `04_sistemas_e_mescelanea.csv:7739` **b_suwaida** — Suwaida
+- `04_sistemas_e_mescelanea.csv:7740` **b_raha** — Raha
+- `04_sistemas_e_mescelanea.csv:7741` **b_taraba** — Taraba
+- `04_sistemas_e_mescelanea.csv:7742` **b_nimreh** — Nimreh
+- `04_sistemas_e_mescelanea.csv:7743` **b_salah** — Salah
+- `04_sistemas_e_mescelanea.csv:7744` **b_busan** — Busan
+- `04_sistemas_e_mescelanea.csv:7745` **b_tlilin** — Tlilin
+- `04_sistemas_e_mescelanea.csv:7746` **b_qummoualad** — Qumm Oualad
+- `04_sistemas_e_mescelanea.csv:7747` **b_husaiba** — Husaiba
+- `04_sistemas_e_mescelanea.csv:7748` **b_bukamal** — Bukamal
+- `04_sistemas_e_mescelanea.csv:7749` **b_alqaim** — Al-Qa'im
+- `04_sistemas_e_mescelanea.csv:7750` **b_salhiyah** — Salhiyah
+- `04_sistemas_e_mescelanea.csv:7751` **b_assusah** — As-Susah
+- `04_sistemas_e_mescelanea.csv:7752` **b_subaykhan** — Subaykhan
+- `04_sistemas_e_mescelanea.csv:7753` **b_asharah** — Asharah
+- `04_sistemas_e_mescelanea.csv:7754` **b_alqunjah** — Al-Qunjah
+- `04_sistemas_e_mescelanea.csv:7757` **d_northumberland** — Northumberland
+- `04_sistemas_e_mescelanea.csv:7758` **c_northumberland_adj** — Northumbrian
+- `04_sistemas_e_mescelanea.csv:7759` **b_morpeth** — Morpeth
+- `04_sistemas_e_mescelanea.csv:7760` **b_bamburgh** — Bamburgh
+- `04_sistemas_e_mescelanea.csv:7761` **b_hexham** — Hexham
+- `04_sistemas_e_mescelanea.csv:7762` **b_newcastle** — Newcastle
+- `04_sistemas_e_mescelanea.csv:7763` **b_alnwick** — Alnwick
+- `04_sistemas_e_mescelanea.csv:7764` **b_norham** — Norham
+- `04_sistemas_e_mescelanea.csv:7765` **b_lindisfarne** — Lindisfarne
+- `04_sistemas_e_mescelanea.csv:7766` **b_mitford** — Mitford
+- `04_sistemas_e_mescelanea.csv:7767` **c_durham_adj** — Durhamian
+- `04_sistemas_e_mescelanea.csv:7768` **b_gateshead** — Gateshead
+- `04_sistemas_e_mescelanea.csv:7769` **b_durham** — Durham
+- `04_sistemas_e_mescelanea.csv:7770` **b_chester-le-street** — Chester-le-Street
+- `04_sistemas_e_mescelanea.csv:7771` **b_jarrow** — Jarrow
+- `04_sistemas_e_mescelanea.csv:7772` **b_hartlepool** — Hartlepool
+- `04_sistemas_e_mescelanea.csv:7773` **b_auckland** — Auckland
+- `04_sistemas_e_mescelanea.csv:7774` **b_raby** — Raby
+- `04_sistemas_e_mescelanea.csv:7775` **b_st_cuthbert** — St Cuthbert
+- `04_sistemas_e_mescelanea.csv:7776` **d_lancaster** — Lancaster
+- `04_sistemas_e_mescelanea.csv:7777` **d_lancaster_adj** — Lancastrian
+- `04_sistemas_e_mescelanea.csv:7778` **c_lancaster_adj** — Lancastrian
+- `04_sistemas_e_mescelanea.csv:7779` **b_salford** — Salford
+- `04_sistemas_e_mescelanea.csv:7780` **b_lancaster** — Lancaster
+- `04_sistemas_e_mescelanea.csv:7781` **b_bolton** — Bolton
+- `04_sistemas_e_mescelanea.csv:7782` **b_preston** — Preston
+- `04_sistemas_e_mescelanea.csv:7783` **b_sawley** — Sawley
+- `04_sistemas_e_mescelanea.csv:7784` **b_gisburn** — Gisburn
+- `04_sistemas_e_mescelanea.csv:7785` **b_furness** — Furness
+- `04_sistemas_e_mescelanea.csv:7786` **b_clitheroe** — Clitheroe
+- `04_sistemas_e_mescelanea.csv:7787` **c_westmorland_adj** — Westmorlander
+- `04_sistemas_e_mescelanea.csv:7788` **b_appleby** — Appleby
+- `04_sistemas_e_mescelanea.csv:7789` **b_kendal** — Kendal
+- `04_sistemas_e_mescelanea.csv:7790` **b_lowther** — Lowther
+- `04_sistemas_e_mescelanea.csv:7791` **b_cartmel** — Cartmel
+- `04_sistemas_e_mescelanea.csv:7792` **b_kirkby** — Kirkby
+- `04_sistemas_e_mescelanea.csv:7793` **b_brough** — Brough
+- `04_sistemas_e_mescelanea.csv:7794` **b_shap** — Shap
+- `04_sistemas_e_mescelanea.csv:7795` **b_brougham** — Brougham
+- `04_sistemas_e_mescelanea.csv:7796` **c_chester_adj** — Chesterian
+- `04_sistemas_e_mescelanea.csv:7797` **b_chester** — Chester
+- `04_sistemas_e_mescelanea.csv:7798` **b_halton** — Halton
+- `04_sistemas_e_mescelanea.csv:7799` **b_malpas** — Malpas
+- `04_sistemas_e_mescelanea.csv:7800` **b_northwich** — Northwich
+- `04_sistemas_e_mescelanea.csv:7801` **b_macclesfield** — Macclesfield
+- `04_sistemas_e_mescelanea.csv:7802` **b_beeston** — Beeston
+- `04_sistemas_e_mescelanea.csv:7803` **b_sandbach** — Sandbach
+- `04_sistemas_e_mescelanea.csv:7804` **b_nantwich** — Nantwich
+- `04_sistemas_e_mescelanea.csv:7805` **c_derby_adj** — Derbyan
+- `04_sistemas_e_mescelanea.csv:7806` **b_derby** — Derby
+- `04_sistemas_e_mescelanea.csv:7807` **b_bakewell** — Bakewell
+- `04_sistemas_e_mescelanea.csv:7808` **b_repton** — Repton
+- `04_sistemas_e_mescelanea.csv:7809` **b_bolsover** — Bolsover
+- `04_sistemas_e_mescelanea.csv:7810` **b_castleton** — Castleton
+- `04_sistemas_e_mescelanea.csv:7811` **b_chesterfield** — Chesterfield
+- `04_sistemas_e_mescelanea.csv:7812` **b_burton** — Burton
+- `04_sistemas_e_mescelanea.csv:7813` **b_wirksworth** — Wirksworth
+- `04_sistemas_e_mescelanea.csv:7814` **d_york** — York
+- `04_sistemas_e_mescelanea.csv:7815` **d_york_adj** — Yorkist
+- `04_sistemas_e_mescelanea.csv:7816` **c_york_adj** — Yorkist
+- `04_sistemas_e_mescelanea.csv:7817` **b_york** — York
+- `04_sistemas_e_mescelanea.csv:7818` **b_richmond** — Richmond
+- `04_sistemas_e_mescelanea.csv:7819` **b_st_peters** — St Peters
+- `04_sistemas_e_mescelanea.csv:7820` **b_scarborough** — Scarborough
+- `04_sistemas_e_mescelanea.csv:7821` **b_skipton** — Skipton
+- `04_sistemas_e_mescelanea.csv:7822` **b_pontefract** — Pontefract
+- `04_sistemas_e_mescelanea.csv:7823` **b_hull** — Hull
+- `04_sistemas_e_mescelanea.csv:7824` **b_conisbrough** — Conisbrough
+- `04_sistemas_e_mescelanea.csv:7825` **c_leicester_adj** — Leicesterian
+- `04_sistemas_e_mescelanea.csv:7826` **b_leicester** — Leicester
+- `04_sistemas_e_mescelanea.csv:7827` **b_nottingham** — Nottingham
+- `04_sistemas_e_mescelanea.csv:7828` **b_southwell** — Southwell
+- `04_sistemas_e_mescelanea.csv:7829` **b_newark** — Newark
+- `04_sistemas_e_mescelanea.csv:7830` **b_hucknall** — Hucknall
+- `04_sistemas_e_mescelanea.csv:7831` **b_tickhill** — Tickhill
+- `04_sistemas_e_mescelanea.csv:7832` **b_worksop** — Worksop
+- `04_sistemas_e_mescelanea.csv:7833` **b_newstead** — Newstead
+- `04_sistemas_e_mescelanea.csv:7834` **c_lincoln_adj** — Lincolnian
+- `04_sistemas_e_mescelanea.csv:7835` **b_lincoln** — Lincoln
+- `04_sistemas_e_mescelanea.csv:7836` **b_stamford** — Stamford
+- `04_sistemas_e_mescelanea.csv:7837` **b_spalding** — Spalding
+- `04_sistemas_e_mescelanea.csv:7838` **b_boston** — Boston
+- `04_sistemas_e_mescelanea.csv:7839` **b_gainsborough** — Gainsborough
+- `04_sistemas_e_mescelanea.csv:7840` **b_grantham** — Grantham
+- `04_sistemas_e_mescelanea.csv:7841` **b_louth** — Louth
+- `04_sistemas_e_mescelanea.csv:7842` **b_bardney** — Bardney
+- `04_sistemas_e_mescelanea.csv:7843` **d_norfolk** — East Anglia
+- `04_sistemas_e_mescelanea.csv:7844` **d_norfolk_adj** — East Anglian
+- `04_sistemas_e_mescelanea.csv:7845` **c_norfolk_adj** — Norfolkian
+- `04_sistemas_e_mescelanea.csv:7846` **b_norwich** — Norwich
+- `04_sistemas_e_mescelanea.csv:7847` **b_thetford** — Thetford
+- `04_sistemas_e_mescelanea.csv:7848` **b_buckenham** — Buckenham
+- `04_sistemas_e_mescelanea.csv:7849` **b_lynn** — Lynn
+- `04_sistemas_e_mescelanea.csv:7850` **b_yarmouth** — Yarmouth
+- `04_sistemas_e_mescelanea.csv:7851` **b_elmham** — Elmham
+- `04_sistemas_e_mescelanea.csv:7852` **b_castle_rising** — Castle Rising
+- `04_sistemas_e_mescelanea.csv:7853` **b_chatteris** — Chatteris
+- `04_sistemas_e_mescelanea.csv:7854` **c_suffolk_adj** — Suffolkian
+- `04_sistemas_e_mescelanea.csv:7855` **b_ipswich** — Ipswich
+- `04_sistemas_e_mescelanea.csv:7856` **b_ely** — Ely
+- `04_sistemas_e_mescelanea.csv:7857` **b_bury** — Bury
+- `04_sistemas_e_mescelanea.csv:7858` **b_lowestoft** — Lowestoft
+- `04_sistemas_e_mescelanea.csv:7859` **b_dunwich** — Dunwich
+- `04_sistemas_e_mescelanea.csv:7860` **b_stow** — Stow
+- `04_sistemas_e_mescelanea.csv:7861` **b_bungay** — Bungay
+- `04_sistemas_e_mescelanea.csv:7862` **b_framlingham** — Framlingham
+- `04_sistemas_e_mescelanea.csv:7863` **d_oxford** — Oxford
+- `04_sistemas_e_mescelanea.csv:7864` **d_oxford_adj** — Oxfordian
+- `04_sistemas_e_mescelanea.csv:7865` **c_northampton_adj** — Northamptonian
+- `04_sistemas_e_mescelanea.csv:7866` **b_peterborough** — Peterborough
+- `04_sistemas_e_mescelanea.csv:7867` **b_huntingdon** — Huntingdon
+- `04_sistemas_e_mescelanea.csv:7868` **b_ramsey** — Ramsey
+- `04_sistemas_e_mescelanea.csv:7869` **b_northampton** — Northampton
+- `04_sistemas_e_mescelanea.csv:7870` **b_kettering** — Kettering
+- `04_sistemas_e_mescelanea.csv:7871` **b_cambridge** — Cambridge
+- `04_sistemas_e_mescelanea.csv:7872` **b_crowland** — Crowland
+- `04_sistemas_e_mescelanea.csv:7873` **b_rockingham** — Rockingham
+- `04_sistemas_e_mescelanea.csv:7874` **c_oxford_adj** — Oxfordian
+- `04_sistemas_e_mescelanea.csv:7875` **b_oxford** — Oxford
+- `04_sistemas_e_mescelanea.csv:7876` **b_wallingford** — Wallingford
+- `04_sistemas_e_mescelanea.csv:7877` **b_abingdon** — Abingdon
+- `04_sistemas_e_mescelanea.csv:7878` **b_buckingham** — Buckingham
+- `04_sistemas_e_mescelanea.csv:7879` **b_banbury** — Banbury
+- `04_sistemas_e_mescelanea.csv:7880` **b_reading** — Reading
+- `04_sistemas_e_mescelanea.csv:7881` **b_aylesbury** — Aylesbury
+- `04_sistemas_e_mescelanea.csv:7882` **b_eynsham** — Eynsham
+- `04_sistemas_e_mescelanea.csv:7883` **d_bedford** — Essex
+- `04_sistemas_e_mescelanea.csv:7884` **d_bedford_adj** — Essexian
+- `04_sistemas_e_mescelanea.csv:7885` **c_essex_adj** — Essexian
+- `04_sistemas_e_mescelanea.csv:7886` **b_maldon** — Maldon
+- `04_sistemas_e_mescelanea.csv:7887` **b_dunmow** — Dunmow
+- `04_sistemas_e_mescelanea.csv:7888` **b_havering** — Havering
+- `04_sistemas_e_mescelanea.csv:7889` **b_colchester** — Colchester
+- `04_sistemas_e_mescelanea.csv:7890` **b_waltham** — Waltham
+- `04_sistemas_e_mescelanea.csv:7891` **b_barking** — Barking
+- `04_sistemas_e_mescelanea.csv:7892` **b_pleshey** — Pleshey
+- `04_sistemas_e_mescelanea.csv:7893` **b_hedingham** — Hedingham
+- `04_sistemas_e_mescelanea.csv:7894` **c_bedford_adj** — Bedforder
+- `04_sistemas_e_mescelanea.csv:7895` **b_bedford** — Bedford
+- `04_sistemas_e_mescelanea.csv:7896` **b_hertford** — Hertford
+- `04_sistemas_e_mescelanea.csv:7897` **b_st_albans** — St Albans
+- `04_sistemas_e_mescelanea.csv:7898` **b_berkhamsted** — Berkhamsted
+- `04_sistemas_e_mescelanea.csv:7899` **b_luton** — Luton
+- `04_sistemas_e_mescelanea.csv:7900` **b_dunstable** — Dunstable
+- `04_sistemas_e_mescelanea.csv:7901` **b_watford** — Watford
+- `04_sistemas_e_mescelanea.csv:7902` **b_ashridge** — Ashridge
+- `04_sistemas_e_mescelanea.csv:7903` **d_hereford** — Mercia
+- `04_sistemas_e_mescelanea.csv:7904` **d_hereford_adj** — Mercian
+- `04_sistemas_e_mescelanea.csv:7905` **c_hereford_adj** — Herefordian
+- `04_sistemas_e_mescelanea.csv:7906` **b_st_ethelberts** — St Ethelberts
+- `04_sistemas_e_mescelanea.csv:7907` **b_hereford** — Hereford
+- `04_sistemas_e_mescelanea.csv:7908` **b_leominster** — Leominster
+- `04_sistemas_e_mescelanea.csv:7909` **b_archenfield** — Archenfield
+- `04_sistemas_e_mescelanea.csv:7910` **b_ewyas_harold** — Ewyas Harold
+- `04_sistemas_e_mescelanea.csv:7911` **b_brobury** — Brobury
+- `04_sistemas_e_mescelanea.csv:7912` **b_clifford** — Clifford
+- `04_sistemas_e_mescelanea.csv:7913` **b_ledbury** — Ledbury
+- `04_sistemas_e_mescelanea.csv:7914` **c_shrewsbury_adj** — Shrewsburyan
+- `04_sistemas_e_mescelanea.csv:7915` **b_shrewsbury** — Shrewsbury
+- `04_sistemas_e_mescelanea.csv:7916` **b_clun** — Clun
+- `04_sistemas_e_mescelanea.csv:7917` **b_wenlock** — Wenlock
+- `04_sistemas_e_mescelanea.csv:7918` **b_ludlow** — Ludlow
+- `04_sistemas_e_mescelanea.csv:7919` **b_whitchurch** — Whitchurch
+- `04_sistemas_e_mescelanea.csv:7920` **b_bridgnorth** — Bridgnorth
+- `04_sistemas_e_mescelanea.csv:7921` **b_oswestry** — Oswestry
+- `04_sistemas_e_mescelanea.csv:7922` **b_chirk** — Chirk
+- `04_sistemas_e_mescelanea.csv:7923` **c_warwick_adj** — Warwickian
+- `04_sistemas_e_mescelanea.csv:7924` **b_coventry** — Coventry
+- `04_sistemas_e_mescelanea.csv:7925` **b_warwick** — Warwick
+- `04_sistemas_e_mescelanea.csv:7926` **b_lichfield** — Lichfield
+- `04_sistemas_e_mescelanea.csv:7927` **b_stafford** — Stafford
+- `04_sistemas_e_mescelanea.csv:7928` **b_tamworth** — Tamworth
+- `04_sistemas_e_mescelanea.csv:7929` **b_kenilworth** — Kenilworth
+- `04_sistemas_e_mescelanea.csv:7930` **b_tutbury** — Tutbury
+- `04_sistemas_e_mescelanea.csv:7931` **b_dudley** — Dudley
+- `04_sistemas_e_mescelanea.csv:7932` **d_gloucester** — Hwicce
+- `04_sistemas_e_mescelanea.csv:7933` **d_gloucester_adj** — Hwiccan
+- `04_sistemas_e_mescelanea.csv:7934` **c_gloucester_adj** — Gloucesterian
+- `04_sistemas_e_mescelanea.csv:7935` **b_gloucester** — Gloucester
+- `04_sistemas_e_mescelanea.csv:7936` **b_sudeley** — Sudeley
+- `04_sistemas_e_mescelanea.csv:7937` **b_tewkesbury** — Tewkesbury
+- `04_sistemas_e_mescelanea.csv:7938` **b_cheltenham** — Cheltenham
+- `04_sistemas_e_mescelanea.csv:7939` **b_cirencester** — Cirencester
+- `04_sistemas_e_mescelanea.csv:7940` **b_winchcombe** — Winchcombe
+- `04_sistemas_e_mescelanea.csv:7941` **b_bristol** — Bristol
+- `04_sistemas_e_mescelanea.csv:7942` **b_hailes** — Hailes
+- `04_sistemas_e_mescelanea.csv:7943` **c_middlesex_adj** — Middlesexian
+- `04_sistemas_e_mescelanea.csv:7944` **b_westminster** — Westminster
+- `04_sistemas_e_mescelanea.csv:7945` **b_london** — London
+- `04_sistemas_e_mescelanea.csv:7946` **b_st_pauls** — St Pauls
+- `04_sistemas_e_mescelanea.csv:7947` **b_tottenham** — Tottenham
+- `04_sistemas_e_mescelanea.csv:7948` **b_fulham** — Fulham
+- `04_sistemas_e_mescelanea.csv:7949` **b_staines** — Staines
+- `04_sistemas_e_mescelanea.csv:7950` **b_harrow** — Harrow
+- `04_sistemas_e_mescelanea.csv:7951` **b_chelsea** — Chelsea
+- `04_sistemas_e_mescelanea.csv:7952` **b_berkeley** — Berkeley
+- `04_sistemas_e_mescelanea.csv:7953` **b_axbridge** — Axbridge
+- `04_sistemas_e_mescelanea.csv:7954` **b_nunney** — Nunney
+- `04_sistemas_e_mescelanea.csv:7955` **b_westbury** — Westbury
+- `04_sistemas_e_mescelanea.csv:7956` **c_wiltshire_adj** — Wiltshirian
+- `04_sistemas_e_mescelanea.csv:7957` **b_wilton** — Wilton
+- `04_sistemas_e_mescelanea.csv:7958` **b_sarum** — Sarum
+- `04_sistemas_e_mescelanea.csv:7959` **b_clarendon** — Clarendon
+- `04_sistemas_e_mescelanea.csv:7960` **b_malmesbury** — Malmesbury
+- `04_sistemas_e_mescelanea.csv:7961` **b_salisbury** — Salisbury
+- `04_sistemas_e_mescelanea.csv:7962` **b_devizes** — Devizes
+- `04_sistemas_e_mescelanea.csv:7963` **b_ramsbury** — Ramsbury
+- `04_sistemas_e_mescelanea.csv:7964` **b_marlborough** — Marlborough
+- `04_sistemas_e_mescelanea.csv:7965` **d_canterbury** — Kent
+- `04_sistemas_e_mescelanea.csv:7966` **d_canterbury_adj** — Kentish
+- `04_sistemas_e_mescelanea.csv:7967` **c_surrey_adj** — Surreyan
+- `04_sistemas_e_mescelanea.csv:7968` **b_farnham** — Farnham
+- `04_sistemas_e_mescelanea.csv:7969` **b_guildford** — Guildford
+- `04_sistemas_e_mescelanea.csv:7970` **b_lambeth** — Lambeth
+- `04_sistemas_e_mescelanea.csv:7971` **b_southwark** — Southwark
+- `04_sistemas_e_mescelanea.csv:7972` **b_woking** — Woking
+- `04_sistemas_e_mescelanea.csv:7973` **b_chertsey** — Chertsey
+- `04_sistemas_e_mescelanea.csv:7974` **b_croydon** — Croydon
+- `04_sistemas_e_mescelanea.csv:7975` **b_waverley** — Waverley
+- `04_sistemas_e_mescelanea.csv:7976` **c_kent_adj** — Kentian
+- `04_sistemas_e_mescelanea.csv:7977` **b_rochester** — Rochester
+- `04_sistemas_e_mescelanea.csv:7978` **b_dover** — Dover
+- `04_sistemas_e_mescelanea.csv:7979` **b_canterbury** — Canterbury
+- `04_sistemas_e_mescelanea.csv:7980` **b_faversham** — Faversham
+- `04_sistemas_e_mescelanea.csv:7981` **b_sandwich** — Sandwich
+- `04_sistemas_e_mescelanea.csv:7982` **b_lympne** — Lympne
+- `04_sistemas_e_mescelanea.csv:7983` **b_romney** — Romney
+- `04_sistemas_e_mescelanea.csv:7984` **b_tonbridge** — Tonbridge
+- `04_sistemas_e_mescelanea.csv:7985` **c_sussex_adj** — Sussexian
+- `04_sistemas_e_mescelanea.csv:7986` **b_hastings** — Hastings
+- `04_sistemas_e_mescelanea.csv:7987` **b_pevensey** — Pevensey
+- `04_sistemas_e_mescelanea.csv:7988` **b_chichester** — Chichester
+- `04_sistemas_e_mescelanea.csv:7989` **b_lewes** — Lewes
+- `04_sistemas_e_mescelanea.csv:7990` **b_arundel** — Arundel
+- `04_sistemas_e_mescelanea.csv:7991` **b_rye** — Rye
+- `04_sistemas_e_mescelanea.csv:7992` **b_bramber** — Bramber
+- `04_sistemas_e_mescelanea.csv:7993` **b_bodiam** — Bodiam
+- `04_sistemas_e_mescelanea.csv:7996` **c_winchester_adj** — Winchesterian
+- `04_sistemas_e_mescelanea.csv:7997` **b_southampton** — Southampton
+- `04_sistemas_e_mescelanea.csv:7998` **b_portchester** — Portchester
+- `04_sistemas_e_mescelanea.csv:7999` **b_winchester** — Winchester
+- `04_sistemas_e_mescelanea.csv:8000` **b_carisbrooke** — Carisbrooke
+- `04_sistemas_e_mescelanea.csv:8001` **b_romsey** — Romsey
+- `04_sistemas_e_mescelanea.csv:8002` **b_andover** — Andover
+- `04_sistemas_e_mescelanea.csv:8003` **b_st_swithun** — St Swithun
+- `04_sistemas_e_mescelanea.csv:8004` **b_wherwell** — Wherwell
+- `04_sistemas_e_mescelanea.csv:8005` **c_dorset_adj** — Dorsetian
+- `04_sistemas_e_mescelanea.csv:8006` **b_wareham** — Wareham
+- `04_sistemas_e_mescelanea.csv:8007` **b_corfe** — Corfe
+- `04_sistemas_e_mescelanea.csv:8008` **b_shaftesbury** — Shaftesbury
+- `04_sistemas_e_mescelanea.csv:8009` **b_dorchester** — Dorchester
+- `04_sistemas_e_mescelanea.csv:8010` **b_sherborne** — Sherborne
+- `04_sistemas_e_mescelanea.csv:8011` **b_lyme** — Lyme
+- `04_sistemas_e_mescelanea.csv:8012` **b_weymouth** — Weymouth
+- `04_sistemas_e_mescelanea.csv:8013` **b_wimborne** — Wimborne
+- `04_sistemas_e_mescelanea.csv:8014` **c_somerset_adj** — Somersetian
+- `04_sistemas_e_mescelanea.csv:8015` **b_bath** — Bath
+- `04_sistemas_e_mescelanea.csv:8016` **b_taunton** — Taunton
+- `04_sistemas_e_mescelanea.csv:8017` **b_muchelney** — Muchelney
+- `04_sistemas_e_mescelanea.csv:8018` **b_ilchester** — Ilchester
+- `04_sistemas_e_mescelanea.csv:8019` **b_wells** — Wells
+- `04_sistemas_e_mescelanea.csv:8020` **b_castle_cary** — Castle Cary
+- `04_sistemas_e_mescelanea.csv:8021` **b_glastonbury** — Glastonbury
+- `04_sistemas_e_mescelanea.csv:8022` **b_cleeve** — Cleeve
+- `04_sistemas_e_mescelanea.csv:8023` **d_cornwall** — Cornwall
+- `04_sistemas_e_mescelanea.csv:8024` **d_cornwall_adj** — Cornish
+- `04_sistemas_e_mescelanea.csv:8025` **c_cornwall_adj** — Cornish
+- `04_sistemas_e_mescelanea.csv:8026` **b_bodmin** — Bodmin
+- `04_sistemas_e_mescelanea.csv:8027` **b_launceston** — Launceston
+- `04_sistemas_e_mescelanea.csv:8028` **b_st_germans** — St. Germans
+- `04_sistemas_e_mescelanea.csv:8029` **b_truro** — Truro
+- `04_sistemas_e_mescelanea.csv:8030` **b_liskeard** — Liskeard
+- `04_sistemas_e_mescelanea.csv:8031` **b_tintagel** — Tintagel
+- `04_sistemas_e_mescelanea.csv:8032` **b_st_michael** — St. Michael
+- `04_sistemas_e_mescelanea.csv:8033` **b_restormel** — Restormel
+- `04_sistemas_e_mescelanea.csv:8034` **c_worcester_adj** — Worcesterian
+- `04_sistemas_e_mescelanea.csv:8035` **b_worcester** — Worcester
+- `04_sistemas_e_mescelanea.csv:8036` **b_evesham** — Evesham
+- `04_sistemas_e_mescelanea.csv:8037` **b_droitwich** — Droitwich
+- `04_sistemas_e_mescelanea.csv:8038` **b_kidderminster** — Kidderminster
+- `04_sistemas_e_mescelanea.csv:8039` **b_pershore** — Pershore
+- `04_sistemas_e_mescelanea.csv:8040` **b_malvern** — Malvern
+- `04_sistemas_e_mescelanea.csv:8041` **b_bromsgrove** — Bromsgrove
+- `04_sistemas_e_mescelanea.csv:8042` **b_laughern** — Laughern
+- `04_sistemas_e_mescelanea.csv:8043` **c_devon_adj** — Devonian
+- `04_sistemas_e_mescelanea.csv:8044` **b_exeter** — Exeter
+- `04_sistemas_e_mescelanea.csv:8045` **b_lydford** — Lydford
+- `04_sistemas_e_mescelanea.csv:8046` **b_crediton** — Crediton
+- `04_sistemas_e_mescelanea.csv:8047` **b_totnes** — Totnes
+- `04_sistemas_e_mescelanea.csv:8048` **b_axminster** — Axminster
+- `04_sistemas_e_mescelanea.csv:8049` **b_tavistock** — Tavistock
+- `04_sistemas_e_mescelanea.csv:8050` **b_buckfast** — Buckfast
+- `04_sistemas_e_mescelanea.csv:8051` **b_dartmouth** — Dartmouth
+- `04_sistemas_e_mescelanea.csv:8052` **k_wales** — Wales
+- `04_sistemas_e_mescelanea.csv:8053` **k_wales_adj** — Welsh
+- `04_sistemas_e_mescelanea.csv:8054` **d_gwynedd** — Gwynedd
+- `04_sistemas_e_mescelanea.csv:8055` **d_gwynedd_adj** — Gwyneddian
+- `04_sistemas_e_mescelanea.csv:8056` **c_gwynedd_adj** — Gwyneddian
+- `04_sistemas_e_mescelanea.csv:8057` **b_caernarfon** — Caernarfon
+- `04_sistemas_e_mescelanea.csv:8058` **b_degannwy** — Degannwy
+- `04_sistemas_e_mescelanea.csv:8059` **b_bangor_fawr** — Bangor Fawr
+- `04_sistemas_e_mescelanea.csv:8060` **b_aberffraw** — Aberffraw
+- `04_sistemas_e_mescelanea.csv:8061` **b_harlech** — Harlech
+- `04_sistemas_e_mescelanea.csv:8062` **b_cardigan** — Cardigan
+- `04_sistemas_e_mescelanea.csv:8063` **b_conwy** — Conwy
+- `04_sistemas_e_mescelanea.csv:8064` **b_llanbadarn** — Llanbadarn
+- `04_sistemas_e_mescelanea.csv:8065` **c_perfeddwlad_adj** — Perfeddwladian
+- `04_sistemas_e_mescelanea.csv:8066` **b_denbigh** — Denbigh
+- `04_sistemas_e_mescelanea.csv:8067` **b_rhuddlan** — Rhuddlan
+- `04_sistemas_e_mescelanea.csv:8068` **b_llanelwy** — Llanelwy
+- `04_sistemas_e_mescelanea.csv:8069` **b_flint** — Flint
+- `04_sistemas_e_mescelanea.csv:8070` **b_ruthin** — Ruthin
+- `04_sistemas_e_mescelanea.csv:8071` **b_basingwerk** — Basingwerk
+- `04_sistemas_e_mescelanea.csv:8072` **b_ewloe** — Ewloe
+- `04_sistemas_e_mescelanea.csv:8073` **b_hawarden** — Hawarden
+- `04_sistemas_e_mescelanea.csv:8074` **c_powys_adj** — Powysian
+- `04_sistemas_e_mescelanea.csv:8075` **b_caersws** — Caersws
+- `04_sistemas_e_mescelanea.csv:8076` **b_mathrafal** — Mathrafal
+- `04_sistemas_e_mescelanea.csv:8077` **b_llangollen** — Llangollen
+- `04_sistemas_e_mescelanea.csv:8078` **b_llandinam** — Llandinam
+- `04_sistemas_e_mescelanea.csv:8079` **b_glascwm** — Glascwm
+- `04_sistemas_e_mescelanea.csv:8080` **b_radnor** — Radnor
+- `04_sistemas_e_mescelanea.csv:8081` **b_montgomery** — Montgomery
+- `04_sistemas_e_mescelanea.csv:8082` **b_rhayader** — Rhuddalt
+- `04_sistemas_e_mescelanea.csv:8083` **d_deheubarth** — Deheubarth
+- `04_sistemas_e_mescelanea.csv:8084` **c_dyfed_adj** — Dyfedian
+- `04_sistemas_e_mescelanea.csv:8085` **b_carmarthen** — Carmarthen
+- `04_sistemas_e_mescelanea.csv:8086` **b_dinefwr** — Dinefwr
+- `04_sistemas_e_mescelanea.csv:8087` **b_st_davids** — St. Davids
+- `04_sistemas_e_mescelanea.csv:8088` **b_kidwelly** — Kidwelly
+- `04_sistemas_e_mescelanea.csv:8089` **b_llandeilo** — Llandeilo
+- `04_sistemas_e_mescelanea.csv:8090` **b_pembroke** — Pembroke
+- `04_sistemas_e_mescelanea.csv:8091` **b_narberth** — Narberth
+- `04_sistemas_e_mescelanea.csv:8092` **b_haverford** — Haverford
+- `04_sistemas_e_mescelanea.csv:8093` **c_glamorgan_adj** — Glamorganian
+- `04_sistemas_e_mescelanea.csv:8094` **b_cardiff** — Cardiff
+- `04_sistemas_e_mescelanea.csv:8095` **b_neath** — Neath
+- `04_sistemas_e_mescelanea.csv:8096` **b_llandaff** — Llandaff
+- `04_sistemas_e_mescelanea.csv:8097` **b_caerphilly** — Caerphilly
+- `04_sistemas_e_mescelanea.csv:8098` **b_swansea** — Swansea
+- `04_sistemas_e_mescelanea.csv:8099` **b_loughor** — Loughor
+- `04_sistemas_e_mescelanea.csv:8100` **b_margam** — Margam
+- `04_sistemas_e_mescelanea.csv:8101` **b_ogmore** — Ogmore
+- `04_sistemas_e_mescelanea.csv:8102` **c_gwent_adj** — Gwentian
+- `04_sistemas_e_mescelanea.csv:8103` **b_caerwent** — Caerwent
+- `04_sistemas_e_mescelanea.csv:8104` **b_chepstow** — Chepstow
+- `04_sistemas_e_mescelanea.csv:8105` **b_abergavenny** — Abergavenny
+- `04_sistemas_e_mescelanea.csv:8106` **b_monmouth** — Monmouth
+- `04_sistemas_e_mescelanea.csv:8107` **b_caerleon** — Caerleon
+- `04_sistemas_e_mescelanea.csv:8108` **b_newport** — Newport
+- `04_sistemas_e_mescelanea.csv:8109` **b_brecon** — Brecon
+- `04_sistemas_e_mescelanea.csv:8110` **b_tintern** — Tintern
+- `04_sistemas_e_mescelanea.csv:8111` **k_scotland** — Scotland
+- `04_sistemas_e_mescelanea.csv:8112` **k_scotland_adj** — Scottish
+- `04_sistemas_e_mescelanea.csv:8113` **d_galloway** — Galloway
+- `04_sistemas_e_mescelanea.csv:8114` **c_galloway_adj** — Gallowayan
+- `04_sistemas_e_mescelanea.csv:8115` **b_dumfries** — Dumfries
+- `04_sistemas_e_mescelanea.csv:8116` **b_dunragit** — Dunragit
+- `04_sistemas_e_mescelanea.csv:8117` **b_whithorn** — Whithorn
+- `04_sistemas_e_mescelanea.csv:8118` **b_dunrod** — Dunrod
+- `04_sistemas_e_mescelanea.csv:8119` **b_kirkcudbright** — Kirkcudbright
+- `04_sistemas_e_mescelanea.csv:8120` **b_glenluce** — Glenluce
+- `04_sistemas_e_mescelanea.csv:8121` **b_wigtown** — Wigtown
+- `04_sistemas_e_mescelanea.csv:8122` **b_threave** — Threave
+- `04_sistemas_e_mescelanea.csv:8123` **c_cumberland_adj** — Cumberlander
+- `04_sistemas_e_mescelanea.csv:8124` **b_carlisle** — Carlisle
+- `04_sistemas_e_mescelanea.csv:8125` **b_burgh** — Burgh
+- `04_sistemas_e_mescelanea.csv:8126` **b_gilsland** — Gilsland
+- `04_sistemas_e_mescelanea.csv:8127` **b_penrith** — Penrith
+- `04_sistemas_e_mescelanea.csv:8128` **b_egremont** — Egremont
+- `04_sistemas_e_mescelanea.csv:8129` **b_papcastlet** — Papcastlet
+- `04_sistemas_e_mescelanea.csv:8130` **b_cockermouth** — Cockermouth
+- `04_sistemas_e_mescelanea.csv:8131` **b_dacre** — Dacre
+- `04_sistemas_e_mescelanea.csv:8132` **c_carrick_adj** — Carrickian
+- `04_sistemas_e_mescelanea.csv:8133` **b_turnberry** — Turnberry
+- `04_sistemas_e_mescelanea.csv:8134` **b_dunure** — Dunure
+- `04_sistemas_e_mescelanea.csv:8135` **b_maybole** — Maybole
+- `04_sistemas_e_mescelanea.csv:8136` **b_crossraguel** — Crossraguel
+- `04_sistemas_e_mescelanea.csv:8137` **b_loch_doon** — Loch Doon
+- `04_sistemas_e_mescelanea.csv:8138` **b_ballantrae** — Ballantrae
+- `04_sistemas_e_mescelanea.csv:8139` **b_culzean** — Culzean
+- `04_sistemas_e_mescelanea.csv:8140` **b_greenan** — Greenan
+- `04_sistemas_e_mescelanea.csv:8141` **d_lothian** — Lothian
+- `04_sistemas_e_mescelanea.csv:8142` **c_dunbar_adj** — Dunbarian
+- `04_sistemas_e_mescelanea.csv:8143` **b_dunbar** — Dunbar
+- `04_sistemas_e_mescelanea.csv:8144` **b_berwick** — Berwick
+- `04_sistemas_e_mescelanea.csv:8145` **b_thirlestane** — Thirlestane
+- `04_sistemas_e_mescelanea.csv:8146` **b_tyninghame** — Tyninghame
+- `04_sistemas_e_mescelanea.csv:8147` **b_gordon** — Gordon
+- `04_sistemas_e_mescelanea.csv:8148` **b_huntly** — Huntly
+- `04_sistemas_e_mescelanea.csv:8149` **b_coldingham** — Coldingham
+- `04_sistemas_e_mescelanea.csv:8150` **b_crichton** — Crichton
+- `04_sistemas_e_mescelanea.csv:8151` **c_lothian_adj** — Lothian
+- `04_sistemas_e_mescelanea.csv:8152` **b_edinburgh** — Edinburgh
+- `04_sistemas_e_mescelanea.csv:8153` **b_stirling** — Stirling
+- `04_sistemas_e_mescelanea.csv:8154` **b_abercorn** — Abercorn
+- `04_sistemas_e_mescelanea.csv:8155` **b_linlithgow** — Linlithgow
+- `04_sistemas_e_mescelanea.csv:8156` **b_falkirk** — Falkirk
+- `04_sistemas_e_mescelanea.csv:8157` **b_stow_of_wedale** — Stow of Wedale
+- `04_sistemas_e_mescelanea.csv:8158` **b_leith** — Leith
+- `04_sistemas_e_mescelanea.csv:8159` **b_torphichen** — Torphichen
+- `04_sistemas_e_mescelanea.csv:8160` **d_argyll** — Argyll
+- `04_sistemas_e_mescelanea.csv:8161` **c_clydesdale_adj** — Clydesdalish
+- `04_sistemas_e_mescelanea.csv:8162` **b_renfrew** — Renfrew
+- `04_sistemas_e_mescelanea.csv:8163` **b_st_kentigern** — St Kentigern
+- `04_sistemas_e_mescelanea.csv:8164` **b_glasgow** — Glasgow
+- `04_sistemas_e_mescelanea.csv:8165` **b_lanark** — Lanark
+- `04_sistemas_e_mescelanea.csv:8166` **b_cadzow** — Cadzow
+- `04_sistemas_e_mescelanea.csv:8167` **b_bothwell** — Bothwell
+- `04_sistemas_e_mescelanea.csv:8168` **b_lesmahagow** — Lesmahagow
+- `04_sistemas_e_mescelanea.csv:8169` **b_dumbarton** — Dumbarton
+- `04_sistemas_e_mescelanea.csv:8170` **c_argyll_adj** — Argyllian
+- `04_sistemas_e_mescelanea.csv:8171` **b_st_moluag** — St Moluag
+- `04_sistemas_e_mescelanea.csv:8172` **b_dunollie** — Dunollie
+- `04_sistemas_e_mescelanea.csv:8173` **b_loch_awe** — Loch Awe
+- `04_sistemas_e_mescelanea.csv:8174` **b_sween** — Seen
+- `04_sistemas_e_mescelanea.csv:8175` **b_dunstaffnage** — Dunstaffnage
+- `04_sistemas_e_mescelanea.csv:8176` **b_ardchattan** — Ardchattan
+- `04_sistemas_e_mescelanea.csv:8177` **b_kilmun** — Kilmun
+- `04_sistemas_e_mescelanea.csv:8178` **b_inverary** — Inverary
+- `04_sistemas_e_mescelanea.csv:8179` **d_albany** — Albany
+- `04_sistemas_e_mescelanea.csv:8180` **d_albany_adj** — Albanite
+- `04_sistemas_e_mescelanea.csv:8181` **c_strathearn_adj** — Strathearnian
+- `04_sistemas_e_mescelanea.csv:8182` **b_crieff** — Crieff
+- `04_sistemas_e_mescelanea.csv:8183` **b_dunblane** — Dunblane
+- `04_sistemas_e_mescelanea.csv:8184` **b_tullibardine** — Tullibardine
+- `04_sistemas_e_mescelanea.csv:8185` **b_auchterarder** — Auchterarder
+- `04_sistemas_e_mescelanea.csv:8186` **b_madderty** — Madderty
+- `04_sistemas_e_mescelanea.csv:8187` **b_doune** — Doune
+- `04_sistemas_e_mescelanea.csv:8188` **b_inchaffray** — Inchaffray
+- `04_sistemas_e_mescelanea.csv:8189` **b_kenmore** — Kenmore
+- `04_sistemas_e_mescelanea.csv:8190` **c_fife_adj** — Fifenian
+- `04_sistemas_e_mescelanea.csv:8191` **b_dunfermline** — Dunfermline
+- `04_sistemas_e_mescelanea.csv:8192` **b_cupar** — Cupar
+- `04_sistemas_e_mescelanea.csv:8193` **b_st_andrews** — St. Andrews
+- `04_sistemas_e_mescelanea.csv:8194` **b_kirkcaldy** — Kirkcaldy
+- `04_sistemas_e_mescelanea.csv:8195` **b_kinross** — Kinross
+- `04_sistemas_e_mescelanea.csv:8196` **b_leuchars** — Leuchars
+- `04_sistemas_e_mescelanea.csv:8197` **b_lochore** — Lochore
+- `04_sistemas_e_mescelanea.csv:8198` **b_falkland** — Falkland
+- `04_sistemas_e_mescelanea.csv:8199` **c_atholl_adj** — Athollian
+- `04_sistemas_e_mescelanea.csv:8200` **b_blair_atholl** — Blair Atholl
+- `04_sistemas_e_mescelanea.csv:8201` **b_glen_dochart** — Glen Dochart
+- `04_sistemas_e_mescelanea.csv:8202` **b_pitlochry** — Pitlochry
+- `04_sistemas_e_mescelanea.csv:8203` **b_fortingall** — Fortingall
+- `04_sistemas_e_mescelanea.csv:8204` **b_grandtully** — Grandtully
+- `04_sistemas_e_mescelanea.csv:8205` **b_rannoch** — Rannoch
+- `04_sistemas_e_mescelanea.csv:8206` **b_strathardle** — Strathardle
+- `04_sistemas_e_mescelanea.csv:8207` **b_struan** — Struan
+- `04_sistemas_e_mescelanea.csv:8208` **b_moulin** — Moulin
+- `04_sistemas_e_mescelanea.csv:8209` **b_blair** — Blair
+- `04_sistemas_e_mescelanea.csv:8210` **c_gowrie_adj** — Gowrian
+- `04_sistemas_e_mescelanea.csv:8211` **b_scone** — Scone
+- `04_sistemas_e_mescelanea.csv:8212` **b_dunkeld** — Dunkeld
+- `04_sistemas_e_mescelanea.csv:8213` **b_perth** — Perth
+- `04_sistemas_e_mescelanea.csv:8214` **b_forteviot** — Forteviot
+- `04_sistemas_e_mescelanea.csv:8215` **b_dundee** — Dundee
+- `04_sistemas_e_mescelanea.csv:8216` **b_abernethy** — Abernethy
+- `04_sistemas_e_mescelanea.csv:8217` **b_clunie** — Clunie
+- `04_sistemas_e_mescelanea.csv:8218` **b_errol** — Errol
+- `04_sistemas_e_mescelanea.csv:8219` **c_buchan_adj** — Buchanian
+- `04_sistemas_e_mescelanea.csv:8220` **b_aberdeen** — Aberdeen
+- `04_sistemas_e_mescelanea.csv:8221` **b_banff** — Banff
+- `04_sistemas_e_mescelanea.csv:8222` **b_deer** — Deer
+- `04_sistemas_e_mescelanea.csv:8223` **b_kintore** — Kintore
+- `04_sistemas_e_mescelanea.csv:8224` **b_inverurie** — Inverurie
+- `04_sistemas_e_mescelanea.csv:8225` **b_fyvie** — Fyvie
+- `04_sistemas_e_mescelanea.csv:8226` **b_ellon** — Ellon
+- `04_sistemas_e_mescelanea.csv:8227` **b_st_machar** — St Machar
+- `04_sistemas_e_mescelanea.csv:8228` **d_moray** — Moray
+- `04_sistemas_e_mescelanea.csv:8229` **b_forres** — Forres
+- `04_sistemas_e_mescelanea.csv:8230` **b_cawdor** — Cawdor
+- `04_sistemas_e_mescelanea.csv:8231` **b_elgin** — Elgin
+- `04_sistemas_e_mescelanea.csv:8232` **b_nairn** — Nairn
+- `04_sistemas_e_mescelanea.csv:8233` **b_inverness** — Inverness
+- `04_sistemas_e_mescelanea.csv:8234` **b_lochindorb** — Lochindorb
+- `04_sistemas_e_mescelanea.csv:8235` **b_kinloss** — Kinloss
+- `04_sistemas_e_mescelanea.csv:8236` **b_urquhart** — Urquhart
+- `04_sistemas_e_mescelanea.csv:8237` **c_teviotdale_adj** — Teviotdalian
+- `04_sistemas_e_mescelanea.csv:8238` **b_jedburgh** — Jedburgh
+- `04_sistemas_e_mescelanea.csv:8239` **b_roxburgh** — Roxburgh
+- `04_sistemas_e_mescelanea.csv:8240` **b_peebles** — Annandale
+- `04_sistemas_e_mescelanea.csv:8241` **b_melrose** — Melrose
+- `04_sistemas_e_mescelanea.csv:8242` **b_kelso** — Kelso
+- `04_sistemas_e_mescelanea.csv:8243` **b_selkirk** — Selkirk
+- `04_sistemas_e_mescelanea.csv:8244` **b_maxwell** — Maxwell
+- `04_sistemas_e_mescelanea.csv:8245` **b_ednam** — Ednam
+- `04_sistemas_e_mescelanea.csv:8246` **c_caithness_adj** — Caithnessian
+- `04_sistemas_e_mescelanea.csv:8247` **b_wick** — Wick
+- `04_sistemas_e_mescelanea.csv:8248` **b_dunbeath** — Dunbeath
+- `04_sistemas_e_mescelanea.csv:8249` **b_dornoch** — Dornoch
+- `04_sistemas_e_mescelanea.csv:8250` **b_thurso** — Thurso
+- `04_sistemas_e_mescelanea.csv:8251` **b_dunrobin** — Dunrobin
+- `04_sistemas_e_mescelanea.csv:8252` **b_freswick** — Freswick
+- `04_sistemas_e_mescelanea.csv:8253` **b_golspie** — Golspie
+- `04_sistemas_e_mescelanea.csv:8254` **b_latheron** — Latheron
+- `04_sistemas_e_mescelanea.csv:8255` **d_the_isles** — Man
+- `04_sistemas_e_mescelanea.csv:8256` **d_the_isles_adj** — Manx
+- `04_sistemas_e_mescelanea.csv:8257` **c_ross_adj** — Rossian
+- `04_sistemas_e_mescelanea.csv:8258` **b_avoch** — Avoch
+- `04_sistemas_e_mescelanea.csv:8259` **b_dingwall** — Dingwall
+- `04_sistemas_e_mescelanea.csv:8260` **b_rosemarkie** — Rosemarkie
+- `04_sistemas_e_mescelanea.csv:8261` **b_fortrose** — Fortrose
+- `04_sistemas_e_mescelanea.csv:8262` **b_fearn** — Fearn
+- `04_sistemas_e_mescelanea.csv:8263` **b_tain** — Tain
+- `04_sistemas_e_mescelanea.csv:8264` **b_cromarty** — Cromarty
+- `04_sistemas_e_mescelanea.csv:8265` **b_applecross** — Applecross
+- `04_sistemas_e_mescelanea.csv:8266` **c_innse_gall_adj** — Hebridean
+- `04_sistemas_e_mescelanea.csv:8267` **b_snizort** — Snizort
+- `04_sistemas_e_mescelanea.csv:8268` **b_finlaggan** — Finlaggan
+- `04_sistemas_e_mescelanea.csv:8269` **b_iona** — Iona
+- `04_sistemas_e_mescelanea.csv:8270` **b_stornoway** — Stornoway
+- `04_sistemas_e_mescelanea.csv:8271` **b_laggan** — Laggan
+- `04_sistemas_e_mescelanea.csv:8272` **b_dunvegan** — Dunvegan
+- `04_sistemas_e_mescelanea.csv:8273` **b_dunyveg** — Dunyveg
+- `04_sistemas_e_mescelanea.csv:8274` **b_uig** — Uig
+- `04_sistemas_e_mescelanea.csv:8275` **c_isle_of_man_adj** — Manx
+- `04_sistemas_e_mescelanea.csv:8276` **b_peel** — Peel
+- `04_sistemas_e_mescelanea.csv:8277` **b_rushen** — Rushen
+- `04_sistemas_e_mescelanea.csv:8278` **b_maughold** — Maughold
+- `04_sistemas_e_mescelanea.csv:8279` **b_douglas** — Douglas
+- `04_sistemas_e_mescelanea.csv:8280` **b_kirk_michael** — Kirk Michael
+- `04_sistemas_e_mescelanea.csv:8281` **b_sulby** — Sulby
+- `04_sistemas_e_mescelanea.csv:8282` **b_inis_patraic** — Inis Patraic
+- `04_sistemas_e_mescelanea.csv:8283` **b_laxey** — Laxey
+- `04_sistemas_e_mescelanea.csv:8284` **k_ireland** — Ireland
+- `04_sistemas_e_mescelanea.csv:8285` **k_ireland_adj** — Irish
+- `04_sistemas_e_mescelanea.csv:8286` **d_ulster** — Ulster
+- `04_sistemas_e_mescelanea.csv:8287` **c_tyrone_adj** — Tir Eoghainian
+- `04_sistemas_e_mescelanea.csv:8288` **b_coleraine** — Coleraine
+- `04_sistemas_e_mescelanea.csv:8289` **b_dungannon** — Dungannon
+- `04_sistemas_e_mescelanea.csv:8290` **b_aileach** — Aileach
+- `04_sistemas_e_mescelanea.csv:8291` **b_maghera** — Maghera
+- `04_sistemas_e_mescelanea.csv:8292` **b_derry** — Derry
+- `04_sistemas_e_mescelanea.csv:8293` **b_omagh** — Omagh
+- `04_sistemas_e_mescelanea.csv:8294` **b_tullyhogue** — Tullyhogue
+- `04_sistemas_e_mescelanea.csv:8295` **b_dungiven** — Dungiven
+- `04_sistemas_e_mescelanea.csv:8296` **c_tyrconnell_adj** — Tyrconnellian
+- `04_sistemas_e_mescelanea.csv:8297` **b_gartan** — Gartan
+- `04_sistemas_e_mescelanea.csv:8298` **b_moville** — Moville
+- `04_sistemas_e_mescelanea.csv:8299` **b_raphoe** — Raphoe
+- `04_sistemas_e_mescelanea.csv:8300` **b_fahan** — Fahan
+- `04_sistemas_e_mescelanea.csv:8301` **b_donegal** — Donegal
+- `04_sistemas_e_mescelanea.csv:8302` **b_ballyshannon** — Ballyshannon
+- `04_sistemas_e_mescelanea.csv:8303` **b_kilmacrenan** — Kilmacrenan
+- `04_sistemas_e_mescelanea.csv:8304` **b_ballymacswiney** — Ballymacswiney
+- `04_sistemas_e_mescelanea.csv:8305` **c_ulster_adj** — Ulsterian
+- `04_sistemas_e_mescelanea.csv:8306` **b_downpatrick** — Downpatrick
+- `04_sistemas_e_mescelanea.csv:8307` **b_dunseverick** — Dunseverick
+- `04_sistemas_e_mescelanea.csv:8308` **b_bangor** — Bangor
+- `04_sistemas_e_mescelanea.csv:8309` **b_carrickfergus** — Carrickfergus
+- `04_sistemas_e_mescelanea.csv:8310` **b_connor** — Connor
+- `04_sistemas_e_mescelanea.csv:8311` **b_dromore** — Dromore
+- `04_sistemas_e_mescelanea.csv:8312` **b_larne** — Larne
+- `04_sistemas_e_mescelanea.csv:8313` **b_dunluce** — Dunluce
+- `04_sistemas_e_mescelanea.csv:8314` **d_connacht** — Connacht
+- `04_sistemas_e_mescelanea.csv:8315` **c_oriel_adj** — Orielian
+- `04_sistemas_e_mescelanea.csv:8316` **b_clones** — Clones
+- `04_sistemas_e_mescelanea.csv:8317` **b_armagh** — Armagh
+- `04_sistemas_e_mescelanea.csv:8318` **b_dundalk** — Dundalk
+- `04_sistemas_e_mescelanea.csv:8319` **b_clogher** — Clogher
+- `04_sistemas_e_mescelanea.csv:8320` **b_drogheda** — Drogheda
+- `04_sistemas_e_mescelanea.csv:8321` **b_monaghan** — Monaghan
+- `04_sistemas_e_mescelanea.csv:8322` **b_olouth** — Louth
+- `04_sistemas_e_mescelanea.csv:8323` **b_ardee** — Ardee
+- `04_sistemas_e_mescelanea.csv:8324` **c_breifne_adj** — Breifnian
+- `04_sistemas_e_mescelanea.csv:8325` **b_dromahair** — Dromahair
+- `04_sistemas_e_mescelanea.csv:8326` **b_kilmore** — Kilmore
+- `04_sistemas_e_mescelanea.csv:8327` **b_cavan** — Cavan
+- `04_sistemas_e_mescelanea.csv:8328` **b_longford** — Longford
+- `04_sistemas_e_mescelanea.csv:8329` **b_ardagh** — Ardagh
+- `04_sistemas_e_mescelanea.csv:8330` **b_leitrim** — Leitrim
+- `04_sistemas_e_mescelanea.csv:8331` **b_drumcliffe** — Drumcliffe
+- `04_sistemas_e_mescelanea.csv:8332` **b_kells** — Kells
+- `04_sistemas_e_mescelanea.csv:8333` **c_connacht_adj** — Connachtian
+- `04_sistemas_e_mescelanea.csv:8334` **b_galway** — Galway
+- `04_sistemas_e_mescelanea.csv:8335` **b_elphin** — Elphin
+- `04_sistemas_e_mescelanea.csv:8336` **b_tuam** — Tuam
+- `04_sistemas_e_mescelanea.csv:8337` **b_clonfert** — Clonfert
+- `04_sistemas_e_mescelanea.csv:8338` **b_roscommon** — Roscommon
+- `04_sistemas_e_mescelanea.csv:8341` **b_anchory** — Anchory
+- `04_sistemas_e_mescelanea.csv:8342` **d_meath** — Meath
+- `04_sistemas_e_mescelanea.csv:8343` **c_kildare_adj** — Kildarian
+- `04_sistemas_e_mescelanea.csv:8344` **b_knockaulin** — Knockaulin
+- `04_sistemas_e_mescelanea.csv:8345` **b_athlone** — Athlone
+- `04_sistemas_e_mescelanea.csv:8346` **b_kildare** — Kildare
+- `04_sistemas_e_mescelanea.csv:8347` **b_maynooth** — Maynooth
+- `04_sistemas_e_mescelanea.csv:8348` **b_st_brigit** — St Brigit
+- `04_sistemas_e_mescelanea.csv:8349` **b_rathangan** — Rathangan
+- `04_sistemas_e_mescelanea.csv:8350` **b_durrow** — Durrow
+- `04_sistemas_e_mescelanea.csv:8351` **b_clonard** — Clonard
+- `04_sistemas_e_mescelanea.csv:8352` **c_dublin_adj** — Dubliner
+- `04_sistemas_e_mescelanea.csv:8353` **b_ath_cliath** — Ath Cliath
+- `04_sistemas_e_mescelanea.csv:8354` **b_christ_church** — Christ Church
+- `04_sistemas_e_mescelanea.csv:8355` **b_dublin** — Dublin
+- `04_sistemas_e_mescelanea.csv:8356` **b_clondalkin** — Clondalkin
+- `04_sistemas_e_mescelanea.csv:8357` **b_finglas** — Finglas
+- `04_sistemas_e_mescelanea.csv:8358` **b_wicklow** — Wicklow
+- `04_sistemas_e_mescelanea.csv:8359` **b_mellifont** — Mellifont
+- `04_sistemas_e_mescelanea.csv:8360` **b_trim** — Trim
+- `04_sistemas_e_mescelanea.csv:8361` **d_leinster** — Leinster
+- `04_sistemas_e_mescelanea.csv:8362` **c_ossory_adj** — Ossoryan
+- `04_sistemas_e_mescelanea.csv:8363` **b_kilkenny** — Kilkenny
+- `04_sistemas_e_mescelanea.csv:8364` **b_gowran** — Gowran
+- `04_sistemas_e_mescelanea.csv:8365` **b_clonmacnoise** — Clonmacnoise
+- `04_sistemas_e_mescelanea.csv:8366` **b_aghaboe** — Aghaboe
+- `04_sistemas_e_mescelanea.csv:8367` **b_jerpoint** — Jerpoint
+- `04_sistemas_e_mescelanea.csv:8368` **b_callan** — Callan
+- `04_sistemas_e_mescelanea.csv:8369` **b_grennan** — Grennan
+- `04_sistemas_e_mescelanea.csv:8370` **b_grannagh** — Grannagh
+- `04_sistemas_e_mescelanea.csv:8371` **c_leinster_adj** — Leinsterian
+- `04_sistemas_e_mescelanea.csv:8372` **b_wexford** — Wexford
+- `04_sistemas_e_mescelanea.csv:8373` **b_leighlin** — Leighlin
+- `04_sistemas_e_mescelanea.csv:8374` **b_arklow** — Arklow
+- `04_sistemas_e_mescelanea.csv:8375` **b_carlow** — Carlow
+- `04_sistemas_e_mescelanea.csv:8376` **b_ferns** — Ferns
+- `04_sistemas_e_mescelanea.csv:8377` **b_glendalough** — Glendalough
+- `04_sistemas_e_mescelanea.csv:8378` **b_naas** — Naas
+- `04_sistemas_e_mescelanea.csv:8379` **b_enniscorthy** — Enniscorthy
+- `04_sistemas_e_mescelanea.csv:8380` **d_munster** — Munster
+- `04_sistemas_e_mescelanea.csv:8381` **b_munster** — Münster
+- `04_sistemas_e_mescelanea.csv:8382` **b_dortmund** — Dortmund
+- `04_sistemas_e_mescelanea.csv:8383` **b_essen** — Essen
+- `04_sistemas_e_mescelanea.csv:8384` **b_greven** — Greven
+- `04_sistemas_e_mescelanea.csv:8385` **b_gutersloh** — Gütersloh
+- `04_sistemas_e_mescelanea.csv:8386` **b_steinfurt** — Steinfurt
+- `04_sistemas_e_mescelanea.csv:8387` **b_gronau** — Gronau
+- `04_sistemas_e_mescelanea.csv:8388` **b_ahlen** — Ahlen
+- `04_sistemas_e_mescelanea.csv:8389` **c_thomond_adj** — Thomondian
+- `04_sistemas_e_mescelanea.csv:8390` **b_limerick** — Limerick
+- `04_sistemas_e_mescelanea.csv:8391` **b_bunratty** — Bunratty
+- `04_sistemas_e_mescelanea.csv:8392` **b_killaloe** — Killaloe
+- `04_sistemas_e_mescelanea.csv:8393` **b_emly** — Emly
+- `04_sistemas_e_mescelanea.csv:8394` **b_ennis** — Ennis
+- `04_sistemas_e_mescelanea.csv:8395` **b_kilfenora** — Kilfenora
+- `04_sistemas_e_mescelanea.csv:8396` **b_askeaton** — Askeaton
+- `04_sistemas_e_mescelanea.csv:8397` **b_adare** — Adare
+- `04_sistemas_e_mescelanea.csv:8398` **c_ormond_adj** — Ormondian
+- `04_sistemas_e_mescelanea.csv:8399` **b_waterford** — Waterford
+- `04_sistemas_e_mescelanea.csv:8400` **b_cahir** — Cahir
+- `04_sistemas_e_mescelanea.csv:8401` **b_cashel** — Cashel
+- `04_sistemas_e_mescelanea.csv:8402` **b_clonmel** — Clonmel
+- `04_sistemas_e_mescelanea.csv:8403` **b_lismore** — Lismore
+- `04_sistemas_e_mescelanea.csv:8404` **b_roscrea** — Roscrea
+- `04_sistemas_e_mescelanea.csv:8405` **b_nenagh** — Nenagh
+- `04_sistemas_e_mescelanea.csv:8406` **b_fethard** — Fethard
+- `04_sistemas_e_mescelanea.csv:8407` **c_desmond_adj** — Desmondian
+- `04_sistemas_e_mescelanea.csv:8408` **b_cork** — Cork
+- `04_sistemas_e_mescelanea.csv:8409` **b_dunasead** — Dunasead
+- `04_sistemas_e_mescelanea.csv:8410` **b_ross** — Ross
+- `04_sistemas_e_mescelanea.csv:8411` **b_youghal** — Youghal
+- `04_sistemas_e_mescelanea.csv:8412` **b_ardfert** — Ardfert
+- `04_sistemas_e_mescelanea.csv:8413` **b_cloyne** — Cloyne
+- `04_sistemas_e_mescelanea.csv:8414` **b_fermoy** — Fermoy
+- `04_sistemas_e_mescelanea.csv:8415` **b_blarney** — Blarney
+- `04_sistemas_e_mescelanea.csv:8416` **k_norway** — Norway
+- `04_sistemas_e_mescelanea.csv:8417` **k_norway_adj** — Norwegian
+- `04_sistemas_e_mescelanea.csv:8418` **d_iceland** — Iceland
+- `04_sistemas_e_mescelanea.csv:8419` **d_iceland_adj** — Icelandic
+- `04_sistemas_e_mescelanea.csv:8420` **c_vestisland_adj** — West Icelandic
+- `04_sistemas_e_mescelanea.csv:8421` **b_reykjavik** — Reykjavik
+- `04_sistemas_e_mescelanea.csv:8422` **b_alftanes** — Alftanes
+- `04_sistemas_e_mescelanea.csv:8423` **b_skalholt** — Skalholt
+- `04_sistemas_e_mescelanea.csv:8424` **b_pingvellir** — Thingvellir
+- `04_sistemas_e_mescelanea.csv:8425` **b_kjalarnes** — Kjalarnes
+- `04_sistemas_e_mescelanea.csv:8426` **b_hlidarendi** — Hlidarendi
+- `04_sistemas_e_mescelanea.csv:8427` **b_hvamm** — Hvamm
+- `04_sistemas_e_mescelanea.csv:8428` **b_borg** — Borg
+- `04_sistemas_e_mescelanea.csv:8429` **c_austisland_adj** — East Icelandic
+- `04_sistemas_e_mescelanea.csv:8430` **b_husavik** — Husavik
+- `04_sistemas_e_mescelanea.csv:8431` **b_hrisey** — Hrisey
+- `04_sistemas_e_mescelanea.csv:8432` **b_holar** — Holar
+- `04_sistemas_e_mescelanea.csv:8433` **b_glaumbaer** — Glaumbaer
+- `04_sistemas_e_mescelanea.csv:8434` **b_valpjotstadur** — Valþjotstadur
+- `04_sistemas_e_mescelanea.csv:8435` **b_akureyri** — Akureyri
+- `04_sistemas_e_mescelanea.csv:8436` **b_kirkjubaer** — Kirkjubaer
+- `04_sistemas_e_mescelanea.csv:8437` **b_goddalir** — Goddalir
+- `04_sistemas_e_mescelanea.csv:8438` **d_orkney** — Orkney
+- `04_sistemas_e_mescelanea.csv:8439` **d_orkney_adj** — Orknian
+- `04_sistemas_e_mescelanea.csv:8440` **c_faereyar_adj** — Fairy
+- `04_sistemas_e_mescelanea.csv:8441` **b_skansin** — Skansin
+- `04_sistemas_e_mescelanea.csv:8442` **b_torshavn** — Torshavn
+- `04_sistemas_e_mescelanea.csv:8443` **b_kirkjubour** — Kirkjubour
+- `04_sistemas_e_mescelanea.csv:8444` **b_funningur** — Funningur
+- `04_sistemas_e_mescelanea.csv:8445` **b_kvivik** — Kvivik
+- `04_sistemas_e_mescelanea.csv:8446` **b_sandur** — Sandur
+- `04_sistemas_e_mescelanea.csv:8447` **b_klaksvik** — Klaksvik
+- `04_sistemas_e_mescelanea.csv:8448` **b_hov** — Hov
+- `04_sistemas_e_mescelanea.csv:8449` **c_shetland_adj** — Shetlander
+- `04_sistemas_e_mescelanea.csv:8450` **b_scalloway** — Scalloway
+- `04_sistemas_e_mescelanea.csv:8451` **b_muness** — Muness
+- `04_sistemas_e_mescelanea.csv:8452` **b_tingwall** — Tingwall
+- `04_sistemas_e_mescelanea.csv:8453` **b_cunningsburgh** — Cunningsburgh
+- `04_sistemas_e_mescelanea.csv:8454` **b_sumburgh** — Sumburgh
+- `04_sistemas_e_mescelanea.csv:8455` **b_northmavine** — Northmavine
+- `04_sistemas_e_mescelanea.csv:8456` **b_sound** — Sound
+- `04_sistemas_e_mescelanea.csv:8457` **b_yell** — Yell
+- `04_sistemas_e_mescelanea.csv:8458` **c_orkney_adj** — Orcadians
+- `04_sistemas_e_mescelanea.csv:8459` **b_kirkwall** — Kirkwall
+- `04_sistemas_e_mescelanea.csv:8460` **b_birsay** — Birsay
+- `04_sistemas_e_mescelanea.csv:8461` **b_orphir** — Orphir
+- `04_sistemas_e_mescelanea.csv:8462` **b_westray** — Westray
+- `04_sistemas_e_mescelanea.csv:8463` **b_wyre** — Wyre
+- `04_sistemas_e_mescelanea.csv:8464` **b_egilsay** — Egilsay
+- `04_sistemas_e_mescelanea.csv:8465` **b_sanday** — Sanday
+- `04_sistemas_e_mescelanea.csv:8466` **b_ronaldsay** — Ronaldsay
+- `04_sistemas_e_mescelanea.csv:8467` **d_vestlandet** — Vestlandet
+- `04_sistemas_e_mescelanea.csv:8468` **d_vestlandet_adj** — Vestlander
+- `04_sistemas_e_mescelanea.csv:8469` **c_agder_adj** — Agderian
+- `04_sistemas_e_mescelanea.csv:8470` **b_iveland** — Iveland
+- `04_sistemas_e_mescelanea.csv:8471` **b_flekkefjord** — Flekkefjord
+- `04_sistemas_e_mescelanea.csv:8472` **b_hylestad** — Hylestad
+- `04_sistemas_e_mescelanea.csv:8473` **b_grimstad** — Grimstad
+- `04_sistemas_e_mescelanea.csv:8474` **b_visedal** — Visedal
+- `04_sistemas_e_mescelanea.csv:8475` **b_horga** — Horga
+- `04_sistemas_e_mescelanea.csv:8476` **b_holt** — Holt
+- `04_sistemas_e_mescelanea.csv:8477` **b_sirdal** — Sirdal
+- `04_sistemas_e_mescelanea.csv:8478` **c_rogaland_adj** — Rogalander
+- `04_sistemas_e_mescelanea.csv:8479` **b_eikundarsund** — Eikundersund
+- `04_sistemas_e_mescelanea.csv:8480` **b_stavanger** — Stavanger
+- `04_sistemas_e_mescelanea.csv:8481` **b_roldal** — Roldal
+- `04_sistemas_e_mescelanea.csv:8482` **b_naerbo** — Nærbø
+- `04_sistemas_e_mescelanea.csv:8483` **b_klepp** — Klepp
+- `04_sistemas_e_mescelanea.csv:8484` **b_bygdeborg** — Bygdeborg
+- `04_sistemas_e_mescelanea.csv:8485` **b_hesby** — Hesby
+- `04_sistemas_e_mescelanea.csv:8486` **b_jonegarden** — Jonegarden
+- `04_sistemas_e_mescelanea.csv:8487` **c_telemark_adj** — Telemarkian
+- `04_sistemas_e_mescelanea.csv:8488` **b_skien** — Skien
+- `04_sistemas_e_mescelanea.csv:8489` **b_eidsborg** — Eidsborg
+- `04_sistemas_e_mescelanea.csv:8490` **b_fredriksten** — Fredriksten
+- `04_sistemas_e_mescelanea.csv:8491` **b_hitterdals** — Hitterdals
+- `04_sistemas_e_mescelanea.csv:8492` **b_seljord** — Seljord
+- `04_sistemas_e_mescelanea.csv:8493` **b_fyresdal** — Fyresdal
+- `04_sistemas_e_mescelanea.csv:8494` **b_grenland** — Grenland
+- `04_sistemas_e_mescelanea.csv:8495` **b_gimsoy** — Gimsøy
+- `04_sistemas_e_mescelanea.csv:8496` **c_bergenshus_adj** — Bergenian
+- `04_sistemas_e_mescelanea.csv:8497` **b_bergenhus** — Bergenhus
+- `04_sistemas_e_mescelanea.csv:8498` **b_kinsarvik** — Kinsarvik
+- `04_sistemas_e_mescelanea.csv:8499` **b_bergen** — Bergen
+- `04_sistemas_e_mescelanea.csv:8500` **b_hove** — Hove
+- `04_sistemas_e_mescelanea.csv:8501` **b_ask** — Ask
+- `04_sistemas_e_mescelanea.csv:8502` **b_fedje** — Fedje
+- `04_sistemas_e_mescelanea.csv:8503` **d_ostlandet_adj** — Ostlander
+- `04_sistemas_e_mescelanea.csv:8504` **c_vestfold_adj** — Vestfolder
+- `04_sistemas_e_mescelanea.csv:8505` **b_kaupang** — Kaupang
+- `04_sistemas_e_mescelanea.csv:8506` **b_skiringssal** — Skiringssal
+- `04_sistemas_e_mescelanea.csv:8507` **b_uvdal** — Uvdal
+- `04_sistemas_e_mescelanea.csv:8508` **b_nore** — Nore
+- `04_sistemas_e_mescelanea.csv:8509` **b_tonsberg** — Tønsberg
+- `04_sistemas_e_mescelanea.csv:8510` **b_arendall** — Arendall
+- `04_sistemas_e_mescelanea.csv:8511` **b_re** — Re
+- `04_sistemas_e_mescelanea.csv:8512` **b_horten** — Horten
+- `04_sistemas_e_mescelanea.csv:8513` **c_akershus_adj** — Akerian
+- `04_sistemas_e_mescelanea.csv:8514` **b_akershus** — Akershus
+- `04_sistemas_e_mescelanea.csv:8515` **b_oslo** — Oslo
+- `04_sistemas_e_mescelanea.csv:8516` **b_bergheim** — Bergheim
+- `04_sistemas_e_mescelanea.csv:8517` **b_eidsvoll** — Eidsvoll
+- `04_sistemas_e_mescelanea.csv:8518` **b_nes** — Nes
+- `04_sistemas_e_mescelanea.csv:8519` **b_isegran** — Isegran
+- `04_sistemas_e_mescelanea.csv:8520` **b_jessheim** — Jessheim
+- `04_sistemas_e_mescelanea.csv:8521` **b_baerum** — Bærum
+- `04_sistemas_e_mescelanea.csv:8522` **b_lillehammer** — Lillehammer
+- `04_sistemas_e_mescelanea.csv:8523` **b_dovre** — Dovre
+- `04_sistemas_e_mescelanea.csv:8524` **b_favang** — Fåvang
+- `04_sistemas_e_mescelanea.csv:8525` **b_lom** — Lom
+- `04_sistemas_e_mescelanea.csv:8526` **b_oyer** — Øyer
+- `04_sistemas_e_mescelanea.csv:8527` **b_slidre** — Slidre
+- `04_sistemas_e_mescelanea.csv:8528` **b_flesberg** — Flesberg
+- `04_sistemas_e_mescelanea.csv:8529` **b_garmo** — Garmo
+- `04_sistemas_e_mescelanea.csv:8530` **d_trondelag_adj** — Trondish
+- `04_sistemas_e_mescelanea.csv:8531` **b_hamarhus** — Hamarhus
+- `04_sistemas_e_mescelanea.csv:8532` **b_elverum** — Elverum
+- `04_sistemas_e_mescelanea.csv:8533` **b_hamar** — Hamar
+- `04_sistemas_e_mescelanea.csv:8534` **b_kongsvinger** — Kongsvinger
+- `04_sistemas_e_mescelanea.csv:8535` **b_vang** — Vang
+- `04_sistemas_e_mescelanea.csv:8536` **b_loten** — Løten
+- `04_sistemas_e_mescelanea.csv:8537` **b_stange** — Stange
+- `04_sistemas_e_mescelanea.csv:8538` **b_eidskog** — Eidskog
+- `04_sistemas_e_mescelanea.csv:8539` **b_nidaros** — Nidaros
+- `04_sistemas_e_mescelanea.csv:8540` **b_trondheim** — Trondheim
+- `04_sistemas_e_mescelanea.csv:8541` **b_steinvikholm** — Steinvikholm
+- `04_sistemas_e_mescelanea.csv:8542` **b_sverresborg** — Sverresborg
+- `04_sistemas_e_mescelanea.csv:8543` **b_austrått** — Austrått
+- `04_sistemas_e_mescelanea.csv:8544` **b_haltålen** — Haltålen
+- `04_sistemas_e_mescelanea.csv:8545` **c_naumadal_adj** — Naumadalian
+- `04_sistemas_e_mescelanea.csv:8546` **b_tinghaugen** — Tinghaugen
+- `04_sistemas_e_mescelanea.csv:8547` **b_lade** — Lade
+- `04_sistemas_e_mescelanea.csv:8548` **b_logtun** — Logtun
+- `04_sistemas_e_mescelanea.csv:8549` **b_levanger** — Levanger
+- `04_sistemas_e_mescelanea.csv:8550` **b_hegra** — Hegra
+- `04_sistemas_e_mescelanea.csv:8551` **b_maere** — Mære
+- `04_sistemas_e_mescelanea.csv:8552` **b_leksvik** — Leksvik
+- `04_sistemas_e_mescelanea.csv:8553` **b_halsstein** — Halsstein
+- `04_sistemas_e_mescelanea.csv:8554` **c_halogaland_adj** — Hålogalander
+- `04_sistemas_e_mescelanea.csv:8555` **b_somna** — Sømna
+- `04_sistemas_e_mescelanea.csv:8556` **b_bindal** — Bindal
+- `04_sistemas_e_mescelanea.csv:8557` **b_veiga** — Veiga
+- `04_sistemas_e_mescelanea.csv:8558` **b_brunnoy** — Brunnøy
+- `04_sistemas_e_mescelanea.csv:8559` **b_hattfjelldalen** — Hattfjelldalen
+- `04_sistemas_e_mescelanea.csv:8560` **b_lein** — Lein
+- `04_sistemas_e_mescelanea.csv:8561` **b_mosjoen** — Mosjøen
+- `04_sistemas_e_mescelanea.csv:8562` **b_alstahaug** — Alstahaug
+- `04_sistemas_e_mescelanea.csv:8563` **c_finnmark_adj** — Finnmarkian
+- `04_sistemas_e_mescelanea.csv:8564` **b_varghoeya** — Varghoeya
+- `04_sistemas_e_mescelanea.csv:8565` **b_vardohus** — Vardøhus
+- `04_sistemas_e_mescelanea.csv:8566` **b_ostervagen** — Østervåge
+- `04_sistemas_e_mescelanea.csv:8567` **b_malangen** — Malangen
+- `04_sistemas_e_mescelanea.csv:8568` **b_hammerfest** — Hammerfest
+- `04_sistemas_e_mescelanea.csv:8569` **b_karsloy** — Karlsøy
+- `04_sistemas_e_mescelanea.csv:8570` **b_piselvnes** — Piselvnes
+- `04_sistemas_e_mescelanea.csv:8571` **b_tromso** — Tromsø
+- `04_sistemas_e_mescelanea.csv:8572` **c_nordland_adj** — Nordlander
+- `04_sistemas_e_mescelanea.csv:8573` **b_rost** — Røst
+- `04_sistemas_e_mescelanea.csv:8574` **b_kabelvag** — Kabelvåg
+- `04_sistemas_e_mescelanea.csv:8575` **b_bodo** — Bodø
+- `04_sistemas_e_mescelanea.csv:8576` **b_narvik** — Narvik
+- `04_sistemas_e_mescelanea.csv:8578` **b_andenes** — Andenes
+- `04_sistemas_e_mescelanea.csv:8579` **b_beiarn** — Beiarn
+- `04_sistemas_e_mescelanea.csv:8580` **b_harstad** — Harstad
+- `04_sistemas_e_mescelanea.csv:8581` **d_jamtland** — Jämtland
+- `04_sistemas_e_mescelanea.csv:8582` **d_jamtland_adj** — Jamtlandic
+- `04_sistemas_e_mescelanea.csv:8583` **c_jamtland_adj** — Jamtlandic
+- `04_sistemas_e_mescelanea.csv:8584` **b_mjalleborgen** — Mjälleborgen
+- `04_sistemas_e_mescelanea.csv:8585` **b_husan** — Husån
+- `04_sistemas_e_mescelanea.csv:8586` **b_vasterhus** — Västerhus
+- `04_sistemas_e_mescelanea.csv:8587` **c_herjedalen_adj** — Herjedalian
+- `04_sistemas_e_mescelanea.csv:8588` **b_sveg** — Sveg
+- `04_sistemas_e_mescelanea.csv:8589` **b_hogvalen** — Högvålen
+- `04_sistemas_e_mescelanea.csv:8590` **b_tannas** — Tännäs
+- `04_sistemas_e_mescelanea.csv:8591` **k_bohemia** — Bohemia
+- `04_sistemas_e_mescelanea.csv:8592` **k_bohemia_adj** — Bohemian
+- `04_sistemas_e_mescelanea.csv:8593` **d_bohemia** — Bohemia
+- `04_sistemas_e_mescelanea.csv:8594` **d_bohemia_adj** — Bohemian
+- `04_sistemas_e_mescelanea.csv:8595` **b_cheb** — Cheb
+- `04_sistemas_e_mescelanea.csv:8596` **b_kladruby** — Kladruby
+- `04_sistemas_e_mescelanea.csv:8597` **b_tachov** — Tachov
+- `04_sistemas_e_mescelanea.csv:8598` **b_domazlice** — Domazlice
+- `04_sistemas_e_mescelanea.csv:8599` **b_hohenfurth** — Hohenfurth
+- `04_sistemas_e_mescelanea.csv:8600` **b_rosenberg** — Rosenberg
+- `04_sistemas_e_mescelanea.csv:8601` **b_goldenkron** — Golden Kron
+- `04_sistemas_e_mescelanea.csv:8602` **b_susice** — Susice
+- `04_sistemas_e_mescelanea.csv:8603` **c_praha_adj** — Pragian
+- `04_sistemas_e_mescelanea.csv:8604` **b_praha** — Prague
+- `04_sistemas_e_mescelanea.csv:8605` **b_brevnov** — Brevnov
+- `04_sistemas_e_mescelanea.csv:8606` **b_kuttenberg** — Kuttenberg
+- `04_sistemas_e_mescelanea.csv:8607` **b_karlstein** — Karlstein
+- `04_sistemas_e_mescelanea.csv:8608` **b_slany** — Slany
+- `04_sistemas_e_mescelanea.csv:8609` **b_kolin** — Kolin
+- `04_sistemas_e_mescelanea.csv:8610` **b_stare_mesto** — Stare Mesto
+- `04_sistemas_e_mescelanea.csv:8611` **b_zbraslav** — Zbraslav
+- `04_sistemas_e_mescelanea.csv:8612` **b_glatz** — Glatz
+- `04_sistemas_e_mescelanea.csv:8613` **b_nachod** — Nachod
+- `04_sistemas_e_mescelanea.csv:8614` **b_hradiste** — Hradiste
+- `04_sistemas_e_mescelanea.csv:8615` **b_jicin** — Jicin
+- `04_sistemas_e_mescelanea.csv:8616` **b_trutnov** — Trutnov
+- `04_sistemas_e_mescelanea.csv:8617` **b_kamieniec** — Kamieniec
+- `04_sistemas_e_mescelanea.csv:8618` **b_jaromer** — Jaromer
+- `04_sistemas_e_mescelanea.csv:8619` **b_turnov** — Turnov
+- `04_sistemas_e_mescelanea.csv:8620` **c_litomerice_adj** — Litomerician
+- `04_sistemas_e_mescelanea.csv:8621` **b_usti** — Usti
+- `04_sistemas_e_mescelanea.csv:8622` **b_zatec** — Zatec
+- `04_sistemas_e_mescelanea.csv:8623` **b_jachymov** — Jachymov
+- `04_sistemas_e_mescelanea.csv:8624` **b_kadan** — Kadan
+- `04_sistemas_e_mescelanea.csv:8625` **b_ceskalipa** — Ceska Lipa
+- `04_sistemas_e_mescelanea.csv:8626` **b_duchcov** — Duchcov
+- `04_sistemas_e_mescelanea.csv:8627` **b_chomutov** — Chomutov
+- `04_sistemas_e_mescelanea.csv:8628` **b_osek** — Osek
+- `04_sistemas_e_mescelanea.csv:8629` **c_plzen_adj** — Plzenian
+- `04_sistemas_e_mescelanea.csv:8630` **b_plzen** — Plzen
+- `04_sistemas_e_mescelanea.csv:8631` **b_stribo** — Stribro
+- `04_sistemas_e_mescelanea.csv:8632` **b_rokycany** — Rokycany
+- `04_sistemas_e_mescelanea.csv:8633` **b_plasy** — Plasy
+- `04_sistemas_e_mescelanea.csv:8634` **b_pomuk** — Pomuk
+- `04_sistemas_e_mescelanea.csv:8635` **b_budejovice** — Budejovice
+- `04_sistemas_e_mescelanea.csv:8636` **b_pisek** — Pisek
+- `04_sistemas_e_mescelanea.csv:8637` **b_sobeslav** — Sobeslav
+- `04_sistemas_e_mescelanea.csv:8638` **d_moravia** — Moravia
+- `04_sistemas_e_mescelanea.csv:8639` **d_moravia_adj** — Moravian
+- `04_sistemas_e_mescelanea.csv:8640` **c_hradec_adj** — Hradecian
+- `04_sistemas_e_mescelanea.csv:8641` **b_hradeckralove** — Hradec Kralove
+- `04_sistemas_e_mescelanea.csv:8642` **b_pardubice** — Pardubice
+- `04_sistemas_e_mescelanea.csv:8643` **b_litomysl** — Litomysl
+- `04_sistemas_e_mescelanea.csv:8644` **b_zamberk** — Zamberk
+- `04_sistemas_e_mescelanea.csv:8645` **b_policka** — Policka
+- `04_sistemas_e_mescelanea.csv:8646` **b_jihlava** — Jihlava
+- `04_sistemas_e_mescelanea.csv:8647` **b_pelhrimov** — Pelhrimov
+- `04_sistemas_e_mescelanea.csv:8648` **b_chrudim** — Chrudim
+- `04_sistemas_e_mescelanea.csv:8649` **c_olomouc_adj** — Olomoucian
+- `04_sistemas_e_mescelanea.csv:8650` **b_opava** — Opava
+- `04_sistemas_e_mescelanea.csv:8651` **b_olomouc** — Olomouc
+- `04_sistemas_e_mescelanea.csv:8652` **b_sternberk** — Sternberk
+- `04_sistemas_e_mescelanea.csv:8653` **b_boskovice** — Boskovice
+- `04_sistemas_e_mescelanea.csv:8654` **b_zabreh** — Zabreh
+- `04_sistemas_e_mescelanea.csv:8655` **b_moravskatrebova** — Moravska Trebova
+- `04_sistemas_e_mescelanea.csv:8656` **b_zdar** — Zdar
+- `04_sistemas_e_mescelanea.csv:8657` **b_unicov** — Unicov
+- `04_sistemas_e_mescelanea.csv:8658` **c_brno_adj** — Brünnian
+- `04_sistemas_e_mescelanea.csv:8659` **b_ostrava** — Ostrava
+- `04_sistemas_e_mescelanea.csv:8660` **b_prerov** — Prerov
+- `04_sistemas_e_mescelanea.csv:8661` **b_velehrad** — Velehrad
+- `04_sistemas_e_mescelanea.csv:8662` **b_wisowitz** — Wisowitz
+- `04_sistemas_e_mescelanea.csv:8663` **b_uherskebrod** — Uhersky Brod
+- `04_sistemas_e_mescelanea.csv:8664` **b_uherskehradiste** — Uherske Hradiste
+- `04_sistemas_e_mescelanea.csv:8665` **b_kromeriz** — Kromeriz
+- `04_sistemas_e_mescelanea.csv:8666` **b_zlin** — Zlin
+- `04_sistemas_e_mescelanea.csv:8667` **d_abbasid** — Abbasid
+- `04_sistemas_e_mescelanea.csv:8668` **d_arabs** — Arabs
+- `04_sistemas_e_mescelanea.csv:8669` **d_arabs_adj** — Arabian
+- `04_sistemas_e_mescelanea.csv:8670` **d_assassin** — Assassin
+- `04_sistemas_e_mescelanea.csv:8671` **d_balearic** — Balearic
+- `04_sistemas_e_mescelanea.csv:8672` **d_belgrade** — Belgrade
+- `04_sistemas_e_mescelanea.csv:8673` **d_belgrade_adj** — Belgradian
+- `04_sistemas_e_mescelanea.csv:8674` **d_bergen** — Bergen
+- `04_sistemas_e_mescelanea.csv:8675` **d_bordeaux** — Bordeaux
+- `04_sistemas_e_mescelanea.csv:8676` **d_braganza** — Braganza
+- `04_sistemas_e_mescelanea.csv:8677` **d_braganza_adj** — Braganzan
+- `04_sistemas_e_mescelanea.csv:8678` **d_butrinto** — Butrinto
+- `04_sistemas_e_mescelanea.csv:8679` **d_butrinto_adj** — Butrintian
+- `04_sistemas_e_mescelanea.csv:8680` **d_campania** — Campania
+- `04_sistemas_e_mescelanea.csv:8681` **d_campania_adj** — Campanian
+- `04_sistemas_e_mescelanea.csv:8682` **d_catalonia** — Catalonia
+- `04_sistemas_e_mescelanea.csv:8683` **d_catalonia_adj** — Catalonian
+- `04_sistemas_e_mescelanea.csv:8684` **d_chaldea** — Chaldea
+- `04_sistemas_e_mescelanea.csv:8685` **d_chaldea_adj** — Chaldean
+- `04_sistemas_e_mescelanea.csv:8686` **d_cumberland** — Cumberland
+- `04_sistemas_e_mescelanea.csv:8687` **d_cumberland_adj** — Cumberlander
+- `04_sistemas_e_mescelanea.csv:8688` **d_curonian** — Curonians
+- `04_sistemas_e_mescelanea.csv:8689` **d_curonian_adj** — Curonian
+- `04_sistemas_e_mescelanea.csv:8690` **d_don** — Don
+- `04_sistemas_e_mescelanea.csv:8691` **d_don_adj** — Donian
+- `04_sistemas_e_mescelanea.csv:8692` **d_dorostotum** — Dorostotum
+- `04_sistemas_e_mescelanea.csv:8693` **d_dorostotum_adj** — Dorostotian
+- `04_sistemas_e_mescelanea.csv:8694` **d_el_rif** — El Rif
+- `04_sistemas_e_mescelanea.csv:8695` **d_el_rif_adj** — El Rifan
+- `04_sistemas_e_mescelanea.csv:8696` **d_el-arish** — El-Arish
+- `04_sistemas_e_mescelanea.csv:8697` **d_el-arish_adj** — El-Arishan
+- `04_sistemas_e_mescelanea.csv:8698` **d_erzerum** — Erzerum
+- `04_sistemas_e_mescelanea.csv:8699` **d_erzerum_adj** — Erzeruman
+- `04_sistemas_e_mescelanea.csv:8700` **d_estonia** — Estonians
+- `04_sistemas_e_mescelanea.csv:8701` **d_estonia_adj** — Estonian
+- `04_sistemas_e_mescelanea.csv:8702` **d_galatia** — Galatia
+- `04_sistemas_e_mescelanea.csv:8703` **d_galatia_adj** — Galatian
+- `04_sistemas_e_mescelanea.csv:8704` **d_georgia** — Georgia
+- `04_sistemas_e_mescelanea.csv:8705` **d_georgia_adj** — Georgian
+- `04_sistemas_e_mescelanea.csv:8706` **d_gilan** — Gilan
+- `04_sistemas_e_mescelanea.csv:8707` **d_hellas** — Hellas
+- `04_sistemas_e_mescelanea.csv:8709` **d_ikonion** — Ikonion
+- `04_sistemas_e_mescelanea.csv:8710` **d_ikonion_adj** — Ikonian
+- `04_sistemas_e_mescelanea.csv:8711` **d_ingers** — Ingrians
+- `04_sistemas_e_mescelanea.csv:8712` **d_ingers_adj** — Ingrian
+- `04_sistemas_e_mescelanea.csv:8713` **d_kajaneborg** — Kvens
+- `04_sistemas_e_mescelanea.csv:8714` **d_kajaneborg_adj** — Kven
+- `04_sistemas_e_mescelanea.csv:8715` **d_kappadokia** — Kappadokia
+- `04_sistemas_e_mescelanea.csv:8716` **d_kappadokia_adj** — Kappadokian
+- `04_sistemas_e_mescelanea.csv:8717` **d_karnten** — Karnten
+- `04_sistemas_e_mescelanea.csv:8718` **d_karnten_adj** — Karntenite
+- `04_sistemas_e_mescelanea.csv:8719` **d_kexholm** — Käkisalmians
+- `04_sistemas_e_mescelanea.csv:8720` **d_kexholm_adj** — Käkisalmian
+- `04_sistemas_e_mescelanea.csv:8721` **d_khazars** — Khazars
+- `04_sistemas_e_mescelanea.csv:8722` **d_khazars_adj** — Khazarian
+- `04_sistemas_e_mescelanea.csv:8723` **d_kirkuk** — Kirkuk
+- `04_sistemas_e_mescelanea.csv:8724` **d_kirkuk_adj** — Kirkukian
+- `04_sistemas_e_mescelanea.csv:8725` **d_krakow** — Krakow
+- `04_sistemas_e_mescelanea.csv:8726` **d_krakow_adj** — Krakowan
+- `04_sistemas_e_mescelanea.csv:8727` **d_laodikeia** — Laodikeia
+- `04_sistemas_e_mescelanea.csv:8728` **d_laodikeia_adj** — Laodikeian
+- `04_sistemas_e_mescelanea.csv:8729` **d_lettigalians** — Lettigallians
+- `04_sistemas_e_mescelanea.csv:8730` **d_lettigalians_adj** — Lettigallian
+- `04_sistemas_e_mescelanea.csv:8731` **d_luristan** — Luristan
+- `04_sistemas_e_mescelanea.csv:8732` **d_luristan_adj** — Luristani
+- `04_sistemas_e_mescelanea.csv:8733` **d_lut** — Lut
+- `04_sistemas_e_mescelanea.csv:8734` **d_lut_adj** — Lutan
+- `04_sistemas_e_mescelanea.csv:8735` **d_lykia** — Lykia
+- `04_sistemas_e_mescelanea.csv:8736` **d_lykia_adj** — Lykian
+- `04_sistemas_e_mescelanea.csv:8737` **d_mar** — Mar
+- `04_sistemas_e_mescelanea.csv:8738` **d_mar_adj** — Maran
+- `04_sistemas_e_mescelanea.csv:8739` **d_milano** — Milano
+- `04_sistemas_e_mescelanea.csv:8740` **d_milano_adj** — Milanese
+- `04_sistemas_e_mescelanea.csv:8741` **d_minsk** — Minsk
+- `04_sistemas_e_mescelanea.csv:8742` **d_minsk_adj** — Minskian
+- `04_sistemas_e_mescelanea.csv:8743` **d_mordvins** — Mordva
+- `04_sistemas_e_mescelanea.csv:8744` **d_mordvins_adj** — Mordvin
+- `04_sistemas_e_mescelanea.csv:8745` **d_nikomedeia** — Nikomedeia
+- `04_sistemas_e_mescelanea.csv:8746` **d_nikomedeia_adj** — Nikomedeian
+- `04_sistemas_e_mescelanea.csv:8747` **d_osterreich** — Austria
+- `04_sistemas_e_mescelanea.csv:8748` **d_osterreich_adj** — Austrian
+- `04_sistemas_e_mescelanea.csv:8749` **d_pechenegs_adj** — Pecheneg
+- `04_sistemas_e_mescelanea.csv:8750` **k_pechenegs** — Pechenegs
+- `04_sistemas_e_mescelanea.csv:8751` **k_pechenegs_adj** — Pecheneg
+- `04_sistemas_e_mescelanea.csv:8752` **d_pressburg** — Pressburg
+- `04_sistemas_e_mescelanea.csv:8753` **d_pressburg_adj** — Pressburger
+- `04_sistemas_e_mescelanea.csv:8754` **d_pronsk** — Pronsk
+- `04_sistemas_e_mescelanea.csv:8755` **d_pronsk_adj** — Pronskian
+- `04_sistemas_e_mescelanea.csv:8756` **d_pruthenians** — Pruthenians
+- `04_sistemas_e_mescelanea.csv:8757` **d_pruthenians_adj** — Pruthenian
+- `04_sistemas_e_mescelanea.csv:8758` **d_qom** — Qom
+- `04_sistemas_e_mescelanea.csv:8759` **d_qom_adj** — Qomite
+- `04_sistemas_e_mescelanea.csv:8760` **d_romagna** — Romagna
+- `04_sistemas_e_mescelanea.csv:8761` **d_romagna_adj** — Romagnan
+- `04_sistemas_e_mescelanea.csv:8762` **d_salamanca** — Salamanca
+- `04_sistemas_e_mescelanea.csv:8763` **d_salamanca_adj** — Salamancan
+- `04_sistemas_e_mescelanea.csv:8764` **d_sames** — Saamod
+- `04_sistemas_e_mescelanea.csv:8765` **d_sames_adj** — Saamod
+- `04_sistemas_e_mescelanea.csv:8766` **d_sandomiersk** — Sandomiersk
+- `04_sistemas_e_mescelanea.csv:8767` **d_sandomiersk_adj** — Sandomierskan
+- `04_sistemas_e_mescelanea.csv:8768` **d_satakunta** — Satakuntans
+- `04_sistemas_e_mescelanea.csv:8769` **d_satakunta_adj** — Satakuntan
+- `04_sistemas_e_mescelanea.csv:8770` **d_shiraz** — Shiraz
+- `04_sistemas_e_mescelanea.csv:8771` **d_shiraz_adj** — Shirazite
+- `04_sistemas_e_mescelanea.csv:8772` **d_sinope** — Sinope
+- `04_sistemas_e_mescelanea.csv:8773` **d_sinope_adj** — Sinopian
+- `04_sistemas_e_mescelanea.csv:8774` **d_sistan** — Sistan
+- `04_sistemas_e_mescelanea.csv:8775` **d_sistan_adj** — Sistani
+- `04_sistemas_e_mescelanea.csv:8776` **d_slovakia** — Slovakia
+- `04_sistemas_e_mescelanea.csv:8777` **d_slovakia_adj** — Slovakian
+- `04_sistemas_e_mescelanea.csv:8778` **d_swiss** — Switzerland
+- `04_sistemas_e_mescelanea.csv:8779` **d_swiss_adj** — Swiss
+- `04_sistemas_e_mescelanea.csv:8780` **d_tavasts** — Tavastians
+- `04_sistemas_e_mescelanea.csv:8781` **d_tavasts_adj** — Tavastian
+- `04_sistemas_e_mescelanea.csv:8782` **d_trapezous** — Trapezous
+- `04_sistemas_e_mescelanea.csv:8783` **d_trapezous_adj** — Trapezian
+- `04_sistemas_e_mescelanea.csv:8784` **d_turkmens** — Turkmens
+- `04_sistemas_e_mescelanea.csv:8785` **d_turkmens_adj** — Turkmen
+- `04_sistemas_e_mescelanea.csv:8788` **d_varna** — Varna
+- `04_sistemas_e_mescelanea.csv:8789` **d_varna_adj** — Varnan
+- `04_sistemas_e_mescelanea.csv:8790` **d_western_isles** — The Isles
+- `04_sistemas_e_mescelanea.csv:8791` **d_western_isles_adj** — Islander
+- `04_sistemas_e_mescelanea.csv:8792` **d_wielkopolska** — Wielkopolska
+- `04_sistemas_e_mescelanea.csv:8793` **d_wielkopolska_adj** — Wielkopolskan
+- `04_sistemas_e_mescelanea.csv:8794` **d_vlachs** — Vlachs
+- `04_sistemas_e_mescelanea.csv:8795` **d_vlachs_adj** — Vlachite
+- `04_sistemas_e_mescelanea.csv:8796` **d_volga** — Volga
+- `04_sistemas_e_mescelanea.csv:8797` **d_volga_adj** — Volgan
+- `04_sistemas_e_mescelanea.csv:8798` **d_votes** — Votes
+- `04_sistemas_e_mescelanea.csv:8799` **d_votes_adj** — Vote
+- `04_sistemas_e_mescelanea.csv:8800` **d_yatviags_adj** — Yatviag
+- `04_sistemas_e_mescelanea.csv:8801` **d_zara** — Zara
+- `04_sistemas_e_mescelanea.csv:8802` **d_zara_adj** — Zaran
+- `04_sistemas_e_mescelanea.csv:8803` **d_zaragoza** — Zaragoza
+- `04_sistemas_e_mescelanea.csv:8804` **d_zaragoza_adj** — Zaragozan
+- `04_sistemas_e_mescelanea.csv:8805` **d_zemigalians** — Zemigallians
+- `04_sistemas_e_mescelanea.csv:8806` **d_zemigalians_adj** — Zemigallian
+- `04_sistemas_e_mescelanea.csv:8807` **k_almohad** — Almohad
+- `04_sistemas_e_mescelanea.csv:8808` **k_almohad_adj** — Almohad
+- `04_sistemas_e_mescelanea.csv:8809` **k_al-murabitids** — Al-Murabitids
+- `04_sistemas_e_mescelanea.csv:8810` **k_al-murabitids_adj** — Al-Murabitid
+- `04_sistemas_e_mescelanea.csv:8811` **k_aydin** — Aydin
+- `04_sistemas_e_mescelanea.csv:8812` **k_cyprus** — Cyprus
+- `04_sistemas_e_mescelanea.csv:8813` **k_cyprus_adj** — Cypriote
+- `04_sistemas_e_mescelanea.csv:8814` **k_beni_helal** — Beni Helal
+- `04_sistemas_e_mescelanea.csv:8815` **k_beni_helal_adj** — Beni Helali
+- `04_sistemas_e_mescelanea.csv:8816` **k_candar** — Candar
+- `04_sistemas_e_mescelanea.csv:8817` **k_candar_adj** — Candari
+- `04_sistemas_e_mescelanea.csv:8819` **k_cuman_adj** — Cuman
+- `04_sistemas_e_mescelanea.csv:8820` **k_eretnid** — Eretnid
+- `04_sistemas_e_mescelanea.csv:8821` **k_fatimids** — Fatimids
+- `04_sistemas_e_mescelanea.csv:8822` **k_fatimids_adj** — Fatimid
+- `04_sistemas_e_mescelanea.csv:8823` **k_germiyan** — Germiyan
+- `04_sistemas_e_mescelanea.csv:8824` **e_golden_horde** — Golden Horde
+- `04_sistemas_e_mescelanea.csv:8825` **e_golden_horde_adj** — Mongol
+- `04_sistemas_e_mescelanea.csv:8826` **k_hammadid** — Hammadid
+- `04_sistemas_e_mescelanea.csv:8827` **e_il-khanate** — Ilkhanate
+- `04_sistemas_e_mescelanea.csv:8828` **k_kafsid** — Kafsid
+- `04_sistemas_e_mescelanea.csv:8829` **k_karaman** — Karaman
+- `04_sistemas_e_mescelanea.csv:8830` **k_karaman_adj** — Karamani
+- `04_sistemas_e_mescelanea.csv:8831` **k_marinid** — Marinid
+- `04_sistemas_e_mescelanea.csv:8832` **k_mentese** — Mentese
+- `04_sistemas_e_mescelanea.csv:8833` **k_naples** — Naples
+- `04_sistemas_e_mescelanea.csv:8834` **k_naples_adj** — Neapolitan
+- `04_sistemas_e_mescelanea.csv:8835` **k_navarra** — Navarra
+- `04_sistemas_e_mescelanea.csv:8836` **k_navarra_adj** — Navarrese
+- `04_sistemas_e_mescelanea.csv:8837` **k_bosnia** — Bosnia
+- `04_sistemas_e_mescelanea.csv:8838` **k_bosnia_adj** — Bosnian
+- `04_sistemas_e_mescelanea.csv:8839` **k_nubia** — Nubia
+- `04_sistemas_e_mescelanea.csv:8840` **k_nubia_adj** — Nubian
+- `04_sistemas_e_mescelanea.csv:8841` **k_ottoman** — Ottoman Turks
+- `04_sistemas_e_mescelanea.csv:8842` **k_ottoman_adj** — Ottoman
+- `04_sistemas_e_mescelanea.csv:8843` **k_rum** — Rum
+- `04_sistemas_e_mescelanea.csv:8844` **k_rum_adj** — Rumite
+- `04_sistemas_e_mescelanea.csv:8845` **k_saruhan** — Saruhan
+- `04_sistemas_e_mescelanea.csv:8846` **k_saruhan_adj** — Saruhani
+- `04_sistemas_e_mescelanea.csv:8847` **k_spanish_galicia** — Galicia
+- `04_sistemas_e_mescelanea.csv:8848` **k_spanish_galicia_adj** — Galician
+- `04_sistemas_e_mescelanea.csv:8849` **k_tekke** — Tekke
+- `04_sistemas_e_mescelanea.csv:8850` **k_trebizond** — Trebizond
+- `04_sistemas_e_mescelanea.csv:8851` **k_trebizond_adj** — Trebizondian
+- `04_sistemas_e_mescelanea.csv:8852` **k_trinacria** — Trinacria
+- `04_sistemas_e_mescelanea.csv:8853` **k_trinacria_adj** — Trinacrian
+- `04_sistemas_e_mescelanea.csv:8854` **k_venice** — Venice
+- `04_sistemas_e_mescelanea.csv:8855` **k_venice_adj** — Venetian
+- `04_sistemas_e_mescelanea.csv:8856` **k_zenata** — Zenata
+- `04_sistemas_e_mescelanea.csv:8857` **k_zenata_adj** — Zenatan
+- `04_sistemas_e_mescelanea.csv:8858` **k_zirid** — Zirid
+- `04_sistemas_e_mescelanea.csv:8859` **k_ziyanids** — Ziyanids
+- `04_sistemas_e_mescelanea.csv:8860` **k_ziyanids_adj** — Ziyanid
+- `04_sistemas_e_mescelanea.csv:8861` **k_seljuk_turks_adj** — Turkish
+- `04_sistemas_e_mescelanea.csv:8862` **k_papal_state** — The Papacy
+- `04_sistemas_e_mescelanea.csv:8863` **k_papal_state_adj** — Papal
+- `04_sistemas_e_mescelanea.csv:8864` **k_orthodox** — The Ecumenical Patriarchate
+- `04_sistemas_e_mescelanea.csv:8865` **k_orthodox_adj** — Patriarchal
+- `04_sistemas_e_mescelanea.csv:8866` **e_sunni** — The Sunni Caliphate
+- `04_sistemas_e_mescelanea.csv:8867` **e_sunni_adj** — Caliphal
+- `04_sistemas_e_mescelanea.csv:8868` **e_shiite** — The Shia Caliphate
+- `04_sistemas_e_mescelanea.csv:8869` **e_shiite_adj** — Caliphal
+- `04_sistemas_e_mescelanea.csv:8870` **d_hashshashin_adj** — Fedayeen
+- `04_sistemas_e_mescelanea.csv:8871` **d_sunni_cuman_company** — Khazar Company
+- `04_sistemas_e_mescelanea.csv:8872` **d_sunni_cuman_company_adj** — Khazar
+- `04_sistemas_e_mescelanea.csv:8873` **d_shiite_cuman_company** — Steppe Company
+- `04_sistemas_e_mescelanea.csv:8874` **d_shiite_cuman_company_adj** — Steppe
+- `04_sistemas_e_mescelanea.csv:8875` **d_sunni_turkic_company** — Turkmen Company
+- `04_sistemas_e_mescelanea.csv:8876` **d_sunni_turkic_company_adj** — Turkmen
+- `04_sistemas_e_mescelanea.csv:8877` **d_shiite_turkic_company** — Turkoman Company
+- `04_sistemas_e_mescelanea.csv:8878` **d_shiite_turkic_company_adj** — Turkoman
+- `04_sistemas_e_mescelanea.csv:8879` **d_sunni_berber_company** — Berber Company
+- `04_sistemas_e_mescelanea.csv:8880` **d_sunni_berber_company_adj** — Berber
+- `04_sistemas_e_mescelanea.csv:8881` **d_shiite_berber_company** — Tuareg Company
+- `04_sistemas_e_mescelanea.csv:8882` **d_shiite_berber_company_adj** — Berber
+- `04_sistemas_e_mescelanea.csv:8883` **d_sunni_bedouin_company** — Arab Company
+- `04_sistemas_e_mescelanea.csv:8884` **d_sunni_bedouin_company_adj** — Arab
+- `04_sistemas_e_mescelanea.csv:8885` **d_shiite_bedouin_company** — Bedouin Company
+- `04_sistemas_e_mescelanea.csv:8886` **d_shiite_bedouin_company_adj** — Bedouin
+- `04_sistemas_e_mescelanea.csv:8887` **d_teutonic_order** — Teutonic Order
+- `04_sistemas_e_mescelanea.csv:8888` **d_teutonic_order_adj** — Teutonic
+- `04_sistemas_e_mescelanea.csv:8889` **d_knights_templar** — Knights Templar
+- `04_sistemas_e_mescelanea.csv:8890` **d_knights_templar_adj** — Templar
+- `04_sistemas_e_mescelanea.csv:8891` **d_knights_hospitaler** — Knights Hospitaller
+- `04_sistemas_e_mescelanea.csv:8892` **d_knights_hospitaler_adj** — Hospitaller
+- `04_sistemas_e_mescelanea.csv:8893` **d_varangian_guard** — Varangian Guard
+- `04_sistemas_e_mescelanea.csv:8894` **d_varangian_guard_adj** — Varangian
+- `04_sistemas_e_mescelanea.csv:8895` **d_cuman_company** — Cuman Company
+- `04_sistemas_e_mescelanea.csv:8896` **d_cuman_company_adj** — Cuman
+- `04_sistemas_e_mescelanea.csv:8897` **d_rus_company** — Rus Company
+- `04_sistemas_e_mescelanea.csv:8898` **d_rus_company_adj** — Rus
+- `04_sistemas_e_mescelanea.csv:8899` **d_pecheneg_company** — Pecheneg Company
+- `04_sistemas_e_mescelanea.csv:8900` **d_pecheneg_company_adj** — Pecheneg
+- `04_sistemas_e_mescelanea.csv:8901` **d_bulgarian_company** — Bulgarian Company
+- `04_sistemas_e_mescelanea.csv:8902` **d_bulgarian_company_adj** — Bulgarian
+- `04_sistemas_e_mescelanea.csv:8903` **d_turkic_company** — Turkic Company
+- `04_sistemas_e_mescelanea.csv:8904` **d_turkic_company_adj** — Turkic
+- `04_sistemas_e_mescelanea.csv:8905` **d_breton_company** — Breton Company
+- `04_sistemas_e_mescelanea.csv:8906` **d_breton_company_adj** — Breton
+- `04_sistemas_e_mescelanea.csv:8907` **d_swiss_company** — Swiss Company
+- `04_sistemas_e_mescelanea.csv:8908` **d_swiss_company_adj** — Swiss
+- `04_sistemas_e_mescelanea.csv:8909` **d_navarrese_company** — Navarrese Company
+- `04_sistemas_e_mescelanea.csv:8910` **d_navarrese_company_adj** — Navarrese
+- `04_sistemas_e_mescelanea.csv:8911` **d_catalan_company** — Catalan Company
+- `04_sistemas_e_mescelanea.csv:8912` **d_catalan_company_adj** — Catalan
+- `04_sistemas_e_mescelanea.csv:8913` **d_rose_company** — Company of the Rose
+- `04_sistemas_e_mescelanea.csv:8914` **d_rose_company_adj** — Rose
+- `04_sistemas_e_mescelanea.csv:8915` **d_little_hat_company** — Company of the Hat
+- `04_sistemas_e_mescelanea.csv:8916` **d_little_hat_company_adj** — Hat
+- `04_sistemas_e_mescelanea.csv:8917` **d_star_company** — Company of the Star
+- `04_sistemas_e_mescelanea.csv:8918` **d_star_company_adj** — Star
+- `04_sistemas_e_mescelanea.csv:8919` **d_company_of_st_george** — Company of St. George
+- `04_sistemas_e_mescelanea.csv:8920` **d_company_of_st_george_adj** — St. Georgian
+- `04_sistemas_e_mescelanea.csv:8921` **d_great_company** — Great Company
+- `04_sistemas_e_mescelanea.csv:8922` **d_great_company_adj** — Mercenary
+- `04_sistemas_e_mescelanea.csv:8923` **d_white_company** — White Company
+- `04_sistemas_e_mescelanea.csv:8924` **d_white_company_adj** — Mercenary
+- `04_sistemas_e_mescelanea.csv:8925` **d_victual_brothers** — Victual Brothers
+- `04_sistemas_e_mescelanea.csv:8926` **d_victual_brothers_adj** — Victual
+- `04_sistemas_e_mescelanea.csv:8927` **b_kalmar** — Kalmar
+- `04_sistemas_e_mescelanea.csv:8928` **d_koln** — Cologne
+- `04_sistemas_e_mescelanea.csv:8929` **d_koln_adj** — Colognian
+- `04_sistemas_e_mescelanea.csv:8930` **d_lombard_band** — Lombard Band
+- `04_sistemas_e_mescelanea.csv:8931` **d_lombard_band_adj** — Lombard
+- `04_sistemas_e_mescelanea.csv:8932` **d_swiss_band** — Swiss Band
+- `04_sistemas_e_mescelanea.csv:8933` **d_swiss_band_adj** — Swiss
+- `04_sistemas_e_mescelanea.csv:8934` **d_breton_band** — Breton Band
+- `04_sistemas_e_mescelanea.csv:8935` **d_breton_band_adj** — Breton
+- `04_sistemas_e_mescelanea.csv:8936` **d_catalan_band** — Catalan Band
+- `04_sistemas_e_mescelanea.csv:8937` **d_catalan_band_adj** — Catalan
+- `04_sistemas_e_mescelanea.csv:8938` **d_saxon_band** — Saxon Band
+- `04_sistemas_e_mescelanea.csv:8939` **d_saxon_band_adj** — Saxon
+- `04_sistemas_e_mescelanea.csv:8940` **d_cuman_band** — Cuman Band
+- `04_sistemas_e_mescelanea.csv:8941` **d_cuman_band_adj** — Cuman
+- `04_sistemas_e_mescelanea.csv:8942` **d_rus_band** — Rus Band
+- `04_sistemas_e_mescelanea.csv:8943` **d_rus_band_adj** — Rus
+- `04_sistemas_e_mescelanea.csv:8944` **d_pecheneg_band** — Pecheneg Band
+- `04_sistemas_e_mescelanea.csv:8945` **d_pecheneg_band_adj** — Pecheneg
+- `04_sistemas_e_mescelanea.csv:8946` **d_bulgarian_band** — Bulgarian Band
+- `04_sistemas_e_mescelanea.csv:8947` **d_bulgarian_band_adj** — Bulgarian
+- `04_sistemas_e_mescelanea.csv:8948` **d_turkic_band** — Turkic Band
+- `04_sistemas_e_mescelanea.csv:8949` **d_turkic_band_adj** — Turkic
+- `04_sistemas_e_mescelanea.csv:9106` **PROV1** — Vestisland
+- `04_sistemas_e_mescelanea.csv:9107` **PROV2** — Austisland
+- `04_sistemas_e_mescelanea.csv:9108` **PROV3** — Tyrconnell
+- `04_sistemas_e_mescelanea.csv:9109` **PROV4** — Tyrone
+- `04_sistemas_e_mescelanea.csv:9110` **PROV5** — Ulster
+- `04_sistemas_e_mescelanea.csv:9111` **PROV6** — Blekinge
+- `04_sistemas_e_mescelanea.csv:9112` **PROV7** — Oriel
+- `04_sistemas_e_mescelanea.csv:9113` **PROV8** — Breifne
+- `04_sistemas_e_mescelanea.csv:9115` **PROV10** — Kildare
+- `04_sistemas_e_mescelanea.csv:9116` **PROV11** — Dublin
+- `04_sistemas_e_mescelanea.csv:9117` **PROV12** — Ossory
+- `04_sistemas_e_mescelanea.csv:9118` **PROV13** — Thomond
+- `04_sistemas_e_mescelanea.csv:9119` **PROV14** — Desmond
+- `04_sistemas_e_mescelanea.csv:9120` **PROV15** — Ormond
+- `04_sistemas_e_mescelanea.csv:9121` **PROV16** — Leinster
+- `04_sistemas_e_mescelanea.csv:9122` **PROV17** — Hereford
+- `04_sistemas_e_mescelanea.csv:9123` **PROV18** — Dyfed
+- `04_sistemas_e_mescelanea.csv:9124` **PROV19** — Glamorgan
+- `04_sistemas_e_mescelanea.csv:9125` **PROV20** — Gwent
+- `04_sistemas_e_mescelanea.csv:9126` **PROV21** — Gloucester
+- `04_sistemas_e_mescelanea.csv:9127` **PROV22** — Oxford
+- `04_sistemas_e_mescelanea.csv:9128` **PROV23** — Wiltshire
+- `04_sistemas_e_mescelanea.csv:9129` **PROV24** — Surrey
+- `04_sistemas_e_mescelanea.csv:9130` **PROV25** — Sussex
+- `04_sistemas_e_mescelanea.csv:9131` **PROV26** — Winchester
+- `04_sistemas_e_mescelanea.csv:9132` **PROV29** — Devon
+- `04_sistemas_e_mescelanea.csv:9133` **PROV30** — Worcester
+- `04_sistemas_e_mescelanea.csv:9135` **PROV32** — Middlesex
+- `04_sistemas_e_mescelanea.csv:9136` **PROV33** — Færeyar
+- `04_sistemas_e_mescelanea.csv:9137` **PROV34** — Shetland
+- `04_sistemas_e_mescelanea.csv:9139` **PROV36** — Orkney
+- `04_sistemas_e_mescelanea.csv:9140` **PROV37** — Caithness
+- `04_sistemas_e_mescelanea.csv:9141` **PROV38** — Teviotdale
+- `04_sistemas_e_mescelanea.csv:9142` **PROV39** — Ross
+- `04_sistemas_e_mescelanea.csv:9143` **PROV40** — Moray
+- `04_sistemas_e_mescelanea.csv:9144` **PROV41** — Buchan
+- `04_sistemas_e_mescelanea.csv:9145` **PROV42** — Strathearn
+- `04_sistemas_e_mescelanea.csv:9146` **PROV43** — Gowrie
+- `04_sistemas_e_mescelanea.csv:9147` **PROV44** — Atholl
+- `04_sistemas_e_mescelanea.csv:9148` **PROV45** — Argyll
+- `04_sistemas_e_mescelanea.csv:9149` **PROV46** — Fife
+- `04_sistemas_e_mescelanea.csv:9150` **PROV47** — Clydesdale
+- `04_sistemas_e_mescelanea.csv:9151` **PROV48** — Lothian
+- `04_sistemas_e_mescelanea.csv:9152` **PROV49** — Carrick
+- `04_sistemas_e_mescelanea.csv:9153` **PROV50** — Galloway
+- `04_sistemas_e_mescelanea.csv:9154` **PROV51** — Dunbar
+- `04_sistemas_e_mescelanea.csv:9155` **PROV52** — Northumberland
+- `04_sistemas_e_mescelanea.csv:9156` **PROV53** — Cumberland
+- `04_sistemas_e_mescelanea.csv:9158` **PROV55** — Westmorland
+- `04_sistemas_e_mescelanea.csv:9159` **PROV56** — Durham
+- `04_sistemas_e_mescelanea.csv:9160` **PROV57** — York
+- `04_sistemas_e_mescelanea.csv:9161` **PROV58** — Lancaster
+- `04_sistemas_e_mescelanea.csv:9162` **PROV59** — Chester
+- `04_sistemas_e_mescelanea.csv:9163` **PROV60** — Perfeddwlad
+- `04_sistemas_e_mescelanea.csv:9164` **PROV61** — Lincoln
+- `04_sistemas_e_mescelanea.csv:9165` **PROV62** — Leicester
+- `04_sistemas_e_mescelanea.csv:9166` **PROV63** — Derby
+- `04_sistemas_e_mescelanea.csv:9167` **PROV64** — Gwynedd
+- `04_sistemas_e_mescelanea.csv:9168` **PROV65** — Powys
+- `04_sistemas_e_mescelanea.csv:9169` **PROV66** — Shrewsbury
+- `04_sistemas_e_mescelanea.csv:9170` **PROV67** — Warwick
+- `04_sistemas_e_mescelanea.csv:9171` **PROV68** — Northampton
+- `04_sistemas_e_mescelanea.csv:9172` **PROV69** — Bedford
+- `04_sistemas_e_mescelanea.csv:9173` **PROV70** — Norfolk
+- `04_sistemas_e_mescelanea.csv:9174` **PROV71** — Suffolk
+- `04_sistemas_e_mescelanea.csv:9175` **PROV72** — Essex
+- `04_sistemas_e_mescelanea.csv:9176` **PROV73** — Kent
+- `04_sistemas_e_mescelanea.csv:9178` **PROV75** — Boulogne
+- `04_sistemas_e_mescelanea.csv:9179` **PROV76** — Yperen
+- `04_sistemas_e_mescelanea.csv:9180` **PROV77** — Artois
+- `04_sistemas_e_mescelanea.csv:9185` **PROV82** — Sticht
+- `04_sistemas_e_mescelanea.csv:9186` **PROV83** — Gelre
+- `04_sistemas_e_mescelanea.csv:9189` **PROV86** — Oldenburg
+- `04_sistemas_e_mescelanea.csv:9190` **PROV87** — Osnabrück
+- `04_sistemas_e_mescelanea.csv:9191` **PROV88** — Münster
+- `04_sistemas_e_mescelanea.csv:9192` **PROV89** — Kleve
+- `04_sistemas_e_mescelanea.csv:9193` **PROV90** — Jülich
+- `04_sistemas_e_mescelanea.csv:9194` **PROV91** — Loon
+- `04_sistemas_e_mescelanea.csv:9195` **PROV92** — Breda
+- `04_sistemas_e_mescelanea.csv:9196` **PROV93** — Gent
+- `04_sistemas_e_mescelanea.csv:9197` **PROV94** — Hainaut
+- `04_sistemas_e_mescelanea.csv:9198` **PROV95** — Amiens
+- `04_sistemas_e_mescelanea.csv:9199` **PROV96** — Eu
+- `04_sistemas_e_mescelanea.csv:9200` **PROV97** — Rouen
+- `04_sistemas_e_mescelanea.csv:9201` **PROV98** — Vexin
+- `04_sistemas_e_mescelanea.csv:9202` **PROV99** — Évreux
+- `04_sistemas_e_mescelanea.csv:9203` **PROV100** — Mortain
+- `04_sistemas_e_mescelanea.csv:9204` **PROV101** — Rennes
+- `04_sistemas_e_mescelanea.csv:9205` **PROV102** — Penthievre
+- `04_sistemas_e_mescelanea.csv:9206` **PROV103** — Léon
+- `04_sistemas_e_mescelanea.csv:9208` **PROV105** — Vannes
+- `04_sistemas_e_mescelanea.csv:9209` **PROV106** — Nantes
+- `04_sistemas_e_mescelanea.csv:9210` **PROV107** — Anjou
+- `04_sistemas_e_mescelanea.csv:9211` **PROV108** — Maine
+- `04_sistemas_e_mescelanea.csv:9212` **PROV109** — Vendôme
+- `04_sistemas_e_mescelanea.csv:9213` **PROV110** — Blois
+- `04_sistemas_e_mescelanea.csv:9214` **PROV111** — Chartres
+- `04_sistemas_e_mescelanea.csv:9215` **PROV112** — Paris
+- `04_sistemas_e_mescelanea.csv:9216` **PROV113** — Vermandois
+- `04_sistemas_e_mescelanea.csv:9217` **PROV114** — Reims
+- `04_sistemas_e_mescelanea.csv:9219` **PROV116** — Liege
+- `04_sistemas_e_mescelanea.csv:9220` **PROV117** — Brabant
+- `04_sistemas_e_mescelanea.csv:9221` **PROV118** — Trier
+- `04_sistemas_e_mescelanea.csv:9222` **PROV119** — Cologne
+- `04_sistemas_e_mescelanea.csv:9226` **PROV123** — Mainz
+- `04_sistemas_e_mescelanea.csv:9228` **PROV125** — Baden
+- `04_sistemas_e_mescelanea.csv:9229` **PROV126** — Nordgau
+- `04_sistemas_e_mescelanea.csv:9230` **PROV127** — Lorraine
+- `04_sistemas_e_mescelanea.csv:9231` **PROV128** — Metz
+- `04_sistemas_e_mescelanea.csv:9232` **PROV129** — Verdun
+- `04_sistemas_e_mescelanea.csv:9233` **PROV130** — Troyes
+- `04_sistemas_e_mescelanea.csv:9234` **PROV131** — Sens
+- `04_sistemas_e_mescelanea.csv:9235` **PROV132** — Auxerre
+- `04_sistemas_e_mescelanea.csv:9236` **PROV133** — Saintois
+- `04_sistemas_e_mescelanea.csv:9237` **PROV134** — Sundgau
+- `04_sistemas_e_mescelanea.csv:9238` **PROV136** — Dijon
+- `04_sistemas_e_mescelanea.csv:9239` **PROV137** — Nevers
+- `04_sistemas_e_mescelanea.csv:9240` **PROV138** — Orléans
+- `04_sistemas_e_mescelanea.csv:9241` **PROV139** — Bourges
+- `04_sistemas_e_mescelanea.csv:9242` **PROV140** — Tours
+- `04_sistemas_e_mescelanea.csv:9243` **PROV141** — Poitiers
+- `04_sistemas_e_mescelanea.csv:9244` **PROV142** — Thouars
+- `04_sistemas_e_mescelanea.csv:9245` **PROV143** — Saintonge
+- `04_sistemas_e_mescelanea.csv:9246` **PROV144** — Lusignan
+- `04_sistemas_e_mescelanea.csv:9247` **PROV145** — La Marche
+- `04_sistemas_e_mescelanea.csv:9248` **PROV146** — Bourbon
+- `04_sistemas_e_mescelanea.csv:9249` **PROV147** — Limousin
+- `04_sistemas_e_mescelanea.csv:9250` **PROV148** — Angoulême
+- `04_sistemas_e_mescelanea.csv:9251` **PROV149** — Bordeaux
+- `04_sistemas_e_mescelanea.csv:9252` **PROV150** — Marsan
+- `04_sistemas_e_mescelanea.csv:9253` **PROV151** — Dax
+- `04_sistemas_e_mescelanea.csv:9254` **PROV152** — Navarra
+- `04_sistemas_e_mescelanea.csv:9255` **PROV153** — Viscaya
+- `04_sistemas_e_mescelanea.csv:9256` **PROV154** — Asturias de Santillana
+- `04_sistemas_e_mescelanea.csv:9257` **PROV155** — Asturias de Oviedo
+- `04_sistemas_e_mescelanea.csv:9258` **PROV156** — Coruña
+- `04_sistemas_e_mescelanea.csv:9259` **PROV157** — Santiago
+- `04_sistemas_e_mescelanea.csv:9260` **PROV158** — Porto
+- `04_sistemas_e_mescelanea.csv:9261` **PROV159** — Coimbra
+- `04_sistemas_e_mescelanea.csv:9262` **PROV160** — Lisboa
+- `04_sistemas_e_mescelanea.csv:9263` **PROV161** — Alcácer do Sal
+- `04_sistemas_e_mescelanea.csv:9264` **PROV162** — Silves
+- `04_sistemas_e_mescelanea.csv:9265` **PROV163** — Faro
+- `04_sistemas_e_mescelanea.csv:9266` **PROV164** — Niebla
+- `04_sistemas_e_mescelanea.csv:9267` **PROV165** — Cadiz
+- `04_sistemas_e_mescelanea.csv:9268` **PROV166** — Algeciras
+- `04_sistemas_e_mescelanea.csv:9269` **PROV167** — Malaga
+- `04_sistemas_e_mescelanea.csv:9270` **PROV168** — Almeria
+- `04_sistemas_e_mescelanea.csv:9271` **PROV169** — Murcia
+- `04_sistemas_e_mescelanea.csv:9272` **PROV170** — Denia
+- `04_sistemas_e_mescelanea.csv:9273` **PROV171** — Valencia
+- `04_sistemas_e_mescelanea.csv:9274` **PROV172** — Castellon
+- `04_sistemas_e_mescelanea.csv:9275` **PROV173** — Tarragona
+- `04_sistemas_e_mescelanea.csv:9276` **PROV174** — Albarracin
+- `04_sistemas_e_mescelanea.csv:9277` **PROV175** — Calatayud
+- `04_sistemas_e_mescelanea.csv:9278` **PROV176** — Molina
+- `04_sistemas_e_mescelanea.csv:9279` **PROV177** — Cuenca
+- `04_sistemas_e_mescelanea.csv:9280` **PROV178** — La Mancha
+- `04_sistemas_e_mescelanea.csv:9281` **PROV179** — Almansa
+- `04_sistemas_e_mescelanea.csv:9282` **PROV180** — Granada
+- `04_sistemas_e_mescelanea.csv:9283` **PROV181** — Cordoba
+- `04_sistemas_e_mescelanea.csv:9284` **PROV182** — Seville
+- `04_sistemas_e_mescelanea.csv:9285` **PROV183** — Aracena
+- `04_sistemas_e_mescelanea.csv:9286` **PROV184** — Badajoz
+- `04_sistemas_e_mescelanea.csv:9287` **PROV185** — Mértola
+- `04_sistemas_e_mescelanea.csv:9288` **PROV186** — Évora
+- `04_sistemas_e_mescelanea.csv:9290` **PROV188** — Bragança
+- `04_sistemas_e_mescelanea.csv:9291` **PROV189** — Astorga
+- `04_sistemas_e_mescelanea.csv:9292` **PROV190** — León
+- `04_sistemas_e_mescelanea.csv:9293` **PROV191** — Zamora
+- `04_sistemas_e_mescelanea.csv:9294` **PROV192** — Salamanca
+- `04_sistemas_e_mescelanea.csv:9295` **PROV193** — Alcantara
+- `04_sistemas_e_mescelanea.csv:9296` **PROV194** — Plasencia
+- `04_sistemas_e_mescelanea.csv:9297` **PROV195** — Caceres
+- `04_sistemas_e_mescelanea.csv:9298` **PROV196** — Calatrava
+- `04_sistemas_e_mescelanea.csv:9299` **PROV197** — Toledo
+- `04_sistemas_e_mescelanea.csv:9300` **PROV198** — Valladolid
+- `04_sistemas_e_mescelanea.csv:9301` **PROV199** — Burgos
+- `04_sistemas_e_mescelanea.csv:9302` **PROV200** — Soria
+- `04_sistemas_e_mescelanea.csv:9303` **PROV201** — Nájera
+- `04_sistemas_e_mescelanea.csv:9304` **PROV202** — Zaragoza
+- `04_sistemas_e_mescelanea.csv:9305` **PROV203** — Lleida
+- `04_sistemas_e_mescelanea.csv:9306` **PROV204** — Barcelona
+- `04_sistemas_e_mescelanea.csv:9307` **PROV205** — Empuries
+- `04_sistemas_e_mescelanea.csv:9308` **PROV206** — Urgell
+- `04_sistemas_e_mescelanea.csv:9309` **PROV207** — Alto Aragón
+- `04_sistemas_e_mescelanea.csv:9310` **PROV208** — Béarn
+- `04_sistemas_e_mescelanea.csv:9311` **PROV209** — Armagnac
+- `04_sistemas_e_mescelanea.csv:9312` **PROV210** — Foix
+- `04_sistemas_e_mescelanea.csv:9313` **PROV211** — Rosello
+- `04_sistemas_e_mescelanea.csv:9314` **PROV212** — Narbonne
+- `04_sistemas_e_mescelanea.csv:9315` **PROV213** — Carcassonne
+- `04_sistemas_e_mescelanea.csv:9316` **PROV214** — Toulouse
+- `04_sistemas_e_mescelanea.csv:9317` **PROV215** — Agen
+- `04_sistemas_e_mescelanea.csv:9318` **PROV216** — Périgord
+- `04_sistemas_e_mescelanea.csv:9319` **PROV217** — Auvergne
+- `04_sistemas_e_mescelanea.csv:9320` **PROV218** — Rouergue
+- `04_sistemas_e_mescelanea.csv:9321` **PROV219** — Gévaudan
+- `04_sistemas_e_mescelanea.csv:9322` **PROV220** — Melgueil
+- `04_sistemas_e_mescelanea.csv:9323` **PROV221** — Provence
+- `04_sistemas_e_mescelanea.csv:9324` **PROV222** — Venaissin
+- `04_sistemas_e_mescelanea.csv:9325` **PROV223** — Vivarais
+- `04_sistemas_e_mescelanea.csv:9326` **PROV224** — Forez
+- `04_sistemas_e_mescelanea.csv:9327` **PROV225** — Mâcon
+- `04_sistemas_e_mescelanea.csv:9328` **PROV226** — Charolais
+- `04_sistemas_e_mescelanea.csv:9329` **PROV227** — Lyon
+- `04_sistemas_e_mescelanea.csv:9330` **PROV228** — Vienne
+- `04_sistemas_e_mescelanea.csv:9331` **PROV229** — Forcalquier
+- `04_sistemas_e_mescelanea.csv:9332` **PROV230** — Nice
+- `04_sistemas_e_mescelanea.csv:9333` **PROV231** — Saluzzo
+- `04_sistemas_e_mescelanea.csv:9334` **PROV232** — Monferrato
+- `04_sistemas_e_mescelanea.csv:9335` **PROV233** — Genoa
+- `04_sistemas_e_mescelanea.csv:9336` **PROV234** — Pavia
+- `04_sistemas_e_mescelanea.csv:9337` **PROV236** — Piemonte
+- `04_sistemas_e_mescelanea.csv:9338` **PROV237** — Savoy
+- `04_sistemas_e_mescelanea.csv:9339` **PROV238** — Valais
+- `04_sistemas_e_mescelanea.csv:9340` **PROV240** — Chalons
+- `04_sistemas_e_mescelanea.csv:9341` **PROV241** — Neuchatel
+- `04_sistemas_e_mescelanea.csv:9342` **PROV243** — Orvieto
+- `04_sistemas_e_mescelanea.csv:9343` **PROV247** — Chur
+- `04_sistemas_e_mescelanea.csv:9344` **PROV249** — Schwaben
+- `04_sistemas_e_mescelanea.csv:9345` **PROV250** — Breisgau
+- `04_sistemas_e_mescelanea.csv:9346` **PROV251** — Fürstenberg
+- `04_sistemas_e_mescelanea.csv:9347` **PROV252** — Ulm
+- `04_sistemas_e_mescelanea.csv:9348` **PROV253** — Württemberg
+- `04_sistemas_e_mescelanea.csv:9349` **PROV254** — Würzburg
+- `04_sistemas_e_mescelanea.csv:9350` **PROV255** — Thüringen
+- `04_sistemas_e_mescelanea.csv:9351` **PROV256** — Weimar
+- `04_sistemas_e_mescelanea.csv:9352` **PROV257** — Braunschweig
+- `04_sistemas_e_mescelanea.csv:9353` **PROV258** — Lüneburg
+- `04_sistemas_e_mescelanea.csv:9355` **PROV261** — Hamburg
+- `04_sistemas_e_mescelanea.csv:9356` **PROV262** — Lübeck
+- `04_sistemas_e_mescelanea.csv:9357` **PROV263** — Holstein
+- `04_sistemas_e_mescelanea.csv:9358` **PROV264** — Slesvig
+- `04_sistemas_e_mescelanea.csv:9359` **PROV265** — Fyn
+- `04_sistemas_e_mescelanea.csv:9360` **PROV266** — Sjælland
+- `04_sistemas_e_mescelanea.csv:9361` **PROV268** — Agder
+- `04_sistemas_e_mescelanea.csv:9362` **PROV269** — Rogaland
+- `04_sistemas_e_mescelanea.csv:9363` **PROV270** — Telemark
+- `04_sistemas_e_mescelanea.csv:9364` **PROV271** — Vestfold
+- `04_sistemas_e_mescelanea.csv:9365` **PROV272** — Akershus
+- `04_sistemas_e_mescelanea.csv:9366` **PROV274** — Bergenhus
+- `04_sistemas_e_mescelanea.csv:9367` **PROV277** — Naumadal
+- `04_sistemas_e_mescelanea.csv:9368` **PROV278** — Hålogaland
+- `04_sistemas_e_mescelanea.csv:9369` **PROV279** — Lappland
+- `04_sistemas_e_mescelanea.csv:9370` **PROV280** — Westrobothnia
+- `04_sistemas_e_mescelanea.csv:9371` **PROV281** — Ångermanland
+- `04_sistemas_e_mescelanea.csv:9372` **PROV282** — Jämtland
+- `04_sistemas_e_mescelanea.csv:9373` **PROV283** — Medelpad
+- `04_sistemas_e_mescelanea.csv:9374` **PROV284** — Herjedalen
+- `04_sistemas_e_mescelanea.csv:9375` **PROV285** — Hälsingland
+- `04_sistemas_e_mescelanea.csv:9376` **PROV286** — Gästrikland
+- `04_sistemas_e_mescelanea.csv:9377` **PROV287** — Järnbäraland
+- `04_sistemas_e_mescelanea.csv:9378` **PROV288** — Wermelandia
+- `04_sistemas_e_mescelanea.csv:9379` **PROV289** — Västmanland
+- `04_sistemas_e_mescelanea.csv:9380` **PROV290** — Uppland
+- `04_sistemas_e_mescelanea.csv:9381` **PROV291** — Åland
+- `04_sistemas_e_mescelanea.csv:9382` **PROV292** — Sudermannia
+- `04_sistemas_e_mescelanea.csv:9383` **PROV293** — Ostrogothia
+- `04_sistemas_e_mescelanea.csv:9384` **PROV294** — Närke
+- `04_sistemas_e_mescelanea.csv:9385` **PROV295** — Dal
+- `04_sistemas_e_mescelanea.csv:9386` **PROV297** — Westrogothia
+- `04_sistemas_e_mescelanea.csv:9387` **PROV298** — Värend
+- `04_sistemas_e_mescelanea.csv:9388` **PROV299** — Farrah
+- `04_sistemas_e_mescelanea.csv:9389` **PROV300** — Öland
+- `04_sistemas_e_mescelanea.csv:9390` **PROV301** — Gotland
+- `04_sistemas_e_mescelanea.csv:9391` **PROV302** — Halland
+- `04_sistemas_e_mescelanea.csv:9392` **PROV303** — Scania
+- `04_sistemas_e_mescelanea.csv:9393` **PROV304** — Rügen
+- `04_sistemas_e_mescelanea.csv:9394` **PROV305** — Bornholm
+- `04_sistemas_e_mescelanea.csv:9395` **PROV306** — Rostock
+- `04_sistemas_e_mescelanea.csv:9396` **PROV307** — Werle
+- `04_sistemas_e_mescelanea.csv:9397` **PROV308** — Wolgast
+- `04_sistemas_e_mescelanea.csv:9401` **PROV312** — Meissen
+- `04_sistemas_e_mescelanea.csv:9402` **PROV313** — Bamberg
+- `04_sistemas_e_mescelanea.csv:9403` **PROV314** — Nürnberg
+- `04_sistemas_e_mescelanea.csv:9405` **PROV317** — Trent
+- `04_sistemas_e_mescelanea.csv:9406` **PROV318** — Brescia
+- `04_sistemas_e_mescelanea.csv:9407` **PROV319** — Verona
+- `04_sistemas_e_mescelanea.csv:9408` **PROV320** — Cremona
+- `04_sistemas_e_mescelanea.csv:9409` **PROV321** — Parma
+- `04_sistemas_e_mescelanea.csv:9410` **PROV322** — Modena
+- `04_sistemas_e_mescelanea.csv:9411` **PROV323** — Lucca
+- `04_sistemas_e_mescelanea.csv:9412` **PROV324** — Corsica
+- `04_sistemas_e_mescelanea.csv:9413` **PROV325** — Arborea
+- `04_sistemas_e_mescelanea.csv:9414` **PROV326** — Cagliari
+- `04_sistemas_e_mescelanea.csv:9415` **PROV327** — Pisa
+- `04_sistemas_e_mescelanea.csv:9416` **PROV328** — Florence
+- `04_sistemas_e_mescelanea.csv:9417` **PROV329** — Urbino
+- `04_sistemas_e_mescelanea.csv:9418` **PROV330** — Siena
+- `04_sistemas_e_mescelanea.csv:9419` **PROV331** — Piombino
+- `04_sistemas_e_mescelanea.csv:9420` **PROV332** — Orbetello
+- `04_sistemas_e_mescelanea.csv:9422` **PROV334** — Napoli
+- `04_sistemas_e_mescelanea.csv:9423` **PROV335** — Benevento
+- `04_sistemas_e_mescelanea.csv:9424` **PROV336** — Salerno
+- `04_sistemas_e_mescelanea.csv:9425` **PROV338** — Reggio
+- `04_sistemas_e_mescelanea.csv:9426` **PROV339** — Messina
+- `04_sistemas_e_mescelanea.csv:9427` **PROV340** — Palermo
+- `04_sistemas_e_mescelanea.csv:9428` **PROV341** — Trapani
+- `04_sistemas_e_mescelanea.csv:9429` **PROV343** — Siracusa
+- `04_sistemas_e_mescelanea.csv:9430` **PROV344** — Taranto
+- `04_sistemas_e_mescelanea.csv:9431` **PROV345** — Lecce
+- `04_sistemas_e_mescelanea.csv:9432` **PROV346** — Bari
+- `04_sistemas_e_mescelanea.csv:9433` **PROV347** — Apulia
+- `04_sistemas_e_mescelanea.csv:9434` **PROV348** — Foggia
+- `04_sistemas_e_mescelanea.csv:9435` **PROV349** — Spoleto
+- `04_sistemas_e_mescelanea.csv:9436` **PROV350** — Ancona
+- `04_sistemas_e_mescelanea.csv:9437` **PROV351** — Ravenna
+- `04_sistemas_e_mescelanea.csv:9438` **PROV352** — Bologna
+- `04_sistemas_e_mescelanea.csv:9439` **PROV353** — Ferrara
+- `04_sistemas_e_mescelanea.csv:9440` **PROV354** — Mantua
+- `04_sistemas_e_mescelanea.csv:9441` **PROV355** — Padua
+- `04_sistemas_e_mescelanea.csv:9442` **PROV356** — Venezia
+- `04_sistemas_e_mescelanea.csv:9443` **PROV357** — Treviso
+- `04_sistemas_e_mescelanea.csv:9444` **PROV358** — Aquileia
+- `04_sistemas_e_mescelanea.csv:9445` **PROV359** — Innsbruck
+- `04_sistemas_e_mescelanea.csv:9446` **PROV363** — Litomerice
+- `04_sistemas_e_mescelanea.csv:9447` **PROV364** — Lausitz
+- `04_sistemas_e_mescelanea.csv:9448` **PROV365** — Brandenburg
+- `04_sistemas_e_mescelanea.csv:9449` **PROV366** — Stettin
+- `04_sistemas_e_mescelanea.csv:9450` **PROV367** — Slupsk
+- `04_sistemas_e_mescelanea.csv:9451` **PROV368** — Danzig
+- `04_sistemas_e_mescelanea.csv:9452` **PROV369** — Chelmno
+- `04_sistemas_e_mescelanea.csv:9453` **PROV370** — Marienburg
+- `04_sistemas_e_mescelanea.csv:9454` **PROV371** — Sambia
+- `04_sistemas_e_mescelanea.csv:9455` **PROV372** — Memel
+- `04_sistemas_e_mescelanea.csv:9456` **PROV373** — Kurzeme
+- `04_sistemas_e_mescelanea.csv:9457` **PROV374** — Zemgale
+- `04_sistemas_e_mescelanea.csv:9458` **PROV375** — Liivimaa
+- `04_sistemas_e_mescelanea.csv:9459` **PROV376** — Saaremaa
+- `04_sistemas_e_mescelanea.csv:9460` **PROV377** — Läänemaa
+- `04_sistemas_e_mescelanea.csv:9461` **PROV378** — Kalevan
+- `04_sistemas_e_mescelanea.csv:9462` **PROV379** — Tartu
+- `04_sistemas_e_mescelanea.csv:9463` **PROV380** — Narva
+- `04_sistemas_e_mescelanea.csv:9464` **PROV381** — Uusimaa
+- `04_sistemas_e_mescelanea.csv:9465` **PROV382** — Suomi
+- `04_sistemas_e_mescelanea.csv:9466` **PROV383** — Tavastia
+- `04_sistemas_e_mescelanea.csv:9467` **PROV384** — Satakunta
+- `04_sistemas_e_mescelanea.csv:9468` **PROV385** — Ostrobothnia
+- `04_sistemas_e_mescelanea.csv:9469` **PROV386** — Kemi
+- `04_sistemas_e_mescelanea.csv:9470` **PROV387** — Kola
+- `04_sistemas_e_mescelanea.csv:9471` **PROV389** — Finnmark
+- `04_sistemas_e_mescelanea.csv:9472` **PROV390** — Savo
+- `04_sistemas_e_mescelanea.csv:9473` **PROV391** — Nordland
+- `04_sistemas_e_mescelanea.csv:9474` **PROV392** — Käkisalmi
+- `04_sistemas_e_mescelanea.csv:9475` **PROV395** — Dvina
+- `04_sistemas_e_mescelanea.csv:9476` **PROV396** — Bjarmia
+- `04_sistemas_e_mescelanea.csv:9477` **PROV398** — Ugra
+- `04_sistemas_e_mescelanea.csv:9478` **PROV399** — Syrj
+- `04_sistemas_e_mescelanea.csv:9479` **PROV401** — Hlynov
+- `04_sistemas_e_mescelanea.csv:9480` **PROV402** — Veliky Ustug
+- `04_sistemas_e_mescelanea.csv:9481` **PROV403** — Romny
+- `04_sistemas_e_mescelanea.csv:9482` **PROV404** — Zaozerye
+- `04_sistemas_e_mescelanea.csv:9483` **PROV405** — Chud
+- `04_sistemas_e_mescelanea.csv:9484` **PROV406** — Vologda
+- `04_sistemas_e_mescelanea.csv:9485` **PROV407** — Kostroma
+- `04_sistemas_e_mescelanea.csv:9486` **PROV408** — Belo Ozero
+- `04_sistemas_e_mescelanea.csv:9487` **PROV409** — Ladoga
+- `04_sistemas_e_mescelanea.csv:9488` **PROV410** — Toropets
+- `04_sistemas_e_mescelanea.csv:9489` **PROV411** — Ingria
+- `04_sistemas_e_mescelanea.csv:9490` **PROV412** — Torzhok
+- `04_sistemas_e_mescelanea.csv:9491` **PROV413** — Pskov
+- `04_sistemas_e_mescelanea.csv:9492` **PROV414** — Novgorod
+- `04_sistemas_e_mescelanea.csv:9493` **PROV415** — Luki
+- `04_sistemas_e_mescelanea.csv:9494` **PROV416** — Latgale
+- `04_sistemas_e_mescelanea.csv:9495` **PROV417** — Vitebsk
+- `04_sistemas_e_mescelanea.csv:9496` **PROV418** — Orsha
+- `04_sistemas_e_mescelanea.csv:9497` **PROV419** — Polotsk
+- `04_sistemas_e_mescelanea.csv:9498` **PROV421** — Samogitia
+- `04_sistemas_e_mescelanea.csv:9499` **PROV422** — Scalovia
+- `04_sistemas_e_mescelanea.csv:9500` **PROV423** — Sudovia
+- `04_sistemas_e_mescelanea.csv:9501` **PROV425** — Podlasie
+- `04_sistemas_e_mescelanea.csv:9502` **PROV427** — Galindia
+- `04_sistemas_e_mescelanea.csv:9503` **PROV428** — Kujawy
+- `04_sistemas_e_mescelanea.csv:9504` **PROV430** — Lubusz
+- `04_sistemas_e_mescelanea.csv:9505` **PROV431** — Poznan
+- `04_sistemas_e_mescelanea.csv:9506` **PROV432** — Kalisz
+- `04_sistemas_e_mescelanea.csv:9507` **PROV434** — Lower Silesia
+- `04_sistemas_e_mescelanea.csv:9508` **PROV437** — Prague
+- `04_sistemas_e_mescelanea.csv:9509` **PROV438** — Hradec
+- `04_sistemas_e_mescelanea.csv:9510` **PROV439** — Plzen
+- `04_sistemas_e_mescelanea.csv:9511` **PROV440** — Olomouc
+- `04_sistemas_e_mescelanea.csv:9512` **PROV441** — Brno
+- `04_sistemas_e_mescelanea.csv:9513` **PROV442** — Trencín
+- `04_sistemas_e_mescelanea.csv:9514` **PROV443** — Nitra
+- `04_sistemas_e_mescelanea.csv:9515` **PROV444** — Esztergom
+- `04_sistemas_e_mescelanea.csv:9516` **PROV445** — Pressburg
+- `04_sistemas_e_mescelanea.csv:9517` **PROV446** — Znojmo
+- `04_sistemas_e_mescelanea.csv:9518` **PROV447** — Passau
+- `04_sistemas_e_mescelanea.csv:9519` **PROV448** — Salzburg
+- `04_sistemas_e_mescelanea.csv:9520` **PROV450** — Sopron
+- `04_sistemas_e_mescelanea.csv:9521` **PROV451** — Fejer
+- `04_sistemas_e_mescelanea.csv:9522` **PROV452** — Pecs
+- `04_sistemas_e_mescelanea.csv:9523` **PROV453** — Szekesfehervar
+- `04_sistemas_e_mescelanea.csv:9524` **PROV454** — Vas
+- `04_sistemas_e_mescelanea.csv:9525` **PROV458** — Istria
+- `04_sistemas_e_mescelanea.csv:9526` **PROV459** — Veglia
+- `04_sistemas_e_mescelanea.csv:9527` **PROV460** — Varazdin
+- `04_sistemas_e_mescelanea.csv:9528` **PROV461** — Zagreb
+- `04_sistemas_e_mescelanea.csv:9529` **PROV462** — Krizevci
+- `04_sistemas_e_mescelanea.csv:9531` **PROV464** — Senj
+- `04_sistemas_e_mescelanea.csv:9532` **PROV465** — Zadar
+- `04_sistemas_e_mescelanea.csv:9533` **PROV466** — Zachlumia
+- `04_sistemas_e_mescelanea.csv:9534` **PROV467** — Split
+- `04_sistemas_e_mescelanea.csv:9535` **PROV468** — Ragusa
+- `04_sistemas_e_mescelanea.csv:9536` **PROV469** — Zeta
+- `04_sistemas_e_mescelanea.csv:9537` **PROV470** — Dyrrachion
+- `04_sistemas_e_mescelanea.csv:9538` **PROV471** — Ohrid
+- `04_sistemas_e_mescelanea.csv:9539` **PROV472** — Épieros
+- `04_sistemas_e_mescelanea.csv:9540` **PROV473** — Árta
+- `04_sistemas_e_mescelanea.csv:9541` **PROV474** — Cephalonia
+- `04_sistemas_e_mescelanea.csv:9542` **PROV476** — Achaia
+- `04_sistemas_e_mescelanea.csv:9543` **PROV477** — Methone
+- `04_sistemas_e_mescelanea.csv:9544` **PROV478** — Monemvasia
+- `04_sistemas_e_mescelanea.csv:9545` **PROV479** — Kaneia
+- `04_sistemas_e_mescelanea.csv:9546` **PROV480** — Chandax
+- `04_sistemas_e_mescelanea.csv:9547` **PROV481** — Korinthos
+- `04_sistemas_e_mescelanea.csv:9548` **PROV482** — Atheniai
+- `04_sistemas_e_mescelanea.csv:9549` **PROV483** — Rhodos
+- `04_sistemas_e_mescelanea.csv:9550` **PROV484** — Naxos
+- `04_sistemas_e_mescelanea.csv:9551` **PROV485** — Euboia
+- `04_sistemas_e_mescelanea.csv:9552` **PROV486** — Chios
+- `04_sistemas_e_mescelanea.csv:9553` **PROV487** — Lesbos
+- `04_sistemas_e_mescelanea.csv:9554` **PROV488** — Demetrias
+- `04_sistemas_e_mescelanea.csv:9555` **PROV489** — Thessalia
+- `04_sistemas_e_mescelanea.csv:9556` **PROV490** — Thessalonike
+- `04_sistemas_e_mescelanea.csv:9557` **PROV491** — Chalkidike
+- `04_sistemas_e_mescelanea.csv:9558` **PROV492** — Strymon
+- `04_sistemas_e_mescelanea.csv:9559` **PROV493** — Philippopolis
+- `04_sistemas_e_mescelanea.csv:9560` **PROV494** — Adrianopolis
+- `04_sistemas_e_mescelanea.csv:9561` **PROV495** — Kaliopolis
+- `04_sistemas_e_mescelanea.csv:9562` **PROV497** — Thrake
+- `04_sistemas_e_mescelanea.csv:9563` **PROV498** — Mesembria
+- `04_sistemas_e_mescelanea.csv:9564` **PROV499** — Tyrnovo
+- `04_sistemas_e_mescelanea.csv:9565` **PROV500** — Serdica
+- `04_sistemas_e_mescelanea.csv:9566` **PROV501** — Naissos
+- `04_sistemas_e_mescelanea.csv:9567` **PROV502** — Rashka
+- `04_sistemas_e_mescelanea.csv:9570` **PROV505** — Belgrade
+- `04_sistemas_e_mescelanea.csv:9571` **PROV506** — Vidin
+- `04_sistemas_e_mescelanea.csv:9572` **PROV507** — Nikopolis
+- `04_sistemas_e_mescelanea.csv:9573` **PROV508** — Dorostotum
+- `04_sistemas_e_mescelanea.csv:9574` **PROV509** — Karvuna
+- `04_sistemas_e_mescelanea.csv:9575` **PROV510** — Constantia
+- `04_sistemas_e_mescelanea.csv:9576` **PROV512** — Belgorod
+- `04_sistemas_e_mescelanea.csv:9577` **PROV514** — Turnu
+- `04_sistemas_e_mescelanea.csv:9578` **PROV516** — Severin
+- `04_sistemas_e_mescelanea.csv:9579` **PROV517** — Temes
+- `04_sistemas_e_mescelanea.csv:9580` **PROV518** — Bacs
+- `04_sistemas_e_mescelanea.csv:9581` **PROV519** — Feher
+- `04_sistemas_e_mescelanea.csv:9582` **PROV520** — Bihar
+- `04_sistemas_e_mescelanea.csv:9583` **PROV521** — Csanad
+- `04_sistemas_e_mescelanea.csv:9584` **PROV522** — Pest
+- `04_sistemas_e_mescelanea.csv:9585` **PROV523** — Heves
+- `04_sistemas_e_mescelanea.csv:9586` **PROV524** — Gemer
+- `04_sistemas_e_mescelanea.csv:9588` **PROV526** — Cieszyn
+- `04_sistemas_e_mescelanea.csv:9589` **PROV527** — Krakow
+- `04_sistemas_e_mescelanea.csv:9590` **PROV529** — Plock
+- `04_sistemas_e_mescelanea.csv:9591` **PROV531** — Sandomierz
+- `04_sistemas_e_mescelanea.csv:9592` **PROV532** — Sacz
+- `04_sistemas_e_mescelanea.csv:9593` **PROV533** — Spis
+- `04_sistemas_e_mescelanea.csv:9594` **PROV534** — Peremyshl
+- `04_sistemas_e_mescelanea.csv:9595` **PROV535** — Vladimir Volynsky
+- `04_sistemas_e_mescelanea.csv:9596` **PROV536** — Galich
+- `04_sistemas_e_mescelanea.csv:9597` **PROV537** — Bereg
+- `04_sistemas_e_mescelanea.csv:9598` **PROV538** — Abauj
+- `04_sistemas_e_mescelanea.csv:9599` **PROV539** — Marmaros
+- `04_sistemas_e_mescelanea.csv:9600` **PROV540** — Szekelyföld
+- `04_sistemas_e_mescelanea.csv:9601` **PROV541** — Peresechen
+- `04_sistemas_e_mescelanea.csv:9602` **PROV542** — Olvia
+- `04_sistemas_e_mescelanea.csv:9603` **PROV544** — Korsun
+- `04_sistemas_e_mescelanea.csv:9604` **PROV546** — Terebovl
+- `04_sistemas_e_mescelanea.csv:9605` **PROV547** — Kiev
+- `04_sistemas_e_mescelanea.csv:9606` **PROV548** — Pinsk
+- `04_sistemas_e_mescelanea.csv:9607` **PROV549** — Beresty
+- `04_sistemas_e_mescelanea.csv:9608` **PROV550** — Minsk
+- `04_sistemas_e_mescelanea.csv:9609` **PROV551** — Mstislavl
+- `04_sistemas_e_mescelanea.csv:9610` **PROV552** — Turov
+- `04_sistemas_e_mescelanea.csv:9611` **PROV553** — Lyubech
+- `04_sistemas_e_mescelanea.csv:9612` **PROV554** — Chernigov
+- `04_sistemas_e_mescelanea.csv:9613` **PROV555** — Pereyaslavl
+- `04_sistemas_e_mescelanea.csv:9614` **PROV556** — Chortitza
+- `04_sistemas_e_mescelanea.csv:9615` **PROV557** — Lukomorie
+- `04_sistemas_e_mescelanea.csv:9616` **PROV559** — Crimea
+- `04_sistemas_e_mescelanea.csv:9617` **PROV560** — Cherson
+- `04_sistemas_e_mescelanea.csv:9618` **PROV561** — Theodosia
+- `04_sistemas_e_mescelanea.csv:9619` **PROV562** — Korchev
+- `04_sistemas_e_mescelanea.csv:9620` **PROV563** — Lower Don
+- `04_sistemas_e_mescelanea.csv:9621` **PROV564** — Desht-i-Kipchak
+- `04_sistemas_e_mescelanea.csv:9622` **PROV565** — Sharukan
+- `04_sistemas_e_mescelanea.csv:9623` **PROV566** — Sugrov
+- `04_sistemas_e_mescelanea.csv:9624` **PROV567** — Novgorod Seversky
+- `04_sistemas_e_mescelanea.csv:9625` **PROV568** — Smolensk
+- `04_sistemas_e_mescelanea.csv:9626` **PROV569** — Vyazma
+- `04_sistemas_e_mescelanea.csv:9627` **PROV570** — Tver
+- `04_sistemas_e_mescelanea.csv:9628` **PROV571** — Uglich
+- `04_sistemas_e_mescelanea.csv:9629` **PROV572** — Yaroslavl
+- `04_sistemas_e_mescelanea.csv:9630` **PROV573** — Pereyaslavl Zalessky
+- `04_sistemas_e_mescelanea.csv:9631` **PROV574** — Rostov
+- `04_sistemas_e_mescelanea.csv:9632` **PROV575** — Moskva
+- `04_sistemas_e_mescelanea.csv:9633` **PROV576** — Bryansk
+- `04_sistemas_e_mescelanea.csv:9634` **PROV577** — Pronsk
+- `04_sistemas_e_mescelanea.csv:9635` **PROV578** — Tula
+- `04_sistemas_e_mescelanea.csv:9636` **PROV579** — Mordva
+- `04_sistemas_e_mescelanea.csv:9637` **PROV580** — Ryazan
+- `04_sistemas_e_mescelanea.csv:9638` **PROV581** — Murom
+- `04_sistemas_e_mescelanea.csv:9639` **PROV582** — Vladimir
+- `04_sistemas_e_mescelanea.csv:9640` **PROV583** — Suzdal
+- `04_sistemas_e_mescelanea.csv:9641` **PROV584** — Nizhny Novgorod
+- `04_sistemas_e_mescelanea.csv:9642` **PROV585** — Gorodets
+- `04_sistemas_e_mescelanea.csv:9643` **PROV586** — Galich Mersky
+- `04_sistemas_e_mescelanea.csv:9644` **PROV587** — Mozhaysk
+- `04_sistemas_e_mescelanea.csv:9645` **PROV590** — Chuvash
+- `04_sistemas_e_mescelanea.csv:9646` **PROV592** — Burtasy
+- `04_sistemas_e_mescelanea.csv:9647` **PROV593** — Khopyor
+- `04_sistemas_e_mescelanea.csv:9648` **PROV594** — Sarkel
+- `04_sistemas_e_mescelanea.csv:9649` **PROV595** — Don-Portage
+- `04_sistemas_e_mescelanea.csv:9650` **PROV596** — Tana
+- `04_sistemas_e_mescelanea.csv:9651` **PROV597** — Azov
+- `04_sistemas_e_mescelanea.csv:9652` **PROV598** — Tmutarakan
+- `04_sistemas_e_mescelanea.csv:9653` **PROV599** — Kuban
+- `04_sistemas_e_mescelanea.csv:9654` **PROV600** — Abkhazia
+- `04_sistemas_e_mescelanea.csv:9655` **PROV601** — Imeretia
+- `04_sistemas_e_mescelanea.csv:9656` **PROV602** — Kasogia
+- `04_sistemas_e_mescelanea.csv:9657` **PROV603** — Alania
+- `04_sistemas_e_mescelanea.csv:9658` **PROV604** — Kuma
+- `04_sistemas_e_mescelanea.csv:9659` **PROV605** — Manych
+- `04_sistemas_e_mescelanea.csv:9660` **PROV606** — Yegorlyk
+- `04_sistemas_e_mescelanea.csv:9661` **PROV607** — Sarpa
+- `04_sistemas_e_mescelanea.csv:9662` **PROV608** — Lower Volga
+- `04_sistemas_e_mescelanea.csv:9663` **PROV609** — Syrt
+- `04_sistemas_e_mescelanea.csv:9664` **PROV610** — Bolghar
+- `04_sistemas_e_mescelanea.csv:9665` **PROV611** — Qazan
+- `04_sistemas_e_mescelanea.csv:9666` **PROV612** — Votyaki
+- `04_sistemas_e_mescelanea.csv:9667` **PROV613** — Bilyar
+- `04_sistemas_e_mescelanea.csv:9668` **PROV614** — Ashli
+- `04_sistemas_e_mescelanea.csv:9669` **PROV617** — Uzen
+- `04_sistemas_e_mescelanea.csv:9670` **PROV618** — Atyrau
+- `04_sistemas_e_mescelanea.csv:9671` **PROV619** — Saray
+- `04_sistemas_e_mescelanea.csv:9672` **PROV620** — Itil
+- `04_sistemas_e_mescelanea.csv:9673` **PROV621** — Kangly
+- `04_sistemas_e_mescelanea.csv:9674` **PROV624** — Mangyshlak
+- `04_sistemas_e_mescelanea.csv:9675` **PROV625** — Usturt
+- `04_sistemas_e_mescelanea.csv:9676` **PROV626** — Khiva
+- `04_sistemas_e_mescelanea.csv:9677` **PROV628** — Bukhara
+- `04_sistemas_e_mescelanea.csv:9678` **PROV630** — Merv
+- `04_sistemas_e_mescelanea.csv:9679` **PROV631** — Dihistan
+- `04_sistemas_e_mescelanea.csv:9680` **PROV633** — Gurgan
+- `04_sistemas_e_mescelanea.csv:9681` **PROV634** — Nishapur
+- `04_sistemas_e_mescelanea.csv:9682` **PROV635** — Qohistan
+- `04_sistemas_e_mescelanea.csv:9683` **PROV638** — Yazd
+- `04_sistemas_e_mescelanea.csv:9684` **PROV639** — Kerman
+- `04_sistemas_e_mescelanea.csv:9685` **PROV640** — Sirjan
+- `04_sistemas_e_mescelanea.csv:9686` **PROV641** — Hormuz
+- `04_sistemas_e_mescelanea.csv:9687` **PROV644** — Shiraz
+- `04_sistemas_e_mescelanea.csv:9688` **PROV646** — Esfahan
+- `04_sistemas_e_mescelanea.csv:9689` **PROV648** — Khozistan
+- `04_sistemas_e_mescelanea.csv:9690` **PROV649** — Basra
+- `04_sistemas_e_mescelanea.csv:9691` **PROV650** — Kuwait
+- `04_sistemas_e_mescelanea.csv:9692` **PROV652** — Al Hasa
+- `04_sistemas_e_mescelanea.csv:9693` **PROV653** — Bahrein
+- `04_sistemas_e_mescelanea.csv:9694` **PROV655** — Kufa
+- `04_sistemas_e_mescelanea.csv:9695` **PROV657** — Luristan
+- `04_sistemas_e_mescelanea.csv:9696` **PROV658** — Hamadan
+- `04_sistemas_e_mescelanea.csv:9697` **PROV659** — Qom
+- `04_sistemas_e_mescelanea.csv:9698` **PROV660** — Qwivir
+- `04_sistemas_e_mescelanea.csv:9699` **PROV661** — Tabaristan
+- `04_sistemas_e_mescelanea.csv:9700` **PROV663** — Rayy
+- `04_sistemas_e_mescelanea.csv:9701` **PROV664** — Qazwin
+- `04_sistemas_e_mescelanea.csv:9702` **PROV666** — Gilan
+- `04_sistemas_e_mescelanea.csv:9703` **PROV667** — Tabriz
+- `04_sistemas_e_mescelanea.csv:9704` **PROV668** — Shirvan
+- `04_sistemas_e_mescelanea.csv:9705` **PROV669** — Shemakha
+- `04_sistemas_e_mescelanea.csv:9706` **PROV670** — Azerbaijan
+- `04_sistemas_e_mescelanea.csv:9707` **PROV671** — Suenik
+- `04_sistemas_e_mescelanea.csv:9708` **PROV672** — Dwin
+- `04_sistemas_e_mescelanea.csv:9709` **PROV673** — Albania
+- `04_sistemas_e_mescelanea.csv:9710` **PROV674** — Derbent
+- `04_sistemas_e_mescelanea.csv:9711` **PROV675** — Semender
+- `04_sistemas_e_mescelanea.csv:9712` **PROV676** — Kakheti
+- `04_sistemas_e_mescelanea.csv:9713` **PROV677** — Guria
+- `04_sistemas_e_mescelanea.csv:9714` **PROV678** — Trapezous
+- `04_sistemas_e_mescelanea.csv:9715` **PROV680** — Tao
+- `04_sistemas_e_mescelanea.csv:9716` **PROV681** — Ani
+- `04_sistemas_e_mescelanea.csv:9717` **PROV682** — Vaspurakan
+- `04_sistemas_e_mescelanea.csv:9718` **PROV683** — Amida
+- `04_sistemas_e_mescelanea.csv:9719` **PROV684** — Nisibin
+- `04_sistemas_e_mescelanea.csv:9720` **PROV687** — Kirkuk
+- `04_sistemas_e_mescelanea.csv:9721` **PROV688** — Kermanshah
+- `04_sistemas_e_mescelanea.csv:9722` **PROV689** — Ilam
+- `04_sistemas_e_mescelanea.csv:9723` **PROV690** — Al Amarah
+- `04_sistemas_e_mescelanea.csv:9724` **PROV692** — Al Nadjaf
+- `04_sistemas_e_mescelanea.csv:9725` **PROV693** — Baghdad
+- `04_sistemas_e_mescelanea.csv:9726` **PROV694** — Karbala
+- `04_sistemas_e_mescelanea.csv:9727` **PROV695** — Deir
+- `04_sistemas_e_mescelanea.csv:9728` **PROV697** — Mosul
+- `04_sistemas_e_mescelanea.csv:9729` **PROV699** — Edessa
+- `04_sistemas_e_mescelanea.csv:9730` **PROV700** — Bira
+- `04_sistemas_e_mescelanea.csv:9731` **PROV701** — Taron
+- `04_sistemas_e_mescelanea.csv:9732` **PROV703** — Karin
+- `04_sistemas_e_mescelanea.csv:9733` **PROV704** — Theodosiopolis
+- `04_sistemas_e_mescelanea.csv:9734` **PROV705** — Chaldea
+- `04_sistemas_e_mescelanea.csv:9735` **PROV706** — Koloneia
+- `04_sistemas_e_mescelanea.csv:9736` **PROV707** — Melitene
+- `04_sistemas_e_mescelanea.csv:9737` **PROV708** — Tell Bashir
+- `04_sistemas_e_mescelanea.csv:9738` **PROV709** — Asas
+- `04_sistemas_e_mescelanea.csv:9739` **PROV710** — Al Bichri
+- `04_sistemas_e_mescelanea.csv:9740` **PROV711** — Sinjar
+- `04_sistemas_e_mescelanea.csv:9741` **PROV713** — Druz
+- `04_sistemas_e_mescelanea.csv:9742` **PROV714** — Az Zarqa
+- `04_sistemas_e_mescelanea.csv:9743` **PROV717** — Al Jawf
+- `04_sistemas_e_mescelanea.csv:9744` **PROV718** — Medina
+- `04_sistemas_e_mescelanea.csv:9745` **PROV719** — Mecca
+- `04_sistemas_e_mescelanea.csv:9746` **PROV721** — Tabuk
+- `04_sistemas_e_mescelanea.csv:9747` **PROV723** — Madaba
+- `04_sistemas_e_mescelanea.csv:9748` **PROV724** — Amman
+- `04_sistemas_e_mescelanea.csv:9749` **PROV725** — Irbid
+- `04_sistemas_e_mescelanea.csv:9750` **PROV726** — Al Mafraq
+- `04_sistemas_e_mescelanea.csv:9751` **PROV728** — Damascus
+- `04_sistemas_e_mescelanea.csv:9752` **PROV730** — Palmyra
+- `04_sistemas_e_mescelanea.csv:9753` **PROV731** — Homs
+- `04_sistemas_e_mescelanea.csv:9754` **PROV732** — Hama
+- `04_sistemas_e_mescelanea.csv:9755` **PROV733** — Aleppo
+- `04_sistemas_e_mescelanea.csv:9756` **PROV734** — Aintab
+- `04_sistemas_e_mescelanea.csv:9757` **PROV735** — Teluch
+- `04_sistemas_e_mescelanea.csv:9758` **PROV736** — Lykandos
+- `04_sistemas_e_mescelanea.csv:9759` **PROV737** — Kaisereia
+- `04_sistemas_e_mescelanea.csv:9760` **PROV738** — Amisos
+- `04_sistemas_e_mescelanea.csv:9761` **PROV739** — Sinope
+- `04_sistemas_e_mescelanea.csv:9762` **PROV740** — Herakleia
+- `04_sistemas_e_mescelanea.csv:9763` **PROV741** — Nikomedeia
+- `04_sistemas_e_mescelanea.csv:9764` **PROV742** — Prusa
+- `04_sistemas_e_mescelanea.csv:9765` **PROV743** — Kyzikos
+- `04_sistemas_e_mescelanea.csv:9766` **PROV744** — Abydos
+- `04_sistemas_e_mescelanea.csv:9767` **PROV745** — Smyrna
+- `04_sistemas_e_mescelanea.csv:9768` **PROV746** — Ephesos
+- `04_sistemas_e_mescelanea.csv:9769` **PROV747** — Lykia
+- `04_sistemas_e_mescelanea.csv:9770` **PROV748** — Laodikeia
+- `04_sistemas_e_mescelanea.csv:9771` **PROV749** — Dorylaion
+- `04_sistemas_e_mescelanea.csv:9772` **PROV750** — Nikaea
+- `04_sistemas_e_mescelanea.csv:9773` **PROV751** — Paphlagonia
+- `04_sistemas_e_mescelanea.csv:9774` **PROV752** — Galatia
+- `04_sistemas_e_mescelanea.csv:9775` **PROV753** — Ancyra
+- `04_sistemas_e_mescelanea.csv:9776` **PROV754** — Sozopolis
+- `04_sistemas_e_mescelanea.csv:9777` **PROV755** — Attaleia
+- `04_sistemas_e_mescelanea.csv:9778` **PROV756** — Limisol
+- `04_sistemas_e_mescelanea.csv:9779` **PROV757** — Famagusta
+- `04_sistemas_e_mescelanea.csv:9780` **PROV758** — Seleukeia
+- `04_sistemas_e_mescelanea.csv:9781` **PROV759** — Ikonion
+- `04_sistemas_e_mescelanea.csv:9782` **PROV760** — Tyana
+- `04_sistemas_e_mescelanea.csv:9783` **PROV761** — Tarsos
+- `04_sistemas_e_mescelanea.csv:9784` **PROV762** — Adana
+- `04_sistemas_e_mescelanea.csv:9785` **PROV763** — Alexandretta
+- `04_sistemas_e_mescelanea.csv:9786` **PROV764** — Antioch
+- `04_sistemas_e_mescelanea.csv:9787` **PROV765** — Archa
+- `04_sistemas_e_mescelanea.csv:9788` **PROV766** — Tortosa
+- `04_sistemas_e_mescelanea.csv:9789` **PROV767** — Tripoli
+- `04_sistemas_e_mescelanea.csv:9790` **PROV768** — Baalbek
+- `04_sistemas_e_mescelanea.csv:9791` **PROV769** — Safed
+- `04_sistemas_e_mescelanea.csv:9792` **PROV770** — Beirut
+- `04_sistemas_e_mescelanea.csv:9793` **PROV771** — Tyrus
+- `04_sistemas_e_mescelanea.csv:9794` **PROV772** — Acre
+- `04_sistemas_e_mescelanea.csv:9795` **PROV773** — Tiberias
+- `04_sistemas_e_mescelanea.csv:9796` **PROV774** — Jerusalem
+- `04_sistemas_e_mescelanea.csv:9797` **PROV775** — Jaffa
+- `04_sistemas_e_mescelanea.csv:9798` **PROV776** — Hebron
+- `04_sistemas_e_mescelanea.csv:9799` **PROV777** — Kerak
+- `04_sistemas_e_mescelanea.csv:9800` **PROV778** — Monreal
+- `04_sistemas_e_mescelanea.csv:9801` **PROV779** — Beersheb
+- `04_sistemas_e_mescelanea.csv:9802` **PROV780** — Ascalon
+- `04_sistemas_e_mescelanea.csv:9803` **PROV781** — Darum
+- `04_sistemas_e_mescelanea.csv:9804` **PROV782** — Negev
+- `04_sistemas_e_mescelanea.csv:9805` **PROV783** — Maan
+- `04_sistemas_e_mescelanea.csv:9806` **PROV785** — Sinai
+- `04_sistemas_e_mescelanea.csv:9807` **PROV786** — Eilat
+- `04_sistemas_e_mescelanea.csv:9808` **PROV787** — El-Arish
+- `04_sistemas_e_mescelanea.csv:9809` **PROV788** — Farama
+- `04_sistemas_e_mescelanea.csv:9812` **PROV791** — Quena
+- `04_sistemas_e_mescelanea.csv:9813` **PROV792** — Nubia
+- `04_sistemas_e_mescelanea.csv:9814` **PROV793** — Makuria
+- `04_sistemas_e_mescelanea.csv:9815` **PROV794** — Aswan
+- `04_sistemas_e_mescelanea.csv:9816` **PROV795** — Asyut
+- `04_sistemas_e_mescelanea.csv:9817` **PROV796** — Cairo
+- `04_sistemas_e_mescelanea.csv:9818` **PROV798** — Damietta
+- `04_sistemas_e_mescelanea.csv:9819` **PROV802** — Alexandria
+- `04_sistemas_e_mescelanea.csv:9820` **PROV805** — Tobruk
+- `04_sistemas_e_mescelanea.csv:9821` **PROV806** — Cyrenaica
+- `04_sistemas_e_mescelanea.csv:9822` **PROV807** — Senoussi
+- `04_sistemas_e_mescelanea.csv:9823` **PROV808** — Benghazi
+- `04_sistemas_e_mescelanea.csv:9824` **PROV809** — Syrte
+- `04_sistemas_e_mescelanea.csv:9825` **PROV810** — Leptis Magna
+- `04_sistemas_e_mescelanea.csv:9826` **PROV811** — Tripolitana
+- `04_sistemas_e_mescelanea.csv:9827` **PROV812** — Malta
+- `04_sistemas_e_mescelanea.csv:9828` **PROV813** — Djerba
+- `04_sistemas_e_mescelanea.csv:9829` **PROV814** — Gabes
+- `04_sistemas_e_mescelanea.csv:9830` **PROV816** — Mahdia
+- `04_sistemas_e_mescelanea.csv:9831` **PROV817** — Tunis
+- `04_sistemas_e_mescelanea.csv:9832` **PROV818** — Medjerda
+- `04_sistemas_e_mescelanea.csv:9833` **PROV819** — Bizerte
+- `04_sistemas_e_mescelanea.csv:9834` **PROV820** — Annaba
+- `04_sistemas_e_mescelanea.csv:9835` **PROV821** — Constantine
+- `04_sistemas_e_mescelanea.csv:9836` **PROV822** — Bejaija
+- `04_sistemas_e_mescelanea.csv:9837` **PROV823** — Biskra
+- `04_sistemas_e_mescelanea.csv:9838` **PROV825** — Beni Yanni
+- `04_sistemas_e_mescelanea.csv:9839` **PROV826** — Menorca
+- `04_sistemas_e_mescelanea.csv:9840` **PROV827** — Mallorca
+- `04_sistemas_e_mescelanea.csv:9841` **PROV831** — Al Djazair
+- `04_sistemas_e_mescelanea.csv:9842` **PROV832** — Orania
+- `04_sistemas_e_mescelanea.csv:9843` **PROV834** — Tlemcen
+- `04_sistemas_e_mescelanea.csv:9844` **PROV838** — El Rif
+- `04_sistemas_e_mescelanea.csv:9845` **PROV840** — Fes
+- `04_sistemas_e_mescelanea.csv:9846` **PROV841** — Tangier
+- `04_sistemas_e_mescelanea.csv:9847` **PROV842** — Infa
+- `04_sistemas_e_mescelanea.csv:9848` **PROV843** — Marrakech
+- `04_sistemas_e_mescelanea.csv:9849` **PROV849** — Canarias
+- `04_sistemas_e_mescelanea.csv:9850` **PROV850** — Kantalahti
+- `04_sistemas_e_mescelanea.csv:9851` **PROV851** — Capua
+- `04_sistemas_e_mescelanea.csv:9852` **PROV852** — Zahedan
+- `04_sistemas_e_mescelanea.csv:9853` **PROV853** — Bam
+- `04_sistemas_e_mescelanea.csv:9854` **PROV855** — Mahra
+- `04_sistemas_e_mescelanea.csv:9855` **PROV856** — Kathiri
+- `04_sistemas_e_mescelanea.csv:9856` **PROV857** — Bayda
+- `04_sistemas_e_mescelanea.csv:9857` **PROV858** — Aden
+- `04_sistemas_e_mescelanea.csv:9858` **PROV859** — Taizz
+- `04_sistemas_e_mescelanea.csv:9859` **PROV860** — Sanaa
+- `04_sistemas_e_mescelanea.csv:9860` **PROV861** — Asir
+- `04_sistemas_e_mescelanea.csv:9861` **PROV862** — Halaban
+- `04_sistemas_e_mescelanea.csv:9862` **PROV863** — Hajr
+- `04_sistemas_e_mescelanea.csv:9863` **PROV864** — Hail
+- `04_sistemas_e_mescelanea.csv:9864` **PROV865** — Rafha
+- `04_sistemas_e_mescelanea.csv:9865` **PROV866** — Dhofar
+- `04_sistemas_e_mescelanea.csv:9866` **PROV868** — Muscat
+- `04_sistemas_e_mescelanea.csv:9867` **PROV871** — Busaso
+- `04_sistemas_e_mescelanea.csv:9868` **PROV872** — Berbera
+- `04_sistemas_e_mescelanea.csv:9869` **PROV873** — Harer
+- `04_sistemas_e_mescelanea.csv:9870` **PROV874** — Tadjoura
+- `04_sistemas_e_mescelanea.csv:9871` **PROV875** — Aksum
+- `04_sistemas_e_mescelanea.csv:9872` **PROV876** — Akordat
+- `04_sistemas_e_mescelanea.csv:9873` **PROV877** — Kassala
+- `04_sistemas_e_mescelanea.csv:9874` **PROV878** — Hayya
+- `04_sistemas_e_mescelanea.csv:9875` **PROV879** — Atbara
+- `04_sistemas_e_mescelanea.csv:9876` **PROV880** — Sennar
+- `04_sistemas_e_mescelanea.csv:9877` **PROV881** — Asosa
+- `04_sistemas_e_mescelanea.csv:9878` **PROV882** — Ankober
+- `04_sistemas_e_mescelanea.csv:9879` **PROV883** — Gondar
+- `04_sistemas_e_mescelanea.csv:9880` **PROV884** — Antalo
+- `04_sistemas_e_mescelanea.csv:9881` **PROV885** — Matamma
+- `04_sistemas_e_mescelanea.csv:9882` **PROV886** — Perm
+- `04_sistemas_e_mescelanea.csv:9883` **PROV887** — Yamalia
+- `04_sistemas_e_mescelanea.csv:9884` **PROV890** — Khantia
+- `04_sistemas_e_mescelanea.csv:9885` **PROV892** — Mansia
+- `04_sistemas_e_mescelanea.csv:9886` **PROV894** — Saravan
+- `04_sistemas_e_mescelanea.csv:9887` **PROV895** — Yaik
+- `04_sistemas_e_mescelanea.csv:9888` **PROV896** — Aqtobe
+- `04_sistemas_e_mescelanea.csv:9889` **PROV898** — Tobol
+- `04_sistemas_e_mescelanea.csv:9890` **PROV899** — Tis
+- `04_sistemas_e_mescelanea.csv:9891` **PROV902** — Dashhowuz
+- `04_sistemas_e_mescelanea.csv:9892` **PROV903** — Samarkand
+- `04_sistemas_e_mescelanea.csv:9893` **PROV904** — Balkh
+- `04_sistemas_e_mescelanea.csv:9894` **PROV905** — Herat
+- `04_sistemas_e_mescelanea.csv:9895` **PROV906** — Birjand
+- `04_sistemas_e_mescelanea.csv:9896` **PROV907** — Mandesh
+- `04_sistemas_e_mescelanea.csv:9900` **PROV1018** — Päijänne
+- `04_sistemas_e_mescelanea.csv:9903` **PROV1021** — Golfo de Valencia
+- `04_sistemas_e_mescelanea.csv:9905` **PROV1023** — Ponant
+- `04_sistemas_e_mescelanea.csv:9914` **PROV1033** — Golfe de Hammamet
+- `04_sistemas_e_mescelanea.csv:9930` **PROV943** — Näsijärvi
+- `04_sistemas_e_mescelanea.csv:9942` **PROV955** — Saimaa
+- `04_sistemas_e_mescelanea.csv:9943` **PROV956** — Kallavesi
+- `04_sistemas_e_mescelanea.csv:9944` **PROV957** — Oulujärvi
+- `04_sistemas_e_mescelanea.csv:9945` **PROV958** — Ladoga
+- `04_sistemas_e_mescelanea.csv:9946` **PROV959** — Mälaren
+- `04_sistemas_e_mescelanea.csv:9947` **PROV960** — Faroya
+- `04_sistemas_e_mescelanea.csv:9948` **PROV961** — Hjälmaren
+- `04_sistemas_e_mescelanea.csv:9949` **PROV962** — Vättern
+- `04_sistemas_e_mescelanea.csv:9950` **PROV963** — Vänern
+- `04_sistemas_e_mescelanea.csv:9957` **PROV970** — Cabo de Finisterre
+- `04_sistemas_e_mescelanea.csv:9958` **PROV971** — Bodensee
+- `04_sistemas_e_mescelanea.csv:9959` **PROV972** — Kara-Bogaz Gol
+- `04_sistemas_e_mescelanea.csv:9960` **PROV973** — Waddenzee
+- `04_sistemas_e_mescelanea.csv:9966` **PROV981** — Golfo de Cadiz
+- `04_sistemas_e_mescelanea.csv:9977` **PROV993** — Moray Firth
+- `04_sistemas_e_mescelanea.csv:9978` **PROV994** — Firth of Forth
+- `04_sistemas_e_mescelanea.csv:9979` **PROV995** — Dogger Bank
+- `04_sistemas_e_mescelanea.csv:9980` **PROV996** — The Wash
+- `04_sistemas_e_mescelanea.csv:9981` **PROV997** — Onega
+- `04_sistemas_e_mescelanea.csv:9985` **PROV1001** — Kattegat
+- `04_sistemas_e_mescelanea.csv:9996` **PROV1012** — Peipus
+
+## [INFO] Chave duplicada com o mesmo texto (pode apagar as extras) — 154
+
+- `01_menus_e_configs.csv:5` **FE_LOAD_GAME** — 01_menus_e_configs.csv:5 | 01_menus_e_configs.csv:15  → vale 01_menus_e_configs.csv:5
+- `01_menus_e_configs.csv:22` **CLOUD_SAVE** — 01_menus_e_configs.csv:22 | 01_menus_e_configs.csv:23  → vale 01_menus_e_configs.csv:22
+- `01_menus_e_configs.csv:31` **MENU_BAR_CLOSE** — 01_menus_e_configs.csv:31 | 02_interface_geral.csv:1134  → vale 01_menus_e_configs.csv:31
+- `01_menus_e_configs.csv:36` **MENU_BAR_EXIT_DEL** — 01_menus_e_configs.csv:36 | 01_menus_e_configs.csv:42  → vale 01_menus_e_configs.csv:36
+- `01_menus_e_configs.csv:37` **MENU_BAR_SAVE_GAME_DEL** — 01_menus_e_configs.csv:37 | 01_menus_e_configs.csv:43  → vale 01_menus_e_configs.csv:37
+- `01_menus_e_configs.csv:38` **MENU_BAR_MESSAGE_SETTINGS_DEL** — 01_menus_e_configs.csv:38 | 01_menus_e_configs.csv:44  → vale 01_menus_e_configs.csv:38
+- `01_menus_e_configs.csv:52` **SM_BACK** — 01_menus_e_configs.csv:52 | 01_menus_e_configs.csv:90  → vale 01_menus_e_configs.csv:52
+- `01_menus_e_configs.csv:68` **MESSCAT_DYNASTY** — 01_menus_e_configs.csv:68 | 02_interface_geral.csv:1432  → vale 01_menus_e_configs.csv:68
+- `01_menus_e_configs.csv:154` **ENGLISH_SUPPORTED** — 01_menus_e_configs.csv:154 | 02_interface_geral.csv:1611  → vale 01_menus_e_configs.csv:154
+- `01_menus_e_configs.csv:165` **FERTILITY_MOD** — 01_menus_e_configs.csv:165 | 02_interface_geral.csv:1208 | 03_sociedade_e_geopolitica.csv:425  → vale 01_menus_e_configs.csv:165
+- `01_menus_e_configs.csv:208` **EVTNAME107000** — 01_menus_e_configs.csv:208 | 01_menus_e_configs.csv:214  → vale 01_menus_e_configs.csv:208
+- `01_menus_e_configs.csv:210` **EVTDESC107000** — 01_menus_e_configs.csv:210 | 01_menus_e_configs.csv:211 | 01_menus_e_configs.csv:212  → vale 01_menus_e_configs.csv:210
+- `01_menus_e_configs.csv:213` **EVTOPTA107000** — 01_menus_e_configs.csv:213 | 01_menus_e_configs.csv:264  → vale 01_menus_e_configs.csv:213
+- `01_menus_e_configs.csv:406` **MATCHMAKING_SERVERS_DOSEARCH** — 01_menus_e_configs.csv:406 | 01_menus_e_configs.csv:417  → vale 01_menus_e_configs.csv:406
+- `01_menus_e_configs.csv:407` **MATCHMAKING_SERVERS** — 01_menus_e_configs.csv:407 | 01_menus_e_configs.csv:431  → vale 01_menus_e_configs.csv:407
+- `01_menus_e_configs.csv:432` **MATCHMAKING_COMMUNITY** — 01_menus_e_configs.csv:432 | 01_menus_e_configs.csv:436  → vale 01_menus_e_configs.csv:432
+- `01_menus_e_configs.csv:437` **MESSAGE_BUTTON_SEARCH** — 01_menus_e_configs.csv:437 | 02_interface_geral.csv:1424  → vale 01_menus_e_configs.csv:437
+- `01_menus_e_configs.csv:439` **SEND** — 01_menus_e_configs.csv:439 | 02_interface_geral.csv:1612  → vale 01_menus_e_configs.csv:439
+- `02_interface_geral.csv:6` **STAT_DEMESNE_SIZE_MENU** — 02_interface_geral.csv:6 | 02_interface_geral.csv:19 | 04_sistemas_e_mescelanea.csv:9  → vale 02_interface_geral.csv:6
+- `02_interface_geral.csv:28` **STAT_DIPLOMACY_CHAR_DESC** — 02_interface_geral.csv:28 | 02_interface_geral.csv:36  → vale 02_interface_geral.csv:28
+- `02_interface_geral.csv:43` **MAPMODE_RELIGION** — 02_interface_geral.csv:43 | 02_interface_geral.csv:45  → vale 02_interface_geral.csv:43
+- `02_interface_geral.csv:92` **MONTHLY_PRESTIGE** — 02_interface_geral.csv:92 | 02_interface_geral.csv:943  → vale 02_interface_geral.csv:92
+- `02_interface_geral.csv:98` **TECHNOLOGY_MENU** — 02_interface_geral.csv:98 | 04_sistemas_e_mescelanea.csv:3  → vale 02_interface_geral.csv:98
+- `02_interface_geral.csv:127` **TITLE_PRESTIGE** — 02_interface_geral.csv:127 | 02_interface_geral.csv:944  → vale 02_interface_geral.csv:127
+- `02_interface_geral.csv:135` **REL_WIFE** — 02_interface_geral.csv:135 | 02_interface_geral.csv:1365  → vale 02_interface_geral.csv:135
+- `02_interface_geral.csv:148` **empire_of** — 02_interface_geral.csv:148 | 03_sociedade_e_geopolitica.csv:187  → vale 02_interface_geral.csv:148
+- `02_interface_geral.csv:149` **kingdom_of** — 02_interface_geral.csv:149 | 03_sociedade_e_geopolitica.csv:188  → vale 02_interface_geral.csv:149
+- `02_interface_geral.csv:150` **duchy_of** — 02_interface_geral.csv:150 | 03_sociedade_e_geopolitica.csv:189  → vale 02_interface_geral.csv:150
+- `02_interface_geral.csv:151` **county_of** — 02_interface_geral.csv:151 | 03_sociedade_e_geopolitica.csv:190  → vale 02_interface_geral.csv:151
+- `02_interface_geral.csv:152` **barony_of** — 02_interface_geral.csv:152 | 03_sociedade_e_geopolitica.csv:191  → vale 02_interface_geral.csv:152
+- `02_interface_geral.csv:153` **empires** — 02_interface_geral.csv:153 | 03_sociedade_e_geopolitica.csv:192  → vale 02_interface_geral.csv:153
+- `02_interface_geral.csv:154` **kingdoms** — 02_interface_geral.csv:154 | 03_sociedade_e_geopolitica.csv:193  → vale 02_interface_geral.csv:154
+- `02_interface_geral.csv:155` **duchies** — 02_interface_geral.csv:155 | 03_sociedade_e_geopolitica.csv:194  → vale 02_interface_geral.csv:155
+- `02_interface_geral.csv:156` **counties** — 02_interface_geral.csv:156 | 03_sociedade_e_geopolitica.csv:195  → vale 02_interface_geral.csv:156
+- `02_interface_geral.csv:157` **baronies** — 02_interface_geral.csv:157 | 03_sociedade_e_geopolitica.csv:196  → vale 02_interface_geral.csv:157
+- `02_interface_geral.csv:158` **city_empire_of** — 02_interface_geral.csv:158 | 03_sociedade_e_geopolitica.csv:197  → vale 02_interface_geral.csv:158
+- `02_interface_geral.csv:160` **city_duchy_of** — 02_interface_geral.csv:160 | 03_sociedade_e_geopolitica.csv:199  → vale 02_interface_geral.csv:160
+- `02_interface_geral.csv:162` **city_barony_of** — 02_interface_geral.csv:162 | 03_sociedade_e_geopolitica.csv:201  → vale 02_interface_geral.csv:162
+- `02_interface_geral.csv:233` **crown_authority_desc** — 02_interface_geral.csv:233 | 02_interface_geral.csv:706  → vale 02_interface_geral.csv:233
+- `02_interface_geral.csv:274` **temple_kingdom_of_catholic** — 02_interface_geral.csv:274 | 03_sociedade_e_geopolitica.csv:202  → vale 02_interface_geral.csv:274
+- `02_interface_geral.csv:275` **temple_kingdom_of_orthodox** — 02_interface_geral.csv:275 | 03_sociedade_e_geopolitica.csv:203  → vale 02_interface_geral.csv:275
+- `02_interface_geral.csv:276` **temple_kingdom_of_muslim** — 02_interface_geral.csv:276 | 03_sociedade_e_geopolitica.csv:204  → vale 02_interface_geral.csv:276
+- `02_interface_geral.csv:277` **temple_kingdom_of_pagan_group** — 02_interface_geral.csv:277 | 03_sociedade_e_geopolitica.csv:205  → vale 02_interface_geral.csv:277
+- `02_interface_geral.csv:278` **temple_kingdom_of_jewish_group** — 02_interface_geral.csv:278 | 03_sociedade_e_geopolitica.csv:206  → vale 02_interface_geral.csv:278
+- `02_interface_geral.csv:279` **temple_duchy_of_christian** — 02_interface_geral.csv:279 | 03_sociedade_e_geopolitica.csv:207  → vale 02_interface_geral.csv:279
+- `02_interface_geral.csv:280` **temple_duchy_of_muslim** — 02_interface_geral.csv:280 | 03_sociedade_e_geopolitica.csv:208  → vale 02_interface_geral.csv:280
+- `02_interface_geral.csv:281` **temple_duchy_of_pagan_group** — 02_interface_geral.csv:281 | 03_sociedade_e_geopolitica.csv:209  → vale 02_interface_geral.csv:281
+- `02_interface_geral.csv:282` **temple_duchy_of_jewish** — 02_interface_geral.csv:282 | 03_sociedade_e_geopolitica.csv:210  → vale 02_interface_geral.csv:282
+- `02_interface_geral.csv:285` **temple_county_of_pagan_group** — 02_interface_geral.csv:285 | 03_sociedade_e_geopolitica.csv:213  → vale 02_interface_geral.csv:285
+- `02_interface_geral.csv:286` **temple_county_of_jewish_group** — 02_interface_geral.csv:286 | 03_sociedade_e_geopolitica.csv:214  → vale 02_interface_geral.csv:286
+- `02_interface_geral.csv:287` **temple_barony_of_christian** — 02_interface_geral.csv:287 | 03_sociedade_e_geopolitica.csv:215  → vale 02_interface_geral.csv:287
+- `02_interface_geral.csv:288` **temple_barony_of_muslim** — 02_interface_geral.csv:288 | 03_sociedade_e_geopolitica.csv:216  → vale 02_interface_geral.csv:288
+- `02_interface_geral.csv:289` **temple_barony_of_pagan_group** — 02_interface_geral.csv:289 | 03_sociedade_e_geopolitica.csv:217  → vale 02_interface_geral.csv:289
+- `02_interface_geral.csv:290` **temple_barony_of_jewish_group** — 02_interface_geral.csv:290 | 03_sociedade_e_geopolitica.csv:218  → vale 02_interface_geral.csv:290
+- `02_interface_geral.csv:318` **setting_technology** — 02_interface_geral.csv:318 | 02_interface_geral.csv:452 | 04_sistemas_e_mescelanea.csv:2  → vale 02_interface_geral.csv:318
+- `02_interface_geral.csv:364` **title_keeper_of_swans_desc** — 02_interface_geral.csv:364 | 02_interface_geral.csv:1634  → vale 02_interface_geral.csv:364
+- `02_interface_geral.csv:368` **title_appointed_regent** — 02_interface_geral.csv:368 | 02_interface_geral.csv:545  → vale 02_interface_geral.csv:368
+- `02_interface_geral.csv:370` **title_court_jester** — 02_interface_geral.csv:370 | 02_interface_geral.csv:1632  → vale 02_interface_geral.csv:370
+- `02_interface_geral.csv:371` **title_keeper_of_swans** — 02_interface_geral.csv:371 | 02_interface_geral.csv:1633  → vale 02_interface_geral.csv:371
+- `02_interface_geral.csv:372` **title_master_of_the_horse** — 02_interface_geral.csv:372 | 02_interface_geral.csv:1635  → vale 02_interface_geral.csv:372
+- `02_interface_geral.csv:373` **title_master_of_the_hunt** — 02_interface_geral.csv:373 | 02_interface_geral.csv:1636  → vale 02_interface_geral.csv:373
+- `02_interface_geral.csv:376` **title_cupbearer_desc** — 02_interface_geral.csv:376 | 02_interface_geral.csv:1642  → vale 02_interface_geral.csv:376
+- `02_interface_geral.csv:377` **title_seneschal** — 02_interface_geral.csv:377 | 02_interface_geral.csv:1643  → vale 02_interface_geral.csv:377
+- `02_interface_geral.csv:394` **EVTNAME906** — 02_interface_geral.csv:394 | 02_interface_geral.csv:409  → vale 02_interface_geral.csv:394
+- `02_interface_geral.csv:442` **MODIFIER_DEMESNE_SIZE** — 02_interface_geral.csv:442 | 04_sistemas_e_mescelanea.csv:5  → vale 02_interface_geral.csv:442
+- `02_interface_geral.csv:466` **SUPPLY_LIMIT** — 02_interface_geral.csv:466 | 04_sistemas_e_mescelanea.csv:14  → vale 02_interface_geral.csv:466
+- `02_interface_geral.csv:467` **LEDGER_SUPPLY_LIMIT** — 02_interface_geral.csv:467 | 04_sistemas_e_mescelanea.csv:16  → vale 02_interface_geral.csv:467
+- `02_interface_geral.csv:476` **LAWS** — 02_interface_geral.csv:476 | 04_sistemas_e_mescelanea.csv:34  → vale 02_interface_geral.csv:476
+- `02_interface_geral.csv:477` **count** — 02_interface_geral.csv:477 | 03_sociedade_e_geopolitica.csv:116  → vale 02_interface_geral.csv:477
+- `02_interface_geral.csv:547` **AVAILABLE_CAP** — 02_interface_geral.csv:547 | 02_interface_geral.csv:574  → vale 02_interface_geral.csv:547
+- `02_interface_geral.csv:555` **PLOT_ADULT_REQ** — 02_interface_geral.csv:555 | 02_interface_geral.csv:568  → vale 02_interface_geral.csv:555
+- `02_interface_geral.csv:581` **tooltip_not_matriarchal_liege_religion_feature** — 02_interface_geral.csv:581 | 02_interface_geral.csv:593  → vale 02_interface_geral.csv:581
+- `02_interface_geral.csv:615` **succ_gavelkind_desc** — 02_interface_geral.csv:615 | 02_interface_geral.csv:694  → vale 02_interface_geral.csv:615
+- `02_interface_geral.csv:636` **IS_NOT_IN_REVOLT** — 02_interface_geral.csv:636 | 02_interface_geral.csv:639  → vale 02_interface_geral.csv:636
+- `02_interface_geral.csv:690` **REALM_TAB_DELAYED** — 02_interface_geral.csv:690 | 02_interface_geral.csv:719  → vale 02_interface_geral.csv:690
+- `02_interface_geral.csv:777` **GALLEYS** — 02_interface_geral.csv:777 | 02_interface_geral.csv:893  → vale 02_interface_geral.csv:777
+- `02_interface_geral.csv:781` **ARCHERS** — 02_interface_geral.csv:781 | 02_interface_geral.csv:884  → vale 02_interface_geral.csv:781
+- `02_interface_geral.csv:782` **KNIGHTS** — 02_interface_geral.csv:782 | 02_interface_geral.csv:879  → vale 02_interface_geral.csv:782
+- `02_interface_geral.csv:783` **LIGHT_CAVALRY** — 02_interface_geral.csv:783 | 02_interface_geral.csv:874  → vale 02_interface_geral.csv:783
+- `02_interface_geral.csv:784` **PIKEMEN** — 02_interface_geral.csv:784 | 02_interface_geral.csv:869  → vale 02_interface_geral.csv:784
+- `02_interface_geral.csv:786` **HEAVY_INFANTRY** — 02_interface_geral.csv:786 | 02_interface_geral.csv:864  → vale 02_interface_geral.csv:786
+- `02_interface_geral.csv:951` **THREATS_LABEL** — 02_interface_geral.csv:951 | 02_interface_geral.csv:971  → vale 02_interface_geral.csv:951
+- `02_interface_geral.csv:969` **PLOTS_NAME** — 02_interface_geral.csv:969 | 02_interface_geral.csv:1623  → vale 02_interface_geral.csv:969
+- `02_interface_geral.csv:973` **DESIGNATED_BY** — 02_interface_geral.csv:973 | 02_interface_geral.csv:978  → vale 02_interface_geral.csv:973
+- `02_interface_geral.csv:1055` **ASK_FOR_INVASION_DISABLED** — 02_interface_geral.csv:1055 | 02_interface_geral.csv:1056  → vale 02_interface_geral.csv:1055
+- `02_interface_geral.csv:1118` **TECHNOLOGY** — 02_interface_geral.csv:1118 | 04_sistemas_e_mescelanea.csv:4  → vale 02_interface_geral.csv:1118
+- `02_interface_geral.csv:1166` **String_King** — 02_interface_geral.csv:1166 | 03_sociedade_e_geopolitica.csv:610  → vale 02_interface_geral.csv:1166
+- `02_interface_geral.csv:1167` **king** — 02_interface_geral.csv:1167 | 03_sociedade_e_geopolitica.csv:114 | 03_sociedade_e_geopolitica.csv:611  → vale 02_interface_geral.csv:1167
+- `02_interface_geral.csv:1168` **KING** — 02_interface_geral.csv:1168 | 03_sociedade_e_geopolitica.csv:612  → vale 02_interface_geral.csv:1168
+- `02_interface_geral.csv:1181` **DYNA_PRESTIGE** — 02_interface_geral.csv:1181 | 03_sociedade_e_geopolitica.csv:481  → vale 02_interface_geral.csv:1181
+- `02_interface_geral.csv:1183` **DYNA_FAMILYTREE** — 02_interface_geral.csv:1183 | 03_sociedade_e_geopolitica.csv:483  → vale 02_interface_geral.csv:1183
+- `02_interface_geral.csv:1184` **DYNA_PARENTS** — 02_interface_geral.csv:1184 | 03_sociedade_e_geopolitica.csv:484  → vale 02_interface_geral.csv:1184
+- `02_interface_geral.csv:1198` **STEWARDSHIP_MOD** — 02_interface_geral.csv:1198 | 03_sociedade_e_geopolitica.csv:431  → vale 02_interface_geral.csv:1198
+- `02_interface_geral.csv:1209` **HEALTH_MOD** — 02_interface_geral.csv:1209 | 03_sociedade_e_geopolitica.csv:426  → vale 02_interface_geral.csv:1209
+- `02_interface_geral.csv:1210` **MARTIAL_MOD** — 02_interface_geral.csv:1210 | 03_sociedade_e_geopolitica.csv:427  → vale 02_interface_geral.csv:1210
+- `02_interface_geral.csv:1211` **INTRIGUE_MOD** — 02_interface_geral.csv:1211 | 03_sociedade_e_geopolitica.csv:428  → vale 02_interface_geral.csv:1211
+- `02_interface_geral.csv:1212` **LEARNING_MOD** — 02_interface_geral.csv:1212 | 03_sociedade_e_geopolitica.csv:429  → vale 02_interface_geral.csv:1212
+- `02_interface_geral.csv:1213` **DIPLOMACY_MOD** — 02_interface_geral.csv:1213 | 03_sociedade_e_geopolitica.csv:430  → vale 02_interface_geral.csv:1213
+- `02_interface_geral.csv:1328` **FAM_RIVALS** — 02_interface_geral.csv:1328 | 03_sociedade_e_geopolitica.csv:489  → vale 02_interface_geral.csv:1328
+- `02_interface_geral.csv:1329` **FAM_FRIENDS** — 02_interface_geral.csv:1329 | 03_sociedade_e_geopolitica.csv:490  → vale 02_interface_geral.csv:1329
+- `02_interface_geral.csv:1331` **FAM_SIBLINGS** — 02_interface_geral.csv:1331 | 03_sociedade_e_geopolitica.csv:492  → vale 02_interface_geral.csv:1331
+- `02_interface_geral.csv:1332` **FAM_MOTHER** — 02_interface_geral.csv:1332 | 03_sociedade_e_geopolitica.csv:493  → vale 02_interface_geral.csv:1332
+- `02_interface_geral.csv:1333` **FAM_FATHER** — 02_interface_geral.csv:1333 | 03_sociedade_e_geopolitica.csv:494  → vale 02_interface_geral.csv:1333
+- `02_interface_geral.csv:1464` **CIW_GOTOSENDGIFT** — 02_interface_geral.csv:1464 | 02_interface_geral.csv:1514  → vale 02_interface_geral.csv:1464
+- `02_interface_geral.csv:1617` **FORM_ALLIANCE_INTERACTION_LONG_DESC** — 02_interface_geral.csv:1617 | 02_interface_geral.csv:1670  → vale 02_interface_geral.csv:1617
+- `02_interface_geral.csv:1797` **OWN_TROOPS_TOTAL** — 02_interface_geral.csv:1797 | 02_interface_geral.csv:1801  → vale 02_interface_geral.csv:1797
+- `02_interface_geral.csv:1799` **CURRENT_RELATIVE_STRENGTH** — 02_interface_geral.csv:1799 | 02_interface_geral.csv:1803  → vale 02_interface_geral.csv:1799
+- `03_sociedade_e_geopolitica.csv:62` **ERA_CHAR_INFO_1128** — 03_sociedade_e_geopolitica.csv:62 | 03_sociedade_e_geopolitica.csv:79  → vale 03_sociedade_e_geopolitica.csv:62
+- `03_sociedade_e_geopolitica.csv:65` **ERA_CHAR_INFO_74441** — 03_sociedade_e_geopolitica.csv:65 | 03_sociedade_e_geopolitica.csv:82  → vale 03_sociedade_e_geopolitica.csv:65
+- `03_sociedade_e_geopolitica.csv:366` **temperate** — 03_sociedade_e_geopolitica.csv:366 | 04_sistemas_e_mescelanea.csv:85  → vale 03_sociedade_e_geopolitica.csv:366
+- `03_sociedade_e_geopolitica.csv:414` **TITLES_TOOLTIP_DELAYED** — 03_sociedade_e_geopolitica.csv:414 | 03_sociedade_e_geopolitica.csv:508  → vale 03_sociedade_e_geopolitica.csv:414
+- `03_sociedade_e_geopolitica.csv:441` **TRAITS_TOOLTIP_DELAYED** — 03_sociedade_e_geopolitica.csv:441 | 03_sociedade_e_geopolitica.csv:510  → vale 03_sociedade_e_geopolitica.csv:441
+- `03_sociedade_e_geopolitica.csv:442` **MODIFIERS_TOOLTIP_DELAYED** — 03_sociedade_e_geopolitica.csv:442 | 03_sociedade_e_geopolitica.csv:511  → vale 03_sociedade_e_geopolitica.csv:442
+- `03_sociedade_e_geopolitica.csv:443` **CLAIMS_TOOLTIP_DELAYED** — 03_sociedade_e_geopolitica.csv:443 | 03_sociedade_e_geopolitica.csv:507  → vale 03_sociedade_e_geopolitica.csv:443
+- `03_sociedade_e_geopolitica.csv:448` **DIPLOMATIC_RELATIONS_TOOLTIP_DELAYED** — 03_sociedade_e_geopolitica.csv:448 | 03_sociedade_e_geopolitica.csv:509  → vale 03_sociedade_e_geopolitica.csv:448
+- `03_sociedade_e_geopolitica.csv:627` **k_aydin** — 03_sociedade_e_geopolitica.csv:627 | 04_sistemas_e_mescelanea.csv:8811  → vale 03_sociedade_e_geopolitica.csv:627
+- `03_sociedade_e_geopolitica.csv:630` **k_beni_helal** — 03_sociedade_e_geopolitica.csv:630 | 04_sistemas_e_mescelanea.csv:8814  → vale 03_sociedade_e_geopolitica.csv:630
+- `03_sociedade_e_geopolitica.csv:631` **k_beni_helal_adj** — 03_sociedade_e_geopolitica.csv:631 | 04_sistemas_e_mescelanea.csv:8815  → vale 03_sociedade_e_geopolitica.csv:631
+- `03_sociedade_e_geopolitica.csv:632` **k_candar** — 03_sociedade_e_geopolitica.csv:632 | 04_sistemas_e_mescelanea.csv:8816  → vale 03_sociedade_e_geopolitica.csv:632
+- `03_sociedade_e_geopolitica.csv:633` **k_candar_adj** — 03_sociedade_e_geopolitica.csv:633 | 04_sistemas_e_mescelanea.csv:8817  → vale 03_sociedade_e_geopolitica.csv:633
+- `03_sociedade_e_geopolitica.csv:634` **k_cuman** — 03_sociedade_e_geopolitica.csv:634 | 04_sistemas_e_mescelanea.csv:8818  → vale 03_sociedade_e_geopolitica.csv:634
+- `03_sociedade_e_geopolitica.csv:639` **k_germiyan** — 03_sociedade_e_geopolitica.csv:639 | 04_sistemas_e_mescelanea.csv:8823  → vale 03_sociedade_e_geopolitica.csv:639
+- `03_sociedade_e_geopolitica.csv:641` **e_golden_horde_adj** — 03_sociedade_e_geopolitica.csv:641 | 04_sistemas_e_mescelanea.csv:8825  → vale 03_sociedade_e_geopolitica.csv:641
+- `03_sociedade_e_geopolitica.csv:644` **k_kafsid** — 03_sociedade_e_geopolitica.csv:644 | 04_sistemas_e_mescelanea.csv:8828  → vale 03_sociedade_e_geopolitica.csv:644
+- `03_sociedade_e_geopolitica.csv:645` **k_karaman** — 03_sociedade_e_geopolitica.csv:645 | 04_sistemas_e_mescelanea.csv:8829  → vale 03_sociedade_e_geopolitica.csv:645
+- `03_sociedade_e_geopolitica.csv:646` **k_karaman_adj** — 03_sociedade_e_geopolitica.csv:646 | 04_sistemas_e_mescelanea.csv:8830  → vale 03_sociedade_e_geopolitica.csv:646
+- `03_sociedade_e_geopolitica.csv:648` **k_mentese** — 03_sociedade_e_geopolitica.csv:648 | 04_sistemas_e_mescelanea.csv:8832  → vale 03_sociedade_e_geopolitica.csv:648
+- `03_sociedade_e_geopolitica.csv:651` **k_navarra** — 03_sociedade_e_geopolitica.csv:651 | 04_sistemas_e_mescelanea.csv:8835  → vale 03_sociedade_e_geopolitica.csv:651
+- `03_sociedade_e_geopolitica.csv:659` **k_rum** — 03_sociedade_e_geopolitica.csv:659 | 04_sistemas_e_mescelanea.csv:8843  → vale 03_sociedade_e_geopolitica.csv:659
+- `03_sociedade_e_geopolitica.csv:661` **k_saruhan** — 03_sociedade_e_geopolitica.csv:661 | 04_sistemas_e_mescelanea.csv:8845  → vale 03_sociedade_e_geopolitica.csv:661
+- `03_sociedade_e_geopolitica.csv:662` **k_saruhan_adj** — 03_sociedade_e_geopolitica.csv:662 | 04_sistemas_e_mescelanea.csv:8846  → vale 03_sociedade_e_geopolitica.csv:662
+- `03_sociedade_e_geopolitica.csv:665` **k_tekke** — 03_sociedade_e_geopolitica.csv:665 | 04_sistemas_e_mescelanea.csv:8849  → vale 03_sociedade_e_geopolitica.csv:665
+- `03_sociedade_e_geopolitica.csv:668` **k_trinacria** — 03_sociedade_e_geopolitica.csv:668 | 04_sistemas_e_mescelanea.csv:8852  → vale 03_sociedade_e_geopolitica.csv:668
+- `03_sociedade_e_geopolitica.csv:672` **k_zenata** — 03_sociedade_e_geopolitica.csv:672 | 04_sistemas_e_mescelanea.csv:8856  → vale 03_sociedade_e_geopolitica.csv:672
+- `03_sociedade_e_geopolitica.csv:679` **k_papal_state_adj** — 03_sociedade_e_geopolitica.csv:679 | 04_sistemas_e_mescelanea.csv:8863  → vale 03_sociedade_e_geopolitica.csv:679
+- `03_sociedade_e_geopolitica.csv:684` **e_byzantium** — 03_sociedade_e_geopolitica.csv:684 | 04_sistemas_e_mescelanea.csv:203  → vale 03_sociedade_e_geopolitica.csv:684
+- `04_sistemas_e_mescelanea.csv:7` **DEMESNE_SIZE** — 04_sistemas_e_mescelanea.csv:7 | 04_sistemas_e_mescelanea.csv:11  → vale 04_sistemas_e_mescelanea.csv:7
+- `04_sistemas_e_mescelanea.csv:54` **String_January** — 04_sistemas_e_mescelanea.csv:54 | 04_sistemas_e_mescelanea.csv:123  → vale 04_sistemas_e_mescelanea.csv:54
+- `04_sistemas_e_mescelanea.csv:55` **String_February** — 04_sistemas_e_mescelanea.csv:55 | 04_sistemas_e_mescelanea.csv:124  → vale 04_sistemas_e_mescelanea.csv:55
+- `04_sistemas_e_mescelanea.csv:56` **String_March** — 04_sistemas_e_mescelanea.csv:56 | 04_sistemas_e_mescelanea.csv:125  → vale 04_sistemas_e_mescelanea.csv:56
+- `04_sistemas_e_mescelanea.csv:57` **String_April** — 04_sistemas_e_mescelanea.csv:57 | 04_sistemas_e_mescelanea.csv:126  → vale 04_sistemas_e_mescelanea.csv:57
+- `04_sistemas_e_mescelanea.csv:58` **String_May** — 04_sistemas_e_mescelanea.csv:58 | 04_sistemas_e_mescelanea.csv:127  → vale 04_sistemas_e_mescelanea.csv:58
+- `04_sistemas_e_mescelanea.csv:59` **String_June** — 04_sistemas_e_mescelanea.csv:59 | 04_sistemas_e_mescelanea.csv:128  → vale 04_sistemas_e_mescelanea.csv:59
+- `04_sistemas_e_mescelanea.csv:61` **String_August** — 04_sistemas_e_mescelanea.csv:61 | 04_sistemas_e_mescelanea.csv:129  → vale 04_sistemas_e_mescelanea.csv:61
+- `04_sistemas_e_mescelanea.csv:62` **String_September** — 04_sistemas_e_mescelanea.csv:62 | 04_sistemas_e_mescelanea.csv:130  → vale 04_sistemas_e_mescelanea.csv:62
+- `04_sistemas_e_mescelanea.csv:63` **String_October** — 04_sistemas_e_mescelanea.csv:63 | 04_sistemas_e_mescelanea.csv:131  → vale 04_sistemas_e_mescelanea.csv:63
+- `04_sistemas_e_mescelanea.csv:70` **tropical** — 04_sistemas_e_mescelanea.csv:70 | 04_sistemas_e_mescelanea.csv:84  → vale 04_sistemas_e_mescelanea.csv:70
+- `04_sistemas_e_mescelanea.csv:96` **string_DE_arctict_Wonder** — 04_sistemas_e_mescelanea.csv:96 | 04_sistemas_e_mescelanea.csv:114  → vale 04_sistemas_e_mescelanea.csv:96
+- `04_sistemas_e_mescelanea.csv:102` **string_arctic** — 04_sistemas_e_mescelanea.csv:102 | 04_sistemas_e_mescelanea.csv:115  → vale 04_sistemas_e_mescelanea.csv:102
+- `04_sistemas_e_mescelanea.csv:104` **string_Steppe** — 04_sistemas_e_mescelanea.csv:104 | 04_sistemas_e_mescelanea.csv:112  → vale 04_sistemas_e_mescelanea.csv:104
+- `04_sistemas_e_mescelanea.csv:105` **string_Desert** — 04_sistemas_e_mescelanea.csv:105 | 04_sistemas_e_mescelanea.csv:109  → vale 04_sistemas_e_mescelanea.csv:105
+- `04_sistemas_e_mescelanea.csv:107` **string_Arctic** — 04_sistemas_e_mescelanea.csv:107 | 04_sistemas_e_mescelanea.csv:116  → vale 04_sistemas_e_mescelanea.csv:107
+- `04_sistemas_e_mescelanea.csv:9902` **PROV1020** — 04_sistemas_e_mescelanea.csv:9902 | 04_sistemas_e_mescelanea.csv:10007  → vale 04_sistemas_e_mescelanea.csv:9902
+- `04_sistemas_e_mescelanea.csv:9906` **PROV1024** — 04_sistemas_e_mescelanea.csv:9906 | 04_sistemas_e_mescelanea.csv:10005  → vale 04_sistemas_e_mescelanea.csv:9906
+
+## [INFO] Texto curto muito maior que o inglês (pode não caber na interface) — 113
+
+- `00_traducao_lotes.csv:311` **ca_keep_1** — "Torre de Menagem" vs EN "Keep"
+- `00_traducao_lotes.csv:312` **ca_keep_2** — "Torre de Menagem" vs EN "Keep"
+- `00_traducao_lotes.csv:313` **ca_keep_3** — "Torre de Menagem" vs EN "Keep"
+- `00_traducao_lotes.csv:314` **ca_keep_4** — "Torre de Menagem" vs EN "Keep"
+- `00_traducao_lotes.csv:315` **ca_keep_5** — "Torre de Menagem" vs EN "Keep"
+- `00_traducao_lotes.csv:316` **ca_keep_6** — "Torre de Menagem" vs EN "Keep"
+- `00_traducao_lotes.csv:325` **ca_culture_saxon_english_1** — "Campo de Tiro com Arco Longo" vs EN "Longbow Range"
+- `00_traducao_lotes.csv:326` **ca_culture_saxon_english_2** — "Campo de Tiro com Arco Longo" vs EN "Longbow Range"
+- `00_traducao_lotes.csv:327` **ca_culture_saxon_english_3** — "Campo de Tiro com Arco Longo" vs EN "Longbow Range"
+- `00_traducao_lotes.csv:328` **ca_culture_saxon_english_4** — "Campo de Tiro com Arco Longo" vs EN "Longbow Range"
+- `00_traducao_lotes.csv:388` **CB_NAME_CLAIM_ALL** — "Fazer Valer Todas as Reivindicações" vs EN "Press all Claims"
+- `00_traducao_lotes.csv:414` **FILTER_RULER** — "Governante" vs EN "Ruler"
+- `00_traducao_lotes.csv:531` **BECOME** — "passar a fazer" vs EN "become"
+- `00_traducao_lotes.csv:675` **FE_HOST** — "Hospedar" vs EN "Host"
+- `00_traducao_lotes.csv:714` **SERVER_LOST** — "A conexão com o servidor foi perdida." vs EN "The server was lost."
+- `00_traducao_lotes.csv:717` **HOST_BUTTON** — "Hospedar" vs EN "Host"
+- `00_traducao_lotes.csv:1009` **RANSOM_CHARACTER_INTERACTION_DESC** — "Pedir resgate por um prisioneiro" vs EN "Ransom a prisoner"
+- `00_traducao_lotes.csv:1172` **PASS_TRIGGER** — "Condições para Aprovar" vs EN "Pass Trigger"
+- `00_traducao_lotes.csv:1193` **LEDGER_INDSTATE_ARMY** — "Exército" vs EN "Army"
+- `00_traducao_lotes.csv:1194` **LEDGER_WARS_WARSCORE** — "Placar de Guerra" vs EN "Warscore"
+- `00_traducao_lotes.csv:1296` **CLAIM_LOST_SETUP** — "Reivindicação Perdida" vs EN "Claim Lost"
+- `00_traducao_lotes.csv:1320` **RESULT_LOSS** — "perdemos" vs EN "lost"
+- `00_traducao_lotes.csv:1360` **BUILD_COST** — "Custo de Construção" vs EN "Build Cost"
+- `00_traducao_lotes.csv:1361` **BUILD_TIME** — "Tempo de Construção" vs EN "Build Time"
+- `00_traducao_lotes.csv:1411` **trade_post** — "Entreposto Comercial" vs EN "Trade Post"
+- `00_traducao_lotes.csv:1414` **CITY_TAX_MODIFIER** — "Imposto das Cidades" vs EN "City Tax"
+- `00_traducao_lotes.csv:1415` **TEMPLE_TAX_MODIFIER** — "Imposto dos Templos" vs EN "Temple Tax"
+- `00_traducao_lotes.csv:1416` **TRADE_POST_TAX_MODIFIER** — "Imposto dos Entrepostos Comerciais" vs EN "Trade Post Tax"
+- `00_traducao_lotes.csv:1439` **pressed_my_claim** — "Fez Valer Minha Reivindicação" vs EN "Pressed my Claim"
+- `00_traducao_lotes.csv:1573` **opinion_whipped** — "Sofreu Açoites" vs EN "Whipped"
+- `00_traducao_lotes.csv:1605` **opinion_bitter** — "Ressentimento" vs EN "Bitter"
+- `00_traducao_lotes.csv:1621` **MODIFIER_CITY_LEVY_SIZE** — "Tamanho da leva das cidades" vs EN "City levy size"
+- `00_traducao_lotes.csv:1641` **mod_poachers** — "Caçadores Ilegais" vs EN "Poachers"
+- `00_traducao_lotes.csv:1659` **the_kind** — "Gentileza" vs EN "Kind"
+- `00_traducao_lotes.csv:1705` **the_idle** — "Ociosidade" vs EN "Idle"
+- `00_traducao_lotes.csv:1769` **opinion_happy** — "Felicidade" vs EN "Happy"
+- `00_traducao_lotes.csv:1831` **whoremaster** — "Frequentador de Bordéis" vs EN "Whoremaster"
+- `00_traducao_lotes.csv:1871` **opinion_upset** — "Aborrecimento" vs EN "Upset"
+- `00_traducao_lotes.csv:1924` **Goods** — "Mercadorias" vs EN "Goods"
+- `00_traducao_lotes.csv:2089` **PEACE_WARSCORE** — "Placar de Guerra" vs EN "Warscore"
+- `00_traducao_lotes.csv:2153` **§bTax:** — "Imposto:" vs EN "Tax:"
+- `00_traducao_lotes.csv:2161` **§WOMENS** — "Presságios" vs EN "Omens"
+- `00_traducao_lotes.csv:2199` **OMENS** — "Presságios" vs EN "Omens"
+- `00_traducao_lotes.csv:2212` **UNIT_STATUS_MOVING** — "Em Movimento" vs EN "Moving"
+- `00_traducao_lotes.csv:2216` **TRAITS** — "Características" vs EN "Traits"
+- `00_traducao_lotes.csv:2231` **BUILT** — "Construído" vs EN "Built"
+- `00_traducao_lotes.csv:2254` **CHAT_FOES** — "Inimigos" vs EN "Foes"
+- `00_traducao_lotes.csv:2330` **LEDGER_GOODS** — "Mercadorias" vs EN "Goods"
+- `00_traducao_lotes.csv:2346` **LEDGER_SKILL** — "Habilidade" vs EN "Skill"
+- `00_traducao_lotes.csv:2367` **LEDGER_POPULATION_INCREMENTS** — "Crescimento" vs EN "Growth"
+- `00_traducao_lotes.csv:2623` **TERM_FOR_LIFE** — "por toda a vida" vs EN "for life"
+- `00_traducao_lotes.csv:2675` **AT_ONCE** — "imediatamente" vs EN "at once"
+- `00_traducao_lotes.csv:2743` **MESSAGESETTING_RULERS_SHORT2** — "Todos os Governantes" vs EN "All Rulers"
+- `00_traducao_lotes.csv:2783` **OUTNUMBERED** — "Em Inferioridade Numérica" vs EN "Outnumbered"
+- `00_traducao_lotes.csv:2912` **RULER_OVERVIEW** — "Visão do Governante" vs EN "Ruler View"
+- `00_traducao_lotes.csv:2926` **ARMY_UPKEEP** — "Manutenção do Exército" vs EN "Army Upkeep"
+- `00_traducao_lotes.csv:2927` **NAVY_UPKEEP** — "Manutenção da Marinha" vs EN "Navy Upkeep"
+- `00_traducao_lotes.csv:2939` **EXPENSE_LIEGE_TAX** — "Imposto do Suserano" vs EN "Liege Tax"
+- `00_traducao_lotes.csv:3026` **EXPENSE_DEMESNE_ARMIES** — "Soldo dos Exércitos do Domínio" vs EN "Demesne Army Pay"
+- `00_traducao_lotes.csv:3027` **EXPENSE_VASSAL_ARMIES** — "Soldo dos Exércitos Vassalos" vs EN "Vassal Army Pay"
+- `00_traducao_lotes.csv:3028` **EXPENSE_HIRED_ARMIES** — "Soldo dos Exércitos Contratados" vs EN "Hired Army Pay"
+- `00_traducao_lotes.csv:3029` **EXPENSE_DEMESNE_FLEETS** — "Soldo das Marinhas do Domínio" vs EN "Demesne Navy Pay"
+- `00_traducao_lotes.csv:3031` **EXPENSE_HIRED_FLEETS** — "Soldo das Marinhas Contratadas" vs EN "Hired Navy Pay"
+- `00_traducao_lotes.csv:3081` **CLAIM** — "Reivindicar" vs EN "Claim"
+- `00_traducao_lotes.csv:3086` **ARMY** — "Exército" vs EN "Army"
+- `00_traducao_lotes.csv:3140` **WARO_WARSCORE** — "Placar de Guerra:" vs EN "Warscore:"
+- `01_menus_e_configs.csv:9` **FE_EXIT** — "Sair do Jogo" vs EN "Quit"
+- `01_menus_e_configs.csv:16` **FE_LOAD** — "Carregar" vs EN "Load"
+- `01_menus_e_configs.csv:36` **MENU_BAR_EXIT_DEL** — "Sair para a Área de Trabalho" vs EN "Quit to Desktop"
+- `01_menus_e_configs.csv:42` **MENU_BAR_EXIT_DEL** — "Sair para a Área de Trabalho" vs EN "Quit to Desktop"
+- `01_menus_e_configs.csv:98` **SM_MASTER_VOLUME** — "Volume Geral" vs EN "Master"
+- `01_menus_e_configs.csv:119` **SM_BUILD** — "Construção" vs EN "Build"
+- `01_menus_e_configs.csv:123` **SM_CAMERA_TILT** — "Inclinação da Câmera" vs EN "Camera Tilt"
+- `01_menus_e_configs.csv:179` **SELECT_ERA_TOOLTIP** — "§GClique com o Botão Esquerdo para Selec" vs EN "§GLeft-click to Select Era§!"
+- `01_menus_e_configs.csv:420` **MATCHMAKING_JOIN_SERVER** — "Entrar na Partida" vs EN "Join Game"
+- `01_menus_e_configs.csv:429` **MATCHMAKING_SERVER_PING** — "Latência" vs EN "Ping"
+- `02_interface_geral.csv:307` **temple_tax_0** — "Sem imposto sobre a igreja" vs EN "No Church Tax"
+- `02_interface_geral.csv:312` **temple_tax_2** — "Imposto para igrejas de médio porte" vs EN "Medium Church Tax"
+- `02_interface_geral.csv:462` **TIME_SPEED_DOWN** — "Desacelerar" vs EN "Slower"
+- `02_interface_geral.csv:505` **LEVY_SIZE** — "Tamanho das Levas" vs EN "Levy Size"
+- `02_interface_geral.csv:580` **IS_MALE** — "É do sexo masculino" vs EN "Is male"
+- `02_interface_geral.csv:605` **LEDGER_CURRENT_HEIR** — "Herdeiro" vs EN "Heir"
+- `02_interface_geral.csv:606` **CHARVIEW_HEIR** — "Herdeiro" vs EN "Heir"
+- `02_interface_geral.csv:607` **LABEL_HEIR** — "Herdeiro" vs EN "Heir"
+- `02_interface_geral.csv:722` **OWNER_MODIFIERS** — "Modificadores de Proprietário" vs EN "Owner Modifiers"
+- `02_interface_geral.csv:738` **HIRED** — "Contratados" vs EN "Hired"
+- `02_interface_geral.csv:773` **BUTTON_HIRE** — "Contratar" vs EN "Hire"
+- `02_interface_geral.csv:826` **TECH_MELEE** — "Técnicas de Combate Corpo a Corpo" vs EN "Melee Techniques"
+- `02_interface_geral.csv:900` **PHASE_MELEE** — "Corpo a corpo" vs EN "Melee"
+- `02_interface_geral.csv:959` **AUTO_INVITE_PLOTTERS** — "Convidar Conspiradores Automaticamente" vs EN "Auto Invite Plotters"
+- `02_interface_geral.csv:960` **AUTO_STOP_PLOTS** — "Cessar Complôs Automaticamente" vs EN "Auto Stop Plots"
+- `02_interface_geral.csv:1144` **MAKE_PRIMARY** — "Definir como principal" vs EN "Make Primary"
+- `02_interface_geral.csv:1162` **CITY_TAX** — "Imposto da Cidade" vs EN "City Tax"
+- `02_interface_geral.csv:1308` **GetRelation_Courtier** — "cortesão/cortesã" vs EN "courtier"
+- `02_interface_geral.csv:1428` **TIER** — "Classificação" vs EN "Rank"
+- `02_interface_geral.csv:1429` **MIL_RANK** — "Classificação" vs EN "Rank"
+- `02_interface_geral.csv:1679` **ISNT_ALIVE** — "Está Morto(a)" vs EN "Is Dead"
+- `02_interface_geral.csv:1697` **CH_BORN** — "Nascimento: " vs EN "Born"
+- `02_interface_geral.csv:1739` **LEDGER_UPGRADES** — "Características" vs EN "Features"
+- `02_interface_geral.csv:1740` **FEATURES** — "Características" vs EN "Features"
+- `03_sociedade_e_geopolitica.csv:176` **count_foa_female** — "Minha Senhora" vs EN "My Lady"
+- `03_sociedade_e_geopolitica.csv:177` **baron_foa_female** — "Minha Senhora" vs EN "My Lady"
+- `03_sociedade_e_geopolitica.csv:223` **RD_TRAITS** — "Características" vs EN "Traits"
+- `03_sociedade_e_geopolitica.csv:252` **inbred** — "Consanguíneo" vs EN "Inbred"
+- `03_sociedade_e_geopolitica.csv:327` **kinslayer** — "Matador de Parentes" vs EN "Kinslayer"
+- `03_sociedade_e_geopolitica.csv:331` **harelip** — "Lábio leporino" vs EN "Harelip"
+- `03_sociedade_e_geopolitica.csv:471` **obj_marry_ruler_title** — "Casar-se com um governante" vs EN "Marry a Ruler"
+- `03_sociedade_e_geopolitica.csv:473` **obj_marry_heir_title** — "Casar-se com um herdeiro" vs EN "Marry an Heir"
+- `03_sociedade_e_geopolitica.csv:479` **obj_become_heir_title** — "Torne-se Herdeiro(a)" vs EN "Become Heir"
+- `03_sociedade_e_geopolitica.csv:549` **danish** — "Dinamarquês" vs EN "Danish"
+- `03_sociedade_e_geopolitica.csv:614` **CH_BORN** — "Nascimento" vs EN "Born"
+- `04_sistemas_e_mescelanea.csv:35` **Monday** — "Segunda-feira" vs EN "Monday"
+- `04_sistemas_e_mescelanea.csv:39` **Friday** — "Sexta-feira" vs EN "Friday"
+
+## [INFO] Menos de 15 colunas (o jogo aceita, mas foge do padrão) — 103
+
+- `01_menus_e_configs.csv:101` **SM_UI_SCALE** — 14 colunas
+- `01_menus_e_configs.csv:148` **TEN_YEAR** — 13 colunas
+- `01_menus_e_configs.csv:149` **TWENTY_FIVE_YEAR** — 13 colunas
+- `01_menus_e_configs.csv:150` **FIFTY_YEAR** — 13 colunas
+- `01_menus_e_configs.csv:151` **HUNDRED_YEAR** — 13 colunas
+- `01_menus_e_configs.csv:159` **vsync** — 14 colunas
+- `01_menus_e_configs.csv:162` **province_embellishment** — 14 colunas
+- `01_menus_e_configs.csv:183` **VIKING_AGE_TOOLTIP_UNLOCKED** — 6 colunas
+- `01_menus_e_configs.csv:184` **OTTO_THE_FIRST_ERA** — 11 colunas
+- `01_menus_e_configs.csv:185` **OTTO_THE_FIRST_ERA_INFO** — 11 colunas
+- `01_menus_e_configs.csv:212` **EVTDESC107000** — 6 colunas
+- `02_interface_geral.csv:24` **STAT_MARTIAL_DESCA habilidade marcial é importante para os comandantes e também afeta o resultado das missões atribuídas ao Marechal.** — 14 colunas
+- `02_interface_geral.csv:62` **MAPMODE_REALM** — 11 colunas
+- `02_interface_geral.csv:63` **MAPMODE_REALM_DESC** — 11 colunas
+- `02_interface_geral.csv:212` **tribal_contract** — 14 colunas
+- `02_interface_geral.csv:358` **alert_available_minor_title_instant** — 14 colunas
+- `02_interface_geral.csv:359` **alert_available_minor_title_delayed** — 14 colunas
+- `02_interface_geral.csv:380` **title_commeer_desc** — 14 colunas
+- `02_interface_geral.csv:495` **NOT_FORBIDDEN_LEAD_SELF** — 14 colunas
+- `02_interface_geral.csv:496` **FORBIDDEN_LEAD_SELF** — 14 colunas
+- `02_interface_geral.csv:541` **alert_available_minor_title_instant** — 14 colunas
+- `02_interface_geral.csv:554` **allowed_to_hold** — 14 colunas
+- `02_interface_geral.csv:561` **OR_TRIGGER_STARTS** — 14 colunas
+- `02_interface_geral.csv:573` **MINOR_TITLES** — 14 colunas
+- `02_interface_geral.csv:577` **bastard_eunuch_celibate_or_incapable_tt** — 14 colunas
+- `02_interface_geral.csv:581` **tooltip_not_matriarchal_liege_religion_feature** — 14 colunas
+- `02_interface_geral.csv:587` **religion_openly_bon_or_reformed_tooltip** — 14 colunas
+- `02_interface_geral.csv:588` **religion_openly_hellenic_or_reformed_tooltip** — 14 colunas
+- `02_interface_geral.csv:589` **hellenic_hermetic_join_tooltip** — 11 colunas
+- `02_interface_geral.csv:590` **zunist_hermetic_join_tooltip** — 11 colunas
+- `02_interface_geral.csv:591` **tooltip_feminist_liege_vanilla_religion** — 14 colunas
+- `02_interface_geral.csv:592` **tooltip_feminist_liege_religion_feature** — 14 colunas
+- `02_interface_geral.csv:593` **tooltip_not_matriarchal_liege_religion_feature** — 14 colunas
+- `02_interface_geral.csv:594` **tooltip_sway_into_personality_trait** — 14 colunas
+- `02_interface_geral.csv:696` **ALLOW_MATRILINEAL_MARRIAGE_ON** — 14 colunas
+- `02_interface_geral.csv:697` **ALLOW_MATRILINEAL_MARRIAGE_OFF** — 14 colunas
+- `02_interface_geral.csv:776` **SPECIAL_TROOPS** — 14 colunas
+- `02_interface_geral.csv:907` **LIEGE_LEVY_DESC_OWNS** — 14 colunas
+- `02_interface_geral.csv:916` **employ_stewardess** — 14 colunas
+- `02_interface_geral.csv:917` **employ_stewardess_desc** — 14 colunas
+- `02_interface_geral.csv:933` **is_not_busy_trigger_tooltip** — 14 colunas
+- `02_interface_geral.csv:940` **NAMED_CHARACTER_CREATED** — 14 colunas
+- `02_interface_geral.csv:941` **NAMED_CHARACTER_CREATED_FEMALE** — 14 colunas
+- `02_interface_geral.csv:961` **AUTO_STOPPED_PLOT_SETUP** — 14 colunas
+- `02_interface_geral.csv:962` **AUTO_STOPPED_PLOT_LOG** — 14 colunas
+- `02_interface_geral.csv:1033` **ASK_FOR_EXCOMMUNICATION_DISABLED** — 14 colunas
+- `02_interface_geral.csv:1034` **ASK_FOR_EXCOMMUNICATION_HEADER** — 14 colunas
+- `02_interface_geral.csv:1035` **ASK_FOR_EXCOMMUNICATION_TT_DESC** — 14 colunas
+- `02_interface_geral.csv:1044` **POPE_AIREASON_MODIFIER_RULER_PATIENT** — 14 colunas
+- `02_interface_geral.csv:1045` **POPE_AIREASON_MODIFIER_RULER_PATIENT_NEGATIVE** — 14 colunas
+- `02_interface_geral.csv:1046` **POPE_AIREASON_MODIFIER_RULER_PATIENT_TARGET** — 14 colunas
+- `02_interface_geral.csv:1047` **POPE_AIREASON_MODIFIER_RULER_PATIENT_NEGATIVE_TARGET** — 14 colunas
+- `02_interface_geral.csv:1049` **ASK_FOR_DIVORCE_HEADER** — 14 colunas
+- `02_interface_geral.csv:1050` **ASK_FOR_DIVORCE_TT_DESC** — 14 colunas
+- `02_interface_geral.csv:1051` **ASK_FOR_DIVORCE_DISABLED_HEADER** — 14 colunas
+- `02_interface_geral.csv:1052` **ASK_FOR_DIVORCE_NEEDS_LIVING_SPOUSE** — 14 colunas
+- `02_interface_geral.csv:1053` **ASK_FOR_INVASION_HEADER** — 14 colunas
+- `02_interface_geral.csv:1054` **ASK_FOR_INVASION_TT_DESC** — 14 colunas
+- `02_interface_geral.csv:1055` **ASK_FOR_INVASION_DISABLED** — 14 colunas
+- `02_interface_geral.csv:1056` **ASK_FOR_INVASION_DISABLED** — 14 colunas
+- `02_interface_geral.csv:1114` **ANTIPOPE_COUNT_OR_ABOVE** — 14 colunas
+- `02_interface_geral.csv:1125` **employ_stewardess** — 14 colunas
+- `02_interface_geral.csv:1126` **employ_stewardess_desc** — 14 colunas
+- `02_interface_geral.csv:1325` **MONTHLY_CHARACTER_PIETY** — 14 colunas
+- `02_interface_geral.csv:1381` **string_no_feature** — 11 colunas
+- `02_interface_geral.csv:1576` **RULE_TURKIC_INVASIONS** — 11 colunas
+- `02_interface_geral.csv:1577` **RULE_TURKIC_INVASIONS_HISTORICAL_DESC** — 11 colunas
+- `02_interface_geral.csv:1591` **RULES_ACHIEVEMENT_REQUIRE_SAVEOK** — 11 colunas
+- `02_interface_geral.csv:1759` **String_and** — 14 colunas
+- `02_interface_geral.csv:1781` **OPEN_CHRONICLE** — 14 colunas
+- `02_interface_geral.csv:1782` **OPEN_CHRONICLE_INTERFACE_LABEL** — 14 colunas
+- `03_sociedade_e_geopolitica.csv:1` **era_char_name_1282** — 11 colunas
+- `03_sociedade_e_geopolitica.csv:2` **era_char_name_32901** — 11 colunas
+- `03_sociedade_e_geopolitica.csv:3` **era_char_name_33350** — 11 colunas
+- `03_sociedade_e_geopolitica.csv:4` **era_char_name_260976** — 11 colunas
+- `03_sociedade_e_geopolitica.csv:5` **era_char_name_159135** — 11 colunas
+- `03_sociedade_e_geopolitica.csv:6` **era_char_name_144001** — 11 colunas
+- `03_sociedade_e_geopolitica.csv:53` **ERA_CHAR_INFO_1282** — 4 colunas
+- `03_sociedade_e_geopolitica.csv:54` **ERA_CHAR_INFO_32901** — 11 colunas
+- `03_sociedade_e_geopolitica.csv:55` **ERA_CHAR_INFO_33350** — 11 colunas
+- `03_sociedade_e_geopolitica.csv:56` **ERA_CHAR_INFO_260976** — 11 colunas
+- `03_sociedade_e_geopolitica.csv:57` **ERA_CHAR_INFO_159135** — 11 colunas
+- `03_sociedade_e_geopolitica.csv:58` **ERA_CHAR_INFO_144001** — 11 colunas
+- `03_sociedade_e_geopolitica.csv:518` **HAS_NO_WONDERS** — 14 colunas
+- `03_sociedade_e_geopolitica.csv:519` **WONDER_EXTEND_DESC** — 14 colunas
+- `03_sociedade_e_geopolitica.csv:520` **WONDER_EXTEND_DESC_LONG** — 14 colunas
+- `03_sociedade_e_geopolitica.csv:521` **WONDER_IMAGE_DESC** — 14 colunas
+- `03_sociedade_e_geopolitica.csv:522` **CONSTRUCT_WONDER** — 14 colunas
+- `04_sistemas_e_mescelanea.csv:10003` **PROV1382** — 11 colunas
+- `04_sistemas_e_mescelanea.csv:10004` **PROV1892** — 11 colunas
+- `04_sistemas_e_mescelanea.csv:10006` **PROV1783** — 11 colunas
+- `04_sistemas_e_mescelanea.csv:10009` **PROV1784** — 11 colunas
+- `04_sistemas_e_mescelanea.csv:10010` **PROV1785** — 11 colunas
+- `04_sistemas_e_mescelanea.csv:10011` **PROV1015** — 11 colunas
+- `04_sistemas_e_mescelanea.csv:10014` **PROV1847** — 11 colunas
+- `04_sistemas_e_mescelanea.csv:10015` **PROV1846** — 11 colunas
+- `04_sistemas_e_mescelanea.csv:10042` **PROV1855** — 11 colunas
+- `04_sistemas_e_mescelanea.csv:10044` **PROV1801** — 11 colunas
+- `04_sistemas_e_mescelanea.csv:10045` **PROV1062** — 11 colunas
+- `04_sistemas_e_mescelanea.csv:10046` **PROV1802** — 11 colunas
+- `04_sistemas_e_mescelanea.csv:10047` **PROV1803** — 11 colunas
+- `04_sistemas_e_mescelanea.csv:10048` **PROV1064** — 11 colunas
+- `04_sistemas_e_mescelanea.csv:10049` **PROV1804** — 11 colunas
+
+## [INFO] Espaço no fim do texto — 25
+
+- `02_interface_geral.csv:186` **city_tax_3_desc**
+- `02_interface_geral.csv:301` **temple_contract_2_desc**
+- `02_interface_geral.csv:304` **temple_contract_3_desc**
+- `02_interface_geral.csv:317` **temple_tax_3_desc**
+- `02_interface_geral.csv:456` **HEIR_TO_THE**
+- `02_interface_geral.csv:576` **HAS_TRAIT**
+- `02_interface_geral.csv:595` **HAS_LAW**
+- `02_interface_geral.csv:698` **HAVE_CULTURE**
+- `02_interface_geral.csv:699` **HAVE_CULTURE_GROUP**
+- `02_interface_geral.csv:939` **ATPEACE**
+- `02_interface_geral.csv:1061` **HOLY_SITE_OF**
+- `02_interface_geral.csv:1207` **e**
+- `02_interface_geral.csv:1275` **RELATIONAL_CHAR_FAMILY_REL**
+- `02_interface_geral.csv:1276` **RELATIONAL_CHAR_FAMILY_REL_FEMALE**
+- `02_interface_geral.csv:1697` **CH_BORN**
+- `02_interface_geral.csv:1707` **BUILDING_UNLOCKS**
+- `03_sociedade_e_geopolitica.csv:3` **era_char_name_33350**
+- `04_sistemas_e_mescelanea.csv:2440` **b_seredaupino**
+- `04_sistemas_e_mescelanea.csv:2835` **b_belayavezha**
+- `04_sistemas_e_mescelanea.csv:4215` **b_burgaikala**
+- `04_sistemas_e_mescelanea.csv:4698` **b_nagyvarad**
+- `04_sistemas_e_mescelanea.csv:6252` **b_ecija**
+- `04_sistemas_e_mescelanea.csv:6404` **b_jerezdeloscaballeros**
+- `04_sistemas_e_mescelanea.csv:6615` **b_bechar**
+- `04_sistemas_e_mescelanea.csv:6796` **b_lalaouza**
+
+## [INFO] Chaves que só diferem em maiúsculas/minúsculas — 25
+
+- `00_traducao_lotes.csv:1365` **WAR_EXHAUSTION / war_exhaustion**
+- `00_traducao_lotes.csv:1374` **under_siege / UNDER_SIEGE**
+- `00_traducao_lotes.csv:1923` **Religion / RELIGION**
+- `00_traducao_lotes.csv:2163` **Build / BUILD**
+- `00_traducao_lotes.csv:2446` **no_char_avail / NO_CHAR_AVAIL**
+- `00_traducao_lotes.csv:2695` **Objective / OBJECTIVE**
+- `00_traducao_lotes.csv:2893` **AGNATIC_SUCCESSION / agnatic_succession**
+- `00_traducao_lotes.csv:2894` **COGNATIC_SUCCESSION / cognatic_succession**
+- `00_traducao_lotes.csv:2924` **FEUDAL_TAX / feudal_tax**
+- `01_menus_e_configs.csv:155` **ENGLISH / english**
+- `01_menus_e_configs.csv:157` **GERMAN / german**
+- `02_interface_geral.csv:173` **city_tax / CITY_TAX**
+- `02_interface_geral.csv:1155` **of / OF**
+- `02_interface_geral.csv:1167` **king / KING**
+- `02_interface_geral.csv:1450` **string_in / string_In**
+- `02_interface_geral.csv:1695` **string_on / string_On**
+- `03_sociedade_e_geopolitica.csv:410` **family / FAMILY**
+- `04_sistemas_e_mescelanea.csv:76` **string_mountains / string_Mountains**
+- `04_sistemas_e_mescelanea.csv:88` **string_hills / string_Hills**
+- `04_sistemas_e_mescelanea.csv:91` **string_forest / string_Forest / String_Forest / String_forest**
+- `04_sistemas_e_mescelanea.csv:98` **string_farmlands / string_Farmlands**
+- `04_sistemas_e_mescelanea.csv:99` **string_steppe / string_Steppe**
+- `04_sistemas_e_mescelanea.csv:100` **string_desert / string_Desert**
+- `04_sistemas_e_mescelanea.csv:101` **string_jungle / string_Jungle**
+- `04_sistemas_e_mescelanea.csv:102` **string_arctic / string_Arctic**
+
+## [INFO] Espaço duplo — 20
+
+- `00_traducao_lotes.csv:553` **CREATE_COLONY_EFFECT** — Colônia com  $SIZE$ de população fundada em $WHERE$.\n
+- `00_traducao_lotes.csv:1971` **TRADEROUTEOFFDESC** — $COUNTRY$ nos oferece um comércio entre $FROM$($FROM_GOODS$)
+- `00_traducao_lotes.csv:2032` **DEMANDTRIBUTEINFORM** — $MONARCHTITLE$, um emissário do país nos informa que não nos
+- `00_traducao_lotes.csv:2033` **OFFERTRIBUTEINFORM** — $MONARCHTITLE$, um emissário do país nos informa que nosso t
+- `00_traducao_lotes.csv:2038` **ASSASSIN_INFORM** — Capturamos um assassino a mando de $ACTOR$, que $SUCCESS$ em
+- `00_traducao_lotes.csv:2041` **SUPPORTREBINFORMDESC** — Os camponeses de $TARGET$ foram incitados e estão à beira da
+- `00_traducao_lotes.csv:2048` **DESECREATEINFORMDESC** — Um santuário em $TARGET$ foi profanado. \n Capturamos o estr
+- `00_traducao_lotes.csv:2052` **SEDUCEREQDESC_REMOVED** — Deseja tentar aliciar o governador §Y$NAME$§W de §Y$PROV$§W?
+- `00_traducao_lotes.csv:2054` **SEDUCE_INFORMDESC** — O governador $GOVNAME$ de $TARGET$ informa que capturou $NAM
+- `00_traducao_lotes.csv:2065` **RANSOM_ASK_DESC** — Um emissário de §Y$ACTOR$§W pede a libertação do nosso 'hósp
+- `00_traducao_lotes.csv:2070` **CANCELTRADEACCREQDESC** — Deseja cancelar o acesso comercial que concedemos a $RECIPIE
+- `00_traducao_lotes.csv:2073` **TRADE_ACC_ASK_DESC** — Um emissário de $ACTOR$ pede que seus mercadores possam atra
+- `00_traducao_lotes.csv:2079` **BARB_CLIENT_REQ_DESC** — Devemos oferecer aos bárbaros $NAME$ a terra que hoje ocupam
+- `00_traducao_lotes.csv:2110` **ANNEX** — Eles exigem nossa Anexação total.  (Fim de Jogo)
+- `00_traducao_lotes.csv:2301` **DIPLOICON_TIP** — $TYPE$ de §Y$NATION$§W. \n Se não respondermos antes de §Y$D
+- `00_traducao_lotes.csv:2302` **DIPLOICON_TIP_NONATION** — $TYPE$. \n Se não respondermos antes de §Y$DATE$§W, recusare
+- `00_traducao_lotes.csv:2419` **NAVY_COMBAT_TOOLTIP** — Tipo: $TYPE$ \n Força: $STR$
+- `00_traducao_lotes.csv:2480` **METASERVER_GAME_INFO** — Criador: $CREATOR$ \n Data: $DATE$
+- `00_traducao_lotes.csv:2708` **OL_ENROUTE_COT_DESC** — Quando nossos §Y$NUM$§W mercadores adicionais chegarem, noss
+- `02_interface_geral.csv:792` **LIEGE_LEVY_DESC_CROWN** —    Lei da Coroa definindo o mínimo para: $VALUE$
+
+## [INFO] Ponto duplo ".." — 4
+
+- `00_traducao_lotes.csv:111` **EVTOPTA61106** — Ggghnnn..n-n-nããããão...!
+- `00_traducao_lotes.csv:446` **alpha_story_desc** — ição, se fosse uma história de verdade..
+- `01_menus_e_configs.csv:322` **LOADING_TIP_16** — o Papa poderão pedir que Você a altere..
+- `02_interface_geral.csv:245` **crown_authority_3_desc** — incipiente liderada pela baixa nobreza..

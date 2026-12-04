@@ -1,0 +1,401 @@
+#CODE;ENGLISH;FRENCH;GERMAN;;SPANISH;;;;;;;;;x
+ENEMY_CALLS_IN_ALLY_LOG;§Y$ENEMY$§! convocou §Y$WHO$§! para a §Y$WAR$§!;§Y$ENEMY$§! a sollicité §Y$WHO$§! pour participer à la §Y$WAR$§!;§Y$ENEMY$§! hat §Y$WHO$§! in den Krieg §Y$WAR$§! gerufen.;;§Y$ENEMY$§! ha convocado a §Y$WHO$§! a §Y$WAR$§!.;;;;;;;;;x
+WAR_INVALID_CHARACTER_DIED;\n($CHARACTER$ morreu);\n($CHARACTER$ a trouvé la mort);\n($CHARACTER$ ist gestorben);;\n($CHARACTER$ ha muerto);;;;;;;;;x
+WAR_INVALID_NO_LONGER_HOLDS_TITLE;\n($CHARACTER$ não controla mais $TITLE$);\n($CHARACTER$ ne contrôle plus $TITLE$);\n($CHARACTER$ kontrolliert $TITLE$ nicht mehr);;\n($CHARACTER$ ya no posee el título de $TITLE$);;;;;;;;;x
+VASSAL_DEFECTION_SETUP;Vassalo Desertor!;Défection d'un vassal !;Vasall übergelaufen!;;¡Vasallo cambia de bando!;;;;;;;;;x
+VASSAL_DEFECTION_LOG;O traiçoeiro §Y$VASSAL$§! passou para o lado de §Y$NEW_LIEGE$§!.;Le traître §Y$VASSAL$§! a rejoint §Y$NEW_LIEGE$§!.;Der verräterische §Y$VASSAL$§! ist zu §Y$NEW_LIEGE$§! übergelaufen.;;Esa rata de §Y$VASSAL$§! ahora apoya a §Y$NEW_LIEGE$§!.;;;;;;;;;x
+VASSAL_DEFECTION_LETTER;O traiçoeiro $VASSAL$ passou para o lado de $NEW_LIEGE$!;Le traître $VASSAL$ a rejoint $NEW_LIEGE$!;Der verräterische $VASSAL$ ist zu $NEW_LIEGE$ übergelaufen!;;¡Esa rata de $VASSAL$ ahora apoya a $NEW_LIEGE$!;;;;;;;;;x
+WE_JOIN_A_WAR;Entramos em uma Guerra;Nous prenons part à une guerre;Wir treten in einen Krieg ein;;Entramos en guerra;;;;;;;;;x
+WE_JOIN_A_WAR_LOG;§Y$FRIEND$§! nos convocou para a §Y$WAR$§!!;§Y$FRIEND$§! a fait appel à nous pour participer à la §Y$WAR$§!!;§Y$FRIEND$§! hat uns in den §Y$WAR$§! gerufen!;;¡§Y$FRIEND$§! nos ha convocado a la §Y$WAR$§!!;;;;;;;;;x
+MESSWINDOW_HIDE;Ocultar;Masquer;Verbergen;;Ocultar;;;;;;;;;x
+MESSWINDOW_OPENLIST;Abrir lista de mensagens;Ouvrir la liste des messages;Nachrichtenliste aufrufen;;Abrir lista de mensajes;;;;;;;;;x
+MESSWINDOW_DISCARD;Descartar esta mensagem;Ignorer ce message;Diese Nachricht löschen;;Descartar este mensaje;;;;;;;;;x
+MESSWINDOW_DISCARD_DELAY;§GShift-clique para descartar todas as mensagens deste tipo\nCtrl-clique para descartar todas as mensagens§!;§GFaites un clic+maj pour ignorer tous les messages de ce type\nFaites un clic+ctrl pour ignorer tous les messages§!;§GUmsch-Klick zum Löschen aller Nachrichten dieses Typs\nStrg-Klick zum Löschen aller Nachrichten§!;;§GMayús + clic: rechazar todos los mensajes de este tipo\nCtrl + clic: descartar todos los mensajes§!;;;;;;;;;x
+MESSWINDOW_DISCARD_ALL;Descartar todas as mensagens;Ignorer tous les messages;Alle Nachrichten löschen;;Descartar todos los mensajes;;;;;;;;;x
+MESSWINDOW_ACTION_ZOOMTOPROVINCE;Ir para o condado relacionado;Accéder à au comté concerné;Zur betreffenden Provinz gehen;;Ir a la provincia correspondiente;;;;;;;;;x
+MESSWINDOW_ACTION_SELECTPROVINCE;Selecionar o condado relacionado;Sélectionner le comté concerné;Betreffende Provinz auswählen;;Selecciona la provincia correspondiente;;;;;;;;;x
+MESSWINDOW_ACTION_SELECTUNIT;Selecionar a unidade relacionada;Sélectionner l'unité concernée;Betreffende Einheit auswählen;;Selecciona la unidad correspondiente;;;;;;;;;x
+MESSWINDOW_HIGHPRIO;Mensagens de Alta Prioridade;Messages de haute priorité;Nachrichten mit hoher Priorität;;Mensajes de alta prioridad;;;;;;;;;x
+MESSWINDOW_LOWPRIO;Mensagens de Baixa Prioridade;Messages de basse priorité;Nachrichten mit niedriger Priorität;;Mensajes de baja prioridad;;;;;;;;;x
+MESSPOPUP_SETTINGS;Configurações de Mensagens;Paramètres des messages;Nachrichtenoptionen;;Configuración de mensajes;;;;;;;;;x
+MESSPOPUP_SETTINGS_DELAYED;Abrir a janela de Configurações de Mensagens para mudar como esta mensagem é exibida;Ouvrir la fenêtre des paramètres pour modifier l'affichage de ce message;Fenster Nachrichtenoptionen aufrufen, damit Ihr die Anzeigeart für diesen Nachrichtentyp ändern könnt;;Abre la ventana de configuración de mensajes para cambiar el modo de ver este mensaje.;;;;;;;;;x
+MSG_SETTING_PRIO1;Exibir em uma janela pop-up.;Afficher sous forme de fenêtre instantanée;Als Popup-Fenster anzeigen.;;Se muestra en una ventana emergente.;;;;;;;;;x
+MSG_SETTING_PRIO2;Exibir na aba de alta prioridade.;Afficher dans l'onglet de haute priorité;Im Register Hohe Priorität anzeigen.;;Se muestra en la pestaña de alta prioridad.;;;;;;;;;x
+MSG_SETTING_PRIO3;Exibir na aba de baixa prioridade.;Afficher dans l'onglet de basse priorité;Im Register Niedrige Priorität anzeigen.;;Se muestra en la pestaña de baja prioridad.;;;;;;;;;x
+MSG_SETTING_PRIO4;Exibir apenas no registro.;Afficher uniquement dans le journal;Nur im Log anzeigen.;;Solo se muestra en el registro.;;;;;;;;;x
+MSG_SETTING_PRIO5;Desativar esta mensagem.;Désactiver ce message;Diese Nachricht deaktivieren.;;Descarta este mensaje.;;;;;;;;;x
+MW_LIST_LABEL;Lista de Mensagens;Liste des messages;Nachrichtenliste;;Lista de mensajes;;;;;;;;;x
+BUILD_COST;Custo de Construção;Coût de construction;Baukosten;Koszt budowy;Coste de construcción;Costi costruzione;Építési költség;Náklady na výstavbu;;;;;;x
+BUILD_TIME;Tempo de Construção;Délai de construction;Bauzeit;;Tiempo de construcción;Tempo costruzione;;;;;;;;x
+GLOBAL_REVOLT_RISK;Risco de Revolta Nacional;Risque global de révolte;Risiko nationaler Revolte;Ryzyko buntu narodowego;Riesgo rebelión nacional;Rischio rivolta nazionale;Nemzeti zendülés kockázata;Riziko národní revolty;;;;;;x
+NAVAL_MORALE;Moral das Frotas;Moral des flottes;Moral der Flotten;Morale we flocie;Moral de las flotas;Morale delle flotte;A flotta morálja;Morálka námoønictva;;;;;;x
+MAX_ATTRITION;Atrito Máximo;Attrition maximale ;Maximaler Verlust;Maksymalne zu¿ycie;Desgaste máximo;Attrito massimo;Maximális elhasználódás;Maximální vyhlazování;;;;;;x
+WAR_EXHAUSTION;Cansaço de Guerra Mensal;Lassitude de guerre mensuelle;Monatliche Kriegsmüdigkeit;Miesiêczne wyczerpanie wojn¹;Hastío bélico mensual;Esaurimento di guerra mensile;Háborús kimerültség;Mìsíèní vyèerpání válkou;;;;;;x
+MAX_WAR_EXHAUSTION;Cansaço de Guerra Máximo;Lassitude de guerre maximum;Max. Kriegsmüdigkeit;Maksymalne wyczerpanie wojn¹;Hastío bélico máximo;Esaurimento di guerra massimo;Maximális háborús kimerültség;Maximální vyèerpání válkou;;;;;;x
+SHIP_RECRUIT_SPEED;Velocidade de Construção de Navios;Vitesse de construction des navires;Schiffsbau - Geschwindigkeit;Prêdkoœæ budowy okrêtu;Velocidad de construcción de barcos;Velocità di costruzione navale;Hajóépítési sebesség;Rychlost konstrukce lodi;;;;;;x
+REGIMENT_RECRUIT_SPEED;Velocidade de Recrutamento de Regimentos;Vitesse de recrutement de régiments;Regiment-Rekrutierungsgeschwindigkeit;Prêdkoœæ werbowania pu³ku;Velocidad de reclutamiento de regimientos;Velocità reclutamento reggimento;Seregtoborzási sebesség;Rychlost verbování regimentu;;;;;;x
+GARRISON_GROWTH;Crescimento da Guarnição;Croissance de la garnison;Garnisonswachstum;Wzrost liczebnoœci garnizonu;Crecimiento guarnición;Crescita guarnigione;Kaszárnyanövelés;Nárùst posádky;;;;;;x
+tropical;Tropical;Tropical;Tropisch;Tropikalna;Tropical;Tropicale;Trópusi;Tropy;;;;;;x
+out_of_supply;Sem Suprimentos;Pénurie de ravitaillement;Kein Nachschub mehr;Brak zapasów;Sin suministros;Scorte esaurite;Elfogyott a felszerelés;Zásoby došly;;;;;;x
+blockaded;Bloqueada;Sous blocus;Blockade;Poddana blokadzie;Bloqueada;Bloccato;Blokád alatt;Pod blokádou;;;;;;x
+no_adjacent_controlled;Sem Controle Adjacente;Aucune zone adjacente contrôlée;Keine Kontrolle über Nachbarprovinzen;Brak kontroli nad s¹siednimi prowincjami;Sin control adyacente;Nessuna zona adiacente controllata;Nincs birtokolt szomszéd;Sousední oblast není kontrolována;;;;;;x
+provincial_tax_income;Renda de Impostos Provinciais;Revenus fiscaux provinciaux;Steuereinnahmen der Provinz;Przychód z podatków w prowincji;Ingresos provinciales por impuestos;Entrate per tasse provinciali;Tartományi adóbevétel;Provinèní výnos z daní;;;;;;x
+under_siege;Sob Cerco;Assiégée;Belagert;Oblê¿ona;Asediada;Sotto assedio;Egy provinciát megtámadtak.;Obléháno;;;;;;x
+looted;Saqueada;Pillée;Geplündert;Spl¹drowana;Saqueada;Saccheggiato;Kifosztott;Vydrancováno;;;;;;x
+non_culture_cot;CdC Fora do Núcleo;CdC culture différente;Kulturfremdes HZ;Oœrodek handlu z inn¹ kultur¹;C.d.c. sin cultura;Centro commercio di un'altra cultura;Nem kultúrált KK;Nekulturní místo;;;;;;x
+revolt_risk;Risco de Revolta;Risque de révolte;Revoltenrisiko;Ryzyko buntu;Riesgo de rebelión;Rischio di rivolta;Lázadás esélye;Riziko revolty;;;;;;x
+war;Guerra;Guerre;Krieg;Wojna;Guerra;Guerra;Háború;Válka;;;;;;x
+peace;Paz;Paix;Friede;Pokój;Paz;Pace;Béke;Mír;;;;;;x
+war_exhaustion;Cansaço de Guerra;Lassitude de guerre;Kriegsmüdigkeit;Wyczerpanie wojn¹;Hastío bélico;Sfinimento da guerra;Háborús kimerültség;Váleèné vyèerpání;;;;;;x
+luck;Sorte;Chance;Glück;Szansa powodzenia;Suerte;Fortuna;Szerencse;Štìstí;;;;;;x
+land_maintenance;Manutenção Terrestre;Entretien militaire;Unterhalt für Armee;Utrzymanie armii;Mantenimiento ejército de tierra;Manutenzione terrestre;Szárazföldi egységek karbantartása;Údržba pozemních sil;;;;;;x
+naval_maintenance;Manutenção Naval;Entretien naval;Unterhalt für Marine;Utrzymanie floty;Mantenimiento armada;Manutenzione navale;Tengeri egységek karbantartása;Údržba námoøních sil;;;;;;x
+MODIFIER_TECHNOLOGY_COST;Custo de Tecnologia;Coût technologique;Technologiekosten;;Coste tecnológico;Costo tecnologia;;;;;;;;x
+MODIFIER_MOVEMENT_COST;Custo de Movimento;Coût de déplacement;Bewegungskosten;;Coste del movimiento;Costo spostamenti;;;;;;;;x
+MODIFIER_TRADE_ROUTES;Rotas Comerciais;Routes commerciales;Handelsrouten;;Rutas comerciales;Rotte commerciali;;;;;;;;x
+MODIFIER_RESEARCH_POINTS_MODIFIER;Pontos de Pesquisa;Points de recherche;Forschungspunkte;;Ptos. de investigación;Punti ricerca;;;;;;;;x
+DISCIPLINE;Disciplina;Discipline;Disziplin;;Disciplina;Disciplina;;;;;;;;x
+DEFENSIVE;Defensiva;Défensif;Defensiv;;Defensiva;Difensivo;;;;;;;;x
+TRADE_INCOME_MODIFIER;Renda Comercial;Revenus du commerce;Handelseinkommen;;Ingresos por comercio;Entrate commerciali;;;;;;;;x
+TRIBUTE_INCOME_MODIFIER;Renda de Tributos;Revenus des tributs;Tributeinkünfte;;Ingresos por tributos;Entrate fiscali;;;;;;;;x
+MONTHLY_CHARACTER_WEALTH;Fortuna Mensal;Richesse mensuelle;Charakterreichtum;;Riqueza del personaje;Ricchezza del personaggio;;;;;;;;x
+REGIMENT_REINFORCEMENT_SPEED;Velocidade de Reforço;Vitesse des renforts;Verstärkungsgeschwindigkeit;;Velocidad de refuerzos;Velocità rinforzi;;;;;;;;x
+NAVAL_ORGANISATION;Organização Naval;Organisation navale;Flottenorganisation;;Organización armada;Organizzazione forze navali;;;;;;;;x
+SIEGE_SPEED;Velocidade de Cerco;Vitesse du siège ;Belagerungsgeschw.;;Velocidad de asedio;;;;;;;;;x
+MODIFIER_SIEGE_DEFENCE;Defesa contra Cerco;Défense du siège ;Belagerungsverteid.;;Defensa de asedio;;;;;;;;;x
+DIPLOMATIC_MISSIONS;Sucesso Diplomático;Réussite de la diplomatie;Diplomatischer Erfolg;;Éxito diplomático;Successo della diplomazia;;;;;;;;x
+INTRIGUE_MISSIONS;Sucesso em Intrigas;Réussite de l'intrigue;Intrigenerfolg;;Éxito en las intrigas;Successo degli intrighi;;;;;;;;x
+MAX_RIVALS;Máx. de Rivais;Rivaux max.;Max. Rivalen;;Máx. rivales;Rivali max.;;;;;;;;x
+MAX_FRIENDS;Máx. de Amigos;Amis max.;Max. Freunde;;Máx. amigos;Amici max.;;;;;;;;x
+CORRUPTION;Corrupção;Corruption;Korruption;;Corrupción;Corruzione;;;;;;;;x
+ACTION_COST;Custo da Ação;Coût de l'action;Aktionskosten;;Coste de la acción;Costo azione;;;;;;;;x
+MAINTENANCE_COST;Custo de Manutenção;Coût d'entretien;Unterhaltskosten;;Coste de mantenimiento;Costo manutenzione;;;;;;;;x
+EXPERIENCE_DECAY;Perda de Experiência;Déclin d'expérience;Erfahrungsschwund;;Pérdida de experiencia;Degrado dell'esperienza;;;;;;;;x
+ALLOW_UNIT_TYPE;Permite $WHICH$.;Permet $WHICH$.;Ermöglicht $WHICH$.;;Permitir $WHICH$;Permette: $WHICH$.;;;;;;;;x
+START_EXPERIENCE;Experiência Inicial;Expérience de départ;Anfangserfahrung;;Experiencia inicial;Esperienza iniziale;;;;;;;;x
+same_dynasty;Mesma Dinastia;Même dynastie ;Gleiche Dynastie;;Misma dinastía;;;;;;;;;x
+castle;Castelo;Château;Burg;;Castillo;;;;;;;;;x
+city;Cidade;Cité;Stadt;;Villa;;;;;;;;;x
+temple;Templo;Temple;Tempel;;Templo;;;;;;;;;x
+trade_post;Entreposto Comercial;Comptoir;Handelsposten;;Puesto comercial;;;;;;;;;x
+castle_desc;Castelos são propriedades feudais que vêm com uma Baronia associada. São muito defensáveis e fornecem as levas de melhor qualidade. Porém, a renda de impostos é menor que a de Cidades ou Templos.;Le château est une propriété féodale associée à une baronnie. Il est hautement défendu et fournit les meilleures troupes. Cela étant, ses revenus fiscaux sont moindres que ceux d'une cité ou d'un temple.;Burgen sind feudale Besitztümer mit angegliederten Baronien. Sie können gut verteidigt werden und ihre Aufgebote sind von höchster Qualität. Die von Burgen erzielten Steuereinnahmen sind aber niedriger als die von Städten oder Tempeln.;;Los castillos son propiedades feudales asociadas a una baronía. Son fácilmente defendibles y proporcionan levas de la mejor calidad. No obstante, los ingresos por impuestos son menores que en villas o templos.;;;;;;;;;x
+city_desc;Cidades são centros comerciais dominados pela classe burguesa. São ricas e rendem muitos impostos, especialmente se administradas por um personagem burguês, um Prefeito. Porém, as levas das cidades são de qualidade relativamente baixa.;La cité est un centre commercial dominé par la classe bourgeoise. Elle est riche et fournit d'importants revenus fiscaux, notamment si elle est administrée par un maire. Cela étant, les troupes citadines sont relativement médiocres.;Städte sind von Bürgern dominierte Handelszentren. Die reichen Städte zahlen viel Steuern, besonders wenn sie von einem Bürgermeister verwaltet werden, einem Bürgercharakter. Die von Städten gestellten Aufgebote sind aber von relativ geringer Qualität.;;Las villas son centros comerciales dominados por la burguesía. Las villas son ricas y proporcionan muchos impuestos, en especial si las administra un personaje burgués: un alcalde. No obstante, las levas de la villa son de calidad relativamente baja.;;;;;;;;;x
+CITY_TAX_MODIFIER;Imposto das Cidades;Impôt citadin;Stadtsteuer;;Impuesto villa;;;;;;;;;x
+TEMPLE_TAX_MODIFIER;Imposto dos Templos;Impôt religieux;Tempelsteuer;;Impuesto templo;;;;;;;;;x
+TRADE_POST_TAX_MODIFIER;Imposto dos Entrepostos Comerciais;Octrois;Handelspostensteuer;;Impuesto comercio;;;;;;;;;x
+de_jure_liege;Detém Títulos de Vassalos de jure;Détention de titres de vassal de jure;Bekleidet De-jure-Vasallentitel;;Posesión de títulos de vasallo de iure;;;;;;;;;x
+de_jure_liege_hog;Detém Título de Suserano de jure;Détention du titre de seigneur de jure;Bekleidet De-jure-Lehnsherrntitel;;Posesión de título de señor de iure;;;;;;;;;x
+TEMPLE_VASSAL_TAX_MODIFIER;Imposto de Vassalo Clerical;Impôt de la part des vassaux religieux;Klerusvasall-Steuer;;Impuesto clero;;;;;;;;;x
+CITY_VASSAL_MIN_LEVY;Leva Mínima de Vassalo Burguês;Levée minimale des vassaux citadins;Bürgervasall Min. Wehrpfl.;;Leva mín burgués;;;;;;;;;x
+CASTLE_VASSAL_MIN_LEVY;Leva Mínima de Vassalo Nobre;Levée minimale des vassaux nobles;Adelsvasall Min. Wehrpfl.;;Leva mín noble;;;;;;;;;x
+TEMPLE_VASSAL_MIN_LEVY;Leva Mínima de Vassalo Clerical;Levée minimale des vassaux religieux;Klerusvasall Min. Wehrpfl.;;Leva mín clero;;;;;;;;;x
+CASTLE_VASSAL_MAX_LEVY;Leva Máxima de Vassalo Nobre;Levée maximale des vassaux nobles;Adelsvasall Max. Wehrpfl.;;Leva máx noble;;;;;;;;;x
+CROWN_CITY_VASSAL_MIN_LEVY;Leva Mínima das Cidades da Coroa;Levée minimale citadine de la Couronne;Kronstädte Min. Wehrpfl.;;Leva mín. en las villas de la corona;;;;;;;;;x
+CROWN_CASTLE_VASSAL_MIN_LEVY;Leva Mínima dos Castelos da Coroa;Levée minimale noble de la Couronne;Kronburgen Min. Wehrpfl.;;Leva mín castillos Corona;;;;;;;;;x
+CROWN_TEMPLE_VASSAL_MIN_LEVY;Leva Mínima das Igrejas da Coroa;Levée minimale religieuse de la Couronne;Kronkirchen Min. Wehrpfl.;;Leva mín iglesias Corona;;;;;;;;;x
+bad_succ_law_change;Indignação com a Mudança na Lei de Sucessão;Indignation face à la nouvelle loi de succession ;Schockiert durch Nachfolgerechtsänderung;;Indignado por el cambio en la ley de sucesión;;;;;;;;;x
+good_succ_law_change;Satisfação com a Mudança na Lei de Sucessão;Satisfaction face à la nouvelle loi de succession ;Erfreut durch Nachfolgerechtsänderung;;Complacido por el cambio en la ley de sucesión;;;;;;;;;x
+succ_law_change;Desgosto com a Mudança na Lei de Sucessão;Contrariété à cause de la nouvelle loi de succession ;Aufgebracht durch Nachfolgerechtsänderung;;Molesto por el cambio en la ley de sucesión;;;;;;;;;x
+claimant_vs_holder;Reivindicante do Título;Revendication du titre;Titelforderer;;Pretendiente del título;;;;;;;;;x
+opinion_pretender;Pretendente;Prétendant;Thronanwärter;;Pretendiente;;;;;;;;;x
+opinion_ally;Aliança;Alliance;Verbündeter;;Aliado;;;;;;;;;x
+opinion_at_war;Em Guerra;En guerre;Im Krieg;;En guerra;;;;;;;;;x
+opinion_mother_child;Mãe;Mère;Mutter;;Madre;;;;;;;;;x
+declared_war;Declarou Guerra;Déclaration de guerre;Erklärte Krieg;;Guerra declarada;;;;;;;;;x
+dow_on_son_in_law;Declarou Guerra ao Genro;Déclaration de guerre au gendre;Erklärte Krieg gegen Schwiegersohn;;Guerra declarada a yerno;;;;;;;;;x
+broke_alliance;Desonrou a Aliança;Alliance déshonorée;Entehrtes Bündnis;;Alianza deshonrada;;;;;;;;;x
+honored_alliance;Honrou a Aliança;Alliance honorée;Geehrtes Bündnis;;Alianza respetada;;;;;;;;;x
+pressed_my_claim;Fez Valer Minha Reivindicação;A appuyé ma revendication;Brachte meinen Anspruch voran;;Forzada mi reclamación;;;;;;;;;x
+broke_truce;Rompeu uma Trégua;Trêve rompue;Brach einen Waffenstillstand;;Tregua rota;;;;;;;;;x
+insulted;Insulto;Insulte;Beleidigt;;Insultado;;;;;;;;;x
+sent_gift;Enviou Presente;Cadeau envoyé;Schickte Geschenk;;Regalo enviado;;;;;;;;;x
+opinion_mentor;Mentor;Mentor;Mentor;;Tutor;;;;;;;;;x
+opinion_nominee;Sucessor Escolhido;Choisi comme successeur;Erwählter Nachfolger;;Elegido sucesor;;;;;;;;;x
+SPOUSE_VIEW_ON_TRAIT;Visão do cônjuge sobre $TRAIT$: $VALUE$;Opinion de la part du conjoint pour '$TRAIT$' : $VALUE$;Ehepartnermeinung über $TRAIT$: $VALUE$;;Vista de cónyuge en $TRAIT$: $VALUE$;;;;;;;;;x
+SEX_APPEAL_OF_TRAIT;Atração por $TRAIT$: $VALUE$;Attirance en raison du trait '$TRAIT$' : $VALUE$;Anziehungswert zu $TRAIT$: $VALUE$;;Atractivo de $TRAIT$: $VALUE$;;;;;;;;;x
+DYNASTY_VIEW_ON_TRAIT;Membro da dinastia é $TRAIT$: $VALUE$;Opinion de la part des membres de la dynastie pour '$TRAIT$' : $VALUE$;Dynastiemitglied ist $TRAIT$: $VALUE$;;Miembro de dinastía es $TRAIT$: $VALUE$;;;;;;;;;x
+OPPOSITE_TRAIT_VIEW;$TRAIT$ vs. $OTHER$: $VALUE$;Trait '$TRAIT$' opposé au trait '$OTHER$' : $VALUE$;$TRAIT$ gegen $OTHER$: $VALUE$;;$TRAIT$ contra $OTHER$: $VALUE$;;;;;;;;;x
+SAME_TRAIT_VIEW;Ambos $TRAIT$: $VALUE$;$TRAIT$ : $VALUE$;Beide $TRAIT$: $VALUE$;;Ambos $TRAIT$: $VALUE$;;;;;;;;;x
+TWIN_OPINION;Gêmeos: $VALUE$;Jumeaux : $VALUE$;Zwillinge: $VALUE$;;Gemelos: $VALUE$;;;;;;;;;x
+legitimized_child;Filho Legitimado;Enfant légitimé;Legitimiertes Kind;;Hijo legitimado;;;;;;;;;x
+acknowledged_child;Filho Reconhecido;Enfant reconnu;Anerkanntes Kind;;Hijo reconocido;;;;;;;;;x
+denounced_child;Filho Renegado;Enfant dénoncé;Verleugnetes Kind;;Hijo denunciado;;;;;;;;;x
+legitimized_bastard;Bastardo Legitimado;Bâtard légitimé;Legitimierter Bastard;;Bastardo legitimado;;;;;;;;;x
+acknowledged_bastard;Bastardo Reconhecido;Bâtard reconnu;Anerkannter Bastard;;Bastardo reconocido;;;;;;;;;x
+opinion_unfaithful_private;Infiel;Infidélité;Untreu;;Infiel;;;;;;;;;x
+slut_seductress;Sedutora Devassa;Vile séductrice;Verführerin;;Sucia seductora;;;;;;;;;x
+opinion_cuckolded_private;Traição Conjugal;Cocufié(e);Betrogen;;Cornudo;;;;;;;;;x
+opinion_lover;Amante;Relation amoureuse;Liebhaber;;Amante;;;;;;;;;x
+opinion_spurned;Rejeição;Éconduit(e);Verschmäht;;Rechazado;;;;;;;;;x
+opinion_embarrassed;Constrangimento;Gêne;Beschämt;;Avergonzado;;;;;;;;;x
+opinion_realm_foreign_culture;Estrangeiro;Culture lointaine;Ausländer;;Extranjero;;;;;;;;;x
+opinion_realm_related_culture;Estrangeiro;Culture étrangère;Ausländer;;Extranjero;;;;;;;;;x
+opinion_infidel;Infiel;Infidèle;Ungläubiger;;Infiel;;;;;;;;;x
+opinion_heretic;Herege;Hérétique;Ketzer;;Hereje;;;;;;;;;x
+opinion_investiture;Investidura;Investiture;Investitur;;Investidura;;;;;;;;;x
+opinion_controlled_antipope;Antipapa Controlado;Antipape contrôlé;Kontrollierter Gegenpapst;;Antipapa controlado;;;;;;;;;x
+opinion_rightful_rel_head;Chefe da Religião;Chef religieux ;Religionsoberhaupt;;Líder religioso;;;;;;;;;x
+opinion_potential_cuckold;Suspeita de algo;Soupçonne quelque chose;Ahnt etwas;;Sospecha algo;;;;;;;;;x
+opinion_denied_guardianship;Tutela de Criança Negada;A refusé d'accorder la tutelle de l'enfant;Verweigerte Vormundschaft für ein Kind;;Custodia de niño denegada;;;;;;;;;x
+opinion_granted_guardianship;Tutela de Criança Concedida;A accordé la tutelle de l'enfant;Erhielt Vormundschaft für ein Kind;;Custodia de niño concedida;;;;;;;;;x
+opinion_tourney_boost;Campeão do Torneio;Champion du tournoi;Sieger eines Turniers;;Campeón en torneo;;;;;;;;;x
+attempted_murder_of_spouse;Tentativa de Assassinato do Cônjuge;Tentative de meurtre d'un conjoint;Versuchter Gattenmord;;Intento de asesinato de cónyuge;;;;;;;;;x
+attempted_murder_of_child;Tentativa de Assassinato de Filho;Tentative de meurtre d'un enfant;Versuchter Kindsmord;;Intento de asesinato de hijo;;;;;;;;;x
+attempted_murder_of_vassal;Tentativa de Assassinato de Vassalo;Tentative de meurtre d'un vassal;Versuchter Vasallenmord;;Intento de asesinato de vasallo;;;;;;;;;x
+attempted_murder_of_spouse_vassal;Tentativa de Assassinato do Cônjuge;Tentative de meurtre du conjoint d'un vassal;Versuchter Gattenmord;;Intento de asesinato de cónyuge;;;;;;;;;x
+attempted_murder;Tentativa de Assassinato;Tentative de meurtre;Versuchter Mord;;Intento de asesinato;;;;;;;;;x
+revealed_plot;Trama Revelada;Complot découvert;Aufgedeckte Verschwörung;;Complot revelado;;;;;;;;;x
+scheming_bastard;Bastardo Ardiloso;Bâtard intrigant;Intriganter Bastard;;Bastardo maquinador;;;;;;;;;x
+MODIFIER_RELATION_CASTLE;Relação com vassalos feudais;Relations avec les vassaux nobles;Beziehung zu feudalen Vasallen;;Relación con vasallos feudales;;;;;;;;;x
+MODIFIER_RELATION_TOWN;Relação com vassalos burgueses;Relations avec les vassaux bourgeois;Beziehung zu Bürgervasallen;;Relación con vasallos burgueses;;;;;;;;;x
+MODIFIER_RELATION_TEMPLE;Relação com vassalos religiosos;Relations avec les vassaux religieux;Beziehung zu religiösen Vasallen;;Relación con vasallos religiosos;;;;;;;;;x
+opinion_my_saviour;Meu Salvador;Mon sauveur;Mein Retter;;Mi Salvador;;;;;;;;;x
+opinion_fool_courtier;Derramou Bebida em Mim;A renversé de l'alcool sur moi;Goss Branntwein über mich;;Bebida derramada sobre mí;;;;;;;;;x
+MODIFIER_CULTURE_FLEX;Penalidade de opinião por cultura diferente;Pénalité d'opinion pour culture différente;Meinungsabzug für andere Kultur;;Penalización por distinta cultura;;;;;;;;;x
+MODIFIER_RELIGION_FLEX;Penalidade de opinião por religião diferente;Pénalité d'opinion pour religion différente;Meinungsabzug für andere Religion;;Penalización por distinta religión;;;;;;;;;x
+LOCAL_BUILD_COST_MODIFIER;Modificador Local de Custo de Construção;Modificateur de coût pour la construction ;Lokaler Baukostenmodifikator;;Modificador coste construcción local;;;;;;;;;x
+harbour_the_homeless;Abrigando os desabrigados;Hébergement des sans-abri;Beherbergt die Obdachlosen;;Albergando a los desamparados;;;;;;;;;x
+gluttonous_pos;Aprova a Gula;Approuve la gourmandise;Schätzt Gefräßigkeit;;Aprueba la gula;;;;;;;;;x
+gluttonous_neg;Despreza a Gula;Méprise la gourmandise;Verachtet Gefräßigkeit;;Desprecia la gula;;;;;;;;;x
+greedy_neg;Despreza a Ganância;Méprise l'avarice;Verachtet Gier;;Desprecia la avaricia;;;;;;;;;x
+charitable_neg;Despreza a Caridade;Méprise la charité;Verachtet Wohltätigkeit;;Desprecia la caridad;;;;;;;;;x
+charitable_pos;Aprova a Caridade;Approuve la charité;Schätzt Wohltätigkeit;;Aprueba la caridad;;;;;;;;;x
+charitable_to_you;Demonstrou Caridade;A fait preuve de charité;Zeigte Wohltätigkeit;;Caridad mostrada;;;;;;;;;x
+slothful_pos;Aprova a Preguiça;Approuve la paresse;Schätzt Faulheit;;Aprueba la pereza;;;;;;;;;x
+slothful_neg;Despreza a Preguiça;Méprise la paresse;Verachtet Faulheit;;Desprecia la pereza;;;;;;;;;x
+kind_neg;Despreza a Bondade;Méprise la gentillesse;Verachtet Güte;;Desprecia la bondad;;;;;;;;;x
+kind_pos;Aprova a Bondade;Approuve la gentillesse;Schätzt Güte;;Aprueba la bondad;;;;;;;;;x
+patient_pos;Aprova a Paciência;Approuve la patience;Schätzt Geduld;;Aprueba la paciencia;;;;;;;;;x
+proud_neg;Despreza o Orgulho;Méprise l'orgueil;Verachtet Stolz;;Desprecia el orgullo;;;;;;;;;x
+humble_neg;Despreza a Humildade;Méprise l'humilité;Verachtet Bescheidenheit;;Desprecia la humildad;;;;;;;;;x
+humble_pos;Aprova a Humildade;Approuve l'humilité;Schätzt Bescheidenheit;;Aprueba la humildad;;;;;;;;;x
+deceitful_neg;Despreza a Falsidade;Méprise la fourberie;Verachtet Hinterlist;;Desprecia el engaño;;;;;;;;;x
+deceitful_pos;Aprova a Falsidade;Approuve la fourberie;Schätzt Hinterlist;;Aprueba el engaño;;;;;;;;;x
+honest_neg;Despreza a Honestidade;Méprise l'honnêteté;Verachtet Ehrlichkeit;;Desprecia la honradez;;;;;;;;;x
+honest_pos;Aprova a Honestidade;Approuve l'honnêteté;Billigt Ehrlichkeit;;Aprueba la honradez;;;;;;;;;x
+craven_neg;Despreza a Covardia;Méprise la lâcheté;Verachtet Feigheit;;Desprecia la cobardía;;;;;;;;;x
+craven_pos;Aprova a Covardia;Approuve la lâcheté;Schätzt Feigheit;;Aprueba la cobardía;;;;;;;;;x
+brave_neg;Inveja a Bravura;Envie la bravoure;Beneidet Tapferkeit;;Envidia la bravura;;;;;;;;;x
+brave_pos;Aprova a Bravura;Approuve la bravoure;Schätzt Tapferkeit;;Aprueba la bravura;;;;;;;;;x
+shy_neg;Despreza a Timidez;Méprise la timidité;Verachtet Schüchternheit;;Desprecia la timidez;;;;;;;;;x
+shy_pos;Aprova a Timidez;Approuve la timidité;Schätzt Schüchternheit;;Aprueba la timidez;;;;;;;;;x
+ambitious_neg;Despreza a Ambição;Méprise la forte ambition;Verachtet Ambition;;Desprecia la ambición;;;;;;;;;x
+ambitious_pos;Aprova a Ambição;Approuve la forte ambition;Schätzt Ambition;;Aprueba la ambición;;;;;;;;;x
+content_neg;Despreza o Contentamento;Méprise la satisfaction;Verachtet Zufriedenheit;;Desprecia la felicidad;;;;;;;;;x
+content_pos;Aprova o Contentamento;Approuve le contentement;Schätzt Zufriedenheit;;Aprueba la felicidad;;;;;;;;;x
+arbitrary_neg;Despreza a Arbitrariedade;Méprise la partialité;Verachtet Willkür;;Desprecia la arbitrariedad;;;;;;;;;x
+arbitrary_pos;Aprova a Arbitrariedade;Approuve la partialité;Schätzt Willkür;;Aprueba la arbitrariedad;;;;;;;;;x
+just_pos;Aprova a Justiça;Approuve le sens de la justice;Schätzt Gerechtigkeit;;Aprueba la justicia;;;;;;;;;x
+just_neg;Despreza a Justiça;Méprise le sens de la justice;Verachtet Gerechtigkeit;;Desprecia la justicia;;;;;;;;;x
+cynical_neg;Despreza o Cinismo;Méprise le cynisme;Verachtet Zynismus;;Desprecia el cinismo;;;;;;;;;x
+cynical_pos;Aprova o Cinismo;Approuve le cynisme;Schätzt Zynismus;;Aprueba el cinismo;;;;;;;;;x
+zealous_neg;Despreza o Fanatismo;Méprise le zèle;Verachtet religiösen Eifer;;Desprecia el fanatismo;;;;;;;;;x
+zealous_pos;Aprova o Fanatismo;Approuve le zèle;Schätzt religiösen Eifer;;Aprueba el fanatismo;;;;;;;;;x
+trusting_pos;Confiança Mútua;Confiance mutuelle;Gegenseitiges Vertrauen;;Confianza mutua;;;;;;;;;x
+trusting_neg;Desaprova a Confiança;Désapprouve la confiance;Lehnt Vertrauen ab;;Desaprueba la confianza;;;;;;;;;x
+paranoid_neg;Despreza a Paranoia;Méprise la paranoïa;Verachtet Paranoia;;Desprecia la paranoia;;;;;;;;;x
+paranoid_pos;Paranoia;Paranoïa;Schätzt Paranoia;;Paranoia;;;;;;;;;x
+diligent_pos;Aprova a Diligência;Approuve la diligence;Schätzt Fleiß;;Aprueba la diligencia;;;;;;;;;x
+diligent_neg;Diligência Equivocada;Diligence malavisée;Irrgeleiteter Fleiß;;Diligencia errónea;;;;;;;;;x
+liege_peaceful_resolution;Mediação do Suserano;Médiation du seigneur lige;Schlichtung durch Lehnsherrn;;Mediación del señor;;;;;;;;;x
+diligent_on_cost;Diligente nos Custos;Diligence pour le coût;Tüchtig bzgl. Baukosten;;Diligente en coste;;;;;;;;;x
+diligent_on_time;Diligente nos Prazos;Diligence pour la durée;Tüchtig bzgl. Bauzeit;;Diligente en tiempo;;;;;;;;;x
+diligent_liege_size;Suserano Diligente;Seigneur lige diligent;Guter Lehnsherr;;Señor diligente;;;;;;;;;x
+diligent_liege_morale;Suserano Diligente;Seigneur lige diligent;Guter Lehnsherr;;Señor diligente;;;;;;;;;x
+grace_to_forgive;Perdão;A pardonné;Vergeben;;Perdonado;;;;;;;;;x
+saved_my_soul;Salvou Minha Alma;A sauvé mon âme;Rettete meine Seele;;Salvó mi alma;;;;;;;;;x
+envious_pos;Inveja você;Vous envie;Beneidet Euch;;Te envidia;;;;;;;;;x
+envious_neg;Despreza a Inveja;Méprise l'envie;Verachtet Neid;;Desprecia la envidia;;;;;;;;;x
+wroth_pos;Aprova a Ira;Approuve la colère;Schätzt Zorn;;Aprueba la cólera;;;;;;;;;x
+wroth_neg;Despreza a Ira;Méprise la colère;Verachtet Zorn;;Desprecia la cólera;;;;;;;;;x
+patient_neg;Despreza a Paciência;Méprise la patience;Verachtet Geduld;;Desprecia la paciencia;;;;;;;;;x
+proud_pos;Aprova o Orgulho;Approuve l'orgueil;Schätzt Stolz;;Aprueba el orgullo;;;;;;;;;x
+aspiring_poet;Aspirante a Poeta;Aspirant poète;Ehrgeiziger Dichter;;Aspirante a poeta;;;;;;;;;x
+aspiring_duelist;Aspirante a Duelista;Aspirant duelliste;Ehrgeiziger Duellant;;Aspirante a duelista;;;;;;;;;x
+aspiring_hunter;Aspirante a Caçador;Aspirant chasseur;Ehrgeiziger Jäger;;Aspirante a cazador;;;;;;;;;x
+aspiring_falconer;Aspirante a Falcoeiro;Aspirant fauconnier;Ehrgeiziger Falkner;;Aspirante a cetrero;;;;;;;;;x
+sweet_temptation;Doce Tentação;Douce tentation;Süße Versuchung;;Dulce tentación;;;;;;;;;x
+stay_strong;Mantenha-se Firme;Ne pas céder;Stark bleiben;;Sé fuerte;;;;;;;;;x
+the_merciful;Clemente;Miséricordieux;Gnädig;;Compasivo;;;;;;;;;x
+the_bountiful;Generosidade;Bienfaisant;Freigiebig;;Generoso;;;;;;;;;x
+joan_darc;Joana d’Arc;Jeanne d'Arc;Jeanne d'Arc;;Juana de Arco;;;;;;;;;x
+heretic_joan_darc;Joana d’Arc;Jeanne d'Arc;Jeanne d'Arc;;Juana de Arco;;;;;;;;;x
+dead_green_man;Homem Verde Morto;Homme vert mort;Toter Grüner Mann;;Hombre verde muerto;;;;;;;;;x
+hidden_green_man;Homem Verde Oculto;Homme vert caché;Verborgener Grüner Mann;;Hombre verde oculto;;;;;;;;;x
+no_green_man;Nenhum Homem Verde;Aucun homme vert;Keiner Grüner Mann;;Ningún hombre verde;;;;;;;;;x
+headof_green_man;A Cabeça do Homem Verde;La tête de l'homme vert;Der Kopf des Grünen Mannes;;La cabeza del hombre verde;;;;;;;;;x
+green_mans_ghost;O Fantasma do Homem Verde;Le fantôme de l'homme vert;Der Geist des Grünen Mannes;;El fantasma del hombre verde;;;;;;;;;x
+green_man;Homem Verde;Homme vert;Grüner Mann;;Hombre verde;;;;;;;;;x
+no_heretic;Nenhuma Heresia;Aucune hérésie;Keine Ketzerei;;Ninguna herejía;;;;;;;;;x
+disrespects_dynasty;Desrespeita a Dinastia;Ne respecte pas la dynastie;Verachtet Dynastie;;No respeta la dinastía;;;;;;;;;x
+spouse_encouraged;Meus interesses são incentivados;Mes intérêts sont encouragés;Meine Interessen werden angespornt;;Mis intereses son alentados;;;;;;;;;x
+spouse_ignores_me;Meus interesses são ignorados;Mes intérêts sont ignorés;Meine Interessen werden ignoriert;;Mis intereses son desoídos;;;;;;;;;x
+ignores_local_saints;Ignora os santos locais;Ignore les saints locaux;Ignoriert lokale Heilige;;Olvida a los santos locales;;;;;;;;;x
+approves_of_my_behaviour;Sente aceitação;Ressent l'approbation;Fühlt sich akzeptiert;;Se siente aceptado;;;;;;;;;x
+resentful_of_my_behaviour;Ressente-se da imposição;Amertume en raison de la contrainte;Empört, gezwungen zu werden;;Rencoroso al verse forzado;;;;;;;;;x
+not_feeling_apreciated;Sente falta de apreço;Ne se sent pas apprécié(e);Fühlt sich nicht ausreichend gewürdigt;;No se siente apreciado;;;;;;;;;x
+campaign_friend;Histórico Comum em Campanhas;Histoire commune des campagnes;Kriegskamerad;;Historia común en campañas;;;;;;;;;x
+campaign_rival;Mau histórico em campanhas;Mauvaise histoire des campagnes;Wurde im Krieg zum Feind;;Historia errónea en campañas;;;;;;;;;x
+saved_on_battlefield;Salvou minha vida em batalha;A sauvé ma vie lors d'une bataille;Hat mein Leben in der Schlacht gerettet;;Salvó mi vida en una batalla;;;;;;;;;x
+saved_him_on_battlefield;Salvei sua vida em batalha;A sauvé sa vie lors d'une bataille;Hat mein Leben in der Schlacht gerettet;;Salvé su vida en una batalla;;;;;;;;;x
+opinion_unconvinced;Ceticismo;Sceptique ;Nicht überzeugt;;Escéptico;;;;;;;;;x
+opinion_insulted;Insulto;Insulte;Beleidigt;;Insultado;;;;;;;;;x
+opinion_furious;Fúria;Grande colère;Wütend;;Furioso;;;;;;;;;x
+opinion_idiot;Idiota;Imbécile;Idiot;;Idiota;;;;;;;;;x
+opinion_rekindle_love;Amor Reacendido;Amour ravivé;Liebe neu entfachen;;Reavivar amor;;;;;;;;;x
+opinion_whipped;Sofreu Açoites;A reçu le fouet;Pantoffelheld;;Azotado;;;;;;;;;x
+noble_heart;Coração Nobre;Coeur noble ;Edelherz;;Corazón noble;;;;;;;;;x
+fear_of_the_stag;Medo do Cervo;Peur du cerf ;Angst vor dem Hirsch;;Miedo al venado;;;;;;;;;x
+desc_fear_of_the_stag;Alguns chamam você de covarde pela sábia decisão de evitar o cervo incomumente grande. Ainda assim, esses tolos nunca contaram quantos nobres morrem ou se ferem em acidentes de caça todos os anos.;Certains vous croient lâche pour avoir sagement choisi d'éviter ce cerf particulièrement imposant. Mais ces imbéciles n'ont jamais réfléchi au nombre de nobles qui meurent ou sont blessés chaque année lors d'accidents de chasse.;Einige mögen Euch ja für Eure kluge Entscheidung, den ungewöhnlich großen Hirsch auf der Jagd zu meiden, einen Feigling nennen. Diese Narren scheinen die Zahl der Edelmänner zu vergessen, die jedes Jahr bei Jagdunfällen getötet und verwundet werden.;;Algunos te llaman cobarde por tu sabia decisión de evitar al venado inusualmente grande. Pero esos necios nunca han dado importancia al número de nobles muertos y heridos en accidentes de caza cada año.;;;;;;;;;x
+a_mighty_trophy;Um Troféu Formidável;Un imposant trophée;Eine mächtige Trophäe;;Un formidable trofeo;;;;;;;;;x
+desc_a_mighty_trophy;A cabeça do poderoso cervo agora pende orgulhosa acima da sua lareira, e a fama da sua destreza com as armas se espalhou por toda parte.;La tête de l'imposant cerf trône fièrement près de votre cheminée et votre aptitude à manier les armes est sur toutes les lèvres.;Der Kopf des mächtigen Hirsches thront nun stolz über Eurem Kamin. Weit und breit weiß man um Euer Waffengeschick.;;La cabeza del poderoso venado se yergue orgullosa sobre tu chimenea y las nuevas sobre tu destreza con las armas han llegado muy lejos.;;;;;;;;;x
+opinion_claimed_my_title;Reivindicou Meu Título;A revendiqué mon titre;Beanspruchte meinen Titel;;Reclamado mi título;;;;;;;;;x
+opinion_revoked_my_title;Revogou Meu Título;A révoqué mon titre;Entzog meinen Titel;;Revocado mi título;;;;;;;;;x
+opinion_revoked_a_title;Revogou Títulos de Vassalos;A révoqué des titres de vassaux;Entzog Vasallentitel;;Revocados títulos de vasallo;;;;;;;;;x
+opinion_lying_about_confession;Mentiu na Confissão;Ment en confession;Bei der Beichte lügen;;Mentir en confesión;;;;;;;;;x
+opinion_admire_chaste;Ele é o homem certo para mim;Il est fait pour moi;Für mich ist er der Eine;;Él es el único para mí;;;;;;;;;x
+chaste_learning;Lições de Castidade;Apprentissage de la chasteté;Erlernen der Keuschheit;;Enseñanza de la castidad;;;;;;;;;x
+temperate_bad_judgement;Desconfia do seu julgamento;Se méfie de votre jugement;Misstraut Eurem Urteil;;Desconfía de tu juicio;;;;;;;;;x
+temperate_good_judgement;Confia no seu julgamento;Se fie à votre jugement;Vertraut Eurem Urteil;;Confía en tu juicio;;;;;;;;;x
+defer_to_church_decision;Submete-se à Igreja;Se range du côté de l'Église;Fügt sich der Kirche;;Se somete a la Iglesia;;;;;;;;;x
+temperate_annoyer;Arruinou Meu Banquete;A gâché mon banquet;Ruinierte mein Gelage;;Mi fiesta arruinada;;;;;;;;;x
+slept_in_church;Dormiu na igreja após beber;A dormi dans l'église après avoir trop bu;Schlief betrunken in der Kirche;;Dormido ebrio en la iglesia;;;;;;;;;x
+forced_drunkard;Teve de beber com você;A été forcé(e) de boire avec vous;Gezwungen, mit Euch zu trinken;;Obligado a beber contigo;;;;;;;;;x
+drunk_commander;Comandante Bêbado;Commandant ivre;Betrunkener Befehlshaber;;Comandante ebrio;;;;;;;;;x
+opinion_despise_chaste;Despreza a Castidade;Méprise la chasteté;Verachtet Keuschheit;;Desprecia la castidad;;;;;;;;;x
+opinion_chaste_advice_refused;Conselho sobre castidade recusado;Conseil sur la chasteté refusé;Rat bzgl. Keuschheit abgelehnt;;Consejo sobre castidad rechazado;;;;;;;;;x
+opinion_infatuated;Paixão Profunda;Éprouve un amour profond;Schwer verliebt;;Muy enamorado;;;;;;;;;x
+opinion_enjoyed_feast;Apreciou o Banquete;A apprécié le banquet;Genoss das Gelage;;Fiesta disfrutada;;;;;;;;;x
+opinion_money_stolen;Roubou Meu Dinheiro;A volé mon argent;Stahl mein Geld;;Robó mi dinero;;;;;;;;;x
+opinion_granted_barony;Recebeu uma Baronia;M'a offert une baronnie;Gewährte eine Baronie;;Concedida una baronía;;;;;;;;;x
+opinion_granted_county;Recebeu um Condado;M'a offert un comté;Gewährte eine Grafschaft;;Concedido un condado;;;;;;;;;x
+opinion_granted_duchy;Recebeu um Ducado;M'a offert un duché;Gewährte ein Herzogtum;;Concedido un ducado;;;;;;;;;x
+opinion_granted_kingdom;Recebeu um Reino;M'a offert un royaume;Gewährte ein Königreich;;Concedido un reino;;;;;;;;;x
+opinion_granted_empire;Recebeu um Império;M'a offert un empire;Gewährte ein Kaiserreich;;Concedido un imperio;;;;;;;;;x
+no_annulment;Sem anulação!;Pas d'annulation !;Keine Aufhebung!;;¡No se anula!;;;;;;;;;x
+unrighteous_spouse;Cônjuge Ímpio;Conjoint illégitime;Unrechtmäßiger Ehepartner;;Cónyuge perverso;;;;;;;;;x
+opinion_vassal_transfer;Transferência de Vassalo;Transfert de vassal;Vasallenübertragung;;Transferir vasallo;;;;;;;;;x
+opinion_bitter;Ressentimento;Amertume;Verbittert;;Resentido;;;;;;;;;x
+opinion_unhappy;Infelicidade;Mécontentement;Unglücklich;;Infeliz;;;;;;;;;x
+warning_received;Aviso Recebido;Avertissement reçu;Warnung erhalten;;Aviso recibido;;;;;;;;;x
+opinion_poisonous_woman;Mulher Venenosa;Empoisonneuse;Zänkische Frau;;Mujer odiosa;;;;;;;;;x
+opinion_promised_title;Título Prometido;A promis un titre;Versprach einen Titel;;Prometió un título;;;;;;;;;x
+opinion_denied_title;Título Negado;A refusé un titre;Verweigerte einen Titel;;Denegó un título;;;;;;;;;x
+opinion_broken_title_promise;Promessa de Título Quebrada;A rompu la promesse de titre;Gebrochenes Titelversprechen;;Rompió promesa de título;;;;;;;;;x
+opinion_generous_relative;Parente Generoso;Généreux parent;Großzügiger Verwandter;;Pariente generoso;;;;;;;;;x
+opinion_fulfilled_marriage_wish;Desejo de Casamento Atendido;Voeu de mariage réalisé;Erfüllter Heiratswunsch;;Deseo de boda cumplido;;;;;;;;;x
+opinion_secret_marriage;Casou-se em Segredo;A convolé en secret;Heirateten heimlich;;Se casó en secreto;;;;;;;;;x
+opinion_yearly_raised_levies;Levas Convocadas;A levé des troupes;Ausgehobene Aufgebote;;Levas reclutadas;;;;;;;;;x
+MODIFIER_GARRISON_SIZE;Tamanho da Guarnição;§YTaille de la garnison§!;§YGarnisonsgröße§!;;Tamaño de guarnición;;;;;;;;;x
+offended_moneylenders;Agiotas Ofendidos;A offensé les prêteurs;Beleidigte Geldverleiher;;Prestamistas ofendidos;;;;;;;;;x
+desc_offended_moneylenders;Ofendeu terrivelmente os agiotas, prejudicando toda a economia.;A terriblement offensé les prêteurs, portant préjudice à toute l'économie.;Hat die Geldverleiher furchtbar beleidigt und dadurch die gesamte Wirtschaft geschädigt.;;Ha ofendido terriblemente a los prestamistas, dañando toda la economía.;;;;;;;;;x
+negative_money;Falta de Fundos;Manque de fonds;Fehlende Geldmittel;;Falta de fondos;;;;;;;;;x
+desc_negative_money;Nossos cofres estão vazios e não podemos pagar nossas tropas devidamente.;Nos coffres sont vides et nous ne pouvons plus payer correctement nos troupes.;Unsere Truhen sind leer. Wir können unsere Truppen nicht gebührend bezahlen.;;Nuestros cofres están vacíos y no podemos pagar debidamente a nuestras tropas.;;;;;;;;;x
+MODIFIER_CITY_LEVY_SIZE;Tamanho da leva das cidades;Taille des troupes des cités;Mannstärke Stadtaufgebot;;Tamaño leva de la villa;;;;;;;;;x
+MODIFIER_CASTLE_LEVY_SIZE;Tamanho da leva dos castelos;Taille des troupes des châteaux;Mannstärke Burgaufgebot;;Tamaño leva castillo;;;;;;;;;x
+MODIFIER_TEMPLE_LEVY_SIZE;Tamanho da leva dos templos;Taille des troupes des temples;Mannstärke Tempelaufgebot;;Tamaño leva templo;;;;;;;;;x
+opinion_mocked;Zombou de mim!;Moquerie envers moi !;Verspottete mich!;;¡Se ríe de mí!;;;;;;;;;x
+opinion_good_punishment;Boa Punição!;Bonne punition !;Gute Bestrafung!;;¡Buen castigo!;;;;;;;;;x
+opinion_bad_punishment;Má Punição;Mauvaise punition;Schlechte Bestrafung;;Mal castigo;;;;;;;;;x
+opinion_grateful;Gratidão;Éprouve de la reconnaissance;Dankbar;;Agradecido;;;;;;;;;x
+opinion_failed_conversion;Conversão Fracassada;Conversion manquée;Gescheiterte Konvertierung;;Conversión fallida;;;;;;;;;x
+opinion_successful_conversion;Conversão Bem-Sucedida;Conversion réussie;Erfolgreiche Konvertierung;;Conversión lograda;;;;;;;;;x
+opinion_cruel;Cruel;Cruauté;Grausam;;Cruel;;;;;;;;;x
+imprison_lawbreakers;Prender Infratores;Emprisonner les transgresseurs de la loi;Gesetzesbrecher inhaftieren;;Arresta delincuentes;;;;;;;;;x
+kill_lawbreakers;Executar Infratores;Tuer les transgresseurs de la loi;Gesetzesbrecher töten;;Mata delincuentes;;;;;;;;;x
+modifier_witch;Encontrou uma Bruxa!;A trouvé une sorcière !;Hexe gefunden!;;¡Bruja descubierta!;;;;;;;;;x
+punish_cook;Punir o Cozinheiro;Punir le cuisinier;Koch bestrafen;;Castiga al cocinero;;;;;;;;;x
+perfect_punishment;Punição Perfeita;Punition parfaite;Perfekte Bestrafung;;Castigo perfecto;;;;;;;;;x
+the_strong;Forte;Force;Stark;;Fuerte;;;;;;;;;x
+spy_imprison;Um Espião na sua Prisão;Un espion dans votre prison;Ein Spion in Eurem Kerker;;Un espía en tu prisión;;;;;;;;;x
+the_fainthearted;Pusilânime;Timoré(e);Mutlos;;Medroso;;;;;;;;;x
+the_cynical;Cinismo;Cynique;Zynisch;;Cínico;;;;;;;;;x
+opinion_arrest_attempt;Aprisionamento;Emprisonnement;Inhaftiert;;Preso;;;;;;;;;x
+opinion_tyrant;Tirano;Tyrannie;Tyrann;;Tirano;;;;;;;;;x
+mod_poachers;Caçadores Ilegais;Braconniers;Wilderer;;Cazadores furtivos;;;;;;;;;x
+opinion_spouse_slayer;Matou o Cônjuge;Tueur de conjoint;Ehemörder;;Uxoricida;;;;;;;;;x
+opinion_dishonorable;Desonra;Indigne;Unehrenhaft;;Deshonroso;;;;;;;;;x
+opinion_dishonorable_scum;Escória sem Honra;Ordure indigne;Unehrenhafter Abschaum;;Escoria sin honra;;;;;;;;;x
+opinion_murder_attempt;Tentativa de Assassinato;Tentative de meurtre;Versuchter Mord;;Intento de asesinato;;;;;;;;;x
+opinion_killed_close_kin;Assassinou Parente Próximo;Proche parent assassiné;Ermordete engen Verwandten;;Asesinado pariente próximo;;;;;;;;;x
+ELECTOR_TITLES_HELD;Títulos de Eleitor Detidos;Titres d'électeurs détenus;Bekleidete Kurfürstentitel;;Títulos de elector conservados;;;;;;;;;x
+opinion_uninvited;Decepção;Déception;Enttäuscht;;Decepcionado;;;;;;;;;x
+opinion_friend;Amizade;Amitié;Freund;;Amigo;;;;;;;;;x
+the_pompous;Pomposidade;Affiche de la suffisance;Pompös;;Pomposo;;;;;;;;;x
+the_pitiful;Lamentável;Pitoyable;Kläglich;;Lamentable;;;;;;;;;x
+the_judger;Justiça;Juste;Gerecht;;Justo;;;;;;;;;x
+opinion_betrayed_character;Traição;Trahison;Betrogen;;Traicionado;;;;;;;;;x
+opinion_pitiful;Lamentável;Pitoyable;Kläglich;;Lamentable;;;;;;;;;x
+opinion_munificent;Munificência;Munificence;Freigiebig;;Munífico;;;;;;;;;x
+mod_ashamed;Vergonha;Honte;Beschämt;;Avergonzado;;;;;;;;;x
+the_greedy;Ganância;Avare;der Gierige;;Avaricioso;;;;;;;;;x
+the_suspicious;Desconfiança;Méfiance;der Misstrauische;;Suspicaz;;;;;;;;;x
+the_kind;Gentileza;Aimable;der Gütige;;Amable;;;;;;;;;x
+the_sullen;Rabugice;Morose;der Mürrische;;Hosco;;;;;;;;;x
+the_prude;Pudor;Prude;der Prüde;;Mojigato;;;;;;;;;x
+opinion_delighted;Encantamento;Enchantement;der Entzückte;;Encantado;;;;;;;;;x
+the_reveller;Folia;Aime faire la fête;der Nachtschwärmer;;Jaranero;;;;;;;;;x
+church_unfunny;Igreja sem Humor;Désapprobation du clergé;Unlustige Kirche;;Iglesia seria;;;;;;;;;x
+opinion_shocked;Choque!;A eu un choc !;Schockiert!;;¡Pasmado!;;;;;;;;;x
+mod_confused;Confusão;Embarras;Verwirrt;;Confuso;;;;;;;;;x
+the_vicious;Perversidade;Brutalité;der Bösartige;;Vicioso;;;;;;;;;x
+the_impaler;Empalador;Pratique l'empalement;der Pfähler;;Empalador;;;;;;;;;x
+the_gardener;Jardinagem;Jardine;der Gärtner;;Jardinero;;;;;;;;;x
+the_oubliette;Na Masmorra;Dans une oubliette;Im Verlies;;En la mazmorra;;;;;;;;;x
+the_dungeon;No Calabouço;Au cachot;Im Kerker;;En el calabozo;;;;;;;;;x
+house_arrest;Em Prisão Domiciliar;En résidence surveillée;Unter Hausarrest;;Bajo arresto domiciliario;;;;;;;;;x
+the_resigned;Resignação;Résigné(e);der Resignierte;;Resignado;;;;;;;;;x
+DEMAND_RELIGIOUS_CONVERSION_INTERACTION_ON_ACCEPT;Aceitou a Conversão;Conversion acceptée;Akzeptierte Konvertierung;;Conversión aceptada;;;;;;;;;x
+DEMAND_RELIGIOUS_CONVERSION_INTERACTION_ON_DECLINE;Recusou a Conversão;Conversion refusée;Verweigerte Konvertierung;;Conversión rechazada;;;;;;;;;x
+STOP_BACKING_AMBITION_INTERACTION_ON_ACCEPT;Abandonou a Trama;Complot abandonné;Verworfene Verschwörung;;Complot abandonado;;;;;;;;;x
+STOP_BACKING_AMBITION_INTERACTION_ON_DECLINE;Recusou-se a Abandonar a Trama;A refusé d'abandonner le complot;Weigerte sich, Verschwörung zu verwerfen;;Se niega a abandonar complot;;;;;;;;;x
+OFFER_SUCCESSION_MARRIGE_INTERACTION_ON_ACCEPT;Permitiu um Casamento;A autorisé un mariage;Gestattete eine Heirat;;Permitido un matrimonio;;;;;;;;;x
+OFFER_MARRIGE_INTERACTION_ON_ACCEPT;Permitiu um Casamento;A autorisé un mariage;Gestattete eine Heirat;;Permitido un matrimonio;;;;;;;;;x
+opinion_demanded_conversion;Exigiu Conversão;A demandé une conversion;Forderte Konvertierung;;Conversión exigida;;;;;;;;;x
+emperors_stipend;O Estipêndio do Imperador;Les appointements de l'empereur;Des Kaisers Pfründe;;El estipendio del emperador;;;;;;;;;x
+kings_stipend;O Estipêndio do Rei;Les appointements du roi;Des Königs Pfründe;;El estipendio del rey;;;;;;;;;x
+wine_meat;Vinho e Carne;Vin et viande;Wein und Fleisch;;Vino y carne;;;;;;;;;x
+modifier_positive;Característica Positiva;Trait positif;Positive Eigenschaft;;Rasgo positivo;;;;;;;;;x
+modifier_negative;Característica Negativa;Trait négatif;Negative Eigenschaft;;Rasgo negativo;;;;;;;;;x
+opinion_ambition_fulfilled;Ambição Realizada;Ambition réalisée;Erfüllte Ambition;;Ambición cumplida;;;;;;;;;x
+mod_interrogated;Interrogatório;Intérrogé(e);Verhört;;Interrogado;;;;;;;;;x
+interrogation_success;Prisioneiro interrogado com sucesso!;Interrogatoire réussi du captif !;Erfolgreiches Gefangenenverhör!;;¡Prisionero interrogado con éxito!;;;;;;;;;x
+evil_rumours;Rumores Maldosos;Rumeurs maléfiques;Böse Gerüchte;;Rumores malvados;;;;;;;;;x
+opinion_non_liege_nominee;Apoia Outro Herdeiro;Soutient un héritier différent;Unterstützt anderen Nachfolger;;Soporta a otro heredero;;;;;;;;;x
+opinion_usurped_title;Título Usurpado;Titre usurpé;Übernommener Titel;;Título usurpado;;;;;;;;;x
+opinion_demesne_too_big;Domínio Grande Demais;Domaine trop vaste ;Domäne zu groß;;Heredad demasiado grande;;;;;;;;;x
+iron_shackles;Grilhões de Ferro;Chaînes en fer;Eiserne Fußeisen;;Grilletes de hierro;;;;;;;;;x
+lighter_shackles;Grilhões Leves;Chaînes plus légères;Leichtere Fußeisen;;Grilletes ligeros;;;;;;;;;x
+no_shackles;Sem Grilhões;Aucune chaîne;Keine Fußeisen;;Sin grilletes;;;;;;;;;x
+MODIFIER_ASSASSINATE_CHANCE;Chance de Assassinato;Chance d'assassinat;Ermordungschance;;Probabilidad de asesinato;;;;;;;;;x
+overstepped_jurisdiction;Excedeu a Jurisdição;Juridiction outrepassée;Übertretene Gerichtsbarkeit;;Fuera de jurisdicción;;;;;;;;;x
+master_builder;Mestre de Obras;Maître bâtisseur;Baumeister;;Maestro de obras;;;;;;;;;x
+sabotaged_building;Construção Sabotada;Bâtiment saboté;Sabotiertes Gebäude;;Edificio saboteado;;;;;;;;;x
+great_inventor;Grande Inventor;Grand inventeur;Großer Erfinder;;Gran inventor;;;;;;;;;x
+opinion_female_heir;Herdeira;Héritière;Weiblicher Nachfolger;;Heredera;;;;;;;;;x
+opinion_female_ruler;Governante Mulher;Dirigeant femme;Weiblicher Herrscher;;Soberana;;;;;;;;;x
+opinion_granted_title_to_woman;Deu título a uma mulher;A donné un titre à une femme;Titel einer Frau gewährt;;Título dado a una mujer;;;;;;;;;x
+secret_mil_invention;Invenção Militar Secreta;Invention militaire secrète;Geheime Militärintervention;;Invención militar secreta;;;;;;;;;x
+the_idle;Ociosidade;Oisiveté;der Untätige;;Ocioso;;;;;;;;;x
+levy_reinforcements;Reforços de Leva;Renforcement de la levée;Aufgebotsverstärkungen;;Refuerzos de leva;;;;;;;;;x
+unintentional_saboteur;Sabotador Involuntário;Saboteur involontaire;Unabsichtlicher Saboteur;;Saboteador involuntario;;;;;;;;;x
+missing_reinforcements;Reforços Perdidos;Renforts perdus;Verlorene Verstärkungen;;Refuerzos perdidos;;;;;;;;;x
+opinion_divorced_relative;Divórcio de Parente Próximo;Proche parent divorcé;Geschiedener enger Verwandter;;Pariente cercano divorciado;;;;;;;;;x
+opinion_divorced;Divórcio;Divorce;Geschieden;;Divorciado;;;;;;;;;x
+opinion_disappointed;Decepção;Déception;Enttäuscht;;Decepcionado;;;;;;;;;x
+opinion_tiresome;Cansativo;Fatigant(e);Ermüdend;;Pesado;;;;;;;;;x
+the_perturbed;Perturbação;Perturbé(e);Gestört;;Alterado;;;;;;;;;x
+the_apologetic;Arrependimento;Apologétique;Apologetisch;;Arrepentido;;;;;;;;;x
+the_sincere;Sinceridade;Sincère;Aufrichtig;;Sincero;;;;;;;;;x
+the_regretful;Remorso;Plein(e) de regrets;Bedauernd;;Pesaroso;;;;;;;;;x
+the_cruel;Cruel;Cruauté;Grausam;;Cruel;;;;;;;;;x
+opinion_disgruntled;Descontentamento;Maussade;Verstimmt;;Disgustado;;;;;;;;;x
+the_bibliophage;Bibliofagia;Bibliophage;Bücherwurm;;Bibliófago;;;;;;;;;x
+the_bookaddict;Vício em Livros;Amateur de livres;Büchersüchtig;;Libroadicto;;;;;;;;;x
+opinion_relieved;Alívio;Soulagement;Erleichtert;;Aliviado;;;;;;;;;x
+flower_power;O Poder das Flores;Pouvoir des fleurs;Die Macht der Blumen;;El poder de las flores;;;;;;;;;x
+opinion_convinced;Persuasão;Convaincu(e);Überzeugt;;Convencido;;;;;;;;;x
+opinion_worried;Preocupação;Tourmenté(e);Besorgt;;Preocupado;;;;;;;;;x
+the_naturalist;Naturalista;Naturaliste;Naturforscher;;Naturalista;;;;;;;;;x
+the_natural_addict;Vício em Natureza;Amateur de nature;Natursüchtig;;Adicto a la naturaleza;;;;;;;;;x
+magnaminous_person;Magnanimidade;Magnanime;Großherzig;;Magnánimo;;;;;;;;;x

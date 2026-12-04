@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <defs>
+    <linearGradient id="pergaminho" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1e2bd"/>
+      <stop offset="0.5" stop-color="#e6d09c"/>
+      <stop offset="1" stop-color="#d4b97a"/>
+    </linearGradient>
+    <linearGradient id="ouro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6dc8a"/>
+      <stop offset="0.5" stop-color="#c9982f"/>
+      <stop offset="1" stop-color="#7d5a17"/>
+    </linearGradient>
+    <linearGradient id="madeira" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a2f1a"/>
+      <stop offset="1" stop-color="#2b150b"/>
+    </linearGradient>
+    <radialGradient id="vinheta" cx="0.5" cy="0.5" r="0.7">
+      <stop offset="0.6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#5b3a12" stop-opacity="0.35"/>
+    </radialGradient>
+  </defs>
+
+  <!-- moldura de madeira e ouro -->
+  <rect x="0" y="0" width="900" height="260" rx="14" fill="url(#madeira)"/>
+  <rect x="8" y="8" width="884" height="244" rx="10" fill="none" stroke="url(#ouro)" stroke-width="4"/>
+  <rect x="20" y="20" width="860" height="220" rx="6" fill="url(#pergaminho)"/>
+  <rect x="20" y="20" width="860" height="220" rx="6" fill="url(#vinheta)"/>
+  <rect x="28" y="28" width="844" height="204" rx="4" fill="none" stroke="#8a6420" stroke-width="1.5" stroke-dasharray="2 4"/>
+
+  <!-- cantos ornamentais -->
+  <g fill="url(#ouro)" stroke="#5a3d0e" stroke-width="1">
+    <path d="M20 20 h46 l-8 8 h-30 v30 l-8 8 z"/>
+    <path d="M880 20 h-46 l8 8 h30 v30 l8 8 z"/>
+    <path d="M20 240 h46 l-8 -8 h-30 v-30 l-8 -8 z"/>
+    <path d="M880 240 h-46 l8 -8 h30 v-30 l8 -8 z"/>
+  </g>
+
+  <!-- escudo esquerdo -->
+  <g transform="translate(92 70)">
+    <path d="M0 0 h64 v52 c0 34 -32 52 -32 52 c0 0 -32 -18 -32 -52 z" fill="#7a1414" stroke="url(#ouro)" stroke-width="4"/>
+    <path d="M32 14 v76 M10 40 h44" stroke="url(#ouro)" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <!-- escudo direito -->
+  <g transform="translate(744 70)">
+    <path d="M0 0 h64 v52 c0 34 -32 52 -32 52 c0 0 -32 -18 -32 -52 z" fill="#14325e" stroke="url(#ouro)" stroke-width="4"/>
+    <path d="M32 22 l7 14 l15 2 l-11 10 l3 15 l-14 -7 l-14 7 l3 -15 l-11 -10 l15 -2 z" fill="url(#ouro)"/>
+  </g>
+
+  <!-- coroa -->
+  <g transform="translate(422 34)" fill="url(#ouro)" stroke="#5a3d0e" stroke-width="1">
+    <path d="M0 30 l8 -22 l11 14 l9 -22 l9 22 l11 -14 l8 22 z"/>
+    <rect x="0" y="30" width="56" height="7" rx="2"/>
+  </g>
+
+  <!-- título -->
+  <text x="450" y="128" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', 'Times New Roman', serif"
+        font-size="46" font-weight="bold" fill="#3b1f0b" letter-spacing="2">Crusader Kings II</text>
+  <text x="450" y="166" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Times New Roman', serif"
+        font-size="24" font-style="italic" fill="#6b1a12" letter-spacing="1">Tradução para o Português do Brasil</text>
+
+  <!-- fita -->
+  <g transform="translate(450 200)">
+    <path d="M-190 -14 h380 l-14 14 l14 14 h-380 l14 -14 z" fill="#7a1414" stroke="#3a0a0a" stroke-width="1.5"/>
+    <text x="0" y="5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14"
+          fill="#f6dc8a" letter-spacing="3">PROJETO TRADUÇÃO · VERSÃO 3.3.3</text>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="54" viewBox="0 0 168 54">
+  <defs>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b3a20"/><stop offset="1" stop-color="#2e170b"/></linearGradient>
+    <linearGradient id="o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dc8a"/><stop offset="0.5" stop-color="#c9982f"/><stop offset="1" stop-color="#7d5a17"/></linearGradient>
+  </defs>
+  <path d="M6 52 V18 Q6 4 20 4 H148 Q162 4 162 18 V52 Z" fill="url(#m)" stroke="url(#o)" stroke-width="3"/>
+  <path d="M12 52 V20 Q12 10 22 10 H146 Q156 10 156 20 V52" fill="none" stroke="#c9982f" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="22" cy="31" r="3" fill="url(#o)"/><circle cx="146" cy="31" r="3" fill="url(#o)"/>
+  <text x="84" y="37" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#f3d98a" letter-spacing="1">Contribuir</text>
+</svg>

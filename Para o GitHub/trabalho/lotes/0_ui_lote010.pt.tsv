@@ -1,0 +1,310 @@
+IS_NOT_PLAYABLE	NÃO é jogável
+HAS_HOLDER	O título tem titular
+HAS_NO_HOLDER	O título NÃO tem titular
+DEMESNE_PROVINCE_STARTS	Província do Domínio
+REALM_TITLE_STARTS	Título do Reino
+PRETENDER_TITLE_STARTS	Pretendente ao Título
+HEIR_TITLE_STARTS	Herdeiro do Título
+RELIGION_HAS_LESS_AUTHORITY_THAN	A religião tem Autoridade menor que
+RELIGION_HAS_AUTHORITY_OF_AT_LEAST	A religião tem Autoridade de pelo menos
+SMALLER_DEMESNE_THAN	Tamanho do domínio menor que
+LARGER_DEMESNE_THAN	Tamanho do domínio de pelo menos
+IS_PRIEST	É sacerdote
+IS_NOT_PRIEST	NÃO é sacerdote
+CAN_MARRY	Pode se casar
+CANNOT_MARRY	Não pode se casar
+CAN_MARRY_OTHER	Pode se casar com §Y$OTHER$§!
+CANNOT_MARRY_OTHER	Não pode se casar com §Y$OTHER$§!
+BACKERS_FEWER_THAN	Menos apoiadores da trama que
+BACKERS_AT_LEAST	Apoiadores da trama de pelo menos
+ANY_PLOT_BACKER_STARTS	Qualquer Apoiador da Trama
+PLOT_POWER_LOWER_THAN	Poder da Trama menor que
+PLOT_POWER_AT_LEAST	Poder da Trama de pelo menos
+PLOT_MONTHS_LESS_THAN	Menos meses de trama que
+PLOT_MONTHS_AT_LEAST	Meses de trama de pelo menos
+ANY_BACKED_CHAR_STARTS	Qualquer conspirador apoiado
+NOT_SAME_LIEGE_AS	Não tem o mesmo suserano que
+SAME_LIEGE_AS	Mesmo suserano que
+NOT_SAME_REALM_AS	Não é do mesmo reino que
+SAME_REALM_AS	Mesmo reino que
+NOT_PLOT_TARGET_OF	NÃO é alvo da Trama de
+PLOT_TARGET_OF	É alvo da Trama de
+ANY_COURTIER_STARTS	Qualquer Cortesão
+HAS_LOWER_BASE_HEALTH_THAN	Saúde Base menor que
+HAS_HIGHER_BASE_HEALTH_THAN	Saúde Base de pelo menos
+DOES_NOT_HAVE_THE_NICK	NÃO é conhecido como
+HAS_THE_NICK	É conhecido como
+DOES_NOT_HAVE_A_NICK	NÃO tem apelido
+HAS_A_NICK	Tem apelido
+HAS_RULED_FEWER_YEARS_THAN	Governou menos anos que
+HAS_RULED_YEARS_AT_LEAST	Governou mais anos que
+HAS_NOT_OPINION_MOD	NÃO tem a opinião
+HAS_OPINION_MOD	Tem a opinião
+DOES_NOT_HAVE_THE_JOB	NÃO tem o cargo
+HAS_THE_JOB	Tem o cargo
+DOES_NOT_HAVE_A_JOB	NÃO tem cargo
+HAS_A_JOB	Tem cargo
+ANY_PROVINCE_LORD_STARTS	Qualquer Senhor do Condado
+ANY_PROVINCE_CHAR_STARTS	Qualquer Personagem do Condado
+DOES_NOT_HAVE_GUARDIAN	NÃO tem Tutor
+HAS_GUARDIAN	Tem Tutor
+ANY_REALM_LORD_STARTS	Qualquer senhor do reino
+ANY_REALM_CHAR_STARTS	Qualquer personagem do reino
+ANY_VASSAL_STARTS	Qualquer vassalo
+ANY_LIEGE_STARTS	Qualquer suserano
+ANY_WAR_STARTS	Qualquer guerra
+HAD_CHAR_FLAG_LESS_THAN	Tem a marca '§Y$FLAG$§!' há menos de §Y$DAYS$§! dias
+HAD_CHAR_FLAG_AT_LEAST	Tem a marca '§Y$FLAG$§!' há pelo menos §Y$DAYS$§! dias
+HAD_GLOBAL_FLAG_LESS_THAN	Tem a marca global '§Y$FLAG$§!' há menos de §Y$DAYS$§! dias
+HAD_GLOBAL_FLAG_AT_LEAST	Tem a marca global '§Y$FLAG$§!' há pelo menos §Y$DAYS$§! dias
+HAD_PROVINCE_FLAG_LESS_THAN	Tem a marca '§Y$FLAG$§!' há menos de §Y$DAYS$§! dias
+HAD_PROVINCE_FLAG_AT_LEAST	Tem a marca '§Y$FLAG$§!' há pelo menos §Y$DAYS$§! dias
+HAVE_GLOBAL_FLAG	Tem a marca global
+HAVE_NOT_GLOBAL_FLAG	NÃO tem a marca global
+EXTRA_LANDED_TITLES_FEWER_THAN	Menos de §Y$NUM$§! títulos extras com terras
+EXTRA_LANDED_TITLES_AT_LEAST	Pelo menos §Y$NUM$§! títulos extras com terras
+CANNOT_BE_GIVEN_AWAY	Não pode ser cedido
+CAN_BE_GIVEN_AWAY	Pode ser cedido
+IS_HERESY_OF	É uma heresia de §Y$RELIGION$§!
+IS_NOT_HERESY_OF	NÃO é uma heresia de §Y$RELIGION$§!
+IS_PARENT_REL_OF	É a religião de origem de §Y$RELIGION$§!
+IS_NOT_PARENT_REL_OF	NÃO é a religião de origem de §Y$RELIGION$§!
+IS_TITLE_ACTIVE	§Y$TITLE$§! existe
+IS_TITLE_NOT_ACTIVE	§Y$TITLE$§! NÃO existe
+HASNT_EPIDEMIC	NÃO tem doença epidêmica
+HAS_EPIDEMIC	Tem doença epidêmica
+PRISONERS_FEWER_THAN	Menos prisioneiros que
+PRISONERS_AT_LEAST	Prisioneiros de pelo menos
+IMPRISONED_FEWER_DAYS_THAN	Menos dias de prisão que
+IMPRISONED_DAYS_AT_LEAST	Dias de prisão de pelo menos
+HAS_NOT_A_HIGHER_TECH_THAN	NÃO tem tecnologia mais avançada que
+HAS_A_HIGHER_TECH_THAN	Tem tecnologia mais avançada que
+AT_WAR_USING_CB_NOT	A guerra NÃO é do tipo '§Y$CASUSBELLITYPE$§!'
+AT_WAR_USING_CB	A guerra é do tipo '§Y$CASUSBELLITYPE$§!'
+IS_NOT_ILL	NÃO está doente
+IS_ILL	Está doente
+LOWER_TECH_LEVEL_THAN	Nível de §Y$TECH$§! menor que §Y$NUM$§!
+HIGHER_TECH_LEVEL_THAN	Nível de §Y$TECH$§! de pelo menos §Y$NUM$§!
+IS_NOT_BETROTHED	NÃO está noivo
+IS_BETROTHED	Está noivo
+IS_ABROAD	Está no Exterior
+ISNT_ABROAD	NÃO está no Exterior
+IS_EXCOMMUNICATED_FOR_NOT	NÃO está excomungado por $CHARACTER$
+IS_EXCOMMUNICATED_FOR	Está excomungado por $CHARACTER$
+CLAIMS_FEWER_THAN	Menos de §Y$NUM$§! reivindicações sobre títulos de §Y$TARGET$§!
+CLAIMS_AT_LEAST	Pelo menos §Y$NUM$§! reivindicações sobre títulos de §Y$TARGET$§!
+ISNT_TITULAR_TITLE	NÃO é Titular
+IS_TITULAR_TITLE	É Titular
+CONTESTED_TITLE_IS_NOT	O título disputado NÃO é §Y$TITLE$§!
+CONTESTED_TITLE_IS	O título disputado é §Y$TITLE$§!
+AGGRESSOR_IS_NOT	O atacante NÃO é §Y$CHAR$§!
+AGGRESSOR_IS	O atacante é §Y$CHAR$§!
+HAS_LESS_CLAIMS_THAN	Tem menos reivindicações que
+HAS_MORE_CLAIMS_THAN	Tem mais reivindicações que
+NOT_DE_JURE_DESIRED	NÃO é desejado por
+DE_JURE_DESIRED	É desejado por
+REL_HEAD_IS_NOT	NÃO vê §Y$WHO$§W como líder religioso.\n
+REL_HEAD_IS	Vê §Y$WHO$§W como líder religioso.\n
+HAS_LOWER_RELATIVE_POWER	A base de poder é menor que §Y$VAL$%§W da do suserano.\n
+HAS_HIGHER_RELATIVE_POWER	A base de poder é de pelo menos §Y$VAL$%§W da do suserano.\n
+HAVE_LESS_BUILDINGS_THAN	Menos de §Y$VAL$§W edifícios em §Y$WHERE$§W.\n
+HAVE_ATLEAST_BUILDINGS	Pelo menos §Y$VAL$§W edifícios em §Y$WHERE$§W.\n
+DEMESNE_EFF_LESS_THAN	Eficiência do Domínio menor que
+DEMESNE_EFF_AT_LEAST	Eficiência do Domínio de pelo menos
+IS_NOT_IN_BATTLE	NÃO está em Batalha
+IS_IN_BATTLE	Em Batalha
+IS_NOT_IN_SIEGE	NÃO está em Cerco
+IS_IN_SIEGE	Está em Cerco
+CANNOT_CHANGE_RELIGION	Não pode mudar de Religião
+CAN_CHANGE_RELIGION	Pode mudar de Religião
+VASSALS_FEWER_THAN	Menos vassalos que
+VASSALS_AT_LEAST	Mais vassalos que
+ISNT_OCCUPIED	NÃO está Ocupado
+IS_OCCUPIED	Está Ocupado
+HAS_TRUCE_WITH	Tem Trégua com §Y$OTHER$§!
+NO_TRUCE_WITH	NÃO tem Trégua com §Y$OTHER$§!
+HAS_EMPTY_SETTLEMENTSLOT	Tem espaço para nova propriedade.\n
+HAS_NOT_EMPTY_SETTLEMENTSLOT	NÃO tem espaço para nova propriedade.\n
+FE_BASIC	Básico
+FE_MEDIUM	Intermediário
+FE_ADVANCED	Avançado
+FE_START_ALL_CHAPTERS	Começar do início...
+TUT_NEXT	Próximo
+TUTORIAL_EXIT	Voltar ao Menu do Tutorial
+TUTORIAL_NEXT_CHAPTER	Pular para o próximo capítulo: $NAME$
+TUTORIAL_NEXT_CHAPTER_LAST	No último capítulo
+TUTORIAL_NEXT_STAGE_INTERMEDIARY	Avançar para a parte §Yintermediária§W deste capítulo
+TUTORIAL_NEXT_STAGE_ADVANCED	Avançar para a parte §Yavançada§W deste capítulo
+TUTORIAL_NEXT_STAGE_LAST	Já está na etapa avançada do capítulo
+TUTORIAL_PROGRESS	Página $CURRENT$ de $TOTAL$
+tutorial_chapter_introduction	Fim da Introdução.
+tutorial_end_of_chapter	Fim do Capítulo do Tutorial
+tutorial_chapter_budget_intm	Fim do Tutorial Intermediário de Orçamento
+tut_menu_1	A Economia
+tut_menu_1_description	Aprenda sobre condados, propriedades e impostos
+tut_menu_2	O Conselho
+tut_menu_2_description	Aprenda sobre os conselheiros e seus cargos
+tut_menu_3	Sucessão
+tut_menu_3_description	Aprenda sobre herança, leis e dinastias
+tut_menu_4	Diplomacia
+tut_menu_4_description	Opiniões dos personagens, características, casamentos e alianças
+tut_menu_7	Tramas e Intriga
+tut_menu_7_description	Aprenda sobre ambições, tramas, revoltas e a visão de intriga
+tut_menu_8	Religião
+tut_menu_8_description	Aprenda sobre os poderes papais, cruzadas, ordens sagradas, investidura e antipapas
+tut_0a_2	Esta é uma introdução a Crusader Kings II, um jogo de Grande Estratégia ambientado na Europa medieval. Como imperador, rei, conde ou duque, leve sua dinastia à glória! \nE onde você entra nisso tudo? Clique em próximo para descobrir.
+tut_0a_3	Visão do Reino
+tut_0a_5	Visão do Personagem
+tut_0a_7	No canto superior direito, você pode abrir as árvores da família e da dinastia. Acima delas, há um pequeno ícone 'W'. Às vezes você pode clicar nele para abrir o personagem real na Wikipédia. Aqui também aparecem os títulos e as reivindicações, além dos atributos e das características do personagem.
+tut_0a_8	A Barra de Informações
+tut_0a_9	Aqui você tem uma visão rápida do seu reino.
+tut_0a_10	Da esquerda para a direita, temos:
+tut_0a_11	Fortuna. Quanto dinheiro você tem. Passe o mouse sobre o valor para ver sua renda ou perda mensal.
+tut_0a_12	Prestígio. É uma medida do seu sucesso. Passe o mouse sobre o valor para ver o ganho ou a perda mensal. Mantenha o mouse por mais tempo para ver exatamente de onde vem. Você também pode ganhar ou perder prestígio com ações.
+tut_0a_14	Tamanho do Domínio. Se você passar do limite, seus vassalos ficarão descontentes e você sofrerá penalidades nos impostos. Resolva isso concedendo títulos com terras para diminuir o tamanho do seu domínio. Passe o mouse sobre o número para ver de onde vem o limite máximo.
+tut_0a_16	Tamanho do Reino. É o número total de propriedades suas e dos seus vassalos.  Passe o mouse sobre o número para ver as propriedades de cada vassalo.
+tut_0a_18	O Mapa
+tut_0a_19	No mapa-múndi você vê suas tropas, fronteiras e edifícios. Para mover o mapa, leve o ponteiro do mouse até as bordas ou use as setas do teclado. Para aproximar, use a roda do mouse. Por padrão, o zoom vai na direção do cursor. Experimente agora antes de clicar em próximo.
+tut_0a_20	Perdido?
+tut_0a_21	Você pode percorrer longas distâncias facilmente com o minimapa. Clique nele e você será levado até aquele local. Há também o botão 'Ir para a província natal', que leva você para casa na hora. Clique nele agora.
+tut_0a_22	Modos de Mapa
+tut_0a_24	Tempo
+tut_0a_26	Como você pode ver, a data atual é 15 de setembro de 1066. Ao lado da data há um símbolo de pausa e os sinais de mais e menos. Clicando no símbolo de pausa, você faz o tempo correr, e com os sinais + e - você aumenta ou diminui a velocidade. O atalho de teclado para pausar ou retomar é a barra de espaço. Você também pode usar o + e o - do teclado numérico para mudar a velocidade. Retome o jogo agora para continuar.
+tut_0a_27	Como Manter o Controle
+tut_0a_28	Muita coisa acontece no mundo, algumas muito importantes, outras nem tanto. Há algumas formas diferentes de ser avisado:
+tut_0a_29	Janelas. Mensagens grandes que surgem na tela e costumam exigir alguma ação sua. Leia as dicas dos botões antes de escolher.
+tut_0a_30	Mensagens. No canto superior direito, as mensagens mais importantes ficam em cima e as menos importantes embaixo. Você pode mudar as configurações de quando elas aparecem.
+tut_1a_1	Economia - Nível Básico
+tut_1a_2	Sua renda vem das províncias, tanto das que você controla diretamente quanto das que pertencem aos seus vassalos. Cada província lhe dá dinheiro e tropas, então quanto mais províncias você tiver, mais tropas e dinheiro poderá ter.
+tut_1a_3a	Impostos
+tut_1a_4	Suas despesas são as tropas que você convocou e, se tiver um suserano, os impostos que talvez pague a ele. Clique agora na visão do reino para ver um resumo da sua economia. Depois clique em próximo.
+tut_1b_1	Economia - Nível Intermediário
+tut_1b_6	Por exemplo, uma cidade dá mais dinheiro, mas menos tropas, e mais leves.
+tut_1c_1	Economia - Nível Avançado
+tut_1c_2	Agora temos propriedades nas províncias em vez de edifícios. Essas propriedades podem ser melhoradas, ou você pode construir novas.
+tut_1c_3	Para construir uma nova propriedade, você precisa de três coisas:
+tut_1c_4	1. Um espaço livre.
+tut_1c_5	2. Dinheiro suficiente.
+tut_1c_6	3. Uma província equilibrada. Você não pode construir uma segunda cidade se ainda não tiver uma propriedade de cada tipo. Clique em uma província para ver algumas propriedades. York, lá na Inglaterra, tem uma de cada.
+tut_1c_7	A Visão da Província
+tut_1c_8	Na visão da província, você vê quanta renda a província gera e quanto dela chega a você em impostos.
+tut_1c_9	Você também pode passar o mouse sobre cada espaço de propriedade para ver quanto imposto ele rende e o nível do forte.
+tut_2a_1	O Conselho - Nível Básico
+tut_2b_1	O Conselho - Nível Intermediário
+tut_2b_2	Agora é hora de conhecer melhor cada tipo de conselheiro. Clique no botão do conselho para ver os conselheiros nomeados.
+tut_2b_3	Tipos de Conselheiro
+tut_2b_4	Os tipos são:
+tut_2b_5	Chanceler. Seu conselheiro diplomático. Escolha alguém com a maior habilidade diplomática possível, porque o valor dessa pessoa, somado ao seu e à metade do valor do seu cônjuge, forma a diplomacia do Estado. Isso afeta como todos os personagens que não trabalham para você o veem.
+tut_2b_6	Marechal. Seu conselheiro militar. Ele também comanda suas levas, então escolha alguém com boa habilidade militar.
+tut_2b_7	Administrador. Seu tesoureiro. Escolha alguém com alta Administração para aumentar sua renda de impostos.
+tut_2b_8	Mestre Espião. Um cargo não oficial de conselheiro para as tarefas mais sombrias que um governante pode precisar fazer. Escolha alguém com alta habilidade de intriga. Isso é importante mesmo que você não pretenda mandar assassinar ninguém, pois também ajuda a descobrir tramas contra você.
+tut_2b_9	Capelão da Corte. Seu conselheiro pessoal para questões de fé. O atributo importante deste conselheiro é o aprendizado, e um valor alto ajuda sua pesquisa tecnológica.
+tut_2c_1	O Conselho - Nível Avançado
+tut_2c_2	Cada membro do conselho tem três missões próprias para as quais você pode enviá-lo. Ele só pode cumprir uma missão por vez, mas você continua recebendo o bônus dos atributos dele.
+tut_2c_3	Vamos ver todas elas rapidamente. Clique no botão do conselho para continuar.
+tut_2c_4	As Missões do Conselho
+tut_2c_5	Há três missões por conselheiro. Passe o mouse sobre elas, à direita desta tela, para ver uma explicação mais completa de cada uma:
+tut_2c_6	Chanceler: melhorar relações diplomáticas, forjar reivindicações e semear a discórdia.
+tut_2c_7	Marechal: reprimir revoltas, treinar tropas e pesquisar tecnologia militar.
+tut_2c_8	Administrador: coletar impostos, supervisionar construções e pesquisar tecnologia econômica.
+tut_2c_11	A maioria das missões também tem risco de efeito negativo, então confira os números na dica antes de enviar todos em missão.
+tut_3a_1	Sucessão - Nível Básico
+tut_3b_1	Sucessão - Nível Intermediário
+tut_3b_2	Há dois tipos de leis de sucessão: as agnáticas/cognáticas, que decidem quem pode herdar, e as outras, que decidem como a herança funciona. Seus filhos, sua dinastia e seus vassalos terão opinião sobre as leis que você adotar. Clique no botão das leis para continuar.
+tut_3b_3	As Leis de Sucessão.
+tut_3b_4	Agnática. Só homens podem herdar.
+tut_3b_5	Cognática Absoluta. Mulheres herdam nas mesmas condições que os homens.
+tut_3b_6	Primogenitura Agnática. O filho homem mais velho do governante herda todos os títulos quando ele morre.
+tut_3b_7	Agnática-Cognática. Com esta lei, mulheres também podem herdar, mas só quando não houver homens elegíveis.
+tut_3b_8	Gavelkind. Esta lei dá o título principal ao filho homem mais velho e divide os outros títulos entre os demais filhos.
+tut_3b_9	Senioridade. O membro mais velho de toda a dinastia herda todos os títulos.
+tut_3b_10	Eletiva. O governante e seus vassalos do nível logo abaixo podem indicar um sucessor cada.
+tut_3c_1	Sucessão - Nível Avançado
+tut_3c_2	Para poder mudar as leis de sucessão, você precisa levar algumas coisas em conta.
+tut_3c_3	O mesmo governante só pode mudar as leis de sucessão uma vez, precisa ter reinado por pelo menos 10 anos e o reino precisa estar em paz.
+tut_3c_4	O governante precisa ser adulto, ou seja, sem regência. Nenhum vassalo pode estar em guerra, e nenhum vassalo de conde para cima pode ter opinião negativa sobre você.
+tut_3c_5	Essas exigências podem ser difíceis de cumprir, então mudar a lei de sucessão não é algo para fazer por capricho: muitas vezes é preciso trabalhar para isso.
+tut_4a_1	Diplomacia - Nível Básico
+tut_4a_3	Ações Diplomáticas
+tut_4a_7	Faça-o Gostar de Nós
+tut_4a_9	Ao clicar, você verá acima os efeitos de conceder este título ao seu irmão. Quando terminar de olhar, clique em enviar e depois no botão próximo, abaixo, para encerrar esta parte.
+tut_4b_1	Diplomacia - Nível Intermediário
+tut_4b_2	Há dois tipos de diplomacia: a do Estado e a pessoal. Seus vassalos e as outras pessoas que trabalham para você são afetados pela diplomacia pessoal, e todos os demais pela diplomacia do Estado. Clique no retrato do seu governante para continuar.
+tut_4b_3	Ações e Modificadores
+tut_4b_4	Vamos ver primeiro a diplomacia pessoal. No meio há uma aba chamada 'Vassalos'. Clique nela.
+tut_4b_5	Agora, se você passar o mouse sobre os valores de opinião, os números verdes ou vermelhos à direita, verá por que cada pessoa tem determinada opinião sobre você.
+tut_4b_7	Modificadores
+tut_4b_10	Reivindicações e Títulos
+tut_4b_11	Há alguns métodos diferentes para poder declarar guerra, entre eles tramas e guerras santas, mas o mais comum é simplesmente reivindicar o título que lhe interessa.
+tut_4b_13	Agora você tem a reivindicação, mas, se quiser a terra, precisará agir. A reivindicação pertence ao seu governante atual, então, assim que o governante mudar, ela desaparecerá. Clique em próximo para encerrar esta parte.
+tut_4c_1	Diplomacia - Nível Avançado
+tut_4c_2	Não há alianças formais em Crusader Kings II: tudo é questão de linhagem, dinastia e prestígio.
+tut_4c_3	Nossa esposa morreu, então agora seria um bom momento para nos casarmos com alguém de outra dinastia e criar laços úteis. Clique no retrato do seu governante para continuar.
+tut_4c_4	Casamento
+tut_4c_7	Encontre um Par Adequado
+tut_4c_8	Se você sabe com qual dinastia quer se unir, ordene por dinastia. Se o objetivo principal é melhorar sua habilidade militar, ordene por habilidade marcial. Agora, porém, queremos ampliar nossa influência, então ordene por hierarquia.
+tut_4c_10	Agora você é um diplomata completo, hora de seguir em frente! Clique em próximo para encerrar esta parte.
+tut_5a_1	Militar - Nível Básico
+tut_5a_2	Esta parte do tutorial ensina a movimentar suas tropas e um pouco sobre combate. Clique na aba militar para continuar.
+tut_5a_3	Convocando Tropas
+tut_5a_4	Esta é a tela militar. Aqui você vê quantas tropas tem, quantas pode convocar e quanto elas vão custar.
+tut_5a_5	Para este exercício precisamos de tropas, então clique aqui no botão com uma seta para cima para convocar sua comitiva pessoal. Sua nova tropa aparecerá na província de Gowrie. Selecione a tropa clicando no escudo.
+tut_5a_6	A Visão da Unidade
+tut_5a_7	Agora você tem algumas informações sobre este exército. O nome é 'Exército do Rei Malcolm III', e ele tem um certo número de homens. No topo fica a barra de organização, que mostra em que condições as tropas estão. Depois vêm o escudo do governante e os botões para comandar o exército. A linha seguinte mostra que tipos de tropas há nesta unidade. Na parte de baixo da tela há três partes. O exército costuma ser dividido em três flancos, mas este é tão pequeno que isso não é necessário. Abra de novo a aba militar para aprender a comandar seu exército.
+tut_5a_8	Mais Exércitos
+tut_5a_10	Manobra
+tut_5a_30	Guerra
+tut_5a_31	O que é isso? Um conde vizinho nos declarou guerra! Precisamos nos defender, e faremos isso atacando. Pegue seu exército e leve-o para Argyll, a oeste. Retome o jogo para continuar.
+tut_5a_32	Luta
+tut_5a_33	Quando encontrarmos as tropas inimigas, começaremos a lutar. As fases da batalha serão vistas no tutorial avançado. Por enquanto, vamos só esperar a tela de fim de batalha aparecer.
+tut_5a_34	Vitória!
+tut_5a_35	Você venceu! Aqui você vê quantas tropas cada lado tinha antes da luta, quantas baixas houve dos dois lados e quantas tropas restaram. Clique em OK. Agora estamos numa província inimiga sem tropas, o que significa que nossas tropas começarão o cerco automaticamente. Clique na província para continuar.
+tut_5a_36	Cerco
+tut_5a_37	A tela da província fica diferente durante o cerco. Você vê quantos homens tem atacando a propriedade e quantos defensores restam. Os atacantes precisam ser mais numerosos que os defensores, senão o cerco não avança. Agora vamos acelerar um pouco o tempo para o cerco andar mais rápido. Aumente a velocidade ao máximo para continuar.
+tut_5a_38	Vencendo
+tut_5a_39	Uma hora o cerco vai terminar e, como o inimigo não tem mais tropas e você está em maior número, sabemos que você vencerá. Quando a tela final aparecer, você verá quanto prestígio e ouro o cerco lhe rendeu, além das suas baixas e das do inimigo. Clique em próximo para encerrar esta parte.
+tut_5b_1	Militar - Nível Intermediário
+tut_5b_2	Levas são as tropas comuns em Crusader Kings II. Os outros tipos serão vistos no tutorial Militar avançado. Quantas levas seus vassalos enviam, e de que tipo, depende da composição das propriedades e de quanto eles gostam de você. Abra a aba militar para continuar.
+tut_5b_3	Levas
+tut_5b_5	Composição das Levas
+tut_5b_6	Castelos dão mais tropas, e ponto. Eles também se reforçam mais rápido. Essas propriedades fornecem um pouco de cavalaria leve, de infantaria leve e a maior parte da infantaria pesada.
+tut_5b_7	Cidades fornecem algumas galés, arqueiros e a maior parte da infantaria leve.
+tut_5b_8	Templos fornecem algumas galés e também arqueiros, infantaria leve e infantaria pesada.
+tut_5b_9	As levas exatas que você recebe de uma província também dependem de outras coisas, como quem é o vassalo. Como os castelos se ocupam tanto em fornecer tropas, eles rendem menos impostos que os outros dois tipos, enquanto as cidades rendem muito mais. Clique em próximo para encerrar esta parte.
+tut_5c_1	Militar - Nível Avançado
+tut_5c_2	Há alguns conceitos novos nesta edição de Crusader Kings. Abra a aba militar para saber mais sobre mercenários, ordens sagradas e flancos.
+tut_5c_3	Mercenários
+tut_5c_4	Mercenários são tropas contratadas sob seu comando direto. Clique na aba Mercenários para ver quais estão disponíveis. Repare que contratá-los custa uma bela soma de dinheiro. Abaixo de cada botão de contratar fica o custo mensal, menor, mas ainda considerável. Se você não puder pagá-los na hora certa, eles podem atacar você e tomar províncias. A lealdade deles é só ao ouro. Clique na aba das ordens sagradas para continuar.
+tut_5c_5	Ordens Sagradas
+tut_5c_6	Bem, agora você não tem nenhuma ordem sagrada ativa para escolher, mas, quando tiver, a tela será assim:
+tut_5c_8	Flancos
+tut_5c_9	Os exércitos são divididos em três flancos, e cada flanco pode ter um líder e a própria tática. Quando um dos flancos vence, ele pode se juntar a um dos outros dois para reforçá-lo. Clique em próximo para continuar.
+tut_5c_10	Táticas
+tut_5c_11	Cada flanco tem um comandante que escolhe a tática. Para decidir, ele considera que tipos de tropas tem e quais o inimigo tem, e se adapta. O quanto ele faz isso bem depende da habilidade militar dele. Clique em próximo para encerrar esta parte.
+tut_6a_1	Guerra - Nível Básico
+tut_6a_2	A guerra é o outro tipo de diplomacia deste jogo. É uma ferramenta importante para fazer seu reino crescer e para proteger o que é seu. Clique em próximo para continuar.
+tut_6a_3	Reivindicações e Casus Belli
+tut_6a_4	Para poder declarar guerra, você precisa primeiro de algum casus belli. O tipo mais comum é obter uma reivindicação. Outros métodos envolvem tramas e eventos, mas vamos nos concentrar nas reivindicações. Para ver até onde vão nossas fronteiras, clique nos reinos independentes e continuaremos.
+tut_6a_5	Escolhendo um alvo
+tut_6a_7	Escolhendo uma Briga
+tut_6a_9	Escolhendo uma Briga II
+tut_6a_13	Declarar Guerra II
+tut_6a_15	Modo de Mapa Diplomático
+tut_6a_16	O modo de mapa diplomático mostra suas relações diplomáticas com outros reinos. Verifique se sua própria província está selecionada e mude para o modo de mapa diplomático para ver com quem você está em guerra.
+tut_6a_17	Estatísticas
+tut_6a_18	Na parte de baixo da tela há um ícone. Ele mostra o líder do lado oposto em qualquer guerra em que você esteja. Clique no ícone para ver como a guerra está indo.
+tut_6a_19	Placar de Guerra
+tut_6a_20	Aqui você vê como foi cada batalha e também a porcentagem do placar de guerra. O placar de guerra resume como a guerra está indo. Para poder exigir províncias, você precisa elevar esse número a ponto de o inimigo ter de aceitar suas exigências. Clique em próximo para continuar.
+tut_6a_21	Encerrando uma Guerra
+tut_6a_22	Por enquanto, vamos encerrar esta guerra. Clique em oferecer paz.
+tut_6a_23	Encerrando uma Guerra II
+tut_6b_1	Guerra - Nível Intermediário
+tut_6b_2	Quando você quiser encerrar uma guerra, há alguns resultados possíveis. Clique em próximo para conhecê-los.
+tut_6b_3	Resultado da paz
+tut_6b_4	O atacante vence. O atacante recebe a província ou o título reivindicado, além de prestígio e um placar maior.
+tut_6b_5	O atacante perde. O atacante perde prestígio, o que reduz o placar. Ele também perde a reivindicação.
+tut_6b_6	Trégua. Paz branca. O atacante perde prestígio.
+tut_6b_7	Clique em próximo para encerrar esta parte.
+tut_6c_1	Guerra - Nível Avançado
+tut_6c_2	Na parte avançada sobre guerra, vamos ver alguns detalhes do placar de guerra e das reivindicações de jure. Clique em próximo para continuar.
+tut_6c_3	Placar de Guerra
