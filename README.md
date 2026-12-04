@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/35889713/README.md)
 <div align="center">
 
 <img src="https://github.com/user-attachments/assets/819fd4f9-868b-43a2-8c1a-79cb6fc8414f" alt="Crusader Kings II — Tradução para o Português do Brasil" width="100%">
@@ -16,7 +17,7 @@
 <img src="https://img.shields.io/badge/Crusader%20Kings%20II-3.3.3-7a1414?style=for-the-badge" alt="Versão do jogo 3.3.3">
 <img src="https://img.shields.io/badge/idioma-PT--BR-c9982f?style=for-the-badge" alt="Idioma PT-BR">
 <img src="https://img.shields.io/badge/status-em%20tradu%C3%A7%C3%A3o-5a2f1a?style=for-the-badge" alt="Status: em tradução">
-<img src="https://img.shields.io/badge/traduzido-9,6%25-2e6b2e?style=for-the-badge" alt="Traduzido: 9,6%">
+<img src="https://img.shields.io/badge/traduzido-13,8%25-2e6b2e?style=for-the-badge" alt="Traduzido: 13,8%">
 
 </div>
 
@@ -74,7 +75,8 @@ Projeto Traducao/
     │   ├── 02_interface_geral.csv      ← base antiga: interface
     │   ├── 03_sociedade_e_geopolitica.csv
     │   ├── 04_sistemas_e_mescelanea.csv
-    │   └── 0_ui_lote001.csv …          ← cópia de cada lote traduzido, para consulta
+    │   ├── 0_ui_lote001_alertas_guerra_e_diplomacia.csv
+    │   └── 0_ui_lote002_interacoes_e_dicas.csv …  ← cópia de cada lote traduzido, com o assunto no nome
     ├── interface/                      ← tela inicial personalizada
     └── gfx/interface/                  ← imagens da tela inicial
 ```
@@ -92,7 +94,7 @@ O `00_traducao_lotes.csv` é gerado pelo script `montar_mod.py` a partir dos lot
    ```
    Documentos/Paradox Interactive/Crusader Kings II/mod/
    ```
-3. Abra o launcher, ative o mod **Projeto Tradução** e deixe o idioma do jogo em **English**.
+3. Abra o launcher, ative o mod **Projeto Tradução - PT-BR (ver. 1.6.4)** e deixe o idioma do jogo em **English**. Desative outras traduções (por exemplo, a antiga "Projeto Korazon" ou a PTBRASIL), porque elas brigam pelos mesmos textos.
 
 O mod substitui os textos em inglês pelo português, por isso o jogo continua em "English" nas opções.
 
@@ -107,21 +109,21 @@ O mod substitui os textos em inglês pelo português, por isso o jogo continua e
 
 <div align="center">
 
-### Tradução geral: **9,6%**
+### Tradução geral: **13,8%**
 
-`██░░░░░░░░░░░░░░░░░░`
+`███░░░░░░░░░░░░░░░░░`
 
-<sub>8.084 de 84.450 textos · 6,0% das palavras · medido em 03/12/2026</sub>
+<sub>11.636 de 84.450 textos · 9,3% das palavras · medido em 04/12/2026</sub>
 
 </div>
 
 | Parte do jogo | Progresso | Textos |
 |---|---|---|
-| 🏰 Interface do jogo base | `█████████░░░░░░░░░░░` **46,8%** | 7.081 de 15.137 |
+| 🏰 Interface do jogo base | `██████████████░░░░░░` **70,2%** | 10.620 de 15.137 |
 | 📖 Eventos do jogo base | `░░░░░░░░░░░░░░░░░░░░` **2,1%** | 333 de 15.629 |
-| 🛡️ Interface das DLCs | `█░░░░░░░░░░░░░░░░░░░` **2,6%** | 378 de 14.773 |
+| 🛡️ Interface das DLCs | `█░░░░░░░░░░░░░░░░░░░` **2,6%** | 388 de 14.773 |
 | 📜 Eventos das DLCs | `░░░░░░░░░░░░░░░░░░░░` **0%** | 2 de 15.379 |
-| 🗺️ Nomes de lugares e títulos | `░░░░░░░░░░░░░░░░░░░░` **1,2%** | 290 de 23.532 |
+| 🗺️ Nomes de lugares e títulos | `░░░░░░░░░░░░░░░░░░░░` **1,2%** | 293 de 23.532 |
 
 A tradução começa pelo **jogo base**: primeiro a interface, depois as descrições e os eventos. As DLCs vêm depois, com Holy Fury por último. A base antiga do mod (palavras quebradas e chaves corrompidas) já foi corrigida.
 
@@ -199,4 +201,3 @@ O `.gitattributes` marca os CSVs como `-text` para o Git não converter a codifi
 <sub>Projeto de fã, sem ligação com a Paradox Interactive. Crusader Kings® é marca registrada da Paradox Interactive AB.</sub>
 
 </div>
-
