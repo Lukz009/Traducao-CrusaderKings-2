@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35898030/README.md)
+[README.md](https://github.com/user-attachments/files/35898476/README.md)
 <div align="center">
 
 <img src="https://github.com/user-attachments/assets/819fd4f9-868b-43a2-8c1a-79cb6fc8414f" alt="Crusader Kings II — Tradução para o Português do Brasil" width="100%">
