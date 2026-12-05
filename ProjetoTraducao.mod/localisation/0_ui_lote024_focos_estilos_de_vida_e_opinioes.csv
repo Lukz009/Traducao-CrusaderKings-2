@@ -1,0 +1,401 @@
+#CODE;ENGLISH;FRENCH;GERMAN;;SPANISH;;;;;;;;;x
+COMPL_PLEASANT;agradável;aimable;angenehme;;agradable;;;;;;;;;x
+COMPL_LEVELHEADED;sensato;au tempérament calme;vernünftiger;;sensato/a;;;;;;;;;x
+COMPL_WRY;irônico;ironique;verschrobene[Root.GetrMale];;irónico;;;;;;;;;x
+AIREASON_UNFAITHFULNESS;Infidelidade;Infidélité;Untreue;;Infidelidad;;;;;;;;;x
+HAS_NOT_POLYGAMY;Não tem Poligamia;Ne possède pas polygamie;Hat keine Polygamie;;No tiene poligamia;;;;;;;;;x
+HAS_POLYGAMY;Tem Poligamia;Possède polygamie;Hat Polygamie;;Tiene poligamia;;;;;;;;;x
+HAS_NOT_CONCUBINAGE;Não tem Concubinato;Ne possède pas concubinage;Hat kein Konkubinat;;No tiene concubinato;;;;;;;;;x
+HAS_CONCUBINAGE;Tem Concubinato;Possède concubinage;Hat ein Konkubinat;;Tiene concubinato;;;;;;;;;x
+DIVORCE_INTERACTION_2;Divorcie-se de §Y[Recipient.GetTitledFirstName]§! pela infidelidade comprovada! Os parentes próximos ainda se sentirão insultados (§R$OPINION$§! de opinião)...;Divorcer [Recipient.Get_du_TitledFirstNameJ] pour son infidélité irréfutable ! Ses proches se sentiront quand même insultés (opinion §R$OPINION$§!)...;Scheidung von §Y[Recipient.GetTitledFirstName]§! aufgrund [Recipient.GetPossPronoun]er erwiesenen Untreue. [Recipient.GetPossPronounCap]e nahen Verwandten werden dies trotzdem als Beleidigung auffassen (§R$OPINION$§! Meinung) ...;;¡Divórciate de §Y[Recipient.GetTitledFirstName] por su probada infidelidad! Sus parientes cercanos se seguirán sintiendo insultados (§R$OPINION$§! opinion)...;;;;;;;;;x
+alert_no_focus_name;Escolha um Foco;Choisir un objectif;Wählt einen Fokus;;Escoge un enfoque;;;;;;;;;x
+alert_no_focus_instant;§YEscolha um Foco de Personagem§!;§YChoisir un intérêt de personnage§!;§YWählt einen Charakterfokus§!;;§YEscoge un enfoque de carácter§! ;;;;;;;;;x
+alert_no_focus_delayed;Você deveria escolher um Foco para o seu personagem;Vous devriez choisir un intérêt pour votre personnage;Ihr solltet einen Fokus für Euren Charakter auswählen;;Debes elegir un enfoque para tu personaje;;;;;;;;;x
+opinion_unfaithful_wife;Meretriz Infiel;Infidélité;Untreues Flittchen;;Ramera Infiel;;;;;;;;;x
+opinion_unfaithful_husband;Devasso Infiel;Infidélité;Untreuer Lüstling;;Libertino Infiel;;;;;;;;;x
+opinion_cuckolded;Traição Conjugal;Cocu;Betrogen;;Cornudo;;;;;;;;;x
+opinion_chasing_friend;Seduzindo meu Amigo;Séduction de mon ami(e);Verführung meines Freundes;;Seduciendo a mi Amigo;;;;;;;;;x
+opinion_chasing_spouse;Seduzindo meu Cônjuge;Séduction de mon époux(se);Verführung meines Ehepartners;;Seduciendo a mi Cónyuge;;;;;;;;;x
+opinion_chasing_child;Seduzindo meu Filho;Séduction de mon enfant;Verführung meines Kindes;;Seduciendo a mi Hijo/Hija;;;;;;;;;x
+adulterer;Adúltero;Homme adultère;Ehebrecher;;Adúltero;;;;;;;;;x
+adulteress;Adúltera;Femme adultère;Ehebrecherin;;Adúltera;;;;;;;;;x
+known_sodomite;Sodomita Notório;Sodomite reconnu;Bekannter Sodomit;;Conocido Sodomita;;;;;;;;;x
+cradle_robber;Papa-Anjo;Aime la chair fraîche;Kindsräuber;;Asaltacunas;;;;;;;;;x
+incestuous_adulterer;Adúltero Incestuoso;Un adultère incestueux;Inzestuöser Ehebrecher;;Adúltero incestuoso;;;;;;;;;x
+incestuous_adulteress;Adúltera Incestuosa;Une adultère incestueuse;Inzestuöse Ehebrecherin;;Adúltera Incestuosa;;;;;;;;;x
+opinion_suspected_adultery;Suspeita de Adultério;Soupçons d'adultère;Vermeintlicher Ehebruch;;Sospecha de adulterio;;;;;;;;;x
+opinion_regrets_accusation;Lamenta a Acusação;Regrette ses accusations;Bereut die Anschuldigungen;;Lamenta acusación;;;;;;;;;x
+opinion_advance_rejected;Investida Rejeitada;Avances rejetées;Avancen zurückgewiesen;;Avances Rechazado;;;;;;;;;x
+opinion_killed_lover;Matou meu Amante;A tué son amant(e);Ermordete Geliebte/n;;Amante muerto;;;;;;;;;x
+adulterous_priest;Sacerdote Adúltero;Prêtre adultère;Ehebrechender Priester;;Sacerdote Adúltero;;;;;;;;;x
+wol_seducer_1;Aspirante a Sedutor;Séducteur en herbe;Angehender Verführer;;Aspirante a seductor;;;;;;;;;x
+desc_wol_seducer_1;Este personagem está aprendendo as artes da atração e a emoção da conquista...;Ce personnage apprend l'art de la séduction et l'excitation de courtiser...;Diese Person lernt die Kunst der Verführung und den Nervenkitzel der Jagd.;;Este personaje está aprendiendo el arte de la atracción y la emoción de la persecución...;;;;;;;;;x
+wol_seducer_2;Sedutor;Séducteur;Verführer;;Seductor;;;;;;;;;x
+desc_wol_seducer_2;Este personagem é um sedutor e destruidor de corações bem conhecido.;Ce personnage est un séducteur reconnu, et un bourreau des coeurs.;Diese Person versteht sich aufs Verführen und hat schon so manches Herz gebrochen.;;Este personaje es un conocido seductor y rompecorazones;;;;;;;;;x
+wol_court_tomcat;Conquistador da Corte;Coureur de la cour;Schürzenjäger;;Mujeriego de la corte;;;;;;;;;x
+desc_wol_court_tomcat;Este homem é um mulherengo notório, que dá voltas em maridos e amantes ciumentos.;Cet homme est connu pour courir les jupons et pour éviter les maris et amants jaloux.;Dieser Mann ist ein notorischer Schürzenjäger, der eifersüchtige Ehemänner und Liebhaber locker austrickst.;;Este hombre es un célebre cazafaldas que da vueltas en torno a maridos y amantes celosos.;;;;;;;;;x
+wol_court_vixen;Raposa da Corte;Diablesse de la cour;Hofluder;;Arpía de la Corte;;;;;;;;;x
+desc_wol_court_vixen;Esta dama é uma atrevida notória, que sabe tudo sobre como driblar esposas e amantes ciumentas.;Cette dame est une mijaurée très connue, experte dans l'art de manipuler les femmes et les maîtresses jalouses.;Diese Dame ist eine echte Schlampe, die alles über den Umgang mit eifersüchtigen Ehefrauen und Liebhabern weiß.;;Esta dama célebre descarada que lo sabe todo sobre superar a esposas y amantes celosas.;;;;;;;;;x
+wol_refused_duel;Recusou Duelo;A refusé un duel;Duell abgelehnt;;Rechazado a duelo;;;;;;;;;x
+desc_wol_refused_duel;Desafiado para um duelo de honra, este personagem se recusou covardemente.;Au défi d'un duel honorable, ce personnage a lâchement refusé.;Diese Person hat die Aufforderung zum Duell feige ausgeschlagen.;;Desafiado a un duelo honorable duelo, este personaje cobarde se negó.;;;;;;;;;x
+FOCUS;Foco;Intérêt;Fokus;;Foco;;;;;;;;;x
+MILADY;Milady;Ma Dame;Milady;;Milady;;;;;;;;;x
+MILORD;Milorde;Mon Sieur;Milord;;Milord;;;;;;;;;x
+CHOOSE_FOCUS_OR_AMBITION;Escolher Foco ou Ambição;Choisir l'intérêt ou l'ambition;Fokus oder Ambition wählen;;Elije Foco o Ambición;;;;;;;;;x
+FOCUSABORTED_SETUP;Foco Abandonado;Intérêt abandonné;Fokus aufgegeben;;Foco Abandonado;;;;;;;;;x
+FOCUSABORTED_LOG;§Y$CHARNAME$§! não pode mais se dedicar ao foco §Y$FOCUS$§!.;§Y$CHARNAME$§! ne peut plus se concentrer sur §Y$FOCUS$§!.;§Y$CHARNAME$§! kann den Fokus §Y$FOCUS$§! nicht beibehalten.;;¡§Y$CHARNAME$§! ya no se puede centrarse en §Y$FOCUS$§! ;;;;;;;;;x
+FOCUSABORTED_LETTER;Minha situação atual me impede de me dedicar ao foco $FOCUS$.;Ma situation actuelle m'empêche de me concentrer sur $FOCUS$.;Meine aktuelle Situation macht den Fokus auf $FOCUS$ unmöglich.;;Mi situación actual me impide enfocarme $FOCUS$;;;;;;;;;x
+HAS_FOCUS;Com o foco §Y$FOCUS$§!;Je me concentre sur §Y$FOCUS$§!;Fokus auf §Y$FOCUS$§!;;Enfocar §Y$FOCUS$§! ;;;;;;;;;x
+HAS_A_FOCUS;Tem um Foco;A un intérêt;Hat einen Fokus;;Tiene un Foco;;;;;;;;;x
+HAS_NO_FOCUS;Não tem Foco;N'a aucun intérêt;Hat keinen Fokus;;No tiene Foco;;;;;;;;;x
+SET_FOCUS_EFFECT;$CHAR$ adota o Foco §Y$FOCUS$§!\n;$CHAR$ obtient l'intérêt '§Y$FOCUS$§!'\n;$CHAR$ erhält den Fokus §Y$FOCUS$§!\n;;$CHAR$ consigue el Foco §Y$FOCUS$§! \n;;;;;;;;;x
+focus_rulership_title;Governo;Souveraineté;Herrschaft;;Regencia;;;;;;;;;x
+focus_rulership_desc;[This.GetTitledFirstName] dedica tempo e esforço a governar bem.;[This.Get_Le_TitledFirstName] passe son temps et ses efforts à essayer de gouverner avec justesse.;[This.GetTitledFirstName] verwendet [This.GetPossPronoun]e Zeit und Energie auf die Steigerung der Führungsqualitäten.;;[This.GetTitledFirstName] invierte [This.GetPossPronoun] tiempo y esfuerzo tratando de gobernar bien.;;;;;;;;;x
+RULERSHIP_FOCUS;Foco em Governo;Intérêt de souveraineté;Herrschaftsfokus;;Foco de Regencia;;;;;;;;;x
+focus_business_title;Negócios;Affaires;Wirtschaft;;Negocios;;;;;;;;;x
+focus_business_desc;[This.GetTitledFirstName] confraterniza com burgueses e mercadores, tentando desvendar o enigma do ouro.;[This.Get_Le_TitledFirstName] fraternise avec les citadins et les marchands dans l'espoir de résoudre l'énigme de l'or...;[This.GetTitledFirstName] verbrüdert sich mit Bürgern und Händlern, um alles über Wege zum Reichtum zu erfahren.;;[This.GetTitledFirstName] fraterniza con burgueses y comerciantes, tratando de desentrañar el enigma del oro...;;;;;;;;;x
+BUSINESS_FOCUS;Foco em Negócios;Intérêt d'affaires;Wirtschaftsfokus;;Foco del Negocio;;;;;;;;;x
+focus_seduction_title;Sedução;Séduction;Verführung;;Seducción;;;;;;;;;x
+focus_seduction_desc;[This.GetTitledFirstName] aprimora a arte da atração, pela emoção e pelo poder. Este Foco libera a opção §YSeduzir§! contra alvos adequados.;[This.Get_Le_TitledFirstName], en quête de sensations fortes et de puissance, aiguise ses talents de séduction. Cet intérêt débloque l'option §YSéduction§! contre les cibles applicables.;[This.GetTitledFirstName] verfeinert wegen des Nervenkitzels und des Machtgefühls [This.GetPossPronoun]e Anziehungskraft. Dieser Fokus schaltet bei passenden Zielpersonen §YVerführen§! frei.;;[This.GetTitledFirstName] afilia [This.GetPossPronoun] habilidades de atracción, por emociones y poder. \nEste enfoque desbloquea la opción §YSeduce§! contra objetivos adecuados.;;;;;;;;;x
+SEDUCTION_FOCUS;Foco em Sedução;Intérêt de séduction;Verführungsfokus;;Foco de Seducción;;;;;;;;;x
+focus_intrigue_title;Intriga;Intrigue;Intrige;;Intrigar;;;;;;;;;x
+INTRIGUE_FOCUS;Foco em Intriga;Intérêt d'intrigue;Intrigenfokus;;Foco de la Intriga;;;;;;;;;x
+focus_hunting_title;Caça;Chasse;Jagd;;Caza;;;;;;;;;x
+focus_hunting_desc;[This.GetTitledFirstName] percorre o reino fazendo amigos e abatendo as criaturas de [This.Religion.GetHighGodName].;[This.Get_Le_TitledFirstName] voyage dans le pays, tout en se faisant des amis et en tuant des créatures conçues par [This.Get_le_HighGod].;[This.Religion.GetHighGodName] hat die Welt mit wundersamen Geschöpfen bevölkert. [This.GetTitledFirstName] bereist das Reich, gewinnt Freunde und findet Gefallen an der Jagd dieser Geschöpfe.;;[This.GetTitledFirstName] viaja por el mundo haciendo amigos y matando criaturas de [This.Religion.GetRandomGodName];;;;;;;;;x
+HUNTING_FOCUS;Foco em Caça;Intérêt de chasse;Jagdfokus;;Foco de Caza;;;;;;;;;x
+focus_war_title;Guerra;Guerre;Krieg;;Guerra;;;;;;;;;x
+focus_war_desc;[This.GetTitledFirstName] se dedica a tudo o que é marcial, do treino de combate à leitura das obras dos antigos generais. Este Foco libera a ação §YDuelo§! contra rivais e inimigos.;[This.Get_Le_TitledFirstName] s'engage dans les arts de la guerre, depuis l'entraînement au corps à corps jusqu'aux stratégies des anciens généraux. Cet intérêt débloque l'option §YProvoquer en duel§! contre les rivaux et ennemis.;[This.GetTitledFirstName] beschäftigt sich mit der Kriegskunst, vom Nahkampftraining bis zur Lektüre der Werke uralter Generäle. Dieser Fokus schaltet die Option §YDuell§! gegenüber Rivalen und Feinden frei.;;[This.GetTitledFirstName] participa en todo lo marcial, de entrenamiento en combate cuerpo a cuerpo a leer las obras de antiguos generales.;;;;;;;;;x
+WAR_FOCUS;Foco em Guerra;Intérêt de guerre;Kriegsfokus;;Foco de Guerra;;;;;;;;;x
+focus_carousing_title;Farra;Popularité;Zecherei;;Juerguista;;;;;;;;;x
+focus_carousing_desc;[This.GetTitledFirstName] busca ganhar popularidade e desenvoltura promovendo festas desenfreadas. Este Foco libera a opção §YConvidar para Farra§! contra alvos adequados.;[This.Get_Le_TitledFirstName] cherche à devenir plus populaire et plus sociable en organisant de grandes fêtes. Cet intérêt débloque l'option §YInviter à faire ribote§! contre les cibles applicables.;[This.GetTitledFirstName] möchte beliebter und geselliger werden und veranstaltet deshalb wilde Feste. Dieser Fokus schaltet die Option §YZum Zechen einladen§! gegenüber passenden Personen frei.;;[This.GetTitledFirstName] se esfuerza por hacerse más popular y sociable acogiendo fiestas salvajes.;;;;;;;;;x
+CAROUSING_FOCUS;Foco em Farra;Intérêt de popularité;Zechereifokus;;Foco de Juerga;;;;;;;;;x
+focus_family_title;Família;Famille;Familie;;Familia;;;;;;;;;x
+focus_family_desc;[This.GetTitledFirstName] se concentra na vida familiar, garantindo melhores relações entre todos os membros da família.;[This.Get_Le_TitledFirstName] se concentre sur sa famille, garantissant ainsi de meilleures relations entre tous les membres de cette dernière.;[This.GetTitledFirstName] konzentriert sich auf das Familienleben, um für eine bessere Beziehung zwischen allen Familienmitgliedern zu sorgen.;;[This.GetTitledFirstName] se centra en la vida familiar para asegurar mejores relaciones entre todos los miembros de la familia;;;;;;;;;x
+FAMILY_FOCUS;Foco em Família;Intérêt de famille;Familienfokus;;Foco de la Familia;;;;;;;;;x
+focus_scholarship_title;Estudos;Érudition;Gelehrsamkeit;;Beca;;;;;;;;;x
+focus_scholarship_desc;[This.GetTitledFirstName] enfia o nariz em velhos tomos empoeirados, em busca de conhecimento e saber. Libera a decisão §YConstruir Observatório§! — o ponto de partida dos seus estudos.;[This.Get_Le_TitledFirstName] plonge le nez dans des livres anciens à la recherche de connaissances et de savoir. Cet intérêt débloque l'option §YConstruire un observatoire§!.;[This.GetTitledFirstName] steckt [This.GetPossPronoun]e Nase in alte Wälzer und strebt nach Wissen und Weisheit.;;[This.GetTitledFirstName] mete [This.GetPossPronoun] nariz en tomos polvorientos antiguos, buscando conocimiento y aprendizaje.;;;;;;;;;x
+SCHOLARSHIP_FOCUS;Foco em Estudos;Intérêt d'érudition;Gelehrsamkeitsfokus;;Foco de la Beca;;;;;;;;;x
+focus_theology_title;Teologia;Théologie;Theologie;;Teología ;;;;;;;;;x
+focus_theology_desc;[This.GetTitledFirstName] leva uma vida religiosa de contemplação, oração e meditação.;[This.Get_Le_TitledFirstName] mène une vie religieuse pleine de contemplation, de prières et de méditation.;[This.GetTitledFirstName] führt ein Leben, das der Religion, der Besinnung und der Meditation gewidmet ist.;;[This.GetTitledFirstName] lleva una vida religiosa de contemplación, rezo y meditación.;;;;;;;;;x
+THEOLOGY_FOCUS;Foco em Teologia;Intérêt de théologie;Theologiefokus;;Foco de la Teología;;;;;;;;;x
+seduce_decision;Seduzir;Séduction;Verführung;;Seducir;;;;;;;;;x
+seduce_decision_desc;Concentre seus esforços de sedução em §Y[This.GetTitledFirstName]§! na esperança de conquistar um novo amante...;Concentrez vos efforts de séduction sur [This.Get_le_TitledFirstNameJ] dans l'espoir de gagner son coeur...;Konzentriert Eure Verführungskünste auf §Y[This.GetTitledFirstName]§!, um so womöglich einen neuen Liebhaber zu finden.;;Enfoca tus esfuerzos de la seducción en §Y[This.GetTitledFirstName]! esperando obtener un nuevo amante...;;;;;;;;;x
+opinion_seducing;Seduzindo;Séduction;Verführt;;Seducir;;;;;;;;;x
+opinion_seduced_attracted;Atração;Attirance;Angezogen;;Atraído;;;;;;;;;x
+opinion_seduced_repelled;Repulsa;Rejet;Abgestoßen;;Rechazado;;;;;;;;;x
+opinion_seduced_yearning;Anseio;Envie;Sehnsüchtig;;Ansioso;;;;;;;;;x
+seducer;Mestre Sedutor;Maître séducteur;Meisterverführer;;Maestro Seductor;;;;;;;;;x
+seducer_desc;Este homem é um libertino e devasso notório, que deixa um rastro de corações partidos — e bastardos — por onde passa.;Cet homme est un tombeur et un débauché de renom qui laisse derrière lui une trainée de coeurs brisés (et d'enfants bâtards).;Dieser Mann ist ein notorischer Wüstling und Schwerenöter, der viele gebrochene Herzen und so manchen Bastard zu verantworten hat.;;Este hombre es un famoso vividor y libertino que deja un rastro de corazones rotos -y bastardos– a su paso.;;;;;;;;;x
+seductress;Mestra Sedutora;Maîtresse séductrice;Meisterverführerin;;Maestra seductora;;;;;;;;;x
+seductress_desc;Esta mulher é uma sereia e tentadora infame, cuja virtude certamente é duvidosa...;Cette femme est une sirène et une tentatrice reconnue dont la vertu est fort douteuse...;Diese Frau ist eine berüchtigte Sirene und Verführerin, deren Tugend mehr als zweifelhaft ist.;;Esta mujer es una sirena infame y tentadora cuya virtud está ciertamente en duda...;;;;;;;;;x
+administrator;Administrador;Administrateur;Verwalter;;Administrador;;;;;;;;;x
+administrator_desc;Este personagem é um administrador dedicado, que ama a ordem e a eficiência acima de tudo.;Ce personnage est un administrateur dévoué qui adore l'ordre et l'efficacité par-dessus tout.;Diese Person ist ein pflichtbewusster Verwalter, die in allen Dingen die Ordnung und Effizienz liebt.;;Este personaje es un administrador dedicado que ama el orden y la eficiencia por encima de todo.;;;;;;;;;x
+architect;Arquiteto;Architecte;Architekt;;Arquitecto/a;;;;;;;;;x
+architect_desc;Este personagem adora construções, arquitetura e maquinário, em especial tudo o que se relaciona com a guerra de cerco.;Ce personnage adore les bâtiments, l'architecture et la machinerie, particulièrement tout ce qui concerne la guerre de siège.;Diese Person liebt Gebäude, Architektur und Maschinen, besonders wenn sie für den Belagerungskrieg verwendet werden können.;;A este personaje le encantan los edificios, arquitectura y la maquinaria, especialmente todo lo relacionado a la guerra de asedio.;;;;;;;;;x
+strategist;Estrategista;Stratège;Stratege;;Estratega;;;;;;;;;x
+strategist_desc;Este personagem adora planejar campanhas e analisar a situação atual.;Ce personnage adore préparer des campagnes et analyser l'état actuel des affaires.;Diese Person liebt das Planen von Feldzügen und die Analyse der aktuellen Situation.;;A este personaje le encanta planificar de campañas y analizar el estado actual de las relaciones internacionales.;;;;;;;;;x
+socializer;Sociável;Socialisateur;Gesellschaftsmensch;;Amistoso;;;;;;;;;x
+socializer_desc;Este personagem se empenha em ser querido e passa a maior parte do tempo livre na companhia dos outros.;Ce personnage s'applique à être bien aimé des gens et passe la majorité de son temps en compagnie des autres.;Diese Person möchte beliebt sein und verbringt den Großteil ihrer Zeit in der Gesellschaft anderer.;;Este carácter está comprometido en ser muy apreciado y pasa la mayor parte del tiempo en compañía de otros.;;;;;;;;;x
+schemer_desc;Este personagem leva uma vida de intriga e manipulação.;Ce personnage mène une vie pleine d'intrigues et de manipulations.;Diese Person lebt ein Leben, das von Intrigen und Manipulation bestimmt wird.;;Este personaje lleva una vida de intrigas y manipulación.;;;;;;;;;x
+HAS_ANY_OPINION_MOD;Tem o modificador de opinião '§Y$MOD$§!' sobre alguém;Possède l'opinion '§Y$MOD$§!' de n'importe qui;Hat die Meinung "§Y$MOD$§!" von anderen;;Tiene el '§Y$MOD$§!' 'opinión de cualquiera;;;;;;;;;x
+HAS_NO_OPINION_MOD;Não tem o modificador de opinião '§Y$MOD$§!' sobre ninguém;Ne possède pas l'opinion '§Y$MOD$§!' de n'importe qui;Hat nicht die Meinung "§Y$MOD$§!" von anderen;;No tiene '§Y$MOD$§! 'opinión de cualquiera;;;;;;;;;x
+AGE_DIFF_AT_LEAST;Diferença de idade de pelo menos ;La différence d'âge est d'au moins ;Altersunterschied wenigstens ;;Diferencia de edad por lo menos;;;;;;;;;x
+AGE_DIFF_LESS_THAN;Diferença de idade menor que ;La différence d'âge est inférieure à ;Altersunterschied weniger als ;;Diferencia de edad inferior a;;;;;;;;;x
+WOL_SEDUCE_END_TOOLTIP;A conquista terminou\n;La tentative de séduction est terminée\n;Die Jagd ist vorbei\n;;La persecución ha finalizado\n;;;;;;;;;x
+converts_to_castle;Passará a ser §Y$NAME$§! quando a propriedade for convertida em castelo.;Se change en §Y$NAME$§! après amélioration en château.;Wird beim Ausbau zu einer Burg umgewandelt in §Y$NAME$§!.;;Se convertirá en §Y$NAME$§! al actualizarse a castillo.;;;;;;;;;x
+converts_to_city;Passará a ser §Y$NAME$§! quando a propriedade for convertida em cidade.;Se change en §Y$NAME$§! après amélioration en cité.;Wird beim Ausbau zu einer Stadt umgewandelt in §Y$NAME$§!.;;Se convertirá en §Y$NAME$§! al actualizarse a ciudad. ;;;;;;;;;x
+converts_to_temple;Passará a ser §Y$NAME$§! quando a propriedade for convertida em templo.;Se change en §Y$NAME$§! après amélioration en temple.;Wird beim Ausbau zu einem Tempel umgewandelt in §Y$NAME$§!.;;Se convertirá en §Y$NAME$§! al actualizarse a templo.;;;;;;;;;x
+converts_to_tribal;Passará a ser §Y$NAME$§! quando a propriedade for convertida em propriedade tribal.;Se change en §Y$NAME$§! après amélioration en système tribal.;Wird beim Ausbau zu einem Stamm umgewandelt in §Y$NAME$§!.;;Se convertirá en §Y$NAME$§! al actualizarse a tribu.;;;;;;;;;x
+convert_settlement_to_castle;§Y$SETTLEMENT$§! passará a ser um castelo.\n;§Y$SETTLEMENT$§! est sur le point d'être amélioré en château.\n;§Y$SETTLEMENT$§! wird zur Burg ausgebaut.\n;;§Y$SETTLEMENT$§!Se actualizará a un castillo.\n;;;;;;;;;x
+convert_settlement_to_city;§Y$SETTLEMENT$§! passará a ser uma cidade.\n;§Y$SETTLEMENT$§! est sur le point d'être amélioré en cité.\n;§Y$SETTLEMENT$§! wird zur Stadt ausgebaut.\n;;§Y$SETTLEMENT$§!se actualizará a una ciudad.\n;;;;;;;;;x
+convert_settlement_to_temple;§Y$SETTLEMENT$§! passará a ser um templo.\n;§Y$SETTLEMENT$§! est sur le point d'être amélioré en temple.\n;§Y$SETTLEMENT$§! wird zum Tempel ausgebaut.\n;;§Y$SETTLEMENT$§!se actualizarán a un templo.\n;;;;;;;;;x
+convert_settlement_to_tribal;§Y$SETTLEMENT$§! passará a ser uma tribo.\n;§Y$SETTLEMENT$§! est sur le point d'être amélioré en système tribal.\n;§Y$SETTLEMENT$§! wird zum Stamm ausgebaut.\n;;§Y$SETTLEMENT$§!se actualizará a una tribu.\n;;;;;;;;;x
+NOT_ENOUGH_GOLD;(§RX§!) Tem §G$COST$§! de Ouro;(§RX§!) Dispose de §Y$COST$§! pièces d'or;(§RX§!) Hat §G$COST$§! Gold;;(§RX§!) Tiene §G$COST$§! en oro;;;;;;;;;x
+IS_BUILDING;(§RX§!) A propriedade não está construindo nada;(§RX§!) Aucun bâtiment n'est en construction dans la propriété;(§RX§!) Siedlung erbaut gerade nichts;;(§RX§!) El asentamiento no construye nada.;;;;;;;;;x
+NOT_ENOUGH_PRESTIGE;(§RX§!) Tem §G$COST$§! de Prestígio;(§RX§!) A un coût de §Y$COST$§! en prestige;(§RX§!) Hat §G$COST$§! Prestige;;(§RX§!) Tiene §G$COST$§! Prestigio;;;;;;;;;x
+ALLOW_FREE_VICEROY_REVOKATION_ON;Revogação de ducados de Vice-Reino sem custo\n;La révocation des titres des duchés vice-royaux est libre\n;Freier Entzug von Vizeherzogtümern.\n;;Revocación de títulos de ducado de virreinato gratis;;;;;;;;;x
+ALLOW_FREE_VICEROY_REVOKATION_OFF;Revogação de ducados de Vice-Reino não é mais sem custo\n;La révocation des titres des duchés vice-royaux n'est plus libre\n;Kein freier Entzug Vizeherzogtümern.\n;;Revocación de títulos de ducado de virreinato ya no son gratis;;;;;;;;;x
+REVOKE_TITLE_INTERACTION_2J;Nossa administração imperial nos permite revogar Ducados de Vice-Reino sem objeções da aristocracia.;Notre administration impériale nous permet de retirer les duchés vice-royaux sans objection de la part de l'aristocratie.;Unsere kaiserliche Verwaltung ermöglicht es uns, Vizeherzogtümer ohne Einwände der Aristokratie zu widerrufen.;;Nuestra administración Imperial nos permite revocar virreinatos ducados sin objeciones por parte de la aristocracia.;;;;;;;;;x
+action_build_zeal_desc;Faça com que seu [GetLordSpiritualName] inflame o fervor religioso do povo, aumentando sua Piedade e talvez até atraindo alguns guerreiros santos. Se você não usar essas tropas em guerras religiosas, elas se irritarão com você e você perderá Piedade.;Demander à votre [GetLordSpiritualName] de réveiller le zèle religieux de la populace, ce qui augmentera votre piété et pourra même susciter quelques vocations militaires. Si vous n'utilisez pas ces troupes pour les guerres religieuses, elles perdront le moral et vous perdrez de la piété.;Beauftragt Euren [GetLordSpiritualName] damit, den religiösen Eifer in Eurem Volk anzufachen, um so Eure Pietät zu mehren und Glaubenskrieger anzuwerben. Wenn Ihr diese Truppen nicht in heiligen Kriegen einsetzt, werden sie wütend auf Euch und Ihr werdet Pietät verlieren.;;Haz que tu [GetLordSpiritualName] fustigue fervor religioso entre la gente, incrementando su piedad y posiblemente incluso atrayendo algunos guerreros sagrados. Si no usas estas tropas para las guerras de religión, se enfadarán contigo y perderás piedad.;;;;;;;;;x
+action_organize_raid_desc;Faça com que seu [GetMarshalName] reúna homens para um grande saque, em busca de pilhagem e glória! Se você não usar essas tropas para saquear, elas se irritarão com você e tomarão o seu ouro.;Demander à votre [GetMarshalName] d'organiser un grand pillage. Butin et gloire sont au menu ! Si vous n'utilisez pas ces troupes pour vos pillages, elles perdront le moral et s'attaqueront à vous et à votre or.;Beauftragt Euren [GetMarshalName], Männer für einen großen Raubzug zu sammeln. Für Beute und Ruhm! Wenn Ihr diese Truppen nicht bei Raubzügen einsetzt, werden sie wütend auf Euch sein und Euer Gold stehlen.;;¡Que tu [GetMarshalName] reclute hombres para una gran incursión en busca de botín y gloria! Si no usas estas tropas una incursión, se enfadarán contigo y en su lugar se llevarán tu oro.;;;;;;;;;x
+action_build_legend_desc;Faça com que seu [GetTreasurerName] espalhe sua lenda entre o povo, aumentando seu Prestígio e talvez até reunindo alguns guerreiros ávidos. Se você não usar essas tropas para ir à guerra, elas se irritarão com você e você perderá Prestígio.;Demander à votre [GetTreasurerName] de diffuser votre légende dans la populace, ce qui augmentera votre prestige et pourra même susciter quelques vocations militaires. Si vous n'utilisez pas ces troupes pour partir en guerre, elles perdront patience et vous perdrez du prestige.;Beauftragt Euren [GetTreasurerName] damit, Euren Namen zur Legende zu machen. So erhöht sich Euer Prestige und möglicherweise finden sich sogar kampfeswillige Recken. Wenn Ihr diese Truppen nicht in Kriegen einsetzt, werden sie wütend auf Euch und Ihr werdet Prestige verlieren.;;Haz que tu [GetTreasurerName] aumente tu leyenda entre la gente, aumentando tu prestigio e incluso consiguiendo algunos guerreros impacientes. Si no usas a estas tropas y vas a la guerra, se enfadarán contigo y perderás prestigio.;;;;;;;;;x
+CR_DIFF_LOWER_THAN;Diferença de Índice de Combate entre §Y$FIRST$§! e §Y$SECOND$§! menor que §Y$VAL$§!;La différence de classement de combat entre §Y$FIRST$§! et §Y$SECOND$§! est inférieure à §Y$VAL$§!;Kampfkraftunterschied zwischen §Y$FIRST$§! und §Y$SECOND$§! niedriger als §Y$VAL$§!;;Clasificación de combate entre §Y$FIRST$§!y §Y$SECOND$§! §Y$VAL$§! menor que §Y$VAL$§!;;;;;;;;;x
+CR_DIFF_AT_LEAST;Diferença de Índice de Combate entre §Y$FIRST$§! e §Y$SECOND$§! de pelo menos §Y$VAL$§!;La différence de classement de combat entre §Y$FIRST$§! et §Y$SECOND$§! est d'au moins §Y$VAL$§!;Kampfkraftunterschied zwischen §Y$FIRST$§! und §Y$SECOND$§! mindestens §Y$VAL$§!;;Clasificación de combate entre §Y$FIRST$§!y §Y$SECOND$§! y §Y$VAL$§! por lo menos §Y$VAL$§!;;;;;;;;;x
+HAS_CR_AT_LEAST;Índice de Combate de pelo menos ;Classement de combat d'au moins ;Mindestkampfkraft ;;Clasificación de combate al menos;;;;;;;;;x
+HAS_LOWER_CR_THAN;Índice de Combate menor que ;Classement de combat inférieur à ;Kampfkraft niedriger als ;;Clasificación de combate menor;;;;;;;;;x
+MASTER;senhor;maître;Meister;;señor;;;;;;;;;x
+MISTRESS;senhora;maîtresse;Meisterin;;señora;;;;;;;;;x
+wol_schemer_1;Conspirador Amador;Conspirateur amateur;Hobby-Intrigant;;Intrigante aficionado;;;;;;;;;x
+desc_wol_schemer_1;Este personagem é um aspirante a conspirador que busca manipular os outros por meio de engano e subterfúgio.;Ce personnage est un conspirateur amateur qui cherche à manipuler son entourage à l'aide de subterfuges et de coups bas.;Diese Person ist ein angehender Intrigant und trachtet danach, andere durch Täuschung und Tricks zu manipulieren.;;Este personaje es un aspirante a intrigante que trata manipular a otros a través del engaño y subterfugio.;;;;;;;;;x
+wol_schemer_2;Conspirador;Conspirateur;Intrigant;;Intrigante;;;;;;;;;x
+desc_wol_schemer_2;Este personagem é um conspirador experiente, maquinador e manipulador nas sombras.;Ce personnage est un conspirateur expérimenté, ainsi qu'un comploteur et un tireur de ficelles.;Diese Person ist ein erfahrener Intrigant und Verschwörer mit manipulativen Talenten.;;Este personaje es un experimentado intrigante, conspirador y manipulador en las sombras.;;;;;;;;;x
+wol_patriarch_1;Homem de Família;Sens de la famille;Familienmensch;;Padre de familia;;;;;;;;;x
+desc_wol_patriarch_1;Este homem é dedicado à harmonia e ao bem-estar de sua família.;Cet homme est dévoué à maintenir l'harmonie et le bon état de sa famille.;Diesem Mann liegt die Harmonie und das Wohlergehen seiner Familie am Herzen.;;Este hombre se dedica a la armonía y el bienestar de su familia.;;;;;;;;;x
+wol_patriarch_2;Patriarca da Família;Patriarche de la famille;Patriarch;;Patriarca familiar;;;;;;;;;x
+desc_wol_patriarch_2;Este homem é o chefe incontestável da família, que resolve conflitos e lidera com mão firme, porém gentil.;Cet homme est le chef incontesté de la famille, et s'applique à résoudre les conflits d'une main de fer dans un gant de velours.;Dieser Mann ist das unumstrittene Familienoberhaupt, er schlichtet Konflikte und führt mit Nachdruck, aber sanft.;;Este hombre es el jefe indiscutible de la familia, resolviendo conflictos y dirigiendo con mano firme pero suave.;;;;;;;;;x
+wol_matriarch_1;Mulher de Família;Sens de la famille;Familienmensch;;Mujer de familia;;;;;;;;;x
+desc_wol_matriarch_1;Esta mulher é dedicada à harmonia e ao bem-estar de sua família.;Cette femme est dévouée à maintenir l'harmonie et le bon état de sa famille.;Dieser Frau liegt die Harmonie und das Wohlergehen ihrer Familie am Herzen.;;Esta mujer se dedica a la armonía y el bienestar de su familia.;;;;;;;;;x
+wol_matriarch_2;Matriarca da Família;Matriarche de la famille;Matriarchin;;Matriarca familiar;;;;;;;;;x
+desc_wol_matriarch_2;Esta mulher é a chefe incontestável da família, que resolve conflitos e lidera com mão firme, porém gentil.;Cette femme est la chef incontestée de la famille, et s'applique à résoudre les conflits d'une main de fer dans un gant de velours.;Diese Frau ist das unumstrittene Familienoberhaupt, sie schlichtet Konflikte und führt mit Nachdruck, aber sanft.;;Esta mujer es la jefa indiscutible de la familia, resolviendo conflictos y dirigiendo con mano firme pero suave.;;;;;;;;;x
+schemer;Mestre Conspirador;Maître conspirateur;Meister-Intrigant;;Intrigante maestro;;;;;;;;;x
+break_up_with_lover;Terminar;Rompre;Zerwürfnis;;Ruptura;;;;;;;;;x
+break_up_with_lover_desc;Seu caso amoroso com §Y[Root.GetTitledFirstNameNoRegnal]§! terminou.;Votre histoire d'amour avec [Root.Get_only_le_Title]§Y[Root.GetTitledFirstNameNoRegnal]§! prend fin.;Eure Liebesaffäre mit [Root.GetTitledFirstNameNoRegnal] ist vorbei.;;Tu relación amorosa con §Y[Root.GetTitledFirstNameNoRegnal]§! se ha terminado.;;;;;;;;;x
+opinion_whorespawn;Cria de Meretriz;Enfant de putain;Hurengezücht;;Prole de zorra;;;;;;;;;x
+opinion_seduced_once;Seduzido;Sous le charme;Verführt;;Seducido;;;;;;;;;x
+opinion_seduced_lustful_worship;Adoração Luxuriosa;Adoration lubrique;Lustvolle Verehrung;;Adoración lujuriosa;;;;;;;;;x
+opinion_seducing_concubine;Seduzindo;Séduction;Verführend;;Seducir;;;;;;;;;x
+opinion_regicide_traitor;Traidor Assassino;Traître meurtrier;Mordgieriger Verräter;;Traidor asesino;;;;;;;;;x
+seduced_loyal_bodyguard;Guarda-Costas Amante;Charmeuse de gardes du corps;Leibwächter-Liebhaber;;Amante de guardaespaldas;;;;;;;;;x
+desc_seduced_loyal_bodyguard;Por meio da sedução, este personagem garantiu o guarda-costas mais leal que se pode imaginar.;Grâce à ses talents de séduction, ce personnage a réussi à se procurer les meilleurs gardes du corps.;Durch Verführungskünste hat diese Person sich den denkbar treuesten Leibwächter zugelegt.;;Mediante la seducción, este personaje ha conseguido el guardaespaldas más leal imaginable.;;;;;;;;;x
+seduced_loyal_spy_maid;Criada Amante;Charmeur de domestiques;Magd-Geliebte;;Amante de sirvientas;;;;;;;;;x
+desc_seduced_loyal_spy_maid;Este personagem seduziu uma criada de mente ágil e seios fartos, usando-a para espionar e bisbilhotar a corte.;Ce personnage a séduit une domestique dotée d'une forte poitrine et d'un esprit vif, et l'utilise pour espionner les autres membres de la cour.;Diese Person hat eine Magd mit rascher Auffassungsgabe und wogendem Busen verführt. Diese schnüffelt und spioniert nun bei Hofe.;;Este personaje ha seducido a una doncella de mente rápida y amplio pecho, usándola para espiar y fisgonear por la corte.;;;;;;;;;x
+minor_disease_herpes;Pústulas dos Amantes;Bouton de fièvre;Lustbläschen;;Viruela de amante;;;;;;;;;x
+desc_minor_disease_herpes;Este personagem sofre de tempos em tempos com bolhas vergonhosas e feias.;Ce personnage souffre périodiquement de cloques embarrassantes et disgracieuses.;Diese Person leidet regelmäßig unter peinlichen und unansehnlichen Bläschen.;;Este personaje sufre periódicamente de ampollas embarazosas y antiestéticas.;;;;;;;;;x
+DAMNATION;Danação;Damnation;Verdammung;;¡Maldición!;;;;;;;;;x
+IS_PLOT_KNOWN_BY;A trama é conhecida;Complot connu;Die Verschwörung ist bekannt;;El complot se conoce;;;;;;;;;x
+IS_NOT_PLOT_KNOWN_BY;A trama NÃO é conhecida;Complot inconnu;Die Verschwörung ist NICHT bekannt;;El complot NO se conoce;;;;;;;;;x
+PATRIARCH;patriarca;patriarche;Patriarch;;patriarca;;;;;;;;;x
+MATRIARCH;matriarca;matriarche;Matriarch;;matriarca;;;;;;;;;x
+decision_break_free;Libertar do Cativeiro;Faire libérer;Befreiung aus der Gefangenschaft;;Libre de cautiverio;;;;;;;;;x
+decision_break_free_desc;Trabalhe para libertar §Y[This.GetTitledFirstName]§! do cativeiro por meio de intriga. Pode levar muito tempo. Requer o §YFoco em Intriga§!.;Faire libérer [This.Get_le_TitledFirstNameJ] par le biais d'intrigues. Cela peut prendre longtemps. Requiert l'§Yintérêt Intrigue§!.;Befreit §Y[This.GetTitledFirstName]§! aus der Gefangenschaft mithilfe von Intrigen. Dies könnte viel Zeit in Anspruch nehmen. Benötigt §YIntrigenfokus§!.;;Trabaja para liberar a §Y[This.GetTitledFirstName]§! del cautiverio mediante la intriga. Podría tardar mucho. Requiere el §YEnfoque de intriga§!;;;;;;;;;x
+decision_spy_on;Espionar;Espionner;Spionieren;;Sigue espiando;;;;;;;;;x
+decision_spy_on_desc;Fique de olho em §Y[This.GetTitledName]§! na esperança de descobrir seus segredos mais obscuros. Pode permitir chantagear, acusar de traição ou até assassinar o alvo. Requer o §YFoco em Intriga§!.;Garder [This.Get_le_TitledNameJ] à l'oeil afin de découvrir ses plus sombres secrets. Pourrait vous permettre de le faire chanter, de le faire accuser de trahison, voire de l'assassiner. Requiert l'§Yintérêt Intrigue§!.;Behaltet §Y[This.GetTitledName]§! gut im Auge, um [This.GetPossPronoun]e dunkelsten Geheimnisse zu erfahren. Dies könnte Euch die Möglichkeit verschaffen, Anklage wegen Hochverrats zu erheben oder einen Grund für Mord oder Erpressung zu erhalten. Benötigt den §YIntrigenfokus§!.;;¡No pierdas de vista a  §Y[This.GetTitledName]§! con la esperanza de descubrir [This.GetPossPronoun] más oscuros secretos. Podría permitirte chantajear, acusar de traición, o incluso matar[This.GetObjectPronoun]. ¡Requiere el §YEnfoque de intriga§!;;;;;;;;;x
+opinion_declined_romance;Recusou Romance;Romance refusée;Liebschaft abgelehnt;;Romance rechazado;;;;;;;;;x
+opinion_charge_heresiarch;Acusação: Heresiarca;Accusation d'hérésie;Anklage: Ketzerei;;Acusado: heresiarco/a;;;;;;;;;x
+opinion_charge_infidel;Acusação: Pregador Infiel;Accusation de prédications infidèles;Anklage: Ungläubiger Prediger;;Acusado: Infiel predicador/a;;;;;;;;;x
+opinion_charge_deviant;Acusação: Desviado;Accusation de déviance;Anklage: Perversität;;Acusado: desviado/a;;;;;;;;;x
+opinion_charge_traitor;Acusação: Traidor;Accusation de trahison;Anklage: Verräter;;Acusado: traidor/a;;;;;;;;;x
+opinion_charge_illegitimate;Acusação: Ilegítimo;Accusation d'illégitimité;Anklage: Unehelichkeit;;Acusado: ilegítimo/a;;;;;;;;;x
+opinion_charge_slanderer;Acusação: Caluniador;Accusation de calomnies;Anklage: Verleumder;;Acusado: calumniador/a;;;;;;;;;x
+opinion_slandered;Calúnia;Calomnies;Verleumdet;;calumniado/a;;;;;;;;;x
+opinion_spy_blackmailed;Chantagem;Victime de chantage;Erpresst;;chantajeado/a;;;;;;;;;x
+opinion_dominated;Dominação;Dominé;Beherrscht;;dominado/a;;;;;;;;;x
+opinion_marital_love;Amor;Amour;Liebe;;Amor;;;;;;;;;x
+opinion_family_love;Amor;Amour;Liebe;;Amor;;;;;;;;;x
+failed_escape;Fuga Fracassada;Évasion ratée;Gescheiterte Flucht;;Fuga fracasada;;;;;;;;;x
+attempted_murder_of_parent;Tentativa de Parricídio;Tentative de meurtre sur un parent;Versuchter Elternmord;;Intento de parricidio;;;;;;;;;x
+attempted_murder_of_sibling;Tentativa de Fratricídio;Tentative de meurtre sur frère ou soeur;Versuchter Geschwistermord;;Intento de asesinato de un/a hermano/a;;;;;;;;;x
+vicious_rumors;Boatos Maldosos;Sales rumeurs;Üble Gerüchte;;Rumores viciosos;;;;;;;;;x
+desc_vicious_rumors;Circulam todo tipo de boatos sórdidos sobre este personagem, provavelmente espalhados por algum rival ou inimigo.;Toutes sortes de rumeurs concernent ce personnage, très vraisemblablement lancées par quelque rival ou quelque ennemi.;Es gibt eine Vielzahl von widerlichen Gerüchten über diese Person. Sie wurden wahrscheinlich von einem Feind oder Rivalen in die Welt gesetzt.;;Hay todas clases de rumores asquerosos sobre este personaje, lo más probable es que provengan de un rival o enemigo.;;;;;;;;;x
+known_murderer;Assassino Notório;Meurtrier reconnu;Bekannter Mörder;;Asesino conocido;;;;;;;;;x
+desc_known_murderer;Este personagem foi desmascarado como assassino, apesar das negativas veementes.;Ce personnage a été dénoncé comme un meurtrier, et ce, malgré ses dénégations véhémentes.;Diese Person wurde als Mörder entlarvt, obwohl sie dies heftig abstreitet.;;Este personaje ha sido expuesto como un asesino, a pesar de sus vehementes desmentidos.;;;;;;;;;x
+focus_intrigue_desc;[This.GetTitledFirstName] busca aprimorar a arte da conspiração, passando a maior parte do tempo absorto nas intrigas da corte.\nEste Foco libera as opções §YEspionar§! e §YLibertar do Cativeiro§! contra alvos adequados.;[This.Get_Le_TitledFirstName] cherche à mieux conspirer et s'implique dans les intrigues de la cour. Cet intérêt débloque les options §YEspionner§! et §YFaire libérer§! sur les cibles applicables.;[This.GetTitledFirstName] hat sich vorgenommen, ein besserer Intrigant zu werden, und verbringt die Freizeit mit Intrigen am Hofe. Dieser Fokus schaltet die Optionen §YSpionieren§! und §YBefreiung aus der Gefangenschaft§! bei gültigen Zielen frei.;;[This.GetTitledFirstName] pretende convertirse en un mejor intrigante, pasando la mayor parte de [This.GetPossPronoun] tiempo inmerso en intrigas de la corte.\nEste Foco abre las opciones §YSigue espiando§! y §YLibre de cautiverio§! contra objetivos apropiados..;;;;;;;;;x
+opinion_spying_on;Espionando;Espionne;Spionage;;Espiando;;;;;;;;;x
+opinion_breaking_out;Planejando Fuga;S'évade;Ausbrechen;;Escapando.;;;;;;;;;x
+ANY_OPINION_TARGET_STARTS;Qualquer Alvo de Opinião;A une opinion sur;Meinung Ziel;;Cualquier opinión objetivo;;;;;;;;;x
+hunting_white_stag;O Cervo Branco Me Escapa...;Le cerf blanc m'échappe...;Ich kann den Weißen Hirsch einfach nicht erlegen...;;El ciervo blanco se me escapa...;;;;;;;;;x
+hunting_white_bear;O Urso Branco Me Escapa...;L'ours blanc m'échappe...;Ich kann den Weißen Bären einfach nicht erlegen...;;El oso blanco se me escapa...;;;;;;;;;x
+hunting_white_tiger;O Tigre Branco Me Escapa...;Le tigre blanc m'échappe...;Ich kann den Weißen Tiger einfach nicht erlegen...;;El tigre blanco se me escapa...;;;;;;;;;x
+hunting_white_lion;O Leão Branco Me Escapa...;Le lion blanc m'échappe...;Ich kann den Weißen Löwen einfach nicht erlegen...;;El león blanco se me escapa...;;;;;;;;;x
+potion_unforeseen_effects;Isto pode ter efeitos imprevistos...;Ceci pourrait avoir des conséquences imprévues...;Dies könnte unvorhersehbare Auswirkungen haben...;;Esto podría tener efectos imprevistos...;;;;;;;;;x
+cottage_person_dies;Você mata o andarilho traiçoeiro!\n;Vous tuez ce traître de vagabond !\n;Du tötest den heimtückischen Landstreicher!\n;;¡Mata al vagabundo traidor!\n;;;;;;;;;x
+nick_the_pilgrim;o Peregrino;[This.GetLeLa] Pèlerin[This.Get_E];[This.Getderdie] Pilger[This.GetinFemale];;el Peregrino;;;;;;;;;x
+nick_the_shadow;a Sombra;l'Ombre;der Schatten;;la Sombra;;;;;;;;;x
+nick_the_whisperer;o Sussurrador;[This.GetLeLa] Chuchoteu[This.GetRSe];der Flüsterer;;el Chismoso;;;;;;;;;x
+nick_the_spider;a Aranha;l'Araignée;die Spinne;;la Araña;;;;;;;;;x
+nick_of_the_wilds;das Terras Selvagens;des Terres sauvages;das Kind der Wildnis;;de la Selva;;;;;;;;;x
+nick_the_impaler;o Empalador;l'Empaleu[This.GetRSe];[This.Getderdie] Pfähler[This.GetinFemale];;el Empalador;;;;;;;;;x
+nick_the_viking;o Viking;[This.GetLeLa] Viking;[This.Getderdie] Wikinger[This.GetinFemale];;el Vikingo;;;;;;;;;x
+nick_the_decadent;o Decadente;[This.GetLeLa] Décadent[This.Get_E];[This.Getderdie] Dekadente;;el Decadente;;;;;;;;;x
+nick_bloodaxe;Machado Sangrento;à la Hache Sanglante;Blutaxt;;Hacha sangrienta;;;;;;;;;x
+nick_the_sword_of_god;a Espada de [Root.Religion.GetRandomGodName];l'Épée [Root.Get_du_HighGod];das Schwert [Root.Religion.GetRandomGodName]s;;La Espada de [Root.Religion.GetRandomGodName];;;;;;;;;x
+nick_the_culture;o [Root.Culture.GetName];[Root.GetLeLa] [Root.GetCultureMascFem];[This.Getderdie] [Root.Culture.GetName]e;;el [Root.Culture.GetName];;;;;;;;;x
+nick_the_rel_group;o [Root.Religion.GetGroupName];[Root.GetLeLa] [Root.GetReligiousGroupMascFem];[This.Getderdie] [Root.Religion.GetGroupName]e;;la [Root.Religion.GetGroupName];;;;;;;;;x
+RAISED;Convocado;Levées;Ausgehoben;;Ensalzado;;;;;;;;;x
+UNRAISED;Não Convocado;En attente;Noch nicht ausgehoben;;No ensalzado;;;;;;;;;x
+CONFIRM_CANCEL_PLOT_TITLE;Abandonar Trama;Abandonner le complot;Verschwörung beenden;;Abandonar el complot;;;;;;;;;x
+CONFIRM_CANCEL_PLOT_DESC;Abandonar a trama '$PLOT$'?;Abandonner l'idée de $PLOT$ ?;Soll die folgende Verschwörung wirklich beendet werden: $PLOT$?;;¿Abandonar el complot de $PLOT$?;;;;;;;;;x
+CANCEL_PLOT;Cancelar Trama;Annuler le complot;Verschwörung abbrechen;;Cancelar complot;;;;;;;;;x
+CANNOT_CANCEL_PLOT;Esta trama não pode ser cancelada.;Ce complot ne peut pas être annulé.;Diese Verschwörung kann nicht abgebrochen werden.;;Este complot no se puede cancelar.;;;;;;;;;x
+CONFIRM_CANCEL_FOCUS_TITLE;Abandonar Foco;Abandonner l'intérêt;Fokus aufgeben;;Abandonar enfoque;;;;;;;;;x
+CONFIRM_CANCEL_FOCUS_DESC;Abandonar o foco $PLOT$?;Abandonner votre intérêt pour $PLOT$ ?;Soll der Fokus $PLOT$ wirklich aufgegeben werden?;;¿Abandonar el enfoque de $PLOT$?;;;;;;;;;x
+CANCEL_FOCUS_EFFECT;$CHAR$ perde o foco §Y$OBJECTIVE$§!;$CHAR$ perd son intérêt pour §Y$OBJECTIVE$§!.;$CHAR$ verliert den Fokus §Y$OBJECTIVE$§!;;$CHAR$ pierde el enfoque §Y$OBJECTIVE$§!;;;;;;;;;x
+CANCEL_FOCUS;Cancelar Foco;Annuler l'intérêt;Fokus abbrechen;;Cancelar enfoque;;;;;;;;;x
+CANNOT_CANCEL_FOCUS;Este foco não pode ser cancelado.;Cet intérêt ne peut pas être annulé.;Dieser Fokus kann nicht abgebrochen werden;;Este foco no se puede cancelar.;;;;;;;;;x
+NO_VALID_FOCUS;Nenhum Foco Válido;Aucun intérêt valide;Kein gültiger Fokus;;Enfoque no válido;;;;;;;;;x
+CHOOSE_FOCUS;§GClique para escolher um foco§!;§GChoisir un intérêt§!;Fokus per Klick wählen;;Haz clic para elegir un foco;;;;;;;;;x
+VASSAL_LIMIT_NOT_USED_BY_TIER;Personagens de hierarquia tão baixa não usam limite de vassalos.;Les personnages d'un rang si bas n'ont pas de nombre limite de vassaux.;Für Charaktere einer so niedrigen Stufe gilt das Vasallenlimit nicht.;;Los personajes de un tramo tan bajo no tienen límite de vasallo.;;;;;;;;;x
+pet_hunting_dog;Cão de Caça;Chien de chasse;Jagdhund;;Perro de Caza;;;;;;;;;x
+pet_hunting_dog_desc;Seu fiel cão de caça foi dado a você ainda filhote e criado sob seus cuidados. Ele é seu servo e companheiro mais leal.;Votre fidèle chien de chasse vous a été offert alors qu'il n'était encore qu'un chiot. C'est vous qui l'avez élevé. Il est votre compagnon le plus loyal, votre serviteur le plus dévoué.;Euer treuer Jagdhund wurde Euch als Welpe geschenkt und von Euch aufgezogen. Er ist Euer treuester Diener und Gefährte.;;Te entregaron tu fiel perro de caza cuando era un cachorro y se crió bajo tu cuidado. Es tu más fiel siervo y compañero.;;;;;;;;;x
+opinion_nice_dog;Cão Adorável;Gentil chien;Braver Hund;;Buen Perro.;;;;;;;;;x
+opinion_nice_dog_children;Cão Adorável;Gentil chien;Braver Hund;;Buen Perro.;;;;;;;;;x
+trains_dog;Você passará um tempo ao ar livre adestrando seu cão.;Vous passerez du temps à l'extérieur avec votre chien.;Ihr werdet Monate an der frischen Luft verbringen und Euren Hund abrichten.;;Pasarás tiempo fuera entrenando a tu perro.;;;;;;;;;x
+BUILDING_CHECKSUM;Calculando Soma de Verificação...;Création de l'empreinte...;Prüfsumme berechnen...;;Creando suma de verificación;;;;;;;;;x
+invite_to_party;Convidar para Farra;Inviter à faire ribote;Einladung zur Zecherei;;Invita a juerga;;;;;;;;;x
+invite_to_party_desc;Convidar [Root.GetTitledFirstName] para um banquete privado.;Inviter [Root.Get_le_TitledFirstName] à un bon repas.;Ladet §Y[Root.GetTitledFirstName]§! zu einer privaten Feier ein.;;Invita a [Root.GetTitledFirstName] a una fiesta privada.;;;;;;;;;x
+organizing_party;Preparando um Pequeno Banquete;Prépare un petit festin;Vorbereitung einer kleinen Feier;;Preparando una pequeña fiesta;;;;;;;;;x
+organizing_party_desc;Este personagem está preparando um pequeno banquete. É um evento privado, diferente dos banquetes públicos da corte.;Ce personnage est en train de préparer un petit festin. Il s'agit d'une célébration privée, par opposition aux festins de cour qui sont publics.;Diese Person bereitet eine kleine Feier vor. Dies ist eine private Feier, im Gegensatz zu den öffentlichen Festen des Hofes.;;Este personaje está preparando una pequeña fiesta. Esta es una reunión privada, contrapuesta a las fiestas públicas de la corte.;;;;;;;;;x
+opinion_declined_party;Recusou o Convite;Invitation refusée;Einladung abgelehnt;;Invitación rechazada;;;;;;;;;x
+opinion_carousing;Em Farra;Ribote;Zecherei;;Yendo de juerga;;;;;;;;;x
+party_carousing;Farra!;Fait ribote !;Zechen!;;¡Yendo de juerga!;;;;;;;;;x
+party_carousing_desc;Este personagem está oferecendo um pequeno banquete a alguns companheiros seletos. É um evento privado, diferente dos banquetes públicos da corte.;Ce personnage organise un petit festin avec quelques compagnons choisis. Il s'agit d'une célébration privée, par opposition aux festins de cour qui sont publics.;Diese Person hält eine kleine Feier ab und hat dazu einige wenige auserwählte Vertraute eingeladen. Dies ist eine private Feier, im Gegensatz zu den öffentlichen Festen des Hofes.;;Este personaje tiene una pequeña fiesta con unos pocos compañeros escogidos. Esta es una reunión privada, contrapuesta a las fiestas públicas de la corte.;;;;;;;;;x
+carouser;Boêmio;Aime faire ribote;Zecher;;Jaranero;;;;;;;;;x
+carouser_desc;Este personagem gosta de dar festas e se divertir com os amigos.;Ce personnage aime faire la fête et passer du bon temps avec ses amis.;Diese Person veranstaltet gerne Gelage und amüsiert sich gerne mit Freunden.;;A este personaje le gusta hacer fiestas y pasarlo bien con los amigos.;;;;;;;;;x
+dedicated_carouser;Boêmio Dedicado;Aime grandement faire ribote;Leidenschaftlicher Zecher;;Jaranero dedicado;;;;;;;;;x
+dedidacted_carouser_desc;Este personagem adora dar festas e se divertir com os amigos.;Ce personnage adore faire la fête et passer du bon temps avec ses amis.;Diese Person veranstaltet gerne Gelage und amüsiert sich gerne mit Freunden.;;Este personaje le encanta hacer fiestas y pasarlo bien con los amigos.;;;;;;;;;x
+opinion_condemned_decadence;Condenou a Decadência;Décadence condamnée;Missbilligte Dekadenz;;Decadente condenado;;;;;;;;;x
+cannibal;Canibal;Cannibalisme;Kannibale;;Caníbal;;;;;;;;;x
+cannibal_desc;Este personagem gosta de gente...;Ce personnage aime les gens...;Diese Person mag Menschen...;;A este personaje le gusta la gente...;;;;;;;;;x
+beaten_up;Levou uma Surra;Amoché;Verprügelt;;Golpeado;;;;;;;;;x
+beaten_up_desc;Este personagem se meteu numa briga e saiu bastante machucado.;Ce personnage s'est battu et n'en est pas sorti indemne.;Diese Person war in eine Schlägerei verwickelt und trug viele blaue Flecken davon.;;Este personaje se metió en una pelea y terminó completamente malherido.;;;;;;;;;x
+vice_royalty_duke_female_byzantine;Estrategissa;Strategitissa;Strategitissa;;Estratega;;;;;;;;;x
+vice_royalty_king_female_byzantine;Exarquissa;Exarque;Exarchessa;;Exarca;;;;;;;;;x
+epic_hangover;Ressaca Épica;Gueule de bois mémorable;Kater von monumentalen Ausmaßen;;Resaca épica;;;;;;;;;x
+epic_hangover_desc;Às vezes a farra e a folia vão longe demais. Nesses momentos, há um preço a pagar.;Parfois, vous poussez le bouchon un peu trop loin. Et vous devez payer le prix pour ces excès.;Wenn man es mit der Zecherei und dem Feiern übertreibt, ist ein Preis fällig.;;A veces se puede llevar la juerga y el jolgorio demasiado lejos. En estos momentos, hay que pagar un precio.;;;;;;;;;x
+POSS_PRONOUN_FEM;her;a;ihr;;su;;;;;;;;;x
+OBJ_PRONOUN_FEM;her;la;sie;;la;;;;;;;;;x
+CURRENT_FOCUS;Este é o seu foco atual.;Ceci est votre intérêt actuel.;Das ist Euer aktueller Fokus.;;Este es tu enfoque actual.;;;;;;;;;x
+CANNOT_CANCEL_CURRENT_FOCUS;Seu foco atual não pode ser cancelado.;Votre intérêt actuel ne peut pas être annulé.;Euer aktueller Fokus kann nicht abgebrochen werden.;;Tu enfoque actual no puede ser cancelado.;;;;;;;;;x
+CHOOSE_NEW_FOCUS;§GClique para escolher um novo foco§!;Cliquez pour choisir un nouvel intérêt;Neuen Fokus per Klick wählen;;Haz clic para elegir un nuevo Enfoque;;;;;;;;;x
+studying_the_stars;Estudando as Estrelas;Étudie les astres;Beobachten der Sterne;;Estudiar las estrellas;;;;;;;;;x
+studying_the_stars_desc;Este personagem construiu um observatório e passa as noites claras estudando as estrelas no céu...;Ce personnage a construit un observatoire et, par temps clair, passe ses nuits à étudier les étoiles...;Diese Person hat ein Observatorium erbaut und verbringt jede klare Nacht damit, die Sterne zu beobachten...;;Este personaje ha construido un observatorio y se pasa las noches despejadas estudiando las estrellas del cielo...;;;;;;;;;x
+heliocentrist_scholar;Estudioso Heliocentrista;Érudit héliocentriste;Gelehrter der heliozentrischen Schule;;Sabio heliocentrista;;;;;;;;;x
+heliocentrist_scholar_desc;Este personagem fez pesquisas para provar que a Terra gira em torno do Sol.;Ce personnage a fait des recherches pour prouver que la Terre tourne autour du Soleil.;Diese Person hat Forschungen angestellt, um zu beweisen, dass sich die Erde um die Sonne dreht.;;Este personaje ha investigado para demostrar que la Tierra gira alrededor del Sol.;;;;;;;;;x
+weird_scholar;Estudioso Excêntrico;Érudit étrange;Seltsamer Gelehrter;;Extraño erudito;;;;;;;;;x
+weird_scholar_desc;Este personagem pesquisou o estranho e o misterioso...;Ce personnage a fait des recherches étranges et mystérieuses...;Diese Person erforscht seltsame und mysteriöse Dinge...;;Este personaje ha investigado sobre lo extraño y misterioso...;;;;;;;;;x
+the_necronomicon;O Necronomicon;Le Necronomicon;Das Necronomicon;;El Necronomicón;;;;;;;;;x
+the_necronomicon_desc;Este personagem possui uma cópia do misterioso livro conhecido como O Necronomicon.;Ce personnage possède un exemplaire du livre mystérieux connu sous le nom de Necronomicon.;Diese Person besitzt ein Exemplar des mysteriösen Buches, das als das Necronomicon bekannt ist.;;Este personaje posee una copia del libro misterioso conocido como el Necronomicón.;;;;;;;;;x
+build_observatory;Construir Observatório;Construire un observatoire;Observatorium bauen;;Construir observatorio;;;;;;;;;x
+build_observatory_desc;Posso investir na construção de um observatório para começar a estudar as estrelas e outros corpos celestes. Quem sabe o que posso aprender?;Je peux construire un observatoire pour commencer à étudier les étoiles et les autres corps célestes. Qui sait ce que je pourrai apprendre ?;Ich kann in den Bau eines Observatoriums investieren, um damit die Sterne und andere Himmelskörper zu erforschen. Wer weiß, welche Kenntnisse ich mir dadurch aneignen kann?;;Puedo invertir en la construcción de un observatorio para empezar a estudiar las estrellas y otros cuerpos celestes. ¿Quién sabe qué podría aprender?;;;;;;;;;x
+IS_HOLY_SITE_OF;É Local Sagrado do credo $RELIGION$.;Est un lieu saint de la religion $RELIGION$.;Ist eine hl. Stätte der Religion $RELIGION$.;;Es el sitio sagrado de $RELIGION$;;;;;;;;;x
+IS_NOT_HOLY_SITE_OF;Não é Local Sagrado do credo $RELIGION$.;N'est pas un lieu saint de la religion $RELIGION$.;Ist keine hl. Stätte der Religion $RELIGION$.;;No es el sitio sagrado de $RELIGION$;;;;;;;;;x
+theologian;Teólogo;Théologien;Theologe;;Teólogo/a;;;;;;;;;x
+theologian_desc;Este personagem dedica a vida aos estudos religiosos.;Ce personnage consacre sa vie aux études religieuses.;Diese Person widmet ihr Leben dem Studium der Religionen.;;Este personaje dedica [GetHerHis] vida a los estudios religiosos.;;;;;;;;;x
+religious_studies;Estudos Religiosos;Études religieuses;Religionswissenschaft;;Estudios religiosos;;;;;;;;;x
+religious_studies_desc;Este personagem busca o conhecimento e a compreensão religiosos.;Ce personnage recherche la connaissance et les idées religieuses.;Diese Person strebt nach religiös fundiertem Wissen und religiös fundierten Einsichten.;;Este personaje es un buscador del conocimiento religioso y sus conocimientos.;;;;;;;;;x
+religious_philosopher;Filósofo Religioso;Philosophe religieux;Religionsphilosoph;;Filósofo religioso;;;;;;;;;x
+religious_philosopher_desc;Este personagem busca, com experiência e dedicação, o conhecimento e a compreensão religiosos.;Ce personnage est un chercheur expérimenté et dévoué dans le domaine de la connaissance et des idées religieuses.;Diese Person ist ein erfahrener und engagierter Sucher nach religiös fundiertem Wissen und religiös fundierten Einsichten.;;Este personaje es un buscador experimentado y dedicado al conocimiento y la comprensión religiosa.;;;;;;;;;x
+ancient_wisdom;Sabedoria Antiga;Sagesse ancienne;Uralte Weisheit;;Sabiduría antigua;;;;;;;;;x
+ancient_wisdom_desc;Os mitos e as histórias antigas guardam muitas palavras de sabedoria.;Les anciens mythes et légendes regorgent de sagesse.;Die uralten Mythen und Geschichten enthalten viele Weisheiten.;;Los mitos e historias antiguos contienen muchas palabras de sabiduría.;;;;;;;;;x
+grievously_offended;Ofensa Grave;Sérieusement offensé;Zutiefst beleidigt;;Gravemente ofendido;;;;;;;;;x
+merciless;Impiedoso;Impitoyable;Gnadenlos;;Cruel;;;;;;;;;x
+merciless_desc;Este personagem é conhecido por não ter misericórdia.;Ce personnage est connu pour son manque de compassion.;Diese Person ist bekannt dafür, keine Gnade zu kennen.;;Sabe que este personaje no muestra ninguna piedad.;;;;;;;;;x
+gamer;Mestre dos Jogos;Expert en jeux;Meisterspieler;;Maestro de juego;;;;;;;;;x
+gamer_desc;Este personagem é famoso como jogador ávido e magistral de tudo, do xadrez à tábula, passando pelo exótico pachisi.;Ce personnage est connu pour être un joueur expert. Les échecs, le jeu de jacquet ou l'exotique Pachisi, rien ne lui échappe.;Diese Person ist als eifriger und meisterlicher Spieler bekannt – Sein Können reicht von Schach über Tabula bis hin zum exotischen Pachisi.;;Este personaje es célebre como un jugador ferviente y magistral de todo, del ajedrez a tabula, pasando por el exótico parchís.;;;;;;;;;x
+IS_NOT_MARRIED_TO;NÃO é cônjuge de §Y$WHO$§!;N'est pas marié(e) à §Y$WHO$§!;Ist NICHT mit §Y$WHO$§! verheiratet;;NO está casado/a con;;;;;;;;;x
+IS_MARRIED_TO;É cônjuge de §Y$WHO$§!;Est marié(e) à §Y$WHO$§!;Ist mit §Y$WHO$§! verheiratet;;Está casado/a con §Y$WHO$§!;;;;;;;;;x
+nick_the_shrewd;o Sagaz;l'Astucieu[This.GetXSe];[This.Getderdie] Kluge;;el sagaz;;;;;;;;;x
+nick_the_wily;o Ardiloso;[This.GetLeLa] Rusé[This.Get_E];[This.Getderdie] Listige;;el Astuto;;;;;;;;;x
+nick_the_fox;a Raposa;[This.GetLeLa] Renard[This.Get_E];der Fuchs;;el Zorro;;;;;;;;;x
+nick_the_jovial;o Jovial;[This.GetLeLa] Jovial[This.Get_E];[This.Getderdie] Heitere;;el Jovial;;;;;;;;;x
+nick_the_jolly;o Alegre;l'Enjoué[This.Get_E];[This.Getderdie] Muntere;;el Alegre;;;;;;;;;x
+nick_the_gracious;o Gracioso;[This.GetLeLa] Bienveillant[This.Get_E];[This.Getderdie] Anmutige;;el Gentil;;;;;;;;;x
+trade_route;Rota Comercial;Route commerciale;Handelsroute;;Ruta comercial;;;;;;;;;x
+desc_trade_route;Este condado mantém um comércio florescente com um reino estrangeiro, que traz mercadorias exóticas.;Ce comté a un commerce prospère grâce aux biens exotiques que lui apporte un pays étranger.;Diese Provinz betreibt florierenden Handel mit einem ausländischen Reich und importiert exotische Waren.;;Esta provincia tiene un floreciente comercio con un reino extranjero que trae mercancías exóticas.;;;;;;;;;x
+stone_quarry;Pedreira;Carrière de pierres;Steinbruch;;Cantera de piedra;;;;;;;;;x
+desc_stone_quarry;Uma pedreira neste condado produz um excedente de materiais de construção baratos.;Une carrière de pierres située dans ce comté fournit un surplus de matériaux de construction bon marché.;Ein Steinbruch in dieser Provinz produziert einen Überschuss an günstigem Baumaterial.;;Una cantera en esta provincia produce un exceso de materiales de construcción baratos.;;;;;;;;;x
+leaning_tower_bad;Torre Inclinada;Tour penchée;Schiefer Turm;;Torre inclinada;;;;;;;;;x
+desc_leaning_tower_bad;Uma torre inclinada domina a paisagem, para vergonha de quem a fundou.;Une tour penchée domine le paysage, à la grande honte de son constructeur.;Ein schiefer Turm bestimmt das Landschaftsbild, zur Schande seines Erbauers.;;Una torre inclinada domina el paisaje, para vergüenza del constructor.;;;;;;;;;x
+leaning_tower;Torre Inclinada;Tour penchée;Schiefer Turm;;Torre inclinada;;;;;;;;;x
+desc_leaning_tower;Uma torre inclinada domina a paisagem. Essa vista espetacular atrai gente de longe.;Une tour penchée domine le paysage. Ce spectacle attire les visiteurs de très loin.;Ein schiefer Turm bestimmt das Landschaftsbild. Diese spektakuläre Sehenswürdigkeit zieht Besucher von weither an.;;Una torre inclinada domina el paisaje. Esta vista espectacular atrae gente de lejos.;;;;;;;;;x
+aspiring_trader;Aspirante a Comerciante;Aspirant commerçant;Angehender Händler;;Aspirante a comerciante;;;;;;;;;x
+desc_aspiring_trader;Este personagem começa a aprender a arte de ganhar dinheiro e fama com o dinheiro.;Ce personnage commence à apprendre l'art de faire de l'argent avec de l'argent.;Diese Person erlernt gerade die Kunst des Geldverdienens und wie man durch Geld zu Ruhm kommt.;;Este personaje comienza a aprender el arte de ganar dinero y fama con el dinero.;;;;;;;;;x
+trader;Comerciante;Marchand;Händler;;Comerciante;;;;;;;;;x
+desc_trader;Este personagem aprendeu a atrair dinheiro para os cofres de todas as formas.;Ce personnage sait comment faire entrer l'argent dans ses coffres par toutes sortes de moyens.;Diese Person hat gelernt, wie sie auf verschiedenste Arten und Weisen ihre Säckel füllen kann.;;Este personaje ha aprendido cómo atraer el dinero a sus arcas de todas clases de formas.;;;;;;;;;x
+business_contacts;Contatos Comerciais;Relations d'affaires;Geschäftskontakte;;Contactos comerciales;;;;;;;;;x
+desc_business_contacts;Este personagem ajudou a criar um clima de negócios próspero no reino.;Ce personnage a aidé à la création d'un climat d'affaires prospère dans le pays.;Diese Person hat dazu beigetragen, eine positive wirtschaftliche Stimmung im Reich zu erzeugen.;;Este personaje ha ayudado a crear un clima comercial próspero en el reino.;;;;;;;;;x
+maze_pavilion;Pavilhão;Pavillon;Pavillon;;Pabellón;;;;;;;;;x
+desc_maze_pavilion;Este personagem tem um pavilhão romântico e isolado no jardim.;Ce personnage possède un pavillon romantique caché au fond de son jardin.;Diese Person hat einen romantischen und abgelegenen Pavillon in ihrem Garten.;;Este personaje tiene un pabellón romántico y aislado en [GetHerHis]jardín.;;;;;;;;;x
+building_towards_heaven;Construindo Rumo ao Céu;Vers les cieux;In den Himmel bauen;;Edificio hacia el Cielo;;;;;;;;;x
+desc_building_towards_heaven;O clero não gosta nada de gente construindo a própria escada para o céu.;Le clergé n'apprécie pas vraiment ceux qui comptent construire des escaliers vers le paradis.;Der Klerus ist nicht begeistert, wenn Menschen ihre eigene Himmelsleiter erbauen.;;Al clero realmente no le gusta la gente que construye sus propias escaleras al cielo.;;;;;;;;;x
+maze_fountain;Fonte;Fontaine;Springbrunnen;;Fuente ;;;;;;;;;x
+desc_maze_fountain;Este personagem tem uma grande fonte no jardim.;Ce personnage possède une grande fontaine dans son jardin.;Diese Person hat einen großen Springbrunnen in ihrem Garten.;;Este personaje tiene una fuente grande en [GetHerHis]jardín.;;;;;;;;;x
+maze_fountain_extravagant;Fonte;Fontaine;Springbrunnen;;Fuente;;;;;;;;;x
+desc_maze_fountain_extravagant;Este personagem tem no jardim uma grande fonte cheia de vinho.;Ce personnage possède une grande fontaine remplie de vin dans son jardin.;Diese Person hat einen großen Springbrunnen in ihrem Garten, der mit Wein gefüllt ist.;;Este personaje tiene una fuente grande en [GetHerHis] jardín, llena de vino.;;;;;;;;;x
+great_tower;Grande Torre;Grande tour;Großer Turm;;Gran torre;;;;;;;;;x
+desc_great_tower;Este personagem fundou uma grande torre.;Ce personnage a construit une grande tour.;Diese Person ist der Erbauer eines großen Turms.;;Este personaje construyó una gran torre.;;;;;;;;;x
+opinion_trade_partner;Parceiro Comercial;Partenaire commercial;Handelspartner;;Compañero comercial;;;;;;;;;x
+opinion_disrespecting_culture;Desrespeito à Cultura;Mépris culturel;Geringschätzen einer Kultur;;Falta al respeto a la cultura;;;;;;;;;x
+opinion_fine_gift;Belo Presente;Beau cadeau;Schönes Geschenk;;Buen regalo;;;;;;;;;x
+opinion_religious_quarrel;Disputa Religiosa;Querelle religieuse;Glaubensstreit;;Disputa religiosa;;;;;;;;;x
+opinion_family_statues;Estátuas da Família;Statues familiales;Familienstatuen;;Estatuas de la familia;;;;;;;;;x
+opinion_religious_agenda;Agenda Religiosa;Projet religieux;Religiöse Lebensweise;;Agenda religiosa;;;;;;;;;x
+opinion_annoyed;Irritação;Contrarié;Verärgert;;Enojado;;;;;;;;;x
+wol_steward_1;Gestor Amador;Intendant amateur;Angehender Verwalter;;Administrador aficionado;;;;;;;;;x
+desc_wol_steward_1;Este personagem é um aspirante a administrador que busca dominar as artes da administração e do governo.;Ce personnage aspire à être intendant. Il désire maîtriser les arts de l'administration et du gouvernement.;Diese Person ist ein angehender Verwalter und strebt danach, die Kunst der Verwaltung und des Regierens zu erlernen.;;Este personaje es un aspirante a administrador que trata de dominar el arte de la administración y la gestión de los asuntos públicos.;;;;;;;;;x
+wol_steward_2;Gestor;Intendant;Verwalter;;Administrador;;;;;;;;;x
+desc_wol_steward_2;Este personagem é um administrador experiente, talentoso em administração e governo.;Ce personnage est un intendant expérimenté qui possède des dons en administration et en gestion.;Diese Person ist ein erfahrener Verwalter mit einem Talent für Verwaltung und Regierung.;;Este personaje es un administrador con experiencia, dotado en la administración y dirección.;;;;;;;;;x
+wol_raja_dharma;Grande Rajá do Dharma;Grand Raja Dharma;Dharma des großen Radschas;;El gran Rajá Dharma;;;;;;;;;x
+desc_wol_raja_dharma;Este personagem seguiu os preceitos do Dharma e provou ser um governante excepcional.;Ce personnage suit les principes de Dharma et a montré qu'il était un souverain exceptionnel.;Diese Person folgt den Grundsätzen des Dharma und verfügt über außergewöhnliche Fähigkeiten als Herrscher.;;Este personaje ha seguido los principios de Dharma y ha resultado ser un jefe excepcional.;;;;;;;;;x
+nick_the_rash;o Impetuoso;l'Imprudent;[This.Getderdie] Vorschnelle;;la Erupción;;;;;;;;;x
+wol_legendary_wisdom;Sabedoria Lendária;Sagesse légendaire;Legendäre Weisheit;;Sabiduría legendaria;;;;;;;;;x
+desc_wol_legendary_wisdom;A sabedoria deste personagem é famosa em todas as terras.;La sagesse de ce personnage est connue de tous.;Die Weisheit dieser Person ist im ganzen Land bekannt.;;La sabiduría de este personaje es célebre en todas partes las tierras.;;;;;;;;;x
+wol_respected_ruler;Governante Respeitado;Souverain respecté;Angesehener Herrscher;;Gobernante respetado;;;;;;;;;x
+desc_wol_respected_ruler;Este personagem conquistou respeito como governante.;Ce personnage s'est fait respecter en tant que souverain.;Diese Person hat als Herrscher an Ansehen gewonnen.;;Este personaje ha ganado el respeto como gobernante.;;;;;;;;;x
+apprentice_boardgamer;Aprendiz de Jogos de Tabuleiro;Novice en jeux de plateau;Brettspiel-Lehrling;;Aprendiz de jugador;;;;;;;;;x
+apprentice_boardgamer_desc;Este personagem tomou gosto por jogos de tabuleiro de estratégia.;Ce personnage s'est découvert un intérêt pour les jeux de stratégie sur table.;Diese Person hat an strategischen Brettspielen Geschmack gefunden.;;Este personaje ha encontrado un apetito por jugar juegos de mesa estratégicos.;;;;;;;;;x
+castle_construction_begins;Começa a construção de um novo castelo.;La construction du château commence.;Der Bau der neuen Burg beginnt.;;Comienza la construcción de un nuevo castillo.;;;;;;;;;x
+architect_refused;Você dispensa o arquiteto.;Vous renvoyez l'architecte.;Ihr schickt den Architekten fort.;;Despide al arquitecto.;;;;;;;;;x
+construction_ceases;A construção do castelo é interrompida.;La construction du château s'arrête.;Die Burg wird nicht mehr weitergebaut.;;Cesa la construcción del castillo.;;;;;;;;;x
+peasant_hanged;O camponês é enforcado por seus crimes.;Le paysan est pendu pour ses crimes.;Der Bauer wird für sein Verbrechen gehängt.;;El campesino es ahorcado por sus delitos.;;;;;;;;;x
+peasant_imprisoned;O camponês é jogado nas masmorras.;Le paysan est jeté au cachot.;Der Bauer wird in den Kerker geworfen.;;El campesino es lanzado a los calabozos.;;;;;;;;;x
+peasant_set_free;O camponês é libertado.;Le paysan est libéré.;Der Bauer wird freigelassen.;;El campesino es liberado.;;;;;;;;;x
+peasant_tortured;O camponês é levado à sua câmara de tortura.;Le paysan est emmené à la salle de tortures.;Der Bauer wird in die Folterkammer gebracht.;;Llevas al campesino a tu cámara de la tortura.;;;;;;;;;x
+opinion_held_contest;Promoveu Competição;A organisé un concours;Wettbewerb abgehalten;;Concurso llevado a cabo;;;;;;;;;x
+opinion_fled_duel;Fugiu de um Duelo Justo;A fui un duel;Hat sich einem fairen Duell durch Flucht entzogen;;Huido un duelo justo;;;;;;;;;x
+wol_warrior;Guerreiro;Guerrier;Krieger;;Guerrero/a;;;;;;;;;x
+desc_wol_warrior;Este personagem é conhecido pela competência em combate pessoal.;Ce personnage a une réputation de grand combattant en duel.;Diese Person ist dafür bekannt, ein geübter Krieger zu sein.;;Este personaje se conoce por ser muy competente en el combate personal. ;;;;;;;;;x
+wol_great_warrior;Grande Guerreiro;Grand guerrier;Großer Krieger;;Gran guerrero;;;;;;;;;x
+desc_wol_great_warrior;Este personagem é conhecido pela competência em combate pessoal.;Ce personnage a une réputation de grand combattant en duel.;Diese Person ist dafür bekannt, einer der besten Krieger zu sein.;;Este personaje se conoce por ser muy competente en el combate personal. ;;;;;;;;;x
+despised_aristocrat;Aristocrata Desprezado;Aristocrate méprisé;Verachteter Aristokrat;;Aristócrata despreciado;;;;;;;;;x
+desc_despised_aristocrat;Este personagem vem negando ao povo comum os seus direitos.;Ce personnage refuse à la population les droits qui lui reviennent;Diese Person hat dem gewöhnlichen Volk seine Rechte vorenthalten.;;Este personaje ha estado negando sus derechos a la gente normal.;;;;;;;;;x
+recent_duel_victory;Vitória em Duelo;Victoire en duel;Sieg im Duell;;Victoria de duelo;;;;;;;;;x
+desc_recent_duel_victory;Este personagem derrotou outra pessoa em duelo recentemente.;Ce personnage a récemment vaincu un adversaire en duel;Diese Person hat vor Kurzem eine andere im Duell besiegt.;;Este personaje acaba de derrotar a otro en duelo.;;;;;;;;;x
+duel_decision;Duelo;Provoquer en duel;Duell;;Duelo. ;;;;;;;;;x
+duel_decision_desc;Desafie §Y[This.GetTitledFirstName]§! para um duelo em defesa da sua honra. Duelos podem ser considerados perigosos para a saúde.;Défiez [This.Get_le_TitledFirstNameJ] en duel pour défendre votre honneur. Les duels peuvent s'avérer dangereux pour votre santé.;Fordert §Y[This.GetTitledFirstName]§! zu einem Duell heraus, um Eure Ehre zu verteidigen. Duelle können Eurer Gesundheit schaden.;;DesafíessY[This.GetTitledFirstName]§!a un duelo para defender tu honor. Los duelos pueden ser considerados peligrosos para la salud. ;;;;;;;;;x
+tower_start;Daremos início aos preparativos necessários para a construção.;Vous commencez les préparatifs nécessaires à la construction.;Wir beginnen mit den nötigen Vorbereitungen für den Bau.;;Comenzaremos los preparativos necesarios para la construcción. ;;;;;;;;;x
+nick_the_headless;o Sem Cabeça;Sans-tête;[This.Getderdie] Kopflose;;el Descabezado;;;;;;;;;x
+construction_accident;Acidente de Obra;Accident au chantier;Bauunfall;;Accidente de construcción;;;;;;;;;x
+desc_construction_accident;Um acidente que poderia ter sido evitado enfurece a população de [This.GetName].;Un accident qui aurait pu être évité provoque la colère de la population de [This.GetName].;Ein vermeidbarer Unfall erregt den Unmut der Bevölkerung von [This.GetName].;;Un accidente que se podría haber evitado enfurece a la población de [This.GetName].;;;;;;;;;x
+outlawed_guild;Guilda Proscrita;Guilde hors-la-loi;Verbotene Zunft;;Gremio proscrito;;;;;;;;;x
+desc_outlawed_guild;Uma das principais guildas foi proscrita nas cidades deste condado.;Les villes de ce comté ont choisi de rendre hors-la-loi une des guildes principales.;Die Städte in dieser Provinz haben eine der großen Zünfte verboten.;;Las ciudades en esta provincia prohibieron uno de los gremios principales.;;;;;;;;;x
+carpenters_guild;Guilda dos Carpinteiros;Guilde des charpentiers;Zimmermannszunft;;Gremio de carpinteros;;;;;;;;;x
+desc_carpenters_guild;Há uma importante Guilda dos Carpinteiros neste condado, que torna as obras rápidas e baratas.;Une puissante guilde de charpentiers de ce comté construit rapidement et pour moins cher.;In dieser Provinz gibt es eine bedeutende Zimmermannszunft, die Bauarbeiten schnell und günstig durchführt.;;Hay un prominente gremio de carpinteros en esta provincia que hace la construcción rápida y barata. ;;;;;;;;;x
+nick_the_ruthless;o Implacável;l'Impitoyable;[This.Getderdie] Unbarmherzige;;el Despiadado;;;;;;;;;x
+nick_the_beheader;o Decapitador;le Bourreau;[This.Getderdie] Kopfabhacker[This.GetinFemale];;el Decapitador;;;;;;;;;x
+opinion_ruthless;Implacável;Impitoyable;Unbarmherzig;;Despiadado/a;;;;;;;;;x
+aspiring_gardener;Aspirante a Jardineiro;Aspirant jardinier;Angehender Gärtner;;Aspirante a jardinero;;;;;;;;;x
+desc_aspiring_gardener;Este personagem passou a se interessar por jardinagem.;Ce personnage a commencé à s'intéresser au jardinage.;Diese Person interessiert sich nun für den Gartenbau.;;Este personaje ha tomado interés en la jardinería. ;;;;;;;;;x
+artisan_workshop;Oficina Artesanal;Atelier d'artisans;Kunsthandwerkliche Werkstätte;;Taller artesanal;;;;;;;;;x
+desc_artisan_workshop;Uma oficina neste condado fornece produtos de alta qualidade.;Un atelier dans ce comté produit des biens de grande qualité.;Eine Werkstätte in dieser Provinz produziert Waren von hoher Qualität.;;Un taller en esta provincia ofrece productos de alta calidad. ;;;;;;;;;x
+sold_off_land;Terras Vendidas a Burguês;Terre vendue à un citadin;Land an Bürger verkauft;;Tierra vendida a burgués;;;;;;;;;x
+desc_sold_off_land;O governante vendeu terras valiosas em troca de lucro a curto prazo.;Le seigneur a vendu une terre de valeur pour dégager des profits à court terme.;Der Herrscher hat wertvolles Land verkauft, um kurzfristige Gewinne zu erzielen.;;El gobernante ha vendido valiosas tierras para obtener beneficios a corto plazo. ;;;;;;;;;x
+GOD_THE_CREATOR;o Criador;Créateur;der Schöpfer;;el Creador;;;;;;;;;x
+GOD_BRAHMA;Brahma;Brahma;Brahma;;Brahma;;;;;;;;;x
+GOD_SATURN;Saturno;Saturne;Saturn;;Saturno;;;;;;;;;x
+scholar_desc;Este personagem leva a vida de um estudioso, debruçado sobre livros e trocando cartas com as melhores mentes do mundo conhecido.;Ce personnage vit en érudit. Il se plonge dans les livres et correspond avec les esprits les plus brillants du monde connu.;Diese Person führt das Leben eines Gelehrten. Sie wälzt Bücher und tauscht sich brieflich mit den größten Denkern der bekannten Welt aus.;;Este personaje lleva la vida de un erudito, estudiando libros y carteándose con las mejores mentes del mundo conocido.;;;;;;;;;x
+PICK_FOCUS_DESC;Você não poderá trocar de Foco novamente por §Y$YEARS$§! anos!;Vous ne pourrez plus changer d'intérêt avant §Y$YEARS$§! ans !;Ihr könnt Euren Fokus §Y$YEARS$§! Jahre lang nicht mehr ändern!;;No podrás volver a cambiar de Foco hasta que haya pasado §Y$YEARS$§! años!;;;;;;;;;x
+CANNOT_CANCEL;§RNão pode ser cancelado.§!;§RAnnulation impossible.§!;§RKann nicht abgebrochen werden.§!;;§RNo se puede cancelar.§!;;;;;;;;;x
+CANNOT_CANCEL_UNTIL;§RNão pode ser cancelado até §Y$DATE$§!§R.§!;§RAnnulation impossible avant §Y$DATE$§!§R.§!;§RKann nicht abgebrochen werden bis §Y$DATE$§!§R.§!;;§RNo se puede cancelar hasta §Y$DATE$§!§R.§!;;;;;;;;;x
+FV_CHOOSE_FOCUS;Escolher Foco;Choisir un intérêt;Fokus wählen;;Seleccionar un Foco;;;;;;;;;x
+CANNOT_CHANGE_FOCUS_UNTIL;§RNão é possível trocar de Foco até §Y$DATE$§!§R.§!;§RImpossible de changer d'intérêt avant le $DATE$.§!;§RFokus kann nicht geändert werden bis §Y$DATE$§!§R.§!;;§RNo puede cambiar Foco hasta §Y$DATE$§!§R.§!;;;;;;;;;x
+opinion_dishonest_duel;Duelo Desonesto;Duel malhonnête;Unehrenhaftes Duell;;Duelo Deshonesto;;;;;;;;;x
+magnificent_maze;Labirinto Magnífico;Magnifique labyrinthe;Prächtiger Irrgarten;;Laberinto Magnífico;;;;;;;;;x
+desc_magnificent_maze;O belo labirinto no jardim deste personagem é famoso muito além das fronteiras do reino.;Le magnifique labyrinthe que possède ce personnage dans son jardin est réputé pour sa beauté même au delà de nos frontières.;Der wunderschöne Irrgarten dieser Person ist weit über die Grenzen des Reiches hinaus für seine Schönheit bekannt.;;El hermoso laberinto jardín de este personaje es famoso en varios reinos por su belleza.;;;;;;;;;x
+duel_title;O Duelo;Le duel;Das Duell;;El Duelo;;;;;;;;;x
+opinion_fought_duel;Travou Duelo;Se sont affrontés en duel;Duell ausgetragen;;Luchado en un Duelo;;;;;;;;;x
+dishonest_duel_tooltip;Isto é considerado desonesto, e as pessoas podem se aborrecer com esse ato.;Cette action est considérée comme malhonnête et peut froisser certaines personnes.;Dies wird als unehrenhaft betrachtet und die Leute könnten über eine solche Verhaltensweise aufgebracht sein.;;Esto se considera deshonesto y puede afectar a tu reputación negativamente.;;;;;;;;;x
+is_not_ascetic;Não é Asceta\n;N'est pas ascète\n;Ist kein Asket\n;;No es Ascético\n;;;;;;;;;x
+wol_duel_training;Treino de Duelo;Entraînement au duel;Duellausbildung;;Entrenado para Duelos;;;;;;;;;x
+desc_wol_duel_training;Este personagem tem treinado recentemente a arte do duelo.;Ce personnage s'est récemment entraîné à l'art du duel.;Diese Person hat kürzlich die Kunst des Duellierens trainiert.;;Este personaje recientemente ha entrenado para duelos;;;;;;;;;x
+vassal_sacrifice_decision;Sacrificar;Sacrifier;Opfert;;Sacrifica;;;;;;;;;x
+vassal_sacrifice_decision_named;Sacrificar [Root.GetFirstName];Sacrifier [Root.GetFirstName];[Root.GetFirstName] opfern;;Sacrifica a [Root.GetFirstName];;;;;;;;;x
+break_up_with_lover_named;Terminar com [Root.GetFirstName];Rompre avec [Root.GetFirstName];Von [Root.GetFirstName] trennen;;Romper la relación con [Root.GetFirstName];;;;;;;;;x
+seduce_decision_named;Seduzir [Root.GetFirstName];Séduire [Root.GetFirstName];[Root.GetFirstName] verführen;;Seducir [Root.GetFirstName];;;;;;;;;x
+decision_spy_on_named;Espionar [Root.GetFirstName];Espionner [Root.GetFirstName];[Root.GetFirstName] ausspionieren;;Espiar a [Root.GetFirstName];;;;;;;;;x
+decision_break_free_named;Libertar [Root.GetFirstName] do Cativeiro;Libérer [Root.GetFirstName] de sa captivité;[Root.GetFirstName] aus der Gefangenschaft befreien;;Liberar a [Root.GetFirstName] de la cautividad;;;;;;;;;x
+invite_to_party_named;Convidar [Root.GetFirstName] para Farra;Inviter [Root.GetFirstName] à faire ribote;Zum Zechen einladen;;Invitar a [Root.GetFirstName] a Juerga;;;;;;;;;x
+duel_decision_named;Duelar com [Root.GetFirstName];Affronter [Root.GetFirstName] en duel;Zum Duell fordern;;Batir en duelo con [Root.GetFirstName];;;;;;;;;x
+legitimize_bastard;Legitimar;Légitimer;Legitimieren;;Legitimar;;;;;;;;;x
+legitimize_bastard_named;Legitimar [Root.GetTitledFirstName];Légitimer [Root.Get_le_TitledFirstName];[Root.GetTitledFirstName] legitimieren;;Legitimar a [Root.GetTitledFirstName];;;;;;;;;x
+convince_to_straighten_up_named;Convencer [Root.GetTitledFirstName] a Tomar Jeito;Convaincre [Root.Get_le_TitledFirstName] de se reprendre en main;[Root.GetFirstName] überzeugen, sich zu bessern;;Convencer a [Root.GetTitledFirstName] a enderezarse;;;;;;;;;x
+send_child_into_hiding;Mandar para a Clandestinidade;Cacher;Ins Versteck schicken;;Esconder;;;;;;;;;x
+send_child_into_hiding_named;Mandar [Root.GetFirstName] para a Clandestinidade;Envoyer [Root.GetFirstName] se cacher;[Root.GetFirstName] ins Versteck schicken;;Enviar a [Root.GetFirstName] a la Clandestinidad;;;;;;;;;x
+take_child_out_of_hiding;Tirar da Clandestinidade;Sortir de sa cachette;Aus dem Versteck holen;;Sacar de la Clandestinidad;;;;;;;;;x
+take_child_out_of_hiding_named;Tirar [Root.GetFirstName] da Clandestinidade;Sortir [Root.GetFirstName] de sa cachette;[Root.GetFirstName] aus dem Versteck holen;;Sacar a [Root.GetFirstName] de la Clandestinidad;;;;;;;;;x
+send_spouse_into_hiding;Mandar para a Clandestinidade;Cacher;Ins Versteck schicken;;Esconder;;;;;;;;;x
+send_spouse_into_hiding_named;Mandar [Root.GetFirstName] para a Clandestinidade;Cacher [Root.GetFirstName];[Root.GetFirstName] ins Versteck schicken;;Enviar a [Root.GetFirstName] a la Clandestinidad;;;;;;;;;x
+take_spouse_out_of_hiding;Tirar da Clandestinidade;Sortir de sa cachette;Aus dem Versteck holen;;Sacar de la Clandestinidad;;;;;;;;;x
+take_spouse_out_of_hiding_named;Tirar [Root.GetFirstName] da Clandestinidade;Sortir [Root.GetFirstName] de sa cachette;[Root.GetFirstName] aus dem Versteck holen;;Sacar a [Root.GetFirstName] de la Clandestinidad;;;;;;;;;x
+EVENT_SPAWNED;Gerado por Evento;Créé par un évènement;Durch Ereignis erschienen;;Creado por Evento;;;;;;;;;x
+known_sodomite_pagan;Afeminado Amante de Homens;Amant efféminé;Weibischer Liebhaber;;Amante Afeminado;;;;;;;;;x
