@@ -14,7 +14,7 @@ MAX_SIZE_FORMULA;Fórmula de Tamanho Máximo do Domínio;Formule de la taille de do
 SUPPLY_LIMIT;Limite de Suprimentos;Capacité de ravitaillement;Versorgungslimit;Limit zapasów;Límite de suministros;Limite rifornimenti;Készlethatár;Limit dodávek;;;;;;x
 §bSupply Limit:;Limite de Suprimentos:;Capacité de ravitaillement: ;Vers.Limit:;;Suministros:;Rifornimenti:;;;;;;;;x
 LEDGER_SUPPLY_LIMIT;Limite de Suprimentos;Capacité de ravitaillement;Versorgungslimit;;Límite de suministros;Limite di approvvigionamento;;;;;;;;x
-FILTER_FOREIGN;Foreigner;Étranger;Fremder;;Extranjero/a;;;;;;;;;x
+FILTER_FOREIGN;Estrangeiro;Étranger;Fremder;;Extranjero/a;;;;;;;;;x
 opinion_realm_foreign_culture;Estrangeiro;Culture lointaine;Ausländer;;Extranjero;;;;;;;;;x
 opinion_realm_related_culture;Estrangeiro;Culture étrangère;Ausländer;;Extranjero;;;;;;;;;x
 FOREIGNER;Estrangeiro;Étranger;Fremder;;Extranjero;;;;;;;;;x

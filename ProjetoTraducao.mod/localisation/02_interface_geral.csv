@@ -1700,7 +1700,7 @@ INTERACTION_REQ_REC_IS_DJ_LIEGE_OR_ADJ;§Y[Recipient.GetTitledFirstName]§! deve s
 PRESTIGE_FROM_MARRIAGE;Ganho de prestígio de §Y$RULER$§! com o casamento;Gain de prestige de §Y$RULER$§! à l'issue du mariage;§Y$RULER$s§! Prestigesteigerung durch die Heirat;;Aumento de Prestigio para §Y$RULER$§! por el matrimonio;;;;;;;;;x
 INFAMY;§YAmeaça§!;§YMenace§!;§YBedrohung§!;;§YAmenaza§!;;;;;;;;;x
 REL_OPINION_OF_POPE;Opinião da Igreja;Opinion de la part des ecclésiastiques;Meinung der Kirche;;Opinión de la Iglesia;;;;;;;;;x
-OTHER_PARENT_IN_LINEAGE;Outro parente na linhagem;Autre parent dans la lignée;Anderer Elternteil in Blutlinie;;El otro padre en el linaje;;;;;;;;;x
+OTHER_PARENT_IN_LINEAGE;Outro Genitor na Linhagem;Autre parent dans la lignée;Anderer Elternteil in Blutlinie;;El otro padre en el linaje;;;;;;;;;x
 RIGHT_CLICK_TREE;Clique com o botão direito e segure para mover a árvore.;Parcourez l'arbre en maintenant le bouton droit enfoncé.;Zum Verschieben rechte Maustaste gedrückt halten.;;Clic derecho y mantener para desplazar el árbol.;;;;;;;;;x
 DYNATREE_HOUSEOF;Casa $HOUSENAME$;Maison $HOUSENAME$;Haus $HOUSENAME$;;Casa $HOUSENAME$;;;;;;;;;x
 CASTLE_TAX_MODIFIER;Imposto do Castelo;Impôt noble;Burgsteuer;;Impuesto castillo;;;;;;;;;x

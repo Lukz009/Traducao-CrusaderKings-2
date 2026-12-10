@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35914028/README.md)
 <div align="center">
 
 <img src="https://github.com/user-attachments/assets/819fd4f9-868b-43a2-8c1a-79cb6fc8414f" alt="Crusader Kings II — Tradução para o Português do Brasil" width="100%">
@@ -17,7 +16,7 @@
 <img src="https://img.shields.io/badge/Crusader%20Kings%20II-3.3.3-7a1414?style=for-the-badge" alt="Versão do jogo 3.3.3">
 <img src="https://img.shields.io/badge/idioma-PT--BR-c9982f?style=for-the-badge" alt="Idioma PT-BR">
 <img src="https://img.shields.io/badge/status-em%20tradu%C3%A7%C3%A3o-5a2f1a?style=for-the-badge" alt="Status: em tradução">
-<img src="https://img.shields.io/badge/traduzido-20,8%25-2e6b2e?style=for-the-badge" alt="Traduzido: 20,8%">
+<img src="https://img.shields.io/badge/traduzido-26,4%25-2e6b2e?style=for-the-badge" alt="Traduzido: 26,4%">
 
 </div>
 
@@ -89,11 +88,12 @@ O `00_traducao_lotes.csv` é gerado pelo script `montar_mod.py` a partir dos lot
 
 ## 🛡️ Instalação
 
-1. Baixe este repositório (botão verde **Code → Download ZIP**).
-2. Copie a pasta `Projeto Traducao/ProjetoTraducao` e o arquivo `Projeto Traducao/ProjetoTraducao.mod` para:
+1. Baixe o arquivo `.zip` da versão mais recente na aba **Releases** (ou na pasta [`Release/`](Release/) deste repositório).
+2. Extraia o zip dentro de:
    ```
    Documentos/Paradox Interactive/Crusader Kings II/mod/
    ```
+   Lá devem ficar a pasta `ProjetoTraducao` e o arquivo `ProjetoTraducao.mod`.
 3. Abra o launcher, ative o mod **Projeto Tradução - PT-BR (ver. 1.6.4)** e deixe o idioma do jogo em **English**. Desative outras traduções (por exemplo, a antiga "Projeto Korazon" ou a PTBRASIL), porque elas brigam pelos mesmos textos.
 
 O mod substitui os textos em inglês pelo português, por isso o jogo continua em "English" nas opções.
@@ -109,19 +109,19 @@ O mod substitui os textos em inglês pelo português, por isso o jogo continua e
 
 <div align="center">
 
-### Tradução geral: **20,8%**
+### Tradução geral: **26,4%**
 
-`████░░░░░░░░░░░░░░░░`
+`█████░░░░░░░░░░░░░░░`
 
-<sub>17.568 de 84.450 textos · 16,1% das palavras · medido em 05/12/2026</sub>
+<sub>22.259 de 84.450 textos · 20,6% das palavras · medido em 10/12/2026</sub>
 
 </div>
 
 | Parte do jogo | Progresso | Textos |
 |---|---|---|
-| 🏰 Interface do jogo base | `███████████████████░` **96,6%** | 14.628 de 15.137 |
+| 🏰 Interface do jogo base | `███████████████████░` **96,6%** | 14.627 de 15.137 |
 | 📖 Eventos do jogo base | `░░░░░░░░░░░░░░░░░░░░` **2,1%** | 333 de 15.629 |
-| 🛡️ Interface das DLCs | `███░░░░░░░░░░░░░░░░░` **15,7%** | 2.313 de 14.773 |
+| 🛡️ Interface das DLCs | `█████████░░░░░░░░░░░` **47,4%** | 7.004 de 14.773 |
 | 📜 Eventos das DLCs | `░░░░░░░░░░░░░░░░░░░░` **0%** | 2 de 15.379 |
 | 🗺️ Nomes de lugares e títulos | `░░░░░░░░░░░░░░░░░░░░` **1,2%** | 293 de 23.532 |
 

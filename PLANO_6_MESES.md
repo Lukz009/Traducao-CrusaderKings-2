@@ -5,18 +5,18 @@
 
 **Meta dos 6 meses:** o **jogo base inteiro em português** (interface, descrições e eventos), com a interface das principais DLCs começada. As DLCs grandes (Holy Fury, Monks and Mystics, Reaper's Due) ficam para depois.
 
-## Onde estamos (medido em 03/12/2026)
+## Onde estamos (medido em 10/12/2026)
 
 | Parte | Traduzido | Palavras |
 |---|---|---|
-| **Geral** | 8.084 de 84.450 entradas (**9,6%**) | 6,0% |
-| Interface do jogo base | 7.081 de 15.137 (**46,8%**) | 43,1% |
+| **Geral** | 22.259 de 84.450 entradas (**26,4%**) | 20,6% |
+| Interface do jogo base | 14.627 de 15.137 (**96,6%**) | 99,4% |
 | Eventos do jogo base | 333 de 15.629 (2,1%) | 1,4% |
-| Interface das DLCs | 378 de 14.773 (2,6%) | 2,0% |
+| Interface das DLCs | 7.004 de 14.773 (47,4%) | 50,5% |
 | Eventos das DLCs | 2 de 15.379 (0%) | 0% |
-| Nomes de lugares e títulos | 290 de 23.532 (1,2%) | 1,9% |
+| Nomes de lugares e títulos | 293 de 23.532 (1,2%) | 1,3% |
 
-Lotes prontos: `0_ui_lote001` a `013`, `0_text1_00001-00050` e `0_text8_lote001`. Os lotes `014` e `015` já foram extraídos e aguardam tradução.
+Lotes prontos: `0_ui_lote001` a `055`, `0_text1_00001-00050` e `0_text8_lote001`.
 
 ## Ritmo previsto
 
